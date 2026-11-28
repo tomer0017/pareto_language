@@ -22183,7 +22183,7 @@ Step sequence identical in EN / FR / ES: yes.
 
 ## Before we speak / word intro
 
-Step 2. Label: "🚤 The boat tour" / "🚤 סיור בסירה". Intro: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 ? / ⏱️ ? / 🧑 Friend ? / 💭 ? ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ Your friend has an idea. Tap to hear." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 ? / ⏱️ ? / 🧑 החבר: ? / 💭 ? ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ לחבר שלך יש רעיון. הקש כדי לשמוע.".
+Step 2. Label: "💬 The first idea" / "💬 הרעיון הראשון". Intro: "🎟️ PICK A TOUR ¦ 1️⃣ Option 1: 💶 ? / ⏱️ ? / 🧑 Friend ? / 💭 ? ‖ 2️⃣ Option 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ Your friend has an idea. Tap to hear." / "🎟️ לבחור סיור ¦ 1️⃣ אפשרות 1: 💶 ? / ⏱️ ? / 🧑 החבר: ? / 💭 ? ‖ 2️⃣ אפשרות 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ לחבר שלך יש רעיון. הקש כדי לשמוע.".
 The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
 
 Words are paired across languages by their concept KEY (not by position).
@@ -22197,7 +22197,7 @@ Words are paired across languages by their concept KEY (not by position).
 
 No build-sentence card.
 
-Step 7. Label: "🚶 The walking tour" / "🚶 סיור רגלי". Intro: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🚤 No. Your friend has another idea. Tap to hear." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🚤 לא. לחבר יש עוד רעיון. הקש כדי לשמוע.".
+Step 7. Label: "💬 The second idea" / "💬 הרעיון השני". Intro: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 2️⃣ Option 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🚤 No. Your friend has another idea. Tap to hear." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 2️⃣ אפשרות 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🚤 לא. לחבר יש עוד רעיון. הקש כדי לשמוע.".
 The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
 
 Words are paired across languages by their concept KEY (not by position).
@@ -22413,7 +22413,7 @@ No meaning quiz in this mission.
 
 ### M23-Q01 — quick-reply (step 3, round 1 of 1)
 
-- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 ? ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 They want your opinion. What do you say?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 ? ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 שואלים לדעתך. מה אתה אומר?"
+- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 ? ‖ 2️⃣ Option 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 They want your opinion. What do you say?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 ? ‖ 2️⃣ אפשרות 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 שואלים לדעתך. מה אתה אומר?"
 - Audio played: EN "Look — a boat tour, fifty euros. What do you think?" · FR "Regarde — un tour en bateau, cinquante euros. Tu en penses quoi ?" · ES "Mira — un paseo en barco, cincuenta euros. ¿Qué te parece?"
 - Meaning of the audio (HE): "תראה — סיור בסירה, חמישים יורו. מה אתה חושב?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
@@ -22426,7 +22426,7 @@ No meaning quiz in this mission.
 
 ### M23-Q02 — visual-match (step 4, round 1 of 1)
 
-- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 What does your friend think? Listen — and tap." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 מה החבר חושב? שמע — והקש."
+- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 Too expensive ‖ 2️⃣ Option 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 What does your friend think? Listen — and tap." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 יקר מדי ‖ 2️⃣ אפשרות 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 מה החבר חושב? שמע — והקש."
 - Audio played: EN "Really? I think it's a good price." · FR "Vraiment ? Moi, je pense que c’est un bon prix." · ES "¿De verdad? Yo creo que es un buen precio."
 - Meaning of the audio (HE): "באמת? אני חושב שזה מחיר טוב."
 - Buttons show: a 3×3 board of 2 tiles (same in every language); positions shuffled once per step; the sentence and its translation appear only AFTER the tap
@@ -22438,7 +22438,7 @@ No meaning quiz in this mission.
 
 ### M23-Q03 — quick-reply (step 5, round 1 of 1)
 
-- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 Your friend doesn’t agree with you. And you?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 החבר לא מסכים איתך. ואתה?"
+- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 2️⃣ Option 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 Your friend doesn’t agree with you. And you?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 2️⃣ אפשרות 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 החבר לא מסכים איתך. ואתה?"
 - Audio played: EN "Really? I think it's a good price." · FR "Vraiment ? Moi, je pense que c’est un bon prix." · ES "¿De verdad? Yo creo que es un buen precio."
 - Meaning of the audio (HE): "באמת? אני חושב שזה מחיר טוב."
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
@@ -22450,7 +22450,7 @@ No meaning quiz in this mission.
 
 ### M23-Q04 — quick-reply (step 6, round 1 of 1)
 
-- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ And now: why?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ ועכשיו: למה?"
+- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 2️⃣ Option 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ And now: why?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 2️⃣ אפשרות 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ ועכשיו: למה?"
 - Audio played: EN "Why?" · FR "Pourquoi ?" · ES "¿Por qué?"
 - Meaning of the audio (HE): "למה?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
@@ -37223,7 +37223,7 @@ No questions.
 ## Mission 23 — Opinions, Feelings & Reactions
 
 **M23-Q01** — quick-reply
-- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 ? ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 They want your opinion. What do you say?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 ? ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 שואלים לדעתך. מה אתה אומר?"
+- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 ? ‖ 2️⃣ Option 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 They want your opinion. What do you say?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 ? ‖ 2️⃣ אפשרות 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 שואלים לדעתך. מה אתה אומר?"
 - Audio: Look — a boat tour, fifty euros. What do you think? — (תראה — סיור בסירה, חמישים יורו. מה אתה חושב?)
 - A: I think it's too expensive. ✅
 - B: Because it's only one hour.
@@ -37232,7 +37232,7 @@ No questions.
 - Tests: phrase.opin.i-think-expensive
 
 **M23-Q02** — visual-match
-- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 What does your friend think? Listen — and tap." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 מה החבר חושב? שמע — והקש."
+- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 Too expensive ‖ 2️⃣ Option 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 What does your friend think? Listen — and tap." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 יקר מדי ‖ 2️⃣ אפשרות 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 מה החבר חושב? שמע — והקש."
 - Audio: Really? I think it's a good price. — (באמת? אני חושב שזה מחיר טוב.)
 - A: 👍 “Your friend thinks: a good price” / “החבר חושב: מחיר טוב” ✅
 - B: 👎 “Your friend thinks: too expensive” / “החבר חושב: יקר מדי”
@@ -37240,7 +37240,7 @@ No questions.
 - Tests: (no sentence id — not recorded)
 
 **M23-Q03** — quick-reply
-- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 Your friend doesn’t agree with you. And you?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 החבר לא מסכים איתך. ואתה?"
+- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 2️⃣ Option 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 Your friend doesn’t agree with you. And you?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 2️⃣ אפשרות 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 החבר לא מסכים איתך. ואתה?"
 - Audio: Really? I think it's a good price. — (באמת? אני חושב שזה מחיר טוב.)
 - A: I don't think so. ✅
 - B: Because it's only one hour.
@@ -37248,7 +37248,7 @@ No questions.
 - Tests: phrase.opin.dont-think-so
 
 **M23-Q04** — quick-reply
-- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ And now: why?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ ועכשיו: למה?"
+- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 2️⃣ Option 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ And now: why?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 2️⃣ אפשרות 2: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ ועכשיו: למה?"
 - Audio: Why? — (למה?)
 - A: Because it's only one hour. ✅
 - B: I don't think so.

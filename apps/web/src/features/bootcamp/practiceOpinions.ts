@@ -78,10 +78,13 @@ export type BoatView = 'open' | 'expensive' | 'no';
 /** The walking tour: nothing yet · you like it · maybe (not sure) · yes — let's do it. */
 export type WalkView = 'open' | 'like' | 'maybe' | 'yes';
 export interface TourState {
-  boat: { price: boolean; hour: boolean; friend: boolean; you: BoatView };
-  walk: { free: boolean; six: boolean; hours: boolean; you: WalkView };
+  /** `named` — the tour's identity (its name, its icon) is on the board only once the friend has introduced it. */
+  boat: { named: boolean; price: boolean; hour: boolean; friend: boolean; you: BoatView };
+  walk: { named: boolean; free: boolean; six: boolean; hours: boolean; you: WalkView };
 }
 const HEAD = { boat: ['🚤 סיור בסירה', '🚤 Boat tour'], walk: ['🚶 סיור רגלי', '🚶 Walking tour'] } as const satisfies Record<string, Copy>;
+/** Before the friend introduces a tour, its column is anonymous: two options, no name, no icon. */
+const ANON = { boat: ['1️⃣ אפשרות 1', '1️⃣ Option 1'], walk: ['2️⃣ אפשרות 2', '2️⃣ Option 2'] } as const satisfies Record<string, Copy>;
 const ROW = {
   price: { no: ['💶 ?', '💶 ?'], boat: ['💶 50 יורו', '💶 €50'], walk: ['💰 בחינם', '💰 Free'] },
   hour: { no: ['⏱️ ?', '⏱️ ?'], boat: ['⏱️ שעה אחת', '⏱️ 1 hour'], walk: ['⏱️ שעתיים', '⏱️ 2 hours'] },
@@ -93,8 +96,8 @@ const ROW = {
 
 /** The board as plain serialisable data — every fact null until heard. */
 export const tourState = (s: TourState) => ({
-  boat: { price: s.boat.price ? 50 : null, hours: s.boat.hour ? 1 : null, friend: s.boat.friend ? ('good-price' as const) : null, you: s.boat.you },
-  walk: { price: s.walk.free ? 0 : null, starts: s.walk.six ? '06:00' : null, hours: s.walk.hours ? 2 : null, you: s.walk.you },
+  boat: { tour: s.boat.named ? ('boat' as const) : null, price: s.boat.price ? 50 : null, hours: s.boat.hour ? 1 : null, friend: s.boat.friend ? ('good-price' as const) : null, you: s.boat.you },
+  walk: { tour: s.walk.named ? ('walking' as const) : null, price: s.walk.free ? 0 : null, starts: s.walk.six ? '06:00' : null, hours: s.walk.hours ? 2 : null, you: s.walk.you },
 });
 
 /** PICK A TOUR at a given state, as the two-column board the screen draws: the boat ‖ the walking tour. */
@@ -102,25 +105,25 @@ export const pickATour = (s: TourState): Copy => {
   const side = (i: 0 | 1): string => {
     const boat = [s.boat.price ? ROW.price.boat[i] : ROW.price.no[i], s.boat.hour ? ROW.hour.boat[i] : ROW.hour.no[i], s.boat.friend ? ROW.friend.yes[i] : ROW.friend.no[i], ROW.boatYou[s.boat.you][i]];
     const walk = [s.walk.free ? ROW.price.walk[i] : ROW.price.no[i], s.walk.six ? ROW.six.yes[i] : ROW.six.no[i], s.walk.hours ? ROW.hour.walk[i] : ROW.hour.no[i], ROW.walkYou[s.walk.you][i]];
-    return `${HEAD.boat[i]}: ${boat.join(' / ')} ‖ ${HEAD.walk[i]}: ${walk.join(' / ')}`;
+    return `${(s.boat.named ? HEAD : ANON).boat[i]}: ${boat.join(' / ')} ‖ ${(s.walk.named ? HEAD : ANON).walk[i]}: ${walk.join(' / ')}`;
   };
   return [side(0), side(1)];
 };
 const st = (boat: TourState['boat'], walk: TourState['walk']): TourState => ({ boat, walk });
-const B0 = { price: false, hour: false, friend: false, you: 'open' } as const;
-const W0 = { free: false, six: false, hours: false, you: 'open' } as const;
+const B0 = { named: false, price: false, hour: false, friend: false, you: 'open' } as const;
+const W0 = { named: false, free: false, six: false, hours: false, you: 'open' } as const;
 /** The states the mission passes through, in order — a fact appears only once it has been heard. */
 export const TOUR_STAGES = {
   start: st(B0, W0),
-  offer: st({ ...B0, price: true }, W0), // "a boat tour, fifty euros"
-  opinion: st({ ...B0, price: true, you: 'expensive' }, W0), // "I think it's too expensive."
-  friend: st({ ...B0, price: true, friend: true, you: 'expensive' }, W0), // "Really? I think it's a good price."
-  boatNo: st({ price: true, hour: true, friend: true, you: 'no' }, W0), // "Because it's only one hour." → 👎
-  like: st({ price: true, hour: true, friend: true, you: 'no' }, { ...W0, you: 'like' }), // "Do you like it?" — you do
-  freeSix: st({ price: true, hour: true, friend: true, you: 'no' }, { ...W0, free: true, six: true, you: 'like' }), // "It's free. But it starts at six…"
-  maybe: st({ price: true, hour: true, friend: true, you: 'no' }, { ...W0, free: true, six: true, you: 'maybe' }), // "Maybe. I'm not sure."
-  persuade: st({ price: true, hour: true, friend: true, you: 'no' }, { free: true, six: true, hours: true, you: 'maybe' }), // "…only two hours, and it's free."
-  done: st({ price: true, hour: true, friend: true, you: 'no' }, { free: true, six: true, hours: true, you: 'yes' }), // "Okay, let's do it."
+  offer: st({ ...B0, named: true, price: true }, W0), // "a boat tour, fifty euros"
+  opinion: st({ ...B0, named: true, price: true, you: 'expensive' }, W0), // "I think it's too expensive."
+  friend: st({ ...B0, named: true, price: true, friend: true, you: 'expensive' }, W0), // "Really? I think it's a good price."
+  boatNo: st({ named: true, price: true, hour: true, friend: true, you: 'no' }, W0), // "Because it's only one hour." → 👎
+  like: st({ named: true, price: true, hour: true, friend: true, you: 'no' }, { ...W0, named: true, you: 'like' }), // "Do you like it?" — you do
+  freeSix: st({ named: true, price: true, hour: true, friend: true, you: 'no' }, { ...W0, named: true, free: true, six: true, you: 'like' }), // "It's free. But it starts at six…"
+  maybe: st({ named: true, price: true, hour: true, friend: true, you: 'no' }, { ...W0, named: true, free: true, six: true, you: 'maybe' }), // "Maybe. I'm not sure."
+  persuade: st({ named: true, price: true, hour: true, friend: true, you: 'no' }, { named: true, free: true, six: true, hours: true, you: 'maybe' }), // "…only two hours, and it's free."
+  done: st({ named: true, price: true, hour: true, friend: true, you: 'no' }, { named: true, free: true, six: true, hours: true, you: 'yes' }), // "Okay, let's do it."
 } as const;
 
 /** The parts of a board label, joined: the screen draws the board, the rest is text. */
@@ -193,7 +196,7 @@ export function m23Steps(lang: MissionLang): BootcampStep[] {
   const S = TOUR_STAGES;
   return [
     // 🚤 THE BOAT TOUR — one screen: the offer, the opinion, the friend, the disagreement, why, the reason.
-    cards(['🚤 סיור בסירה', '🚤 The boat tour'], board(S.start, ['לחבר שלך יש רעיון. הקש כדי לשמוע.', 'Your friend has an idea. Tap to hear.']), [
+    cards(['💬 הרעיון הראשון', '💬 The first idea'], board(S.start, ['לחבר שלך יש רעיון. הקש כדי לשמוע.', 'Your friend has an idea. Tap to hear.']), [
       card('opin.line.boat', N_BOAT, ['תראה — סיור בסירה, חמישים יורו. מה אתה חושב? (💭 שואלים לדעתך)', 'Look — a boat tour, fifty euros. What do you think? (💭 they want your opinion)'], 'boat-tour'),
       card('opin.line.expensive', Y_EXPENSIVE, ['אני חושב שזה יקר מדי. (💭 הדעה שלך)', 'I think it’s too expensive. (💭 your opinion)'], 'friend-discussion'),
       card('opin.line.good-price', N_GOOD_PRICE, ['באמת? אני חושב שזה מחיר טוב. (🧑 החבר חושב אחרת: 👍 מחיר טוב)', 'Really? I think it’s a good price. (🧑 your friend thinks differently: 👍 a good price)'], 'friend-discussion'),
@@ -212,7 +215,7 @@ export function m23Steps(lang: MissionLang): BootcampStep[] {
       { prompt: 'reply.opin.why', options: [say(BECAUSE, true), say(DONT_THINK, false)] },
     ] }),
     // 🚶 THE WALKING TOUR — one screen: another tour, free, six, the heat, are you coming, maybe.
-    cards(['🚶 סיור רגלי', '🚶 The walking tour'], board(S.boatNo, ['🚤 לא. לחבר יש עוד רעיון. הקש כדי לשמוע.', '🚤 No. Your friend has another idea. Tap to hear.']), [
+    cards(['💬 הרעיון השני', '💬 The second idea'], board(S.boatNo, ['🚤 לא. לחבר יש עוד רעיון. הקש כדי לשמוע.', '🚤 No. Your friend has another idea. Tap to hear.']), [
       card('opin.line.walking', N_WALKING, ['נכון. תראה את זה — סיור רגלי. מוצא חן בעיניך? (🧑 החבר מסכים — ומראה סיור אחר)', 'That’s true. Look at this one — a walking tour. Do you like it? (🧑 your friend agrees — and shows another tour)'], 'walking-tour'),
       card('opin.line.free-six', N_FREE_SIX, ['זה בחינם. אבל זה מתחיל בשש בבוקר. (💰 לא עולה כסף — 🕕 אבל מוקדם מאוד)', 'It’s free. But it starts at six in the morning. (💰 it costs nothing — 🕕 but very early)'], 'walking-tour'),
       card('opin.line.strange', Y_STRANGE, ['בשש? זה מוזר. (😬 תגובה קצרה: ממש מוקדם)', 'At six? That’s strange. (😬 a quick reaction: that’s really early)'], 'friend-discussion'),

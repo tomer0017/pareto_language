@@ -96,12 +96,17 @@ const boardText = (s: BootcampStep): string[] => {
   return t ? [t.he ?? '', t.en ?? ''] : [];
 };
 /** Every 🎟️ PICK A TOUR board the learner sees, in order: [step, boat rows, walking-tour rows] (EN). */
-const boards = (d: BootcampDayContent): [number, string[], string[]][] => d.steps.flatMap((s, i) => {
+const boards = (d: BootcampDayContent): [number, string[], string[], string[]][] => d.steps.flatMap((s, i) => {
   const t = boardText(s)[1] ?? '';
   if (!t.startsWith('🎟️ PICK A TOUR ¦ ')) return [];
   const plan = splitTimeBoard(t)!.plan!;
-  return [[i, plan[0]!.rows.map((r) => r.text), plan[1]!.rows.map((r) => r.text)]];
+  return [[i, plan[0]!.rows.map((r) => r.text), plan[1]!.rows.map((r) => r.text), plan.map((c) => c.day)]];
 });
+/** The first step whose board NAMES a tour (its column head). */
+const firstNamed = (d: BootcampDayContent, head: string): number => boards(d).find(([, , , h]) => h.includes(head))?.[0] ?? -1;
+/** A tour's identity, in any language of the screen (target, Hebrew, English UI) — words and icons alike. */
+const BOAT_ID = /boat|bateau|barco|סירה|🚤/i;
+const WALK_ID = /walking|à pied|a pie\b|visite|paseo a|רגלי|🚶/i;
 /** The first step whose board shows `row` (in either column). */
 const firstShown = (d: BootcampDayContent, row: string): number => boards(d).find(([, b, w]) => b.includes(row) || w.includes(row))?.[0] ?? -1;
 function speakable(d: BootcampDayContent): string[] {
@@ -492,17 +497,51 @@ describe('🎟️ PICK A TOUR — the information gap: a fact appears only once 
       expect(JSON.stringify(b), lang).not.toMatch(/50|fifty|hour|free|06|six|heat|boat|walking|grammar|דקדוק/i);
     }
   });
-  it('12. the board starts with NO fact: two tours, every row "?" (prices, times, durations, the friend, your reaction)', () => {
+  it('12. the board starts with NO fact and NO identity: two anonymous options (Option 1 · Option 2), every row "?" — no tour name, no tour icon, in any language', () => {
     expect(splitTimeBoard(`🎟️ PICK A TOUR ¦ ${pickATour(TOUR_STAGES.start)[1]} ¦ Go`)!.plan!.map((c) => [c.day, c.rows.map((r) => r.text)])).toEqual([
-      ['🚤 Boat tour', ['💶 ?', '⏱️ ?', '🧑 Friend ?', '💭 ?']],
-      ['🚶 Walking tour', ['💶 ?', '🕕 ?', '⏱️ ?', '💭 ?']],
+      ['1️⃣ Option 1', ['💶 ?', '⏱️ ?', '🧑 Friend ?', '💭 ?']],
+      ['2️⃣ Option 2', ['💶 ?', '🕕 ?', '⏱️ ?', '💭 ?']],
     ]);
+    expect(pickATour(TOUR_STAGES.start)[0]).toMatch(/^1️⃣ אפשרות 1: .* ‖ 2️⃣ אפשרות 2: /);
+    for (const t of pickATour(TOUR_STAGES.start)) { expect(t).not.toMatch(BOAT_ID); expect(t).not.toMatch(WALK_ID); }
+    for (const lang of LANGS) {
+      const d = day(lang);
+      // the opening, and the first card screen's own title and board — everything but the card that introduces the boat
+      const opening = d.steps[0]!;
+      const first = d.steps[1] as Extract<BootcampStep, { kind: 'prime' }>;
+      for (const t of [JSON.stringify(opening), first.label?.he, first.label?.en, first.intro?.he, first.intro?.en]) { expect(t, lang).not.toMatch(BOAT_ID); expect(t, lang).not.toMatch(WALK_ID); }
+      expect(boards(d)[0]![3], lang).toEqual(['1️⃣ Option 1', '2️⃣ Option 2']);
+    }
     const html = renderToStaticMarkup(createElement(HotelStaySummary, { text: `🎟️ PICK A TOUR ¦ ${pickATour(TOUR_STAGES.start)[1]} ¦ Go` }));
     expect(html.match(/data-known="false"/g)).toHaveLength(8);
     for (const lang of LANGS) {
       const [first] = boards(day(lang));
       expect(first![0], lang).toBe(1); // on the very first card screen, before anything is heard
       expect([...first![1], ...first![2]].every((r) => r.includes('?')), lang).toBe(true);
+    }
+  });
+  it('the tours are named only once the friend introduces them: 🚤 Boat tour right after "Look — a boat tour, fifty euros…" · 🚶 Walking tour right after "…Look at this one — a walking tour…" — never before, never taken back', () => {
+    for (const lang of LANGS) {
+      const d = day(lang);
+      const boat = firstNamed(d, '🚤 Boat tour');
+      const walk = firstNamed(d, '🚶 Walking tour');
+      expect(boat, lang).toBe(primeAt(d, 'opin.line.boat') + 1); // the first board after the card that introduces it
+      expect(walk, lang).toBe(primeAt(d, 'opin.line.walking') + 1);
+      for (const [i, , , h] of boards(d)) {
+        expect(h[0], `${lang} step ${i}`).toBe(i < boat ? '1️⃣ Option 1' : '🚤 Boat tour');
+        expect(h[1], `${lang} step ${i}`).toBe(i < walk ? '2️⃣ Option 2' : '🚶 Walking tour');
+      }
+      // before the boat card: nothing names or shows the boat; before the walking card: nothing names or shows the walking tour
+      for (const s of d.steps.slice(0, primeAt(d, 'opin.line.boat'))) expect(JSON.stringify(s), lang).not.toMatch(BOAT_ID);
+      for (const s of d.steps.slice(0, primeAt(d, 'opin.line.walking'))) expect(JSON.stringify(s), lang).not.toMatch(WALK_ID);
+      const second = d.steps[primeAt(d, 'opin.line.walking')] as Extract<BootcampStep, { kind: 'prime' }>;
+      for (const t of [second.label?.he, second.label?.en, second.intro?.he, second.intro?.en]) expect(t, lang).not.toMatch(WALK_ID);
+    }
+  });
+  it('the reveal timing of every fact is unchanged by the anonymous board: €50 · 1 hour · FREE · 06:00 · 2 hours at the same steps as before', () => {
+    for (const lang of LANGS) {
+      const d = day(lang);
+      expect([firstShown(d, '💶 €50'), firstShown(d, '⏱️ 1 hour'), firstShown(d, '💰 Free'), firstShown(d, '🕕 06:00'), firstShown(d, '⏱️ 2 hours')], lang).toEqual([2, 6, 8, 8, 10]);
     }
   });
   it('13–18. each fact reaches the board only AFTER it is heard (or, the hour, used): €50 · 1 hour · FREE · 06:00 · 2 hours — and no step before its card says it (artwork counts: no picture carries one)', () => {
@@ -730,14 +769,16 @@ describe('serialisable state (46)', () => {
     for (const s of Object.values(TOUR_STAGES)) {
       const back = JSON.parse(JSON.stringify(tourState(s))) as ReturnType<typeof tourState>;
       expect(back).toEqual(tourState(s));
+      expect(back.boat.tour !== null).toBe(s.boat.named);
+      expect(back.walk.tour !== null).toBe(s.walk.named);
       expect(back.boat.price !== null).toBe(s.boat.price);
       expect(back.boat.hours !== null).toBe(s.boat.hour);
       expect(back.walk.price !== null).toBe(s.walk.free);
       expect(back.walk.starts !== null).toBe(s.walk.six);
       expect(back.walk.hours !== null).toBe(s.walk.hours);
     }
-    expect(tourState(TOUR_STAGES.start)).toEqual({ boat: { price: null, hours: null, friend: null, you: 'open' }, walk: { price: null, starts: null, hours: null, you: 'open' } });
-    expect(tourState(TOUR_STAGES.done)).toEqual({ boat: { price: 50, hours: 1, friend: 'good-price', you: 'no' }, walk: { price: 0, starts: '06:00', hours: 2, you: 'yes' } });
+    expect(tourState(TOUR_STAGES.start)).toEqual({ boat: { tour: null, price: null, hours: null, friend: null, you: 'open' }, walk: { tour: null, price: null, starts: null, hours: null, you: 'open' } });
+    expect(tourState(TOUR_STAGES.done)).toEqual({ boat: { tour: 'boat', price: 50, hours: 1, friend: 'good-price', you: 'no' }, walk: { tour: 'walking', price: 0, starts: '06:00', hours: 2, you: 'yes' } });
     for (const lang of LANGS) { const d = day(lang); expect(JSON.parse(JSON.stringify(d))).toEqual(d); }
   });
 });
