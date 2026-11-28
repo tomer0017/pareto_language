@@ -35,18 +35,17 @@ import type { BootcampStep, MatchTile } from './types.js';
  */
 
 /**
- * Artwork: pending (docs/MISSION21_ASSET_MANIFEST.md — VISUAL PRODUCTION REQUIRED IN ASTRA PASS). Semantic
- * emoji stand in. No picture may carry a plan fact (the country, the length of stay, the order, the time):
+ * Artwork: production images (docs/MISSION21_ASSET_MANIFEST.md), with semantic emoji fallbacks. No picture may carry a plan fact (the country, the length of stay, the order, the time):
  * those are data, drawn as UI on the board. The friend's home is only ever on the friend's own card.
  */
 type M21Slot = 'chat' | 'destination' | 'hanoi' | 'motorbike' | 'airport' | 'friend-home';
 export const M21_SLOTS: Record<M21Slot, { emoji: string; image?: string }> = {
-  chat: { emoji: '💬' },
-  destination: { emoji: '🧭' },
-  hanoi: { emoji: '🏯' },
-  motorbike: { emoji: '🏍️' },
-  airport: { emoji: '🛫' },
-  'friend-home': { emoji: '🏠' },
+  chat: { emoji: '💬', image: 'images/mission20/chat.jpg' },
+  destination: { emoji: '🧭', image: 'images/mission21/destination.jpg' },
+  hanoi: { emoji: '🏯', image: 'images/mission21/hanoi.jpg' },
+  motorbike: { emoji: '🏍️', image: 'images/mission21/motorbike.jpg' },
+  airport: { emoji: '🛫', image: 'images/mission21/airport.jpg' },
+  'friend-home': { emoji: '🏠', image: 'images/mission21/friend-home.jpg' },
 };
 /** Result picture only — never a choice, never a card. */
 export const M21_PROPS: Record<'next-trip', { emoji: string; image?: string }> = {

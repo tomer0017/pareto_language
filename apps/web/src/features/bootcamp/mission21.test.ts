@@ -800,12 +800,17 @@ describe('visuals, the companion and video', () => {
       'quickReply', 'receipt', 'summary',
     ]);
   });
-  it('visual slots: artwork pending (Astra pass) — semantic emoji only, and the plan stays deterministic UI', () => {
+  it('visual slots: production artwork exists and the plan stays deterministic UI', () => {
     expect(Object.keys(M21_SLOTS)).toEqual(['chat', 'destination', 'hanoi', 'motorbike', 'airport', 'friend-home']);
     expect(Object.keys(M21_PROPS)).toEqual(['next-trip']);
-    for (const slot of [...Object.values(M21_SLOTS), ...Object.values(M21_PROPS)]) { expect(slot.emoji).toBeTruthy(); expect(slot.image).toBeUndefined(); }
+    for (const slot of Object.values(M21_SLOTS)) {
+      expect(slot.emoji).toBeTruthy();
+      expect(slot.image).toBeTruthy();
+      expect(existsSync(fileURLToPath(new URL(`../../../public/${slot.image}`, import.meta.url)))).toBe(true);
+    }
+    expect(M21_PROPS['next-trip'].image).toBeUndefined();
     const manifest = readFileSync(fileURLToPath(new URL('../../../../../docs/MISSION21_ASSET_MANIFEST.md', import.meta.url)), 'utf8');
-    expect(manifest).toMatch(/VISUAL PRODUCTION REQUIRED IN ASTRA PASS/);
+    expect(manifest).toMatch(/Status: READY/);
     for (const key of [...Object.keys(M21_SLOTS), ...Object.keys(M21_PROPS)]) expect(manifest, key).toContain(`\`${key}\``);
   });
   it('every card picture comes from a slot, the same in every language — the friend\'s home only on the friend\'s card', () => {
@@ -814,7 +819,7 @@ describe('visuals, the companion and video', () => {
     for (const lang of LANGS) for (const [key, pic] of pics(lang)) expect(looks, `${lang} ${key}`).toContain(pic);
     expect(pics('es')).toEqual(pics('en'));
     expect(pics('fr')).toEqual(pics('en'));
-    expect(pics('en').filter(([, p]) => p === M21_SLOTS['friend-home'].emoji).map(([k]) => k)).toEqual(['future.line.end']);
+    expect(pics('en').filter(([, p]) => p === M21_SLOTS['friend-home'].image).map(([k]) => k)).toEqual(['future.line.end']);
   });
   it('video: the standard resolver ({lang}_21.mp4) — no Mission 21 file in any language today, so the step is safely skipped; replay keeps progress', () => {
     for (const lang of LANGS) {

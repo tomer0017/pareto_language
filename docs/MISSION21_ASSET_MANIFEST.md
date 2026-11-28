@@ -1,43 +1,30 @@
 # Mission 21 — Future Travel & Plans: asset manifest
 
-**Status: PENDING — VISUAL PRODUCTION REQUIRED IN ASTRA PASS.**
-
-No artwork was generated in the Mission 21 pass. Every card uses a semantic emoji placeholder from
-`M21_SLOTS` (`apps/web/src/features/bootcamp/practiceFuture.ts`). To ship artwork, add an `image` path to the
-slot (e.g. `images/mission21/<slot>.jpg`) — the cards pick it up; nothing else changes.
-
-## The rule for every picture
-
-The plan's facts are **data**, drawn as deterministic UI on the ✈️ MY NEXT TRIP board: the country (Vietnam,
-Thailand), the length of stay (two weeks), the order (after that), the time (tomorrow morning), the airport.
-**No picture may encode them** — no flags, maps with names, calendars, clocks, signs or readable text. Artwork
-supports the context only. The friend's own plan (going home) is information the learner must HEAR first: the
-`friend-home` picture appears on the friend's card only, never earlier.
+**Status: READY.** Six shared visual slots for EN / ES / FR; four newly generated illustrations.
 
 ## Slots (`M21_SLOTS`)
 
-| Slot | Used on | Picture (context only) | Must NOT show |
-|---|---|---|---|
-| `chat` | the friend's questions; the ask-back | Two travellers chatting in a hostel common room, relaxed, daytime | Any destination, map, ticket or calendar |
-| `destination` | "I'm going to Vietnam." · "I'll be there for two weeks." · "After that I'm going to Thailand." | A backpacker looking ahead on a road, generic landscape | Flags, country names, maps, calendars, numbers |
-| `hanoi` | "I want to visit Hanoi." | A busy old-quarter street scene, lanterns, no readable signs | Text, signs, the word "Hanoi" |
-| `motorbike` | "I want to travel by motorbike." | A traveller on a small motorbike on a country road, helmet on | Plates or text |
-| `airport` | "Tomorrow morning I'm going to the airport." | Optional — keep the 🛫 emoji unless a generic early-morning departure scene fits | Departure boards, times, airline names |
-| `friend-home` | "Me? I'm going home. Have a great trip!" (the friend's card only) | The friend waving, a front door / home in the background | Anything that could appear before the friend says it |
-
-## Props (`M21_PROPS`)
-
-| Prop | Used on | Note |
+| Slot | Asset | Meaning / source |
 |---|---|---|
-| `next-trip` | the ✈️ MY NEXT TRIP result | Emoji only; the result is the plan board itself (UI) |
+| `chat` | `images/mission20/chat.jpg` | Two travelers talking; reused unchanged from Mission 20 (original Mission 16). |
+| `destination` | `images/mission21/destination.jpg` | Backpacker heading toward a Southeast Asian destination; new. Shared destination context, not a country label. |
+| `hanoi` | `images/mission21/hanoi.jpg` | Traveler exploring old-quarter architecture and parked scooters; new. |
+| `motorbike` | `images/mission21/motorbike.jpg` | Helmeted traveler riding through Vietnamese countryside; new. |
+| `airport` | `images/mission21/airport.jpg` | Airport terminal in warm morning light; reduced copy of Mission 06 airport artwork. |
+| `friend-home` | `images/mission21/friend-home.jpg` | Friend with everyday bag heading into a home and waving goodbye; new. Exclusive to `future.line.end`. |
 
-## Reuse considered
+## Deterministic prop
 
-- Mission 20's `chat` (two friends at a café) is close but a different scene (yesterday, a café); a hostel
-  common room keeps the "next trip" setting. Reuse it only if a single shared chat picture is preferred.
-- Mission 06's calendar art (`week`, `two-weeks`) must **not** be reused: duration is plan data here.
+`next-trip` remains UI with its existing emoji. MY NEXT TRIP and ANOTHER TRIP retain their exact data,
+sequence, duration and reveal state. No infographic, calendar, numbers, text or flags were generated.
+Existing card-to-slot mappings and reveal order are unchanged. No dialogue, interaction, audio or video changes.
 
-## Video
+## Reuse and mobile
 
-The standard resolver: `videos/{lang}/{lang}_21.mp4`. None exists today (EN / ES / FR): the video step is
-safely skipped and the hub's first step reads the conversation aloud. No video was created or modified.
+Chat and airport assets directly match the intended concepts. Mission 13's departure images show leaving
+someone else's home, so they were not reused for the friend's return home. No existing Hanoi or motorbike
+journey artwork matched the requested meanings.
+
+Five compact JPEG files are added under Mission 21; chat uses its existing production path.
+All six images have a maximum dimension of 384px, with centered subjects and no embedded text.
+Source-resolution images are not shipped; original reused files are unchanged.
