@@ -30,18 +30,17 @@ import type { BootcampStep, MatchTile } from './types.js';
  */
 
 /**
- * Artwork: pending (docs/MISSION22_ASSET_MANIFEST.md — VISUAL PRODUCTION REQUIRED IN ASTRA PASS). Semantic emoji
- * stand in. No picture may carry a solution before the staff say it (the right meal, the refund, the dessert, the
+ * Artwork: five compact scenes (docs/MISSION22_ASSET_MANIFEST.md); bill and solution retain semantic UI. No picture may carry a solution before the staff say it (the right meal, the refund, the dessert, the
  * technician, the quieter room, room 305, the new key), and no exact data (a room number, an amount) is artwork.
  */
 type M22Slot = 'restaurant-problem' | 'wrong-meal' | 'bill-error' | 'hotel-problem' | 'ac-not-working' | 'noisy-room' | 'solution';
 export const M22_SLOTS: Record<M22Slot, { emoji: string; image?: string }> = {
-  'restaurant-problem': { emoji: '🍽️' },
-  'wrong-meal': { emoji: '🥩' },
+  'restaurant-problem': { emoji: '🍽️', image: 'images/mission22/restaurant-problem.jpg' },
+  'wrong-meal': { emoji: '🥩', image: 'images/mission22/wrong-meal.jpg' },
   'bill-error': { emoji: '🧾' },
-  'hotel-problem': { emoji: '🏨' },
-  'ac-not-working': { emoji: '❄️' },
-  'noisy-room': { emoji: '🔊' },
+  'hotel-problem': { emoji: '🏨', image: 'images/mission22/hotel-problem.jpg' },
+  'ac-not-working': { emoji: '❄️', image: 'images/mission22/ac-not-working.jpg' },
+  'noisy-room': { emoji: '🔊', image: 'images/mission22/noisy-room.jpg' },
   solution: { emoji: '🛠️' },
 };
 /** Result picture only — never a choice, never a card. */

@@ -1,42 +1,23 @@
 # Mission 22 — Fixing Problems: asset manifest
 
-**Status: PENDING — VISUAL PRODUCTION REQUIRED IN ASTRA PASS.**
+**Status: READY.** Three new illustrations and two reduced copies of production artwork.
+All slots are shared by EN / ES / FR through `M22_SLOTS` in `practiceFix.ts`.
 
-No artwork was generated in the Mission 22 pass. Every card uses a semantic emoji placeholder from `M22_SLOTS`
-(`apps/web/src/features/bootcamp/practiceFix.ts`). To ship artwork, add an `image` path to the slot (e.g.
-`images/mission22/<slot>.jpg`) — the cards pick it up; nothing else changes.
-
-## The rule for every picture
-
-The problems and their states are **data**, drawn as deterministic UI on the 🧰 FIX IT board (ordered vs got,
-charged twice, not working, noisy; ⚠️ → 🗣️ → ✅). **No picture may encode them**, and no picture may show a staff
-SOLUTION before it is spoken: the right meal, the refund, the free dessert, the technician, the quieter room, room 305,
-the new key. No room numbers, amounts, receipts with figures, or readable text.
-
-## Slots (`M22_SLOTS`)
-
-| Slot | Used on | Picture (context only) | Must NOT show |
-|---|---|---|---|
-| `restaurant-problem` | "This isn't what I ordered." · "What did you order?" · "I ordered the pasta." | A diner raising a hand politely to a waiter at a table | The right dish arriving; any menu text |
-| `wrong-meal` | "Here's your meal — one steak!" | A plate with a steak set in front of a diner who looks surprised | Pasta, a replacement plate |
-| `bill-error` | the bill · the mistake · "What's the problem?" · "I was charged twice." | A diner looking at a bill, puzzled | Amounts, a refund, money changing hands |
-| `hotel-problem` | "There's a problem with my room." · "What's the problem?" · the apology | A guest at a hotel desk at night, receptionist listening | Keys handed over, room numbers |
-| `ac-not-working` | "The air conditioning isn't working." | A warm room, a silent air-conditioning unit on the wall | A technician |
-| `noisy-room` | "No. My room is very noisy." · "We have a quieter room." · "Can I change rooms?" | A guest covering their ears in a hotel room, noise outside | Another room, a new key |
-| `solution` | the staff's solutions (cards only, after the line is heard) · "Can you fix it?" | A generic "sorted" moment — a thumbs-up at a counter | Any specific solution (meal, money, technician, key, 305) |
-
-## Props (`M22_PROPS`)
-
-| Prop | Used on | Note |
+| Slot | Asset / presentation | Meaning and source |
 |---|---|---|
-| `fix-it` | the 🧰 FIX IT result | Emoji only; the result is the board itself (UI) |
+| `restaurant-problem` | `images/mission22/restaurant-problem.jpg` | Neutral restaurant context; reused Mission 14 `table-for-two.jpg`. No solution or dish revealed. |
+| `wrong-meal` | `images/mission22/wrong-meal.jpg` | Confused diner receiving steak; new. No replacement dish or dessert. |
+| `bill-error` | Existing 🧾 semantic UI | Exact billing error stays deterministic. Existing Mission 03 receipt art was inspected but its cartoon cashier style and receipt-offer meaning are unsuitable. |
+| `hotel-problem` | `images/mission22/hotel-problem.jpg` | Guest speaking to receptionist; reused Mission 08 `how-can-help.jpg`. No keys, room numbers or specific room problem. |
+| `ac-not-working` | `images/mission22/ac-not-working.jpg` | Warm guest trying the AC remote; new. No technician or repair. |
+| `noisy-room` | `images/mission22/noisy-room.jpg` | Bothered guest with disruptive noise outside; new. No quieter room or key. |
+| `solution` | Existing 🛠️ semantic UI | No single illustration substitutes for the different spoken solutions. |
 
-## Reuse considered
+`fix-it` remains deterministic UI with its existing 🧰 motif. The ⚠️ → 🗣️ → ✅ progression,
+ordered/received facts, double charge, room numbers and outcomes are unchanged.
+All existing card-to-slot mappings and reveal timings are preserved. No solution appears inside problem artwork.
+No dialogue, interactions, transfer, audio, video or prior-learning changes.
 
-- Mission 14's restaurant and Mission 08's hotel-desk art fit the settings but show a normal meal / a check-in;
-  they would not carry "something went wrong". Reuse only as a fallback for `restaurant-problem` / `hotel-problem`.
-
-## Video
-
-The standard resolver: `videos/{lang}/{lang}_22.mp4`. None exists today (EN / ES / FR): the video step is safely
-skipped and the hub's first step reads the conversations aloud. No video was created or modified.
+The five shipped JPEGs have a maximum dimension of 384px, centered subjects and no readable text or numbers.
+The two hotel-problem illustrations share cream walls, oak furniture, teal bedding and the same traveler style.
+Original reused images remain unchanged. Full-resolution generated sources are not shipped.

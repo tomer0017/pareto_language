@@ -738,12 +738,20 @@ describe('visuals, the companion and video', () => {
       'quickReply', 'receipt', 'summary',
     ]);
   });
-  it('visual slots: artwork pending (Astra pass) — semantic emoji only; the problems and solutions stay deterministic UI', () => {
+  it('visual slots: problem artwork exists; bill, solutions and FIX IT remain semantic UI', () => {
     expect(Object.keys(M22_SLOTS)).toEqual(['restaurant-problem', 'wrong-meal', 'bill-error', 'hotel-problem', 'ac-not-working', 'noisy-room', 'solution']);
     expect(Object.keys(M22_PROPS)).toEqual(['fix-it']);
-    for (const slot of [...Object.values(M22_SLOTS), ...Object.values(M22_PROPS)]) { expect(slot.emoji).toBeTruthy(); expect(slot.image).toBeUndefined(); }
+    for (const [key, slot] of Object.entries(M22_SLOTS)) {
+      expect(slot.emoji).toBeTruthy();
+      if (key === 'bill-error' || key === 'solution') expect(slot.image).toBeUndefined();
+      else {
+        expect(slot.image).toBe(`images/mission22/${key}.jpg`);
+        expect(existsSync(fileURLToPath(new URL(`../../../public/${slot.image}`, import.meta.url)))).toBe(true);
+      }
+    }
+    expect(M22_PROPS['fix-it'].image).toBeUndefined();
     const manifest = readFileSync(fileURLToPath(new URL('../../../../../docs/MISSION22_ASSET_MANIFEST.md', import.meta.url)), 'utf8');
-    expect(manifest).toMatch(/VISUAL PRODUCTION REQUIRED IN ASTRA PASS/);
+    expect(manifest).toMatch(/Status: READY/);
     for (const key of [...Object.keys(M22_SLOTS), ...Object.keys(M22_PROPS)]) expect(manifest, key).toContain(`\`${key}\``);
   });
   it('every card picture comes from a slot, the same in every language', () => {
