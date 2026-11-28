@@ -177,7 +177,7 @@ describe('the conversation is locked, and Mission 16 is in its place', () => {
   });
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]));
   it('Missions 01–15 are byte-for-byte unchanged by this pass', () => { expect(raw(0, 15)).toEqual({ en: 'dd4a7cca', es: '6a50181c', fr: 'd49d989c' }); });
-  it('Missions 23–30 are byte-for-byte unchanged by this pass (Missions 17–22 have their own passes since: mission17.test.ts … mission22.test.ts)', () => { expect(raw(22)).toEqual({ en: 'c136fa2c', es: '1abda9c1', fr: '9332620b' }); });
+  it('Missions 24–30 are byte-for-byte unchanged by this pass (Missions 17–23 have their own passes since: mission17.test.ts … mission23.test.ts)', () => { expect(raw(23)).toEqual({ en: 'f235adda', es: '5460e207', fr: '5acecd51' }); });
   it('the Everyday checkpoint still reuses the same two sentences, word for word', () => {
     for (const lang of LANGS) {
       expect(text(day(lang), `${lang}.phrase.hobby.i-love-surfing`)).toBe(at(Y_LOVE, lang));
@@ -216,7 +216,8 @@ describe('PRIOR LEARNING — verified, not assumed (learnedBefore(lang, 16))', (
     expect(prior('es').knowsChunk('te gusta')).toBe(false);
   });
   it('words that are prior are not re-taught as words: "free", "today", "evening", "tomorrow", "beach" — met only inside whole lines', () => {
-    for (const w of ['free', 'today', 'evening', 'tomorrow', 'beach']) expect(prior('en').words.has(w), w).toBe(true);
+    // ("free" is prior in its AVAILABLE sense — Mission 12 "I'm free tonight"; Mission 23's no-cost "free" is another sense: priorLearning.ts WORD_SENSES)
+    for (const w of ['free#available', 'today', 'evening', 'tomorrow', 'beach']) expect(prior('en').words.has(w), w).toBe(true);
     for (const lang of LANGS) for (const w of cardsOf(day(lang))) expect(w.line, `${lang} ${w.key}`).toBe(true);
   });
   it('NOT prior, and taught here: the hobbies, "love", "usually", "want to try" as a chunk, "Me neither", the diving school', () => {

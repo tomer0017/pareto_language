@@ -78,6 +78,8 @@ export const MISSION_GAME_INTRO: Record<string, Record<string, LocalizedText>> =
   'future-plans': { visualMatch: T('שמע — והקש על איזה חלק בתוכנית שואלים.', 'Listen — and tap which part of your plan they ask about.') },
   // The problems' first board is the staff's solution: what did they do — never a production drill.
   'fixing-problems': { visualMatch: T('שמע — והקש מה הם עשו כדי לתקן.', 'Listen — and tap what they did to fix it.') },
+  // The decision's first board is the friend's opinion: what do they think — never the learner's answer.
+  'opinions-reactions': { visualMatch: T('שמע — והקש מה החבר חושב.', 'Listen — and tap what your friend thinks.') },
 };
 
 export interface CoachLine {

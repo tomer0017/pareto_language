@@ -59,7 +59,7 @@ Not present in the runtime (so not exported): free sentence construction, typing
 Not a mission. Eight phrases shared by all missions; a mission bundles the ones it uses. Selecting one in a dialogue is always accepted.
 
 - `phrase.recovery.dont-understand` — EN "Sorry, I don't understand." · FR "Désolé, je ne comprends pas." · ES "Perdón, no entiendo." · HE "סליחה, אני לא מבין." — help tool — bundled in missions: 14
-- `phrase.recovery.repeat` — EN "Can you repeat that?" · FR "Vous pouvez répéter ?" · ES "¿Puede repetir, por favor?" · HE "אפשר לחזור על זה?" — help tool — bundled in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- `phrase.recovery.repeat` — EN "Can you repeat that?" · FR "Vous pouvez répéter ?" · ES "¿Puede repetir, por favor?" · HE "אפשר לחזור על זה?" — help tool — bundled in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - `phrase.recovery.slowly` — EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · HE "דבר לאט, בבקשה." — help tool — bundled in missions: 01, 02, 03, 04, 06, 07, 09, 14, 24, 25, 26, 27, 28, 29, 30
 - `phrase.recovery.show-me` — EN "Can you show me?" · FR "Vous pouvez me montrer ?" · ES "¿Me lo puede mostrar?" · HE "אתה יכול להראות לי?" — help tool — bundled in missions: 04, 07
 - `phrase.recovery.one-moment` — EN "One moment, please." · FR "Un instant, s’il vous plaît." · ES "Un momento, por favor." · HE "רגע אחד, בבקשה." — help tool — bundled in missions: 02, 03, 06, 08, 14
@@ -300,7 +300,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - Exercised here as: sentence review (step 17); cold-open correct option (step 20); dialogue choice meeting-host/c1 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -2525,7 +2525,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - Exercised here as: sentence review (step 20); dialogue choice breakfast-order/c2 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -5122,7 +5122,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - Exercised here as: dialogue choice lost-in-town/c1 (accepted)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -6086,7 +6086,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - Exercised here as: dialogue choice border-control/c2 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -8417,7 +8417,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - Exercised here as: dialogue choice hotel-checkin/c1 (accepted)
 
 ### Sentence: `phrase.recovery.one-moment`
@@ -14288,7 +14288,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - Exercised here as: nothing (listed only)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -22132,7 +22132,7 @@ Every learner sentence of this mission is a line in a scene.
 - Phase: 4 — City & Conversation / עיר ושיחה 🏙️
 - Source runtime file(s): `apps/web/src/features/bootcamp/core/opinions.ts` — one multilingual spec, built per language by `apps/web/src/features/bootcamp/author.ts`
 - Video: found by convention, never written into mission content — EN `videos/en/en_23.mp4` · FR `videos/fr/fr_23.mp4` · ES `videos/es/es_23.mp4`. Played only where that file exists (inventory: `docs/CORE30_FINAL_VIDEO_ACTION_MAP.md`).
-- Video steps inside the Practice flow: no
+- Video steps inside the Practice flow: yes (see flow)
 
 ## Learning goal / intro screen
 
@@ -22154,37 +22154,72 @@ Intro screen (first Practice step; identical in the English, French and Spanish 
 
 - Icon: 💭
 - Title: "Mission 23: Opinions, Feelings & Reactions" / "משימה 23: דעות, רגשות ותגובות"
-- Text 1: "I think, why, because, but, maybe, really? — the small words that turn a phrasebook into a person." / "אני חושב, למה, כי, אבל, אולי, באמת? — המילים הקטנות שהופכות אותך מספר שיחון לבן אדם."
-- Text 2: "Two travelers choosing a tour. You don’t have to agree." / "שני מטיילים בוחרים סיור. אתה לא חייב להסכים."
-- Button: "Say what I think" / "להגיד מה אני חושב"
+- Text 1: "Your friend has two tour ideas." / "לחבר שלך יש שני רעיונות לסיור."
+- Text 2: "Say what you think — and decide together." / "תגיד מה אתה חושב — ותחליטו יחד."
+- Button: "Pick a tour" / "לבחור סיור"
 
 ## Current Practice flow
 
 1. `talk` — intro screen — "Mission 23: Opinions, Feelings & Reactions"
-2. `tool` — key sentence (listen → reveal → say aloud) — `phrase.opin.i-think-expensive` “I think it's too expensive.” · label "I think" / "אני חושב" (1/6)
-3. `tool` — key sentence (listen → reveal → say aloud) — `phrase.opin.dont-think-so` “I don't think so.” · label "Disagree" / "לא להסכים" (2/6)
-4. `tool` — key sentence (listen → reveal → say aloud) — `phrase.opin.because` “Because it's only one hour.” · label "Because" / "כי" (3/6)
-5. `tool` — key sentence (listen → reveal → say aloud) — `phrase.opin.not-sure` “I'm not sure.” · label "Not sure" / "לא בטוח" (4/6)
-6. `tool` — key sentence (listen → reveal → say aloud) — `phrase.opin.i-like-it` “Yes, I like it.” · label "I like it" / "מוצא חן בעיניי" (5/6)
-7. `tool` — key sentence (listen → reveal → say aloud) — `phrase.opin.of-course` “Of course!” · label "Of course" / "ברור" (6/6)
-8. `replies` — expected replies (listening drill) — after `phrase.opin.i-think-expensive`: 4 replies
-9. `receipt` — receipt (proof card) — "You recognize when your opinion is asked for — and when someone reacts to it." / "אתה מזהה כששואלים לדעתך — וכשמגיבים אליה."
-10. `quickReply` — quick reply (hear → pick your response) — 6 round(s)
-11. `quickReply` — quick reply (hear → pick your response) — 3 round(s)
-12. `swap` — swap it (one frame, several endings) — 3 round(s)
-13. `sentenceBuilder` — sentence builder (put the chunks in order) — 2 round(s)
-14. `dialogue` — dialogue (choose your line) — scene `choosing-a-tour`
-15. `receipt` — receipt (proof card) — "You said what you think, explained why, hesitated — and decided. A human conversation." / "אמרת מה אתה חושב, הסברת למה, התלבטת — והחלטת. שיחה של בני אדם."
-16. `swipe` — sentence review — 12 sentences
-17. `quickReply` — quick reply (hear → pick your response) — 6 round(s) · speed challenge
-18. `receipt` — receipt (proof card) — "You said what you think, disagreed, explained why, hesitated — and decided. At the pace of a real conversation." / "אמרת מה אתה חושב, לא הסכמת, הסברת למה, התלבטת — והחלטת. בקצב של שיחה אמיתית."
-19. `summary` — victory screen
+2. `prime` — before-we-speak (word intro) — 6 words → builds ``
+3. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+4. `visualMatch` — visual match (hear → tap the tile) — 1 round(s)
+5. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+6. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+7. `prime` — before-we-speak (word intro) — 5 words → builds ``
+8. `visualMatch` — visual match (hear → tap the tile) — 1 round(s)
+9. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+10. `prime` — before-we-speak (word intro) — 3 words → builds ``
+11. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+12. `receipt` — receipt (proof card) — "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💰 Free / 🕕 06:00 / ⏱️ 2 hours / ✅ Let’s do it ¦ 🚤 No — 🚶 yes. Now the whole conversation." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💰 בחינם / 🕕 06:00 / ⏱️ שעתיים / ✅ הולכים על זה ¦ 🚤 לא — 🚶 כן. עכשיו כל השיחה."
+13. `dialogue` — dialogue (choose your line) — scene `choosing-a-tour`
+14. `quickReply` — quick reply (hear → pick your response) — 5 round(s) · speed challenge
+15. `video` — video — mode again
+16. `quickReply` — quick reply (hear → pick your response) — 5 round(s)
+17. `receipt` — receipt (proof card) — "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💰 Free / 🕕 06:00 / ⏱️ 2 hours / ✅ Let’s do it ¦ You gave an opinion, disagreed, said why, hesitated — and decided. With another plan too." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💰 בחינם / 🕕 06:00 / ⏱️ שעתיים / ✅ הולכים על זה ¦ אמרת מה אתה חושב, לא הסכמת, הסברת למה, התלבטת — והחלטת. וגם בתוכנית אחרת."
+18. `summary` — victory screen
 
 Step sequence identical in EN / FR / ES: yes.
 
 ## Before we speak / word intro
 
-No vocabulary pre-step.
+Step 2. Label: "🚤 The boat tour" / "🚤 סיור בסירה". Intro: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 ? / ⏱️ ? / 🧑 Friend ? / 💭 ? ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ Your friend has an idea. Tap to hear." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 ? / ⏱️ ? / 🧑 החבר: ? / 💭 ? ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ לחבר שלך יש רעיון. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `opin.line.boat` — EN "Look — a boat tour, fifty euros. What do you think?" · FR "Regarde — un tour en bateau, cinquante euros. Tu en penses quoi ?" · ES "Mira — un paseo en barco, cincuenta euros. ¿Qué te parece?" — meaning "תראה — סיור בסירה, חמישים יורו. מה אתה חושב? (💭 שואלים לדעתך)" / "Look — a boat tour, fifty euros. What do you think? (💭 they want your opinion)" — icon 🚤 — new
+2. `opin.line.expensive` — EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." — meaning "אני חושב שזה יקר מדי. (💭 הדעה שלך)" / "I think it’s too expensive. (💭 your opinion)" — icon 💬 — new
+3. `opin.line.good-price` — EN "Really? I think it's a good price." · FR "Vraiment ? Moi, je pense que c’est un bon prix." · ES "¿De verdad? Yo creo que es un buen precio." — meaning "באמת? אני חושב שזה מחיר טוב. (🧑 החבר חושב אחרת: 👍 מחיר טוב)" / "Really? I think it’s a good price. (🧑 your friend thinks differently: 👍 a good price)" — icon 💬 — new
+4. `opin.line.dont-think` — EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." — meaning "לא נראה לי. (👎 אתה לא מסכים)" / "I don’t think so. (👎 you don’t agree)" — icon 💬 — new
+5. `opin.line.why` — EN "Why?" · FR "Pourquoi ?" · ES "¿Por qué?" — meaning "למה? (❓ שואלים מה הסיבה)" / "Why? (❓ they ask for your reason)" — icon 💬 — new
+6. `opin.line.because` — EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." — meaning "כי זה רק שעה אחת. (הסיבה שלך: ⏱️ רק שעה — ב־50 יורו)" / "Because it’s only one hour. (your reason: ⏱️ only one hour — for €50)" — icon 🚤 — new
+
+No build-sentence card.
+
+Step 7. Label: "🚶 The walking tour" / "🚶 סיור רגלי". Intro: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🚤 No. Your friend has another idea. Tap to hear." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🚤 לא. לחבר יש עוד רעיון. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `opin.line.walking` — EN "That's true. Look at this one — a walking tour. Do you like it?" · FR "C’est vrai. Regarde celui-ci — une visite à pied. Ça te plaît ?" · ES "Es verdad. Mira este — un paseo a pie. ¿Te gusta?" — meaning "נכון. תראה את זה — סיור רגלי. מוצא חן בעיניך? (🧑 החבר מסכים — ומראה סיור אחר)" / "That’s true. Look at this one — a walking tour. Do you like it? (🧑 your friend agrees — and shows another tour)" — icon 🚶 — new
+2. `opin.line.free-six` — EN "It's free. But it starts at six in the morning." · FR "C’est gratuit. Mais ça commence à six heures du matin." · ES "Es gratis. Pero empieza a las seis de la mañana." — meaning "זה בחינם. אבל זה מתחיל בשש בבוקר. (💰 לא עולה כסף — 🕕 אבל מוקדם מאוד)" / "It’s free. But it starts at six in the morning. (💰 it costs nothing — 🕕 but very early)" — icon 🚶 — new
+3. `opin.line.strange` — EN "At six? That's strange." · FR "À six heures ? C’est bizarre." · ES "¿A las seis? Qué raro." — meaning "בשש? זה מוזר. (😬 תגובה קצרה: ממש מוקדם)" / "At six? That’s strange. (😬 a quick reaction: that’s really early)" — icon 💬 — new
+4. `opin.line.heat` — EN "It's because of the heat. Are you coming?" · FR "C’est à cause de la chaleur. Tu viens ?" · ES "Es por el calor. ¿Vienes?" — meaning "זה בגלל החום. אתה בא? (☀️ הסיבה: החום · 🙋 שואלים אם אתה מצטרף)" / "It’s because of the heat. Are you coming? (☀️ the reason: the heat · 🙋 are you joining them?)" — icon 💬 — new
+5. `opin.line.not-sure` — EN "Maybe. I'm not sure — I'm tired." · FR "Peut-être. Je ne suis pas sûr — je suis fatigué." · ES "Quizás. No estoy seguro — estoy cansado." — meaning "אולי. אני לא בטוח — אני עייף. (🤔 עוד לא החלטת — 🥱 והסיבה)" / "Maybe. I’m not sure — I’m tired. (🤔 you haven’t decided — 🥱 and why)" — icon ✅ — new
+
+No build-sentence card.
+
+Step 10. Label: "✅ The decision" / "✅ ההחלטה". Intro: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💰 Free / 🕕 06:00 / ⏱️ ? / 🤔 Maybe ¦ 🤔 Maybe… your friend tries again. Tap to hear." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💰 בחינם / 🕕 06:00 / ⏱️ ? / 🤔 אולי ¦ 🤔 אולי… החבר מנסה שוב. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `opin.line.come-on` — EN "Come on — it's only two hours, and it's free." · FR "Allez — c’est seulement deux heures, et c’est gratuit." · ES "Venga — son solo dos horas, y es gratis." — meaning "נו — זה רק שעתיים, וזה בחינם. (🧑 סיבות ללכת: ⏱️ קצר, 💰 בלי כסף)" / "Come on — it’s only two hours, and it’s free. (🧑 reasons to go: ⏱️ short, 💰 no cost)" — icon 🚶 — new
+2. `opin.line.lets` — EN "Okay, let's do it." · FR "D’accord, on y va." · ES "Vale, vamos." — meaning "בסדר, הולכים על זה. (✅ כן — אני בפנים)" / "Okay, let’s do it. (✅ yes — I’m in)" — icon ✅ — new
+3. `opin.line.great` — EN "Great! See you at six!" · FR "Super ! À six heures !" · ES "¡Genial! ¡Nos vemos a las seis!" — meaning "מעולה! נתראה בשש! (👋 נפגשים בשש)" / "Great! See you at six! (👋 you meet at six)" — icon ✅ — new
+
+No build-sentence card.
 
 ## Every sentence in this mission
 
@@ -22199,18 +22234,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: "I think ___ — every opinion starts like this." / "I think ___ — כל דעה מתחילה ככה."
 - Used in missions: 23, 24
-- Exercised here as: key sentence (step 2); "you said" lead-in of the expected-replies drill (step 8); quick-reply response (step 10, round 1, accepted); quick-reply response (step 11, round 2, wrong option); swap-it frame (step 12, round 1); swap-it frame (step 12, round 2); swap-it frame (step 12, round 3); sentence-builder target (step 13, round 1); sentence review (step 16); quick-reply response (step 17, round 1, accepted); quick-reply response (step 17, round 5, wrong option); quick-reply response (step 17, round 6, wrong option); dialogue choice choosing-a-tour/c2 (accepted)
-
-### Sentence: `phrase.opin.dont-think-so`
-
-- EN: I don't think so.
-- HE: לא נראה לי.
-- FR: Je ne crois pas.
-- ES: No lo creo.
-- Role: learner production
-- Tip / pattern note: none
-- Used in missions: 23, 24, 30
-- Exercised here as: key sentence (step 3); quick-reply response (step 10, round 2, accepted); quick-reply response (step 10, round 6, wrong option); quick-reply response (step 11, round 3, wrong option); sentence review (step 16); quick-reply response (step 17, round 2, accepted); quick-reply response (step 17, round 4, wrong option); dialogue choice choosing-a-tour/c4 (accepted)
+- Exercised here as: quick-reply response (step 3, round 1, accepted); quick-reply response (step 9, round 1, wrong option); quick-reply response (step 11, round 1, wrong option); quick-reply response (step 14, round 1, accepted); quick-reply response (step 14, round 4, wrong option); quick-reply response (step 14, round 5, wrong option); quick-reply response (step 16, round 2, accepted); quick-reply response (step 16, round 5, wrong option); dialogue choice choosing-a-tour/c2 (accepted); dialogue choice choosing-a-tour/c10 (WRONG option); dialogue choice choosing-a-tour/c14 (WRONG option)
 
 ### Sentence: `phrase.opin.because`
 
@@ -22221,7 +22245,18 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: "Because ___ — the answer to every "why?"" / "Because ___ — התשובה לכל "למה?""
 - Used in missions: 23, 24
-- Exercised here as: key sentence (step 4); quick-reply response (step 10, round 1, wrong option); quick-reply response (step 10, round 3, accepted); quick-reply response (step 10, round 4, wrong option); quick-reply response (step 10, round 5, wrong option); quick-reply response (step 11, round 1, wrong option); quick-reply response (step 11, round 3, wrong option); sentence-builder target (step 13, round 2); sentence review (step 16); quick-reply response (step 17, round 1, wrong option); quick-reply response (step 17, round 2, wrong option); quick-reply response (step 17, round 3, accepted); quick-reply response (step 17, round 4, wrong option); quick-reply response (step 17, round 5, wrong option); quick-reply response (step 17, round 6, wrong option); dialogue choice choosing-a-tour/c6 (accepted)
+- Exercised here as: quick-reply response (step 3, round 1, wrong option); quick-reply response (step 5, round 1, wrong option); quick-reply response (step 6, round 1, accepted); quick-reply response (step 9, round 1, wrong option); quick-reply response (step 11, round 1, wrong option); quick-reply response (step 14, round 1, wrong option); quick-reply response (step 14, round 2, wrong option); quick-reply response (step 14, round 3, accepted); quick-reply response (step 14, round 4, wrong option); quick-reply response (step 14, round 5, wrong option); quick-reply response (step 16, round 1, wrong option); quick-reply response (step 16, round 2, wrong option); quick-reply response (step 16, round 3, wrong option); quick-reply response (step 16, round 4, accepted); quick-reply response (step 16, round 5, wrong option); dialogue choice choosing-a-tour/c2 (WRONG option); dialogue choice choosing-a-tour/c6 (accepted); dialogue choice choosing-a-tour/c8 (WRONG option); dialogue choice choosing-a-tour/c12 (WRONG option)
+
+### Sentence: `phrase.opin.dont-think-so`
+
+- EN: I don't think so.
+- HE: לא נראה לי.
+- FR: Je ne crois pas.
+- ES: No lo creo.
+- Role: learner production
+- Tip / pattern note: none
+- Used in missions: 23, 24, 30
+- Exercised here as: quick-reply response (step 3, round 1, wrong option); quick-reply response (step 5, round 1, accepted); quick-reply response (step 6, round 1, wrong option); quick-reply response (step 14, round 1, wrong option); quick-reply response (step 14, round 2, accepted); quick-reply response (step 14, round 3, wrong option); quick-reply response (step 16, round 3, accepted); quick-reply response (step 16, round 4, wrong option); dialogue choice choosing-a-tour/c4 (accepted); dialogue choice choosing-a-tour/c6 (WRONG option)
 
 ### Sentence: `phrase.opin.i-like-it`
 
@@ -22232,7 +22267,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 23
-- Exercised here as: key sentence (step 6); quick-reply response (step 10, round 2, wrong option); quick-reply response (step 10, round 4, accepted); sentence review (step 16); quick-reply response (step 17, round 2, wrong option); quick-reply response (step 17, round 4, accepted); dialogue choice choosing-a-tour/c8 (accepted)
+- Exercised here as: dialogue choice choosing-a-tour/c4 (WRONG option); dialogue choice choosing-a-tour/c8 (accepted)
 
 ### Sentence: `phrase.opin.thats-strange`
 
@@ -22243,7 +22278,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 23
-- Exercised here as: quick-reply response (step 11, round 1, accepted); dialogue choice choosing-a-tour/c10 (accepted); dialogue choice choosing-a-tour/c10b (accepted)
+- Exercised here as: dialogue choice choosing-a-tour/c10 (accepted)
 
 ### Sentence: `phrase.opin.not-sure`
 
@@ -22254,7 +22289,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: "When you do not know what you think — this is a complete answer." / "כשאתה לא יודע מה אתה חושב — זו תשובה שלמה."
 - Used in missions: 23, 24
-- Exercised here as: key sentence (step 5); quick-reply response (step 10, round 5, accepted); quick-reply response (step 10, round 6, wrong option); sentence review (step 16); quick-reply response (step 17, round 5, accepted); dialogue choice choosing-a-tour/c12 (accepted)
+- Exercised here as: quick-reply response (step 9, round 1, accepted); quick-reply response (step 14, round 4, accepted); quick-reply response (step 16, round 1, accepted); dialogue choice choosing-a-tour/c12 (accepted)
 
 ### Sentence: `phrase.opin.lets-do-it`
 
@@ -22265,7 +22300,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 23
-- Exercised here as: quick-reply response (step 10, round 3, wrong option); quick-reply response (step 10, round 6, accepted); quick-reply response (step 11, round 2, accepted); sentence review (step 16); quick-reply response (step 17, round 3, wrong option); quick-reply response (step 17, round 6, accepted); dialogue choice choosing-a-tour/c14 (accepted)
+- Exercised here as: quick-reply response (step 11, round 1, accepted); quick-reply response (step 14, round 3, wrong option); quick-reply response (step 14, round 5, accepted); quick-reply response (step 16, round 4, wrong option); quick-reply response (step 16, round 5, accepted); dialogue choice choosing-a-tour/c14 (accepted)
 
 ### Sentence: `phrase.opin.of-course`
 
@@ -22276,7 +22311,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 23, 30
-- Exercised here as: key sentence (step 7); quick-reply response (step 10, round 1, wrong option); quick-reply response (step 10, round 2, wrong option); quick-reply response (step 10, round 3, wrong option); quick-reply response (step 10, round 5, accepted); quick-reply response (step 11, round 3, accepted); sentence review (step 16); quick-reply response (step 17, round 1, wrong option); quick-reply response (step 17, round 3, wrong option)
+- Exercised here as: nothing (listed only)
 
 ### Sentence: `phrase.opin.dont-like-it`
 
@@ -22287,29 +22322,29 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 23, 30
-- Exercised here as: quick-reply response (step 10, round 4, accepted)
+- Exercised here as: nothing (listed only)
 
-### Sentence: `reply.opin.what-do-you-think`
+### Sentence: `reply.opin.boat-offer`
 
-- EN: What do you think?
-- HE: מה אתה חושב?
-- FR: Tu en penses quoi ?
-- ES: ¿Qué te parece?
+- EN: Look — a boat tour, fifty euros. What do you think?
+- HE: תראה — סיור בסירה, חמישים יורו. מה אתה חושב?
+- FR: Regarde — un tour en bateau, cinquante euros. Tu en penses quoi ?
+- ES: Mira — un paseo en barco, cincuenta euros. ¿Qué te parece?
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 23
-- Exercised here as: expected-reply audio (step 8); quick-reply prompt (step 10, round 1); sentence review (step 16)
+- Exercised here as: quick-reply prompt (step 3, round 1); quick-reply prompt (step 14, round 1)
 
-### Sentence: `reply.opin.really`
+### Sentence: `reply.opin.good-price`
 
-- EN: Really?
-- HE: באמת?
-- FR: Vraiment ?
-- ES: ¿De verdad?
+- EN: Really? I think it's a good price.
+- HE: באמת? אני חושב שזה מחיר טוב.
+- FR: Vraiment ? Moi, je pense que c’est un bon prix.
+- ES: ¿De verdad? Yo creo que es un buen precio.
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 23
-- Exercised here as: expected-reply audio (step 8); quick-reply response (step 11, round 1, accepted); sentence review (step 16)
+- Exercised here as: quick-reply prompt (step 5, round 1); quick-reply prompt (step 14, round 2)
 
 ### Sentence: `reply.opin.why`
 
@@ -22320,108 +22355,55 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 23
-- Exercised here as: expected-reply audio (step 8); quick-reply prompt (step 10, round 3); sentence review (step 16)
+- Exercised here as: quick-reply prompt (step 6, round 1); quick-reply prompt (step 14, round 3); quick-reply prompt (step 16, round 4)
 
-### Sentence: `reply.opin.thats-true`
+### Sentence: `reply.opin.walking-tour`
 
-- EN: That's true.
-- HE: נכון.
-- FR: C’est vrai.
-- ES: Es verdad.
+- EN: That's true. Look at this one — a walking tour. Do you like it?
+- HE: נכון. תראה את זה — סיור רגלי. מוצא חן בעיניך?
+- FR: C’est vrai. Regarde celui-ci — une visite à pied. Ça te plaît ?
+- ES: Es verdad. Mira este — un paseo a pie. ¿Te gusta?
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 23
-- Exercised here as: expected-reply audio (step 8); quick-reply response (step 11, round 2, accepted); sentence review (step 16)
+- Exercised here as: nothing (listed only)
 
-### Sentence: `reply.opin.do-you-like-it`
+### Sentence: `reply.opin.free-at-six`
 
-- EN: Do you like it?
-- HE: מוצא חן בעיניך?
-- FR: Ça te plaît ?
-- ES: ¿Te gusta?
+- EN: It's free. But it starts at six in the morning.
+- HE: זה בחינם. אבל זה מתחיל בשש בבוקר.
+- FR: C’est gratuit. Mais ça commence à six heures du matin.
+- ES: Es gratis. Pero empieza a las seis de la mañana.
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 23
-- Exercised here as: quick-reply prompt (step 10, round 4)
+- Exercised here as: nothing (listed only)
 
-### Sentence: `reply.opin.are-you-coming`
+### Sentence: `reply.opin.heat-coming`
 
-- EN: Are you coming?
-- HE: אתה בא?
-- FR: Tu viens ?
-- ES: ¿Vienes?
+- EN: It's because of the heat. Are you coming?
+- HE: זה בגלל החום. אתה בא?
+- FR: C’est à cause de la chaleur. Tu viens ?
+- ES: Es por el calor. ¿Vienes?
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 23
-- Exercised here as: quick-reply prompt (step 10, round 5)
+- Exercised here as: quick-reply prompt (step 9, round 1); quick-reply prompt (step 14, round 4)
 
-### Sentence: `phrase.recovery.repeat`
+### Sentence: `reply.opin.come-on`
 
-- EN: Can you repeat that?
-- HE: אפשר לחזור על זה?
-- FR: Vous pouvez répéter ?
-- ES: ¿Puede repetir, por favor?
-- Role: conversation-help tool (global Recovery Toolkit)
+- EN: Come on — it's only two hours, and it's free.
+- HE: נו — זה רק שעתיים, וזה בחינם.
+- FR: Allez — c’est seulement deux heures, et c’est gratuit.
+- ES: Venga — son solo dos horas, y es gratis.
+- Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
-- Exercised here as: sentence review (step 16); dialogue choice choosing-a-tour/c10 (accepted)
+- Used in missions: 23
+- Exercised here as: quick-reply prompt (step 11, round 1); quick-reply prompt (step 14, round 5)
 
 ## Expected replies / listening items
 
-Lead-in screen: "You said:" / "אמרת:" — EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." — then "What might they answer? Learn the replies before they surprise you." / "מה הם עלולים לענות? נלמד את התשובות לפני שהן מפתיעות אותך." — button 👂 "I'm ready" / "אני מוכן".
-Linked learner sentence: `phrase.opin.i-think-expensive`. Each reply below is played once automatically; the learner picks its MEANING from three buttons. Distractors are always the first two OTHER replies of this same drill, in drill order (runtime rule), so the three choices are shuffled per session.
-
-### M23-Q01 — expected-reply (step 8, reply 1 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (1/4)
-- Audio played: EN "Really?" · FR "Vraiment ?" · ES "¿De verdad?"
-- Meaning of the audio (HE): "באמת?"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "באמת?" / EN "Really?" — `reply.opin.really` — ✅ accepted
-  2. HE "למה?" / EN "Why?" — `reply.opin.why` — ❌ wrong
-  3. HE "נכון." / EN "That's true." — `reply.opin.thats-true` — ❌ wrong
-- Tests: reply.opin.really
-- Explanation shown after answering: generic: “Really?” means “באמת?”.
-
-### M23-Q02 — expected-reply (step 8, reply 2 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (2/4)
-- Audio played: EN "Why?" · FR "Pourquoi ?" · ES "¿Por qué?"
-- Meaning of the audio (HE): "למה?"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "למה?" / EN "Why?" — `reply.opin.why` — ✅ accepted
-  2. HE "באמת?" / EN "Really?" — `reply.opin.really` — ❌ wrong
-  3. HE "נכון." / EN "That's true." — `reply.opin.thats-true` — ❌ wrong
-- Tests: reply.opin.why
-- Explanation shown after answering: generic: “Why?” means “למה?”.
-
-### M23-Q03 — expected-reply (step 8, reply 3 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (3/4)
-- Audio played: EN "That's true." · FR "C’est vrai." · ES "Es verdad."
-- Meaning of the audio (HE): "נכון."
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "נכון." / EN "That's true." — `reply.opin.thats-true` — ✅ accepted
-  2. HE "באמת?" / EN "Really?" — `reply.opin.really` — ❌ wrong
-  3. HE "למה?" / EN "Why?" — `reply.opin.why` — ❌ wrong
-- Tests: reply.opin.thats-true
-- Explanation shown after answering: generic: “That's true.” means “נכון.”.
-
-### M23-Q04 — expected-reply (step 8, reply 4 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (4/4)
-- Audio played: EN "What do you think?" · FR "Tu en penses quoi ?" · ES "¿Qué te parece?"
-- Meaning of the audio (HE): "מה אתה חושב?"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "מה אתה חושב?" / EN "What do you think?" — `reply.opin.what-do-you-think` — ✅ accepted
-  2. HE "באמת?" / EN "Really?" — `reply.opin.really` — ❌ wrong
-  3. HE "למה?" / EN "Why?" — `reply.opin.why` — ❌ wrong
-- Tests: reply.opin.what-do-you-think
-- Explanation shown after answering: generic: “What do you think?” means “מה אתה חושב?”.
+No expected-replies drill in this mission.
 
 ## Quizzes
 
@@ -22429,185 +22411,94 @@ No meaning quiz in this mission.
 
 ## Active practice — Quick Reply · Visual Match · Swap It · Mini Map
 
-### M23-Q05 — quick-reply (step 10, round 1 of 6)
+### M23-Q01 — quick-reply (step 3, round 1 of 1)
 
-- Prompt displayed: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?"
-- Audio played: EN "What do you think?" · FR "Tu en penses quoi ?" · ES "¿Qué te parece?"
-- Meaning of the audio (HE): "מה אתה חושב?"
+- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 ? ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 They want your opinion. What do you say?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 ? ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 שואלים לדעתך. מה אתה אומר?"
+- Audio played: EN "Look — a boat tour, fifty euros. What do you think?" · FR "Regarde — un tour en bateau, cinquante euros. Tu en penses quoi ?" · ES "Mira — un paseo en barco, cincuenta euros. ¿Qué te parece?"
+- Meaning of the audio (HE): "תראה — סיור בסירה, חמישים יורו. מה אתה חושב?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ✅ accepted
   2. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
-  3. EN "Of course!" · FR "Bien sûr !" · ES "¡Claro!" · (HE gloss "ברור!") — `phrase.opin.of-course` — ❌ wrong
+  3. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ❌ wrong
 - Tests: phrase.opin.i-think-expensive
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M23-Q06 — quick-reply (step 10, round 2 of 6)
+### M23-Q02 — visual-match (step 4, round 1 of 1)
 
-- Prompt displayed: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?" — situation shown: "They think the price is good. You do not agree." / "הוא חושב שהמחיר טוב. אתה לא מסכים."
-- Audio played: EN "(nothing is played — a situation is shown)" · FR "(nothing is played — a situation is shown)" · ES "(nothing is played — a situation is shown)"
-- Meaning of the audio (HE): —
+- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 What does your friend think? Listen — and tap." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 מה החבר חושב? שמע — והקש."
+- Audio played: EN "Really? I think it's a good price." · FR "Vraiment ? Moi, je pense que c’est un bon prix." · ES "¿De verdad? Yo creo que es un buen precio."
+- Meaning of the audio (HE): "באמת? אני חושב שזה מחיר טוב."
+- Buttons show: a 3×3 board of 2 tiles (same in every language); positions shuffled once per step; the sentence and its translation appear only AFTER the tap
+- Choices:
+  1. "👍 “Your friend thinks: a good price” / “החבר חושב: מחיר טוב”" — no sentence id — ✅ accepted
+  2. "👎 “Your friend thinks: too expensive” / “החבר חושב: יקר מדי”" — no sentence id — ❌ wrong
+- Tests: (no sentence id — not recorded)
+- Explanation shown after answering: after the tap: the spoken line and its translation
+
+### M23-Q03 — quick-reply (step 5, round 1 of 1)
+
+- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 Your friend doesn’t agree with you. And you?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 החבר לא מסכים איתך. ואתה?"
+- Audio played: EN "Really? I think it's a good price." · FR "Vraiment ? Moi, je pense que c’est un bon prix." · ES "¿De verdad? Yo creo que es un buen precio."
+- Meaning of the audio (HE): "באמת? אני חושב שזה מחיר טוב."
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ✅ accepted
-  2. EN "Yes, I like it." · FR "Oui, ça me plaît." · ES "Sí, me gusta." · (HE gloss "כן, זה מוצא חן בעיניי.") — `phrase.opin.i-like-it` — ❌ wrong
-  3. EN "Of course!" · FR "Bien sûr !" · ES "¡Claro!" · (HE gloss "ברור!") — `phrase.opin.of-course` — ❌ wrong
+  2. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
 - Tests: phrase.opin.dont-think-so
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M23-Q07 — quick-reply (step 10, round 3 of 6)
+### M23-Q04 — quick-reply (step 6, round 1 of 1)
 
-- Prompt displayed: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?"
+- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ And now: why?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ ועכשיו: למה?"
 - Audio played: EN "Why?" · FR "Pourquoi ?" · ES "¿Por qué?"
 - Meaning of the audio (HE): "למה?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ✅ accepted
-  2. EN "Of course!" · FR "Bien sûr !" · ES "¡Claro!" · (HE gloss "ברור!") — `phrase.opin.of-course` — ❌ wrong
-  3. EN "Okay, let's do it." · FR "D’accord, on y va." · ES "Vale, vamos." · (HE gloss "בסדר, הולכים על זה.") — `phrase.opin.lets-do-it` — ❌ wrong
+  2. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ❌ wrong
 - Tests: phrase.opin.because
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M23-Q08 — quick-reply (step 10, round 4 of 6)
+### M23-Q05 — visual-match (step 8, round 1 of 1)
 
-- Prompt displayed: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?"
-- Audio played: EN "Do you like it?" · FR "Ça te plaît ?" · ES "¿Te gusta?"
-- Meaning of the audio (HE): "מוצא חן בעיניך?"
-- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
-- Choices:
-  1. EN "Yes, I like it." · FR "Oui, ça me plaît." · ES "Sí, me gusta." · (HE gloss "כן, זה מוצא חן בעיניי.") — `phrase.opin.i-like-it` — ✅ accepted
-  2. EN "I don't like it." · FR "Ça ne me plaît pas." · ES "No me gusta." · (HE gloss "זה לא מוצא חן בעיניי.") — `phrase.opin.dont-like-it` — ✅ accepted
-  3. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
-- Tests: phrase.opin.i-like-it, phrase.opin.dont-like-it
-- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
-
-### M23-Q09 — quick-reply (step 10, round 5 of 6)
-
-- Prompt displayed: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?"
-- Audio played: EN "Are you coming?" · FR "Tu viens ?" · ES "¿Vienes?"
-- Meaning of the audio (HE): "אתה בא?"
-- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
-- Choices:
-  1. EN "Maybe. I'm not sure — I'm tired." · FR "Peut-être. Je ne suis pas sûr — je suis fatigué." · ES "Quizás. No estoy seguro — estoy cansado." · (HE gloss "אני לא בטוח.") — `phrase.opin.not-sure` — ✅ accepted
-  2. EN "Of course!" · FR "Bien sûr !" · ES "¡Claro!" · (HE gloss "ברור!") — `phrase.opin.of-course` — ✅ accepted
-  3. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
-- Tests: phrase.opin.not-sure, phrase.opin.of-course
-- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
-
-### M23-Q10 — quick-reply (step 10, round 6 of 6)
-
-- Prompt displayed: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?" — situation shown: "You have decided. You are in." / "החלטת. אתה בא."
-- Audio played: EN "(nothing is played — a situation is shown)" · FR "(nothing is played — a situation is shown)" · ES "(nothing is played — a situation is shown)"
-- Meaning of the audio (HE): —
-- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
-- Choices:
-  1. EN "Okay, let's do it." · FR "D’accord, on y va." · ES "Vale, vamos." · (HE gloss "בסדר, הולכים על זה.") — `phrase.opin.lets-do-it` — ✅ accepted
-  2. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ❌ wrong
-  3. EN "I'm not sure." · FR "Je ne suis pas sûr." · ES "No estoy seguro." · (HE gloss "אני לא בטוח.") — `phrase.opin.not-sure` — ❌ wrong
-- Tests: phrase.opin.lets-do-it
-- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
-
-### M23-Q11 — quick-reply (step 11, round 1 of 3)
-
-- Prompt displayed: "React in a word or two" / "להגיב בקצרה"
+- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 👍 You like it ¦ 💰 What does it mean here? Listen — and tap." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 👍 מוצא חן בעיניך ¦ 💰 מה זה אומר כאן? שמע — והקש."
 - Audio played: EN "It's free. But it starts at six in the morning." · FR "C’est gratuit. Mais ça commence à six heures du matin." · ES "Es gratis. Pero empieza a las seis de la mañana."
 - Meaning of the audio (HE): "זה בחינם. אבל זה מתחיל בשש בבוקר."
+- Buttons show: a 3×3 board of 2 tiles (same in every language); positions shuffled once per step; the sentence and its translation appear only AFTER the tap
+- Choices:
+  1. "💰 “It costs nothing” / “לא עולה כסף”" — no sentence id — ✅ accepted
+  2. "🙋 “Your friend has time” / “לחבר שלך יש זמן פנוי”" — no sentence id — ❌ wrong
+- Tests: (no sentence id — not recorded)
+- Explanation shown after answering: after the tap: the spoken line and its translation
+
+### M23-Q06 — quick-reply (step 9, round 1 of 1)
+
+- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💰 Free / 🕕 06:00 / ⏱️ ? / 👍 You like it ¦ 🙋 They ask if you’re coming. You haven’t decided." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💰 בחינם / 🕕 06:00 / ⏱️ ? / 👍 מוצא חן בעיניך ¦ 🙋 שואלים אם אתה בא. עוד לא החלטת."
+- Audio played: EN "It's because of the heat. Are you coming?" · FR "C’est à cause de la chaleur. Tu viens ?" · ES "Es por el calor. ¿Vienes?"
+- Meaning of the audio (HE): "זה בגלל החום. אתה בא?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
-  1. EN "Really?" · FR "Vraiment ?" · ES "¿De verdad?" · (HE gloss "באמת?") — `reply.opin.really` — ✅ accepted
-  2. EN "At six? That's strange." · FR "À six heures ? C’est bizarre." · ES "¿A las seis? Qué raro." · (HE gloss "זה מוזר.") — `phrase.opin.thats-strange` — ✅ accepted
+  1. EN "Maybe. I'm not sure." · FR "Peut-être. Je ne suis pas sûr." · ES "Quizás. No estoy seguro." · (HE gloss "אני לא בטוח.") — `phrase.opin.not-sure` — ✅ accepted
+  2. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ❌ wrong
   3. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
-- Tests: reply.opin.really, phrase.opin.thats-strange
+- Tests: phrase.opin.not-sure
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M23-Q12 — quick-reply (step 11, round 2 of 3)
+### M23-Q07 — quick-reply (step 11, round 1 of 1)
 
-- Prompt displayed: "React in a word or two" / "להגיב בקצרה"
+- Prompt displayed: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💰 Free / 🕕 06:00 / ⏱️ 2 hours / 🤔 Maybe ¦ 🧑 Your friend gives reasons to go. What do you say?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💰 בחינם / 🕕 06:00 / ⏱️ שעתיים / 🤔 אולי ¦ 🧑 החבר נותן סיבות ללכת. מה אתה אומר?"
 - Audio played: EN "Come on — it's only two hours, and it's free." · FR "Allez — c’est seulement deux heures, et c’est gratuit." · ES "Venga — son solo dos horas, y es gratis."
 - Meaning of the audio (HE): "נו — זה רק שעתיים, וזה בחינם."
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
-  1. EN "That's true." · FR "C’est vrai." · ES "Es verdad." · (HE gloss "נכון.") — `reply.opin.thats-true` — ✅ accepted
-  2. EN "Okay, let's do it." · FR "D’accord, on y va." · ES "Vale, vamos." · (HE gloss "בסדר, הולכים על זה.") — `phrase.opin.lets-do-it` — ✅ accepted
-  3. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ❌ wrong
-- Tests: reply.opin.thats-true, phrase.opin.lets-do-it
-- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
-
-### M23-Q13 — quick-reply (step 11, round 3 of 3)
-
-- Prompt displayed: "React in a word or two" / "להגיב בקצרה"
-- Audio played: EN "Great! See you at six!" · FR "Super ! À six heures !" · ES "¡Genial! ¡Nos vemos a las seis!"
-- Meaning of the audio (HE): "מעולה! נתראה בשש!"
-- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
-- Choices:
-  1. EN "Of course!" · FR "Bien sûr !" · ES "¡Claro!" · (HE gloss "ברור!") — `phrase.opin.of-course` — ✅ accepted
-  2. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ❌ wrong
+  1. EN "Okay, let's do it." · FR "D’accord, on y va." · ES "Vale, vamos." · (HE gloss "בסדר, הולכים על זה.") — `phrase.opin.lets-do-it` — ✅ accepted
+  2. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ❌ wrong
   3. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
-- Tests: phrase.opin.of-course
+- Tests: phrase.opin.lets-do-it
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M23-Q14 — swap-it (step 12, round 1 of 3)
-
-- Prompt displayed: "What do you think of it?" / "מה אתה חושב על זה?" — cue 💸 "It costs too much for you" / "זה יקר לך מדי" — frame EN "I think it's ___." · FR "Je pense que c’est ___." · ES "Creo que es ___."
-- Audio played: EN "(nothing before the tap; the completed sentence is spoken after it)" · FR "(same)" · ES "(same)"
-- Meaning of the audio (HE): —
-- Buttons show: the SLOT VALUES in the target language (shown here as "value → completed sentence"); order shuffled; a "wrong" value still produces and speaks a real sentence, with its translation
-- Choices:
-  1. EN "too expensive → I think it's too expensive." · FR "trop cher → Je pense que c’est trop cher." · ES "demasiado caro → Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ✅ accepted
-  2. EN "a good price → I think it's a good price." · FR "un bon prix → Je pense que c’est un bon prix." · ES "un buen precio → Creo que es un buen precio." · (HE gloss "אני חושב שזה מחיר טוב.") — no sentence id — ❌ wrong
-  3. EN "strange → I think it's strange." · FR "bizarre → Je pense que c’est bizarre." · ES "raro → Creo que es raro." · (HE gloss "אני חושב שזה מוזר.") — no sentence id — ❌ wrong
-- Tests: phrase.opin.i-think-expensive
-- Explanation shown after answering: after the tap: the completed sentence, spoken, with its translation
-
-### M23-Q15 — swap-it (step 12, round 2 of 3)
-
-- Prompt displayed: "What do you think of it?" / "מה אתה חושב על זה?" — cue 👍 "The price looks good to you" / "המחיר נראה לך טוב" — frame EN "I think it's ___." · FR "Je pense que c’est ___." · ES "Creo que es ___."
-- Audio played: EN "(nothing before the tap; the completed sentence is spoken after it)" · FR "(same)" · ES "(same)"
-- Meaning of the audio (HE): —
-- Buttons show: the SLOT VALUES in the target language (shown here as "value → completed sentence"); order shuffled; a "wrong" value still produces and speaks a real sentence, with its translation
-- Choices:
-  1. EN "too expensive → I think it's too expensive." · FR "trop cher → Je pense que c’est trop cher." · ES "demasiado caro → Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — no sentence id — ❌ wrong
-  2. EN "a good price → I think it's a good price." · FR "un bon prix → Je pense que c’est un bon prix." · ES "un buen precio → Creo que es un buen precio." · (HE gloss "אני חושב שזה מחיר טוב.") — `phrase.opin.i-think-expensive` — ✅ accepted
-  3. EN "strange → I think it's strange." · FR "bizarre → Je pense que c’est bizarre." · ES "raro → Creo que es raro." · (HE gloss "אני חושב שזה מוזר.") — no sentence id — ❌ wrong
-- Tests: phrase.opin.i-think-expensive
-- Explanation shown after answering: after the tap: the completed sentence, spoken, with its translation
-
-### M23-Q16 — swap-it (step 12, round 3 of 3)
-
-- Prompt displayed: "What do you think of it?" / "מה אתה חושב על זה?" — cue 🤔 "It seems odd to you" / "זה נראה לך מוזר" — frame EN "I think it's ___." · FR "Je pense que c’est ___." · ES "Creo que es ___."
-- Audio played: EN "(nothing before the tap; the completed sentence is spoken after it)" · FR "(same)" · ES "(same)"
-- Meaning of the audio (HE): —
-- Buttons show: the SLOT VALUES in the target language (shown here as "value → completed sentence"); order shuffled; a "wrong" value still produces and speaks a real sentence, with its translation
-- Choices:
-  1. EN "too expensive → I think it's too expensive." · FR "trop cher → Je pense que c’est trop cher." · ES "demasiado caro → Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — no sentence id — ❌ wrong
-  2. EN "a good price → I think it's a good price." · FR "un bon prix → Je pense que c’est un bon prix." · ES "un buen precio → Creo que es un buen precio." · (HE gloss "אני חושב שזה מחיר טוב.") — no sentence id — ❌ wrong
-  3. EN "strange → I think it's strange." · FR "bizarre → Je pense que c’est bizarre." · ES "raro → Creo que es raro." · (HE gloss "אני חושב שזה מוזר.") — `phrase.opin.i-think-expensive` — ✅ accepted
-- Tests: phrase.opin.i-think-expensive
-- Explanation shown after answering: after the tap: the completed sentence, spoken, with its translation
-
-### M23-Q17 — sentence-builder (step 13, round 1 of 2)
-
-- Prompt displayed: "Build the sentence" / "בנה את המשפט" — cue shown: the sentence's MEANING in the app language ("אני חושב שזה יקר מדי.")
-- Audio played: EN "(nothing before Check; the built sentence is spoken once it is right)" · FR "(same)" · ES "(same)"
-- Meaning of the audio (HE): —
-- Buttons show: the authored CHUNKS of the sentence as tiles (listed here in the correct order, separated by "|"), shuffled; each language has its own chunks; Check unlocks when every tile is placed
-- Choices:
-  1. EN "I think  |  it's  |  too expensive." · FR "Je pense  |  que c’est  |  trop cher." · ES "Creo  |  que es  |  demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ✅ accepted
-- Tests: phrase.opin.i-think-expensive
-- Explanation shown after answering: right: the sentence is spoken and its translation shown. Wrong: "not yet" — the tiles stay, the answer is NOT shown; after one miss a hint marks the start; after two misses the learner may reveal it
-
-### M23-Q18 — sentence-builder (step 13, round 2 of 2)
-
-- Prompt displayed: "Build the sentence" / "בנה את המשפט" — cue shown: the sentence's MEANING in the app language ("כי זה רק שעה אחת.")
-- Audio played: EN "(nothing before Check; the built sentence is spoken once it is right)" · FR "(same)" · ES "(same)"
-- Meaning of the audio (HE): —
-- Buttons show: the authored CHUNKS of the sentence as tiles (listed here in the correct order, separated by "|"), shuffled; each language has its own chunks; Check unlocks when every tile is placed
-- Choices:
-  1. EN "Because  |  it's only  |  one hour." · FR "Parce que  |  c’est seulement  |  une heure." · ES "Porque  |  es solo  |  una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ✅ accepted
-- Tests: phrase.opin.because
-- Explanation shown after answering: right: the sentence is spoken and its translation shown. Wrong: "not yet" — the tiles stay, the answer is NOT shown; after one miss a hint marks the start; after two misses the learner may reveal it
-
-### M23-Q27 — quick-reply (step 17, round 1 of 6 · SPEED CHALLENGE (spoken at rate 1.12))
+### M23-Q15 — quick-reply (step 14, round 1 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "Look — a boat tour, fifty euros. What do you think?" · FR "Regarde — un tour en bateau, cinquante euros. Tu en penses quoi ?" · ES "Mira — un paseo en barco, cincuenta euros. ¿Qué te parece?"
@@ -22616,11 +22507,11 @@ No meaning quiz in this mission.
 - Choices:
   1. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ✅ accepted
   2. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
-  3. EN "Of course!" · FR "Bien sûr !" · ES "¡Claro!" · (HE gloss "ברור!") — `phrase.opin.of-course` — ❌ wrong
+  3. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ❌ wrong
 - Tests: phrase.opin.i-think-expensive
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M23-Q28 — quick-reply (step 17, round 2 of 6 · SPEED CHALLENGE (spoken at rate 1.12))
+### M23-Q16 — quick-reply (step 14, round 2 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "Really? I think it's a good price." · FR "Vraiment ? Moi, je pense que c’est un bon prix." · ES "¿De verdad? Yo creo que es un buen precio."
@@ -22629,11 +22520,10 @@ No meaning quiz in this mission.
 - Choices:
   1. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ✅ accepted
   2. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
-  3. EN "Yes, I like it." · FR "Oui, ça me plaît." · ES "Sí, me gusta." · (HE gloss "כן, זה מוצא חן בעיניי.") — `phrase.opin.i-like-it` — ❌ wrong
 - Tests: phrase.opin.dont-think-so
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M23-Q29 — quick-reply (step 17, round 3 of 6 · SPEED CHALLENGE (spoken at rate 1.12))
+### M23-Q17 — quick-reply (step 14, round 3 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "Why?" · FR "Pourquoi ?" · ES "¿Por qué?"
@@ -22641,38 +22531,25 @@ No meaning quiz in this mission.
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ✅ accepted
-  2. EN "Of course!" · FR "Bien sûr !" · ES "¡Claro!" · (HE gloss "ברור!") — `phrase.opin.of-course` — ❌ wrong
+  2. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ❌ wrong
   3. EN "Okay, let's do it." · FR "D’accord, on y va." · ES "Vale, vamos." · (HE gloss "בסדר, הולכים על זה.") — `phrase.opin.lets-do-it` — ❌ wrong
 - Tests: phrase.opin.because
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M23-Q30 — quick-reply (step 17, round 4 of 6 · SPEED CHALLENGE (spoken at rate 1.12))
-
-- Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio played: EN "That's true. Look at this one — a walking tour. Do you like it?" · FR "C’est vrai. Regarde celui-ci — une visite à pied. Ça te plaît ?" · ES "Es verdad. Mira este — un paseo a pie. ¿Te gusta?"
-- Meaning of the audio (HE): "נכון. תראה את זה — סיור רגלי. מוצא חן בעיניך?"
-- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
-- Choices:
-  1. EN "Yes, I like it." · FR "Oui, ça me plaît." · ES "Sí, me gusta." · (HE gloss "כן, זה מוצא חן בעיניי.") — `phrase.opin.i-like-it` — ✅ accepted
-  2. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
-  3. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ❌ wrong
-- Tests: phrase.opin.i-like-it
-- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
-
-### M23-Q31 — quick-reply (step 17, round 5 of 6 · SPEED CHALLENGE (spoken at rate 1.12))
+### M23-Q18 — quick-reply (step 14, round 4 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "It's because of the heat. Are you coming?" · FR "C’est à cause de la chaleur. Tu viens ?" · ES "Es por el calor. ¿Vienes?"
 - Meaning of the audio (HE): "זה בגלל החום. אתה בא?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
-  1. EN "Maybe. I'm not sure — I'm tired." · FR "Peut-être. Je ne suis pas sûr — je suis fatigué." · ES "Quizás. No estoy seguro — estoy cansado." · (HE gloss "אני לא בטוח.") — `phrase.opin.not-sure` — ✅ accepted
-  2. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
-  3. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ❌ wrong
+  1. EN "Maybe. I'm not sure." · FR "Peut-être. Je ne suis pas sûr." · ES "Quizás. No estoy seguro." · (HE gloss "אני לא בטוח.") — `phrase.opin.not-sure` — ✅ accepted
+  2. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ❌ wrong
+  3. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
 - Tests: phrase.opin.not-sure
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M23-Q32 — quick-reply (step 17, round 6 of 6 · SPEED CHALLENGE (spoken at rate 1.12))
+### M23-Q19 — quick-reply (step 14, round 5 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "Come on — it's only two hours, and it's free." · FR "Allez — c’est seulement deux heures, et c’est gratuit." · ES "Venga — son solo dos horas, y es gratis."
@@ -22680,8 +22557,70 @@ No meaning quiz in this mission.
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "Okay, let's do it." · FR "D’accord, on y va." · ES "Vale, vamos." · (HE gloss "בסדר, הולכים על זה.") — `phrase.opin.lets-do-it` — ✅ accepted
-  2. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
-  3. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ❌ wrong
+  2. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ❌ wrong
+  3. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
+- Tests: phrase.opin.lets-do-it
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M23-Q20 — quick-reply (step 16, round 1 of 5)
+
+- Prompt displayed: "🎟️ ANOTHER PLAN ¦ 🏛️ Museum: ⏱️ 20 min / 💭 ? ‖ 🏖️ Beach: 💭 ? ¦ 🥱 You’re tired. 🎯 Another day, another plan — follow it and answer." / "🎟️ תוכנית אחרת ¦ 🏛️ מוזיאון: ⏱️ 20 דקות / 💭 ? ‖ 🏖️ חוף: 💭 ? ¦ 🥱 אתה עייף. 🎯 יום אחר, תוכנית אחרת — עקוב ותענה."
+- Audio played: EN "The museum, tomorrow morning — are you coming?" · FR "Le musée, demain matin — tu viens ?" · ES "El museo, mañana por la mañana — ¿vienes?"
+- Meaning of the audio (HE): "המוזיאון, מחר בבוקר — אתה בא?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "Maybe. I'm not sure." · FR "Peut-être. Je ne suis pas sûr." · ES "Quizás. No estoy seguro." · (HE gloss "אני לא בטוח.") — `phrase.opin.not-sure` — ✅ accepted
+  2. EN "Because it's only twenty minutes." · FR "Parce que c’est seulement vingt minutes." · ES "Porque son solo veinte minutos." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
+- Tests: phrase.opin.not-sure
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M23-Q21 — quick-reply (step 16, round 2 of 5)
+
+- Prompt displayed: "🎟️ ANOTHER PLAN ¦ 🏛️ Museum: ⏱️ 20 min / 💭 ? ‖ 🏖️ Beach: 💭 ? ¦ 🥱 You’re tired. 🎯 Another day, another plan — follow it and answer." / "🎟️ תוכנית אחרת ¦ 🏛️ מוזיאון: ⏱️ 20 דקות / 💭 ? ‖ 🏖️ חוף: 💭 ? ¦ 🥱 אתה עייף. 🎯 יום אחר, תוכנית אחרת — עקוב ותענה."
+- Audio played: EN "Come on — it's only ten euros." · FR "Allez — c’est seulement dix euros." · ES "Venga — son solo diez euros."
+- Meaning of the audio (HE): "נו — זה רק עשרה יורו."
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ✅ accepted
+  2. EN "Because it's only twenty minutes." · FR "Parce que c’est seulement vingt minutes." · ES "Porque son solo veinte minutos." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
+- Tests: phrase.opin.i-think-expensive
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M23-Q22 — quick-reply (step 16, round 3 of 5)
+
+- Prompt displayed: "🎟️ ANOTHER PLAN ¦ 🏛️ Museum: ⏱️ 20 min / 💭 ? ‖ 🏖️ Beach: 💭 ? ¦ 🥱 You’re tired. 🎯 Another day, another plan — follow it and answer." / "🎟️ תוכנית אחרת ¦ 🏛️ מוזיאון: ⏱️ 20 דקות / 💭 ? ‖ 🏖️ חוף: 💭 ? ¦ 🥱 אתה עייף. 🎯 יום אחר, תוכנית אחרת — עקוב ותענה."
+- Audio played: EN "Really? Ten euros is a good price." · FR "Vraiment ? Dix euros, c’est un bon prix." · ES "¿De verdad? Diez euros es un buen precio."
+- Meaning of the audio (HE): "באמת? עשרה יורו זה מחיר טוב."
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ✅ accepted
+  2. EN "Because it's only twenty minutes." · FR "Parce que c’est seulement vingt minutes." · ES "Porque son solo veinte minutos." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
+- Tests: phrase.opin.dont-think-so
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M23-Q23 — quick-reply (step 16, round 4 of 5)
+
+- Prompt displayed: "🎟️ ANOTHER PLAN ¦ 🏛️ Museum: ⏱️ 20 min / 💭 ? ‖ 🏖️ Beach: 💭 ? ¦ 🥱 You’re tired. 🎯 Another day, another plan — follow it and answer." / "🎟️ תוכנית אחרת ¦ 🏛️ מוזיאון: ⏱️ 20 דקות / 💭 ? ‖ 🏖️ חוף: 💭 ? ¦ 🥱 אתה עייף. 🎯 יום אחר, תוכנית אחרת — עקוב ותענה."
+- Audio played: EN "Why?" · FR "Pourquoi ?" · ES "¿Por qué?"
+- Meaning of the audio (HE): "למה?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "Because it's only twenty minutes." · FR "Parce que c’est seulement vingt minutes." · ES "Porque son solo veinte minutos." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ✅ accepted
+  2. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ❌ wrong
+  3. EN "Okay, let's do it." · FR "D’accord, on y va." · ES "Vale, vamos." · (HE gloss "בסדר, הולכים על זה.") — `phrase.opin.lets-do-it` — ❌ wrong
+- Tests: phrase.opin.because
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M23-Q24 — quick-reply (step 16, round 5 of 5)
+
+- Prompt displayed: "🎟️ ANOTHER PLAN ¦ 🏛️ Museum: ⏱️ 20 min / 💭 ? ‖ 🏖️ Beach: 💭 ? ¦ 🥱 You’re tired. 🎯 Another day, another plan — follow it and answer." / "🎟️ תוכנית אחרת ¦ 🏛️ מוזיאון: ⏱️ 20 דקות / 💭 ? ‖ 🏖️ חוף: 💭 ? ¦ 🥱 אתה עייף. 🎯 יום אחר, תוכנית אחרת — עקוב ותענה."
+- Audio played: EN "That's true. And the beach? It's near my hotel." · FR "C’est vrai. Et la plage ? C’est près de mon hôtel." · ES "Es verdad. ¿Y la playa? Está cerca de mi hotel."
+- Meaning of the audio (HE): "נכון. ומה עם החוף? הוא קרוב למלון שלי."
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "Okay, let's do it." · FR "D’accord, on y va." · ES "Vale, vamos." · (HE gloss "בסדר, הולכים על זה.") — `phrase.opin.lets-do-it` — ✅ accepted
+  2. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ❌ wrong
+  3. EN "Because it's only twenty minutes." · FR "Parce que c’est seulement vingt minutes." · ES "Porque son solo veinte minutos." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong
 - Tests: phrase.opin.lets-do-it
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
@@ -22700,6 +22639,16 @@ No meaning quiz in this mission.
     - FR: Je pense que c’est trop cher.
     - ES: Creo que es demasiado caro.
     - HE: אני חושב שזה יקר מדי.
+  - choice 2 — ❌ WRONG → m2 — `phrase.opin.because`
+    - EN: Because it's only one hour.
+    - FR: Parce que c’est seulement une heure.
+    - ES: Porque es solo una hora.
+    - HE: כי זה רק שעה אחת.
+- **m2** · NPC · slow (TTS rate 0.75) · off the happy path → c2
+  - EN: Look — a boat tour, fifty euros. What do you think?
+  - FR: Regarde — un tour en bateau, cinquante euros. Tu en penses quoi ?
+  - ES: Mira — un paseo en barco, cincuenta euros. ¿Qué te parece?
+  - HE: תראה — סיור בסירה, חמישים יורו. מה אתה חושב?
 - **n3** · NPC · normal (TTS rate 0.95) → c4
   - EN: Really? I think it's a good price.
   - FR: Vraiment ? Moi, je pense que c’est un bon prix.
@@ -22711,6 +22660,16 @@ No meaning quiz in this mission.
     - FR: Je ne crois pas.
     - ES: No lo creo.
     - HE: לא נראה לי.
+  - choice 2 — ❌ WRONG → m4 — `phrase.opin.i-like-it`
+    - EN: Yes, I like it.
+    - FR: Oui, ça me plaît.
+    - ES: Sí, me gusta.
+    - HE: כן, זה מוצא חן בעיניי.
+- **m4** · NPC · slow (TTS rate 0.75) · off the happy path → c4
+  - EN: Really? I think it's a good price.
+  - FR: Vraiment ? Moi, je pense que c’est un bon prix.
+  - ES: ¿De verdad? Yo creo que es un buen precio.
+  - HE: באמת? אני חושב שזה מחיר טוב.
 - **n5** · NPC · normal (TTS rate 0.95) → c6
   - EN: Why?
   - FR: Pourquoi ?
@@ -22722,6 +22681,16 @@ No meaning quiz in this mission.
     - FR: Parce que c’est seulement une heure.
     - ES: Porque es solo una hora.
     - HE: כי זה רק שעה אחת.
+  - choice 2 — ❌ WRONG → m6 — `phrase.opin.dont-think-so`
+    - EN: I don't think so.
+    - FR: Je ne crois pas.
+    - ES: No lo creo.
+    - HE: לא נראה לי.
+- **m6** · NPC · slow (TTS rate 0.75) · off the happy path → c6
+  - EN: Why?
+  - FR: Pourquoi ?
+  - ES: ¿Por qué?
+  - HE: למה?
 - **n7** · NPC · normal (TTS rate 0.95) → c8
   - EN: That's true. Look at this one — a walking tour. Do you like it?
   - FR: C’est vrai. Regarde celui-ci — une visite à pied. Ça te plaît ?
@@ -22733,6 +22702,16 @@ No meaning quiz in this mission.
     - FR: Oui, ça me plaît.
     - ES: Sí, me gusta.
     - HE: כן, זה מוצא חן בעיניי.
+  - choice 2 — ❌ WRONG → m8 — `phrase.opin.because`
+    - EN: Because it's only one hour.
+    - FR: Parce que c’est seulement une heure.
+    - ES: Porque es solo una hora.
+    - HE: כי זה רק שעה אחת.
+- **m8** · NPC · slow (TTS rate 0.75) · off the happy path → c8
+  - EN: That's true. Look at this one — a walking tour. Do you like it?
+  - FR: C’est vrai. Regarde celui-ci — une visite à pied. Ça te plaît ?
+  - ES: Es verdad. Mira este — un paseo a pie. ¿Te gusta?
+  - HE: נכון. תראה את זה — סיור רגלי. מוצא חן בעיניך?
 - **n9** · NPC · fast (TTS rate 1.08) → c10
   - EN: It's free. But it starts at six in the morning.
   - FR: C’est gratuit. Mais ça commence à six heures du matin.
@@ -22744,22 +22723,16 @@ No meaning quiz in this mission.
     - FR: À six heures ? C’est bizarre.
     - ES: ¿A las seis? Qué raro.
     - HE: בשש? זה מוזר.
-  - choice 2 — 🛟 accepted — conversation-help tool → r10 — `phrase.recovery.repeat`
-    - EN: Can you repeat that?
-    - FR: Vous pouvez répéter ?
-    - ES: ¿Puede repetir, por favor?
-    - HE: אפשר לחזור על זה?
-- **r10** · NPC · slow (TTS rate 0.75) · off the happy path → c10b
-  - EN: Free. It starts — at six. In the morning.
-  - FR: Gratuit. Ça commence — à six heures. Le matin.
-  - ES: Gratis. Empieza — a las seis. De la mañana.
-  - HE: בחינם. מתחיל — בשש. בבוקר.
-- **c10b** · LEARNER choice screen · off the happy path
-  - choice 1 — ✅ accepted → n11 — `phrase.opin.thats-strange`
-    - EN: At six? That's strange.
-    - FR: À six heures ? C’est bizarre.
-    - ES: ¿A las seis? Qué raro.
-    - HE: בשש? זה מוזר.
+  - choice 2 — ❌ WRONG → m10 — `phrase.opin.i-think-expensive`
+    - EN: I think it's too expensive.
+    - FR: Je pense que c’est trop cher.
+    - ES: Creo que es demasiado caro.
+    - HE: אני חושב שזה יקר מדי.
+- **m10** · NPC · slow (TTS rate 0.75) · off the happy path → c10
+  - EN: It's free. But it starts at six in the morning.
+  - FR: C’est gratuit. Mais ça commence à six heures du matin.
+  - ES: Es gratis. Pero empieza a las seis de la mañana.
+  - HE: זה בחינם. אבל זה מתחיל בשש בבוקר.
 - **n11** · NPC · normal (TTS rate 0.95) → c12
   - EN: It's because of the heat. Are you coming?
   - FR: C’est à cause de la chaleur. Tu viens ?
@@ -22771,6 +22744,16 @@ No meaning quiz in this mission.
     - FR: Peut-être. Je ne suis pas sûr — je suis fatigué.
     - ES: Quizás. No estoy seguro — estoy cansado.
     - HE: אולי. אני לא בטוח — אני עייף.
+  - choice 2 — ❌ WRONG → m12 — `phrase.opin.because`
+    - EN: Because it's only one hour.
+    - FR: Parce que c’est seulement une heure.
+    - ES: Porque es solo una hora.
+    - HE: כי זה רק שעה אחת.
+- **m12** · NPC · slow (TTS rate 0.75) · off the happy path → c12
+  - EN: It's because of the heat. Are you coming?
+  - FR: C’est à cause de la chaleur. Tu viens ?
+  - ES: Es por el calor. ¿Vienes?
+  - HE: זה בגלל החום. אתה בא?
 - **n13** · NPC · normal (TTS rate 0.95) → c14
   - EN: Come on — it's only two hours, and it's free.
   - FR: Allez — c’est seulement deux heures, et c’est gratuit.
@@ -22782,6 +22765,16 @@ No meaning quiz in this mission.
     - FR: D’accord, on y va.
     - ES: Vale, vamos.
     - HE: בסדר, הולכים על זה.
+  - choice 2 — ❌ WRONG → m14 — `phrase.opin.i-think-expensive`
+    - EN: I think it's too expensive.
+    - FR: Je pense que c’est trop cher.
+    - ES: Creo que es demasiado caro.
+    - HE: אני חושב שזה יקר מדי.
+- **m14** · NPC · slow (TTS rate 0.75) · off the happy path → c14
+  - EN: Come on — it's only two hours, and it's free.
+  - FR: Allez — c’est seulement deux heures, et c’est gratuit.
+  - ES: Venga — son solo dos horas, y es gratis.
+  - HE: נו — זה רק שעתיים, וזה בחינם.
 - **n15** · NPC · normal (TTS rate 0.95) · END of scene
   - EN: Great! See you at six!
   - FR: Super ! À six heures !
@@ -22825,7 +22818,7 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 
 ## Learner choice screens
 
-### M23-Q19 — dialogue-choice (step 14, scene "choosing-a-tour" · node c2)
+### M23-Q08 — dialogue-choice (step 13, scene "choosing-a-tour" · node c2)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Look — a boat tour, fifty euros. What do you think?" · FR "Regarde — un tour en bateau, cinquante euros. Tu en penses quoi ?" · ES "Mira — un paseo en barco, cincuenta euros. ¿Qué te parece?"
@@ -22833,10 +22826,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ✅ accepted → n3
-- Tests: phrase.opin.i-think-expensive
+  2. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong → m2
+- Tests: phrase.opin.i-think-expensive, phrase.opin.because
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M23-Q20 — dialogue-choice (step 14, scene "choosing-a-tour" · node c4)
+### M23-Q09 — dialogue-choice (step 13, scene "choosing-a-tour" · node c4)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Really? I think it's a good price." · FR "Vraiment ? Moi, je pense que c’est un bon prix." · ES "¿De verdad? Yo creo que es un buen precio."
@@ -22844,10 +22838,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ✅ accepted → n5
-- Tests: phrase.opin.dont-think-so
+  2. EN "Yes, I like it." · FR "Oui, ça me plaît." · ES "Sí, me gusta." · (HE gloss "כן, זה מוצא חן בעיניי.") — `phrase.opin.i-like-it` — ❌ wrong → m4
+- Tests: phrase.opin.dont-think-so, phrase.opin.i-like-it
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M23-Q21 — dialogue-choice (step 14, scene "choosing-a-tour" · node c6)
+### M23-Q10 — dialogue-choice (step 13, scene "choosing-a-tour" · node c6)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Why?" · FR "Pourquoi ?" · ES "¿Por qué?"
@@ -22855,10 +22850,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ✅ accepted → n7
-- Tests: phrase.opin.because
+  2. EN "I don't think so." · FR "Je ne crois pas." · ES "No lo creo." · (HE gloss "לא נראה לי.") — `phrase.opin.dont-think-so` — ❌ wrong → m6
+- Tests: phrase.opin.because, phrase.opin.dont-think-so
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M23-Q22 — dialogue-choice (step 14, scene "choosing-a-tour" · node c8)
+### M23-Q11 — dialogue-choice (step 13, scene "choosing-a-tour" · node c8)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "That's true. Look at this one — a walking tour. Do you like it?" · FR "C’est vrai. Regarde celui-ci — une visite à pied. Ça te plaît ?" · ES "Es verdad. Mira este — un paseo a pie. ¿Te gusta?"
@@ -22866,10 +22862,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "Yes, I like it." · FR "Oui, ça me plaît." · ES "Sí, me gusta." · (HE gloss "כן, זה מוצא חן בעיניי.") — `phrase.opin.i-like-it` — ✅ accepted → n9
-- Tests: phrase.opin.i-like-it
+  2. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong → m8
+- Tests: phrase.opin.i-like-it, phrase.opin.because
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M23-Q23 — dialogue-choice (step 14, scene "choosing-a-tour" · node c10)
+### M23-Q12 — dialogue-choice (step 13, scene "choosing-a-tour" · node c10)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "It's free. But it starts at six in the morning." · FR "C’est gratuit. Mais ça commence à six heures du matin." · ES "Es gratis. Pero empieza a las seis de la mañana."
@@ -22877,22 +22874,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "At six? That's strange." · FR "À six heures ? C’est bizarre." · ES "¿A las seis? Qué raro." · (HE gloss "בשש? זה מוזר.") — `phrase.opin.thats-strange` — ✅ accepted → n11
-  2. EN "Can you repeat that?" · FR "Vous pouvez répéter ?" · ES "¿Puede repetir, por favor?" · (HE gloss "אפשר לחזור על זה?") — `phrase.recovery.repeat` — ✅ accepted → r10
-- Tests: phrase.opin.thats-strange, phrase.recovery.repeat
+  2. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ❌ wrong → m10
+- Tests: phrase.opin.thats-strange, phrase.opin.i-think-expensive
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M23-Q24 — dialogue-choice (step 14, scene "choosing-a-tour" · node c10b)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Free. It starts — at six. In the morning." · FR "Gratuit. Ça commence — à six heures. Le matin." · ES "Gratis. Empieza — a las seis. De la mañana."
-- Meaning of the audio (HE): "בחינם. מתחיל — בשש. בבוקר."
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "At six? That's strange." · FR "À six heures ? C’est bizarre." · ES "¿A las seis? Qué raro." · (HE gloss "בשש? זה מוזר.") — `phrase.opin.thats-strange` — ✅ accepted → n11
-- Tests: phrase.opin.thats-strange
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M23-Q25 — dialogue-choice (step 14, scene "choosing-a-tour" · node c12)
+### M23-Q13 — dialogue-choice (step 13, scene "choosing-a-tour" · node c12)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "It's because of the heat. Are you coming?" · FR "C’est à cause de la chaleur. Tu viens ?" · ES "Es por el calor. ¿Vienes?"
@@ -22900,10 +22886,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "Maybe. I'm not sure — I'm tired." · FR "Peut-être. Je ne suis pas sûr — je suis fatigué." · ES "Quizás. No estoy seguro — estoy cansado." · (HE gloss "אולי. אני לא בטוח — אני עייף.") — `phrase.opin.not-sure` — ✅ accepted → n13
-- Tests: phrase.opin.not-sure
+  2. EN "Because it's only one hour." · FR "Parce que c’est seulement une heure." · ES "Porque es solo una hora." · (HE gloss "כי זה רק שעה אחת.") — `phrase.opin.because` — ❌ wrong → m12
+- Tests: phrase.opin.not-sure, phrase.opin.because
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M23-Q26 — dialogue-choice (step 14, scene "choosing-a-tour" · node c14)
+### M23-Q14 — dialogue-choice (step 13, scene "choosing-a-tour" · node c14)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Come on — it's only two hours, and it's free." · FR "Allez — c’est seulement deux heures, et c’est gratuit." · ES "Venga — son solo dos horas, y es gratis."
@@ -22911,38 +22898,60 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "Okay, let's do it." · FR "D’accord, on y va." · ES "Vale, vamos." · (HE gloss "בסדר, הולכים על זה.") — `phrase.opin.lets-do-it` — ✅ accepted → n15
-- Tests: phrase.opin.lets-do-it
+  2. EN "I think it's too expensive." · FR "Je pense que c’est trop cher." · ES "Creo que es demasiado caro." · (HE gloss "אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive` — ❌ wrong → m14
+- Tests: phrase.opin.lets-do-it, phrase.opin.i-think-expensive
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
 ## Recovery tools in this mission
 
-Toolkit phrases bundled into this mission's sentence list: `phrase.recovery.repeat` "Can you repeat that?".
+No toolkit phrase is bundled into this mission.
 
-Where a conversation-help tool can be selected, and what happens:
+No conversation-help tool is selectable in this mission's dialogues.
 
-- Scene `choosing-a-tour`, c10 — `phrase.recovery.repeat` "Can you repeat that?" ("אפשר לחזור על זה?") — after NPC "It's free. But it starts at six in the morning." → r10: NPC "Free. It starts — at six. In the morning." (slow) → r10 → c10b → rejoins the happy path at n11. Counts as success (recorded as "pass"); no feedback card — the dialogue simply continues.
 
 ## Wrong answer branches
 
-None — no choice in this mission is marked wrong.
+7 reachable wrong-answer branch(es):
 
+- Scene `choosing-a-tour`, c2 — after NPC "Look — a boat tour, fifty euros. What do you think?"
+  - Wrong choice: "Because it's only one hour." ("כי זה רק שעה אחת.") — `phrase.opin.because`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("I think it's too expensive."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m2): "Look — a boat tour, fifty euros. What do you think?" — HE "תראה — סיור בסירה, חמישים יורו. מה אתה חושב?"
+  - Then: m2 → rejoins the happy path at c2. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `choosing-a-tour`, c4 — after NPC "Really? I think it's a good price."
+  - Wrong choice: "Yes, I like it." ("כן, זה מוצא חן בעיניי.") — `phrase.opin.i-like-it`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("I don't think so."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m4): "Really? I think it's a good price." — HE "באמת? אני חושב שזה מחיר טוב."
+  - Then: m4 → rejoins the happy path at c4. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `choosing-a-tour`, c6 — after NPC "Why?"
+  - Wrong choice: "I don't think so." ("לא נראה לי.") — `phrase.opin.dont-think-so`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Because it's only one hour."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m6): "Why?" — HE "למה?"
+  - Then: m6 → rejoins the happy path at c6. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `choosing-a-tour`, c8 — after NPC "That's true. Look at this one — a walking tour. Do you like it?"
+  - Wrong choice: "Because it's only one hour." ("כי זה רק שעה אחת.") — `phrase.opin.because`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Yes, I like it."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m8): "That's true. Look at this one — a walking tour. Do you like it?" — HE "נכון. תראה את זה — סיור רגלי. מוצא חן בעיניך?"
+  - Then: m8 → rejoins the happy path at c8. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `choosing-a-tour`, c10 — after NPC "It's free. But it starts at six in the morning."
+  - Wrong choice: "I think it's too expensive." ("אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("At six? That's strange."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m10): "It's free. But it starts at six in the morning." — HE "זה בחינם. אבל זה מתחיל בשש בבוקר."
+  - Then: m10 → rejoins the happy path at c10. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `choosing-a-tour`, c12 — after NPC "It's because of the heat. Are you coming?"
+  - Wrong choice: "Because it's only one hour." ("כי זה רק שעה אחת.") — `phrase.opin.because`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Maybe. I'm not sure — I'm tired."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m12): "It's because of the heat. Are you coming?" — HE "זה בגלל החום. אתה בא?"
+  - Then: m12 → rejoins the happy path at c12. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `choosing-a-tour`, c14 — after NPC "Come on — it's only two hours, and it's free."
+  - Wrong choice: "I think it's too expensive." ("אני חושב שזה יקר מדי.") — `phrase.opin.i-think-expensive`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Okay, let's do it."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m14): "Come on — it's only two hours, and it's free." — HE "נו — זה רק שעתיים, וזה בחינם."
+  - Then: m14 → rejoins the happy path at c14. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
 
 ## Sentence review
 
-Step 16. 12 sentences, in this fixed order. Each is played automatically (TTS), shown with its translation and tip; buttons: 🔊 "Hear again" / "לשמוע שוב" and Next. No speaking prompt, no grading, no scoring; nothing is recorded.
-
-1. `phrase.opin.i-think-expensive` — I think it's too expensive. — אני חושב שזה יקר מדי.
-2. `phrase.opin.dont-think-so` — I don't think so. — לא נראה לי.
-3. `phrase.opin.because` — Because it's only one hour. — כי זה רק שעה אחת.
-4. `phrase.opin.not-sure` — I'm not sure. — אני לא בטוח.
-5. `phrase.opin.i-like-it` — Yes, I like it. — כן, זה מוצא חן בעיניי.
-6. `phrase.opin.of-course` — Of course! — ברור!
-7. `phrase.opin.lets-do-it` — Okay, let's do it. — בסדר, הולכים על זה.
-8. `reply.opin.what-do-you-think` — What do you think? — מה אתה חושב?
-9. `reply.opin.really` — Really? — באמת?
-10. `reply.opin.why` — Why? — למה?
-11. `reply.opin.thats-true` — That's true. — נכון.
-12. `phrase.recovery.repeat` — Can you repeat that? — אפשר לחזור על זה?
+No sentence-review step in this mission.
 
 ## Cold open / ambush
 
@@ -22962,36 +22971,35 @@ Learner sentences taught beside the dialogue (not a line in any scene):
 
 ## Receipts (proof cards)
 
-- Step 9: "You recognize when your opinion is asked for — and when someone reacts to it." / "אתה מזהה כששואלים לדעתך — וכשמגיבים אליה."
-- Step 15: "You said what you think, explained why, hesitated — and decided. A human conversation." / "אמרת מה אתה חושב, הסברת למה, התלבטת — והחלטת. שיחה של בני אדם."
-- Step 18: "You said what you think, disagreed, explained why, hesitated — and decided. At the pace of a real conversation." / "אמרת מה אתה חושב, לא הסכמת, הסברת למה, התלבטת — והחלטת. בקצב של שיחה אמיתית."
+- Step 12: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💰 Free / 🕕 06:00 / ⏱️ 2 hours / ✅ Let’s do it ¦ 🚤 No — 🚶 yes. Now the whole conversation." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💰 בחינם / 🕕 06:00 / ⏱️ שעתיים / ✅ הולכים על זה ¦ 🚤 לא — 🚶 כן. עכשיו כל השיחה."
+- Step 17: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💰 Free / 🕕 06:00 / ⏱️ 2 hours / ✅ Let’s do it ¦ You gave an opinion, disagreed, said why, hesitated — and decided. With another plan too." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💰 בחינם / 🕕 06:00 / ⏱️ שעתיים / ✅ הולכים על זה ¦ אמרת מה אתה חושב, לא הסכמת, הסברת למה, התלבטת — והחלטת. וגם בתוכנית אחרת."
 
 ## Audit Metadata — DO NOT FIX YET
 
 - Learner-production sentences: 9
-- Receptive (expected-reply) sentences: 6
-- Toolkit phrases bundled: 1
-- Key-sentence steps: 6
-- Expected-reply/listening items: 4
+- Receptive (expected-reply) sentences: 7
+- Toolkit phrases bundled: 0
+- Key-sentence steps: 0
+- Expected-reply/listening items: 0
 - Questions/quizzes (meaning quiz): 0
-- Active-practice questions (quick reply / visual match / swap it / mini map / match pairs / sentence builder): 20
-- Active retrieval opportunities (quick-reply rounds + swap rounds + match pairs + sentence-builder rounds + dialogue screens with a real choice): 21
-- One-button dialogue screens: 7
-- Learner sentences never actively retrieved: 0
-- Dialogue learner choices (screens): 8
-- Wrong-answer branches: 0
+- Active-practice questions (quick reply / visual match / swap it / mini map / match pairs / sentence builder): 17
+- Active retrieval opportunities (quick-reply rounds + swap rounds + match pairs + sentence-builder rounds + dialogue screens with a real choice): 22
+- One-button dialogue screens: 0
+- Learner sentences never actively retrieved: 2
+- Dialogue learner choices (screens): 7
+- Wrong-answer branches: 7
 - Cold-open prompts: 0
-- Recovery opportunities: 1
-- Vocabulary pre-items: 0
+- Recovery opportunities: 0
+- Vocabulary pre-items: 14
 - Swap variants (extra accepted lines): 0
-- Sentences in review: 12
-- Total interactive questions: 32 (answer choices: 77)
-- Approximate total learner interactions: 50 (questions + key sentences + review cards + word-intro screen)
+- Sentences in review: 0
+- Total interactive questions: 24 (answer choices: 57)
+- Approximate total learner interactions: 25 (questions + key sentences + review cards + word-intro screen)
 
 ### AUTO-FLAG — requires human review (2)
 
-- AUTO-FLAG — 8 of 8 choice screens have NO wrong option (every button is accepted): choosing-a-tour/c2, choosing-a-tour/c4, choosing-a-tour/c6, choosing-a-tour/c8, choosing-a-tour/c10, choosing-a-tour/c10b, choosing-a-tour/c12, choosing-a-tour/c14.
-- AUTO-FLAG — 7 choice screens offer exactly ONE button (no decision): choosing-a-tour/c2, choosing-a-tour/c4, choosing-a-tour/c6, choosing-a-tour/c8, choosing-a-tour/c10b, choosing-a-tour/c12, choosing-a-tour/c14.
+- AUTO-FLAG — Learner sentence never actively retrieved in this mission (0 choice screens, 0 quick-reply / swap / match / builder rounds, 0 cold-open options): `phrase.opin.of-course` “Of course!” — appears in sentence review only (orphan in this mission).
+- AUTO-FLAG — Learner sentence never actively retrieved in this mission (0 choice screens, 0 quick-reply / swap / match / builder rounds, 0 cold-open options): `phrase.opin.dont-like-it` “I don't like it.” — appears in sentence review only (orphan in this mission).
 
 ---
 
@@ -23369,7 +23377,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - Exercised here as: dialogue choice cold-problem/c2 (accepted)
 
 ## Expected replies / listening items
@@ -25328,7 +25336,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - Exercised here as: dialogue choice pharmacy/c3 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -26916,7 +26924,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - Exercised here as: dialogue choice ns-transit/c8 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -27853,7 +27861,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - Exercised here as: dialogue choice dr-problem/c2 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -29060,7 +29068,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 23, 24, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 24, 26, 28, 29, 30
 - Exercised here as: dialogue choice fin-lunch/c6 (accepted)
 
 ## Expected replies / listening items
@@ -30202,7 +30210,7 @@ Every learner sentence of this mission is a line in a scene.
 | 20 Past & Recent Events | 13 (7 / 6 / 0) | 0 | 0 | 0 | 21 | 6 | 0 | 0 | 0 | 13 words | 0 | 27 | 2 |
 | 21 Future Travel & Plans | 14 (7 / 7 / 0) | 0 | 0 | 0 | 20 | 7 | 0 | 0 | 0 | 15 words | 0 | 27 | 1 |
 | 22 Fixing Problems | 18 (10 / 8 / 0) | 0 | 0 | 0 | 16 | 10 | 0 | 0 | 0 | 19 words | 0 | 26 | 1 |
-| 23 Opinions, Feelings & Reactions | 16 (9 / 6 / 1) | 4 | 4 | 0 | 20 | 8 | 7 | 1 | 0 | no | 0 | 32 | 2 |
+| 23 Opinions, Feelings & Reactions | 16 (9 / 7 / 0) | 0 | 0 | 0 | 17 | 7 | 0 | 0 | 0 | 14 words | 0 | 24 | 2 |
 | 24 CHECKPOINT: City & Conversation | 28 (24 / 2 / 2) | 0 | 0 | 0 | 0 | 16 | 0 | 3 | 1 | 1 words | 0 | 17 | 11 |
 | 25 Lost / Stolen / Police | 17 (9 / 5 / 3) | 4 | 4 | 0 | 15 | 9 | 8 | 1 | 1 | no | 0 | 29 | 4 |
 | 26 Pharmacy & Health | 15 (6 / 6 / 3) | 3 | 3 | 0 | 14 | 8 | 4 | 2 | 1 | no | 1 | 26 | 5 |
@@ -30346,15 +30354,15 @@ Every learner-production sentence id of the Core, in order of first appearance. 
 | `phrase.fix.can-you-fix` | Can you fix it? | 22 | 24, 29 | 0 | 1 / 3 | 3 | 0 | 0 | yes | no |  |
 | `phrase.hotelreq.room-noisy` | My room is very noisy. | 22 | — | 0 | 1 / 0 | 0 | 0 | 0 | no | no |  |
 | `phrase.fix.change-rooms` | Can I change rooms? | 22 | — | 0 | 1 / 0 | 4 | 0 | 0 | no | no |  |
-| `phrase.opin.i-think-expensive` | I think it's too expensive. | 23 | 24 | 1 | 2 / 0 | 9 | 0 | 1 | yes | no |  |
-| `phrase.opin.dont-think-so` | I don't think so. | 23 | 24, 30 | 1 | 2 / 1 | 5 | 0 | 1 | yes | no |  |
-| `phrase.opin.because` | Because it's only one hour. | 23 | 24 | 1 | 1 / 2 | 13 | 0 | 1 | yes | no |  |
-| `phrase.opin.i-like-it` | Yes, I like it. | 23 | — | 1 | 1 / 0 | 4 | 0 | 1 | no | no |  |
-| `phrase.opin.thats-strange` | That's strange. | 23 | — | 0 | 2 / 0 | 1 | 0 | 0 | no | no |  |
-| `phrase.opin.not-sure` | I'm not sure. | 23 | 24 | 1 | 2 / 0 | 3 | 0 | 1 | yes | no |  |
-| `phrase.opin.lets-do-it` | Okay, let's do it. | 23 | — | 0 | 1 / 0 | 5 | 0 | 1 | no | no |  |
-| `phrase.opin.of-course` | Of course! | 23 | 30 | 1 | 0 / 1 | 7 | 0 | 1 | yes | no |  |
-| `phrase.opin.dont-like-it` | I don't like it. | 23 | 30 | 0 | 0 / 1 | 1 | 0 | 0 | yes | no |  |
+| `phrase.opin.i-think-expensive` | I think it's too expensive. | 23 | 24 | 0 | 2 / 2 | 8 | 0 | 0 | yes | no |  |
+| `phrase.opin.because` | Because it's only one hour. | 23 | 24 | 0 | 1 / 5 | 15 | 0 | 0 | yes | no |  |
+| `phrase.opin.dont-think-so` | I don't think so. | 23 | 24, 30 | 0 | 2 / 2 | 8 | 0 | 0 | yes | no |  |
+| `phrase.opin.i-like-it` | Yes, I like it. | 23 | — | 0 | 1 / 1 | 0 | 0 | 0 | no | no |  |
+| `phrase.opin.thats-strange` | That's strange. | 23 | — | 0 | 1 / 0 | 0 | 0 | 0 | no | no |  |
+| `phrase.opin.not-sure` | I'm not sure. | 23 | 24 | 0 | 2 / 0 | 3 | 0 | 0 | yes | no |  |
+| `phrase.opin.lets-do-it` | Okay, let's do it. | 23 | — | 0 | 1 / 0 | 5 | 0 | 0 | no | no |  |
+| `phrase.opin.of-course` | Of course! | 23 | 30 | 0 | 0 / 1 | 0 | 0 | 0 | yes | no |  |
+| `phrase.opin.dont-like-it` | I don't like it. | 23 | 30 | 0 | 0 / 1 | 0 | 0 | 0 | yes | no |  |
 | `phrase.lost.cant-find` | I can't find my phone. | 25 | — | 1 | 1 / 0 | 3 | 0 | 1 | no | no |  |
 | `phrase.lost.was-stolen` | I think it was stolen. | 25 | — | 0 | 1 / 0 | 0 | 0 | 0 | no | no |  |
 | `phrase.lost.where-police` | Where is the police station? | 25 | — | 1 | 1 / 0 | 5 | 0 | 1 | no | no |  |
@@ -30542,12 +30550,13 @@ Every expected-reply sentence id. "Quick response" does not exist as an exercise
 | `reply.fix.whats-the-problem` | I'm sorry to hear that. What's the problem? | 22 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.fix.so-sorry` | I'm so sorry about that. | 22 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.fix.quieter-room` | I understand. We have a quieter room. | 22 | — | no | 0 / 0 | 0 / 0 | no | yes |
-| `reply.opin.what-do-you-think` | What do you think? | 23 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.opin.really` | Really? | 23 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.opin.why` | Why? | 23 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.opin.thats-true` | That's true. | 23 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.opin.do-you-like-it` | Do you like it? | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
-| `reply.opin.are-you-coming` | Are you coming? | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.opin.boat-offer` | Look — a boat tour, fifty euros. What do you think? | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.opin.good-price` | Really? I think it's a good price. | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.opin.why` | Why? | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.opin.walking-tour` | That's true. Look at this one — a walking tour. Do you like it? | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.opin.free-at-six` | It's free. But it starts at six in the morning. | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.opin.heat-coming` | It's because of the heat. Are you coming? | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.opin.come-on` | Come on — it's only two hours, and it's free. | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.lost.did-you-lose-it` | Did you lose it? | 25 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.lost.go-to-police` | You should go to the police. | 25 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
 | `reply.lost.where-happen` | Where did it happen? | 25 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
@@ -37213,272 +37222,204 @@ No questions.
 
 ## Mission 23 — Opinions, Feelings & Reactions
 
-**M23-Q01** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (1/4)
-- Audio: Really? — (באמת?)
-- A: באמת? / Really? ✅
-- B: למה? / Why?
-- C: נכון. / That's true.
-- Correct: Really?
-- Tests: reply.opin.really
-
-**M23-Q02** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (2/4)
-- Audio: Why? — (למה?)
-- A: למה? / Why? ✅
-- B: באמת? / Really?
-- C: נכון. / That's true.
-- Correct: Why?
-- Tests: reply.opin.why
-
-**M23-Q03** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (3/4)
-- Audio: That's true. — (נכון.)
-- A: נכון. / That's true. ✅
-- B: באמת? / Really?
-- C: למה? / Why?
-- Correct: That's true.
-- Tests: reply.opin.thats-true
-
-**M23-Q04** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (4/4)
-- Audio: What do you think? — (מה אתה חושב?)
-- A: מה אתה חושב? / What do you think? ✅
-- B: באמת? / Really?
-- C: למה? / Why?
-- Correct: What do you think?
-- Tests: reply.opin.what-do-you-think
-
-**M23-Q05** — quick-reply
-- Prompt: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?"
-- Audio: What do you think? — (מה אתה חושב?)
-- A: I think it's too expensive. ✅
-- B: Because it's only one hour.
-- C: Of course!
-- Correct: I think it's too expensive.
-- Tests: phrase.opin.i-think-expensive
-
-**M23-Q06** — quick-reply
-- Prompt: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?" — situation shown: "They think the price is good. You do not agree." / "הוא חושב שהמחיר טוב. אתה לא מסכים."
-- Audio: (nothing is played — a situation is shown) — ()
-- A: I don't think so. ✅
-- B: Yes, I like it.
-- C: Of course!
-- Correct: I don't think so.
-- Tests: phrase.opin.dont-think-so
-
-**M23-Q07** — quick-reply
-- Prompt: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?"
-- Audio: Why? — (למה?)
-- A: Because it's only one hour. ✅
-- B: Of course!
-- C: Okay, let's do it.
-- Correct: Because it's only one hour.
-- Tests: phrase.opin.because
-
-**M23-Q08** — quick-reply
-- Prompt: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?"
-- Audio: Do you like it? — (מוצא חן בעיניך?)
-- A: Yes, I like it. ✅
-- B: I don't like it. ✅
-- C: Because it's only one hour.
-- Correct: Yes, I like it. | I don't like it.
-- Tests: phrase.opin.i-like-it, phrase.opin.dont-like-it
-
-**M23-Q09** — quick-reply
-- Prompt: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?"
-- Audio: Are you coming? — (אתה בא?)
-- A: Maybe. I'm not sure — I'm tired. ✅
-- B: Of course! ✅
-- C: Because it's only one hour.
-- Correct: Maybe. I'm not sure — I'm tired. | Of course!
-- Tests: phrase.opin.not-sure, phrase.opin.of-course
-
-**M23-Q10** — quick-reply
-- Prompt: "What do you think? — what do you say?" / "מה אתה חושב? — מה אומרים?" — situation shown: "You have decided. You are in." / "החלטת. אתה בא."
-- Audio: (nothing is played — a situation is shown) — ()
-- A: Okay, let's do it. ✅
-- B: I don't think so.
-- C: I'm not sure.
-- Correct: Okay, let's do it.
-- Tests: phrase.opin.lets-do-it
-
-**M23-Q11** — quick-reply
-- Prompt: "React in a word or two" / "להגיב בקצרה"
-- Audio: It's free. But it starts at six in the morning. — (זה בחינם. אבל זה מתחיל בשש בבוקר.)
-- A: Really? ✅
-- B: At six? That's strange. ✅
-- C: Because it's only one hour.
-- Correct: Really? | At six? That's strange.
-- Tests: reply.opin.really, phrase.opin.thats-strange
-
-**M23-Q12** — quick-reply
-- Prompt: "React in a word or two" / "להגיב בקצרה"
-- Audio: Come on — it's only two hours, and it's free. — (נו — זה רק שעתיים, וזה בחינם.)
-- A: That's true. ✅
-- B: Okay, let's do it. ✅
-- C: I think it's too expensive.
-- Correct: That's true. | Okay, let's do it.
-- Tests: reply.opin.thats-true, phrase.opin.lets-do-it
-
-**M23-Q13** — quick-reply
-- Prompt: "React in a word or two" / "להגיב בקצרה"
-- Audio: Great! See you at six! — (מעולה! נתראה בשש!)
-- A: Of course! ✅
-- B: I don't think so.
-- C: Because it's only one hour.
-- Correct: Of course!
-- Tests: phrase.opin.of-course
-
-**M23-Q14** — swap-it
-- Prompt: "What do you think of it?" / "מה אתה חושב על זה?" — cue 💸 "It costs too much for you" / "זה יקר לך מדי" — frame EN "I think it's ___." · FR "Je pense que c’est ___." · ES "Creo que es ___."
-- Audio: (nothing before the tap; the completed sentence is spoken after it) — ()
-- A: too expensive → I think it's too expensive. ✅
-- B: a good price → I think it's a good price.
-- C: strange → I think it's strange.
-- Correct: too expensive → I think it's too expensive.
-- Tests: phrase.opin.i-think-expensive
-
-**M23-Q15** — swap-it
-- Prompt: "What do you think of it?" / "מה אתה חושב על זה?" — cue 👍 "The price looks good to you" / "המחיר נראה לך טוב" — frame EN "I think it's ___." · FR "Je pense que c’est ___." · ES "Creo que es ___."
-- Audio: (nothing before the tap; the completed sentence is spoken after it) — ()
-- A: too expensive → I think it's too expensive.
-- B: a good price → I think it's a good price. ✅
-- C: strange → I think it's strange.
-- Correct: a good price → I think it's a good price.
-- Tests: phrase.opin.i-think-expensive
-
-**M23-Q16** — swap-it
-- Prompt: "What do you think of it?" / "מה אתה חושב על זה?" — cue 🤔 "It seems odd to you" / "זה נראה לך מוזר" — frame EN "I think it's ___." · FR "Je pense que c’est ___." · ES "Creo que es ___."
-- Audio: (nothing before the tap; the completed sentence is spoken after it) — ()
-- A: too expensive → I think it's too expensive.
-- B: a good price → I think it's a good price.
-- C: strange → I think it's strange. ✅
-- Correct: strange → I think it's strange.
-- Tests: phrase.opin.i-think-expensive
-
-**M23-Q17** — sentence-builder
-- Prompt: "Build the sentence" / "בנה את המשפט" — cue shown: the sentence's MEANING in the app language ("אני חושב שזה יקר מדי.")
-- Audio: (nothing before Check; the built sentence is spoken once it is right) — ()
-- A: I think  |  it's  |  too expensive. ✅
-- Correct: I think  |  it's  |  too expensive.
-- Tests: phrase.opin.i-think-expensive
-
-**M23-Q18** — sentence-builder
-- Prompt: "Build the sentence" / "בנה את המשפט" — cue shown: the sentence's MEANING in the app language ("כי זה רק שעה אחת.")
-- Audio: (nothing before Check; the built sentence is spoken once it is right) — ()
-- A: Because  |  it's only  |  one hour. ✅
-- Correct: Because  |  it's only  |  one hour.
-- Tests: phrase.opin.because
-
-**M23-Q19** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+**M23-Q01** — quick-reply
+- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 ? ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 They want your opinion. What do you say?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 ? ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 💭 שואלים לדעתך. מה אתה אומר?"
 - Audio: Look — a boat tour, fifty euros. What do you think? — (תראה — סיור בסירה, חמישים יורו. מה אתה חושב?)
 - A: I think it's too expensive. ✅
-- Correct: I think it's too expensive.
-- Tests: phrase.opin.i-think-expensive
-
-**M23-Q20** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Really? I think it's a good price. — (באמת? אני חושב שזה מחיר טוב.)
-- A: I don't think so. ✅
-- Correct: I don't think so.
-- Tests: phrase.opin.dont-think-so
-
-**M23-Q21** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Why? — (למה?)
-- A: Because it's only one hour. ✅
-- Correct: Because it's only one hour.
-- Tests: phrase.opin.because
-
-**M23-Q22** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: That's true. Look at this one — a walking tour. Do you like it? — (נכון. תראה את זה — סיור רגלי. מוצא חן בעיניך?)
-- A: Yes, I like it. ✅
-- Correct: Yes, I like it.
-- Tests: phrase.opin.i-like-it
-
-**M23-Q23** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: It's free. But it starts at six in the morning. — (זה בחינם. אבל זה מתחיל בשש בבוקר.)
-- A: At six? That's strange. ✅
-- B: Can you repeat that? ✅
-- Correct: At six? That's strange. | Can you repeat that?
-- Tests: phrase.opin.thats-strange, phrase.recovery.repeat
-
-**M23-Q24** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Free. It starts — at six. In the morning. — (בחינם. מתחיל — בשש. בבוקר.)
-- A: At six? That's strange. ✅
-- Correct: At six? That's strange.
-- Tests: phrase.opin.thats-strange
-
-**M23-Q25** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: It's because of the heat. Are you coming? — (זה בגלל החום. אתה בא?)
-- A: Maybe. I'm not sure — I'm tired. ✅
-- Correct: Maybe. I'm not sure — I'm tired.
-- Tests: phrase.opin.not-sure
-
-**M23-Q26** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Come on — it's only two hours, and it's free. — (נו — זה רק שעתיים, וזה בחינם.)
-- A: Okay, let's do it. ✅
-- Correct: Okay, let's do it.
-- Tests: phrase.opin.lets-do-it
-
-**M23-Q27** — quick-reply
-- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio: Look — a boat tour, fifty euros. What do you think? — (תראה — סיור בסירה, חמישים יורו. מה אתה חושב?)
-- A: I think it's too expensive. ✅
-- B: Because it's only one hour.
-- C: Of course!
-- Correct: I think it's too expensive.
-- Tests: phrase.opin.i-think-expensive
-
-**M23-Q28** — quick-reply
-- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio: Really? I think it's a good price. — (באמת? אני חושב שזה מחיר טוב.)
-- A: I don't think so. ✅
-- B: Because it's only one hour.
-- C: Yes, I like it.
-- Correct: I don't think so.
-- Tests: phrase.opin.dont-think-so
-
-**M23-Q29** — quick-reply
-- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio: Why? — (למה?)
-- A: Because it's only one hour. ✅
-- B: Of course!
-- C: Okay, let's do it.
-- Correct: Because it's only one hour.
-- Tests: phrase.opin.because
-
-**M23-Q30** — quick-reply
-- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio: That's true. Look at this one — a walking tour. Do you like it? — (נכון. תראה את זה — סיור רגלי. מוצא חן בעיניך?)
-- A: Yes, I like it. ✅
 - B: Because it's only one hour.
 - C: I don't think so.
-- Correct: Yes, I like it.
-- Tests: phrase.opin.i-like-it
+- Correct: I think it's too expensive.
+- Tests: phrase.opin.i-think-expensive
 
-**M23-Q31** — quick-reply
-- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
+**M23-Q02** — visual-match
+- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend ? / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 What does your friend think? Listen — and tap." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר: ? / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 מה החבר חושב? שמע — והקש."
+- Audio: Really? I think it's a good price. — (באמת? אני חושב שזה מחיר טוב.)
+- A: 👍 “Your friend thinks: a good price” / “החבר חושב: מחיר טוב” ✅
+- B: 👎 “Your friend thinks: too expensive” / “החבר חושב: יקר מדי”
+- Correct: 👍 “Your friend thinks: a good price” / “החבר חושב: מחיר טוב”
+- Tests: (no sentence id — not recorded)
+
+**M23-Q03** — quick-reply
+- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 Your friend doesn’t agree with you. And you?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ 🧑 החבר לא מסכים איתך. ואתה?"
+- Audio: Really? I think it's a good price. — (באמת? אני חושב שזה מחיר טוב.)
+- A: I don't think so. ✅
+- B: Because it's only one hour.
+- Correct: I don't think so.
+- Tests: phrase.opin.dont-think-so
+
+**M23-Q04** — quick-reply
+- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ ? / 🧑 Friend 👍 good price / 💭 Too expensive ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ And now: why?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ ? / 🧑 החבר 👍 מחיר טוב / 💭 יקר מדי ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 💭 ? ¦ ❓ ועכשיו: למה?"
+- Audio: Why? — (למה?)
+- A: Because it's only one hour. ✅
+- B: I don't think so.
+- Correct: Because it's only one hour.
+- Tests: phrase.opin.because
+
+**M23-Q05** — visual-match
+- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💶 ? / 🕕 ? / ⏱️ ? / 👍 You like it ¦ 💰 What does it mean here? Listen — and tap." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💶 ? / 🕕 ? / ⏱️ ? / 👍 מוצא חן בעיניך ¦ 💰 מה זה אומר כאן? שמע — והקש."
+- Audio: It's free. But it starts at six in the morning. — (זה בחינם. אבל זה מתחיל בשש בבוקר.)
+- A: 💰 “It costs nothing” / “לא עולה כסף” ✅
+- B: 🙋 “Your friend has time” / “לחבר שלך יש זמן פנוי”
+- Correct: 💰 “It costs nothing” / “לא עולה כסף”
+- Tests: (no sentence id — not recorded)
+
+**M23-Q06** — quick-reply
+- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💰 Free / 🕕 06:00 / ⏱️ ? / 👍 You like it ¦ 🙋 They ask if you’re coming. You haven’t decided." / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💰 בחינם / 🕕 06:00 / ⏱️ ? / 👍 מוצא חן בעיניך ¦ 🙋 שואלים אם אתה בא. עוד לא החלטת."
+- Audio: It's because of the heat. Are you coming? — (זה בגלל החום. אתה בא?)
+- A: Maybe. I'm not sure. ✅
+- B: I think it's too expensive.
+- C: Because it's only one hour.
+- Correct: Maybe. I'm not sure.
+- Tests: phrase.opin.not-sure
+
+**M23-Q07** — quick-reply
+- Prompt: "🎟️ PICK A TOUR ¦ 🚤 Boat tour: 💶 €50 / ⏱️ 1 hour / 🧑 Friend 👍 good price / 👎 No ‖ 🚶 Walking tour: 💰 Free / 🕕 06:00 / ⏱️ 2 hours / 🤔 Maybe ¦ 🧑 Your friend gives reasons to go. What do you say?" / "🎟️ לבחור סיור ¦ 🚤 סיור בסירה: 💶 50 יורו / ⏱️ שעה אחת / 🧑 החבר 👍 מחיר טוב / 👎 לא ‖ 🚶 סיור רגלי: 💰 בחינם / 🕕 06:00 / ⏱️ שעתיים / 🤔 אולי ¦ 🧑 החבר נותן סיבות ללכת. מה אתה אומר?"
+- Audio: Come on — it's only two hours, and it's free. — (נו — זה רק שעתיים, וזה בחינם.)
+- A: Okay, let's do it. ✅
+- B: I think it's too expensive.
+- C: Because it's only one hour.
+- Correct: Okay, let's do it.
+- Tests: phrase.opin.lets-do-it
+
+**M23-Q08** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: Look — a boat tour, fifty euros. What do you think? — (תראה — סיור בסירה, חמישים יורו. מה אתה חושב?)
+- A: I think it's too expensive. ✅
+- B: Because it's only one hour.
+- Correct: I think it's too expensive.
+- Tests: phrase.opin.i-think-expensive, phrase.opin.because
+
+**M23-Q09** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: Really? I think it's a good price. — (באמת? אני חושב שזה מחיר טוב.)
+- A: I don't think so. ✅
+- B: Yes, I like it.
+- Correct: I don't think so.
+- Tests: phrase.opin.dont-think-so, phrase.opin.i-like-it
+
+**M23-Q10** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: Why? — (למה?)
+- A: Because it's only one hour. ✅
+- B: I don't think so.
+- Correct: Because it's only one hour.
+- Tests: phrase.opin.because, phrase.opin.dont-think-so
+
+**M23-Q11** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: That's true. Look at this one — a walking tour. Do you like it? — (נכון. תראה את זה — סיור רגלי. מוצא חן בעיניך?)
+- A: Yes, I like it. ✅
+- B: Because it's only one hour.
+- Correct: Yes, I like it.
+- Tests: phrase.opin.i-like-it, phrase.opin.because
+
+**M23-Q12** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: It's free. But it starts at six in the morning. — (זה בחינם. אבל זה מתחיל בשש בבוקר.)
+- A: At six? That's strange. ✅
+- B: I think it's too expensive.
+- Correct: At six? That's strange.
+- Tests: phrase.opin.thats-strange, phrase.opin.i-think-expensive
+
+**M23-Q13** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio: It's because of the heat. Are you coming? — (זה בגלל החום. אתה בא?)
 - A: Maybe. I'm not sure — I'm tired. ✅
 - B: Because it's only one hour.
-- C: I think it's too expensive.
 - Correct: Maybe. I'm not sure — I'm tired.
+- Tests: phrase.opin.not-sure, phrase.opin.because
+
+**M23-Q14** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: Come on — it's only two hours, and it's free. — (נו — זה רק שעתיים, וזה בחינם.)
+- A: Okay, let's do it. ✅
+- B: I think it's too expensive.
+- Correct: Okay, let's do it.
+- Tests: phrase.opin.lets-do-it, phrase.opin.i-think-expensive
+
+**M23-Q15** — quick-reply
+- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
+- Audio: Look — a boat tour, fifty euros. What do you think? — (תראה — סיור בסירה, חמישים יורו. מה אתה חושב?)
+- A: I think it's too expensive. ✅
+- B: Because it's only one hour.
+- C: I don't think so.
+- Correct: I think it's too expensive.
+- Tests: phrase.opin.i-think-expensive
+
+**M23-Q16** — quick-reply
+- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
+- Audio: Really? I think it's a good price. — (באמת? אני חושב שזה מחיר טוב.)
+- A: I don't think so. ✅
+- B: Because it's only one hour.
+- Correct: I don't think so.
+- Tests: phrase.opin.dont-think-so
+
+**M23-Q17** — quick-reply
+- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
+- Audio: Why? — (למה?)
+- A: Because it's only one hour. ✅
+- B: I don't think so.
+- C: Okay, let's do it.
+- Correct: Because it's only one hour.
+- Tests: phrase.opin.because
+
+**M23-Q18** — quick-reply
+- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
+- Audio: It's because of the heat. Are you coming? — (זה בגלל החום. אתה בא?)
+- A: Maybe. I'm not sure. ✅
+- B: I think it's too expensive.
+- C: Because it's only one hour.
+- Correct: Maybe. I'm not sure.
 - Tests: phrase.opin.not-sure
 
-**M23-Q32** — quick-reply
+**M23-Q19** — quick-reply
 - Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio: Come on — it's only two hours, and it's free. — (נו — זה רק שעתיים, וזה בחינם.)
 - A: Okay, let's do it. ✅
-- B: Because it's only one hour.
-- C: I think it's too expensive.
+- B: I think it's too expensive.
+- C: Because it's only one hour.
+- Correct: Okay, let's do it.
+- Tests: phrase.opin.lets-do-it
+
+**M23-Q20** — quick-reply
+- Prompt: "🎟️ ANOTHER PLAN ¦ 🏛️ Museum: ⏱️ 20 min / 💭 ? ‖ 🏖️ Beach: 💭 ? ¦ 🥱 You’re tired. 🎯 Another day, another plan — follow it and answer." / "🎟️ תוכנית אחרת ¦ 🏛️ מוזיאון: ⏱️ 20 דקות / 💭 ? ‖ 🏖️ חוף: 💭 ? ¦ 🥱 אתה עייף. 🎯 יום אחר, תוכנית אחרת — עקוב ותענה."
+- Audio: The museum, tomorrow morning — are you coming? — (המוזיאון, מחר בבוקר — אתה בא?)
+- A: Maybe. I'm not sure. ✅
+- B: Because it's only twenty minutes.
+- Correct: Maybe. I'm not sure.
+- Tests: phrase.opin.not-sure
+
+**M23-Q21** — quick-reply
+- Prompt: "🎟️ ANOTHER PLAN ¦ 🏛️ Museum: ⏱️ 20 min / 💭 ? ‖ 🏖️ Beach: 💭 ? ¦ 🥱 You’re tired. 🎯 Another day, another plan — follow it and answer." / "🎟️ תוכנית אחרת ¦ 🏛️ מוזיאון: ⏱️ 20 דקות / 💭 ? ‖ 🏖️ חוף: 💭 ? ¦ 🥱 אתה עייף. 🎯 יום אחר, תוכנית אחרת — עקוב ותענה."
+- Audio: Come on — it's only ten euros. — (נו — זה רק עשרה יורו.)
+- A: I think it's too expensive. ✅
+- B: Because it's only twenty minutes.
+- Correct: I think it's too expensive.
+- Tests: phrase.opin.i-think-expensive
+
+**M23-Q22** — quick-reply
+- Prompt: "🎟️ ANOTHER PLAN ¦ 🏛️ Museum: ⏱️ 20 min / 💭 ? ‖ 🏖️ Beach: 💭 ? ¦ 🥱 You’re tired. 🎯 Another day, another plan — follow it and answer." / "🎟️ תוכנית אחרת ¦ 🏛️ מוזיאון: ⏱️ 20 דקות / 💭 ? ‖ 🏖️ חוף: 💭 ? ¦ 🥱 אתה עייף. 🎯 יום אחר, תוכנית אחרת — עקוב ותענה."
+- Audio: Really? Ten euros is a good price. — (באמת? עשרה יורו זה מחיר טוב.)
+- A: I don't think so. ✅
+- B: Because it's only twenty minutes.
+- Correct: I don't think so.
+- Tests: phrase.opin.dont-think-so
+
+**M23-Q23** — quick-reply
+- Prompt: "🎟️ ANOTHER PLAN ¦ 🏛️ Museum: ⏱️ 20 min / 💭 ? ‖ 🏖️ Beach: 💭 ? ¦ 🥱 You’re tired. 🎯 Another day, another plan — follow it and answer." / "🎟️ תוכנית אחרת ¦ 🏛️ מוזיאון: ⏱️ 20 דקות / 💭 ? ‖ 🏖️ חוף: 💭 ? ¦ 🥱 אתה עייף. 🎯 יום אחר, תוכנית אחרת — עקוב ותענה."
+- Audio: Why? — (למה?)
+- A: Because it's only twenty minutes. ✅
+- B: I don't think so.
+- C: Okay, let's do it.
+- Correct: Because it's only twenty minutes.
+- Tests: phrase.opin.because
+
+**M23-Q24** — quick-reply
+- Prompt: "🎟️ ANOTHER PLAN ¦ 🏛️ Museum: ⏱️ 20 min / 💭 ? ‖ 🏖️ Beach: 💭 ? ¦ 🥱 You’re tired. 🎯 Another day, another plan — follow it and answer." / "🎟️ תוכנית אחרת ¦ 🏛️ מוזיאון: ⏱️ 20 דקות / 💭 ? ‖ 🏖️ חוף: 💭 ? ¦ 🥱 אתה עייף. 🎯 יום אחר, תוכנית אחרת — עקוב ותענה."
+- Audio: That's true. And the beach? It's near my hotel. — (נכון. ומה עם החוף? הוא קרוב למלון שלי.)
+- A: Okay, let's do it. ✅
+- B: I think it's too expensive.
+- C: Because it's only twenty minutes.
 - Correct: Okay, let's do it.
 - Tests: phrase.opin.lets-do-it
 
@@ -38667,16 +38608,16 @@ No questions.
 
 - Missions exported: 30
 - Learner-production sentence ids: 159
-- Expected-reply (receptive) sentence ids: 176
+- Expected-reply (receptive) sentence ids: 177
 - Sentence listings across missions (with reuse): 509
-- Expected-reply questions: 50
+- Expected-reply questions: 46
 - Meaning quizzes: 7
-- Active-practice questions: 617
-- Dialogue choice screens: 227
+- Active-practice questions: 614
+- Dialogue choice screens: 226
 - Cold opens: 4
-- Total interactive questions: 905
-- Total answer choices: 2514
-- Wrong-answer branches: 139
-- Recovery opportunities: 34
+- Total interactive questions: 897
+- Total answer choices: 2494
+- Wrong-answer branches: 146
+- Recovery opportunities: 33
 - Learner sentences with 0 active retrieval opportunities: 2
 - Auto-flags: 187

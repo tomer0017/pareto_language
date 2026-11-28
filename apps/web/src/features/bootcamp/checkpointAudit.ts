@@ -1,5 +1,5 @@
 import type { CheckpointPlan } from './checkpoint.js';
-import { auditWords, type PriorLearning } from './priorLearning.js';
+import { auditWords, senseOf, type PriorLearning } from './priorLearning.js';
 
 /**
  * CHECKPOINT-ONLY TRANSPARENT RECOMBINATION — the narrow rule a checkpoint needs, and nothing more.
@@ -31,7 +31,9 @@ export function checkpointTransfer(text: string, prior: PriorLearning): Transfer
   if (prior.knowsChunk(text)) return { text, how: 'taught', unknown: [] };
   const fresh = lineChunks(text).filter((c) => !prior.knowsChunk(c));
   if (fresh.length === 0) return { text, how: 'chunks', unknown: [] };
-  const unknown = [...new Set(fresh.flatMap((c) => auditWords(c).filter((w) => !prior.words.has(w))))];
+  // A polysemous form is learned only in a sense (`free#available` ≠ `free#no-cost`): resolved on the whole line.
+  const tag = (w: string): string => { const s = senseOf(text, w, prior.lang); return s ? `${w}#${s}` : w; };
+  const unknown = [...new Set(fresh.flatMap((c) => auditWords(c).map(tag).filter((w) => !prior.words.has(w))))];
   return { text, how: unknown.length ? 'unknown' : 'recombined', unknown };
 }
 

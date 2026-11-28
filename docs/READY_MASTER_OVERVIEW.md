@@ -933,3 +933,18 @@ locked word for word (EN / ES / FR; Hebrew support from the brief; the "Later…
   The video step uses the standard resolver (`{lang}_22.mp4`; none exists yet — safely skipped). Artwork: semantic emoji
   slots; production art pending (docs/MISSION22_ASSET_MANIFEST.md). Missions 01–21 and 23–30 are byte-for-byte
   unchanged — every Mission 22 learner sentence the checkpoints reuse keeps its id and wording.
+
+## Mission 23 — Opinions, Feelings & Reactions: a real social decision (2026-11-28)
+
+Not "opinion vocabulary", not "emotions": the learner decides what to do with a friend. 🚤 a boat tour or 🚶 a walking
+tour? The conversation is locked word for word (EN / ES / FR; Hebrew support from the brief).
+- **Five production tools** — the social arc OPINION → DISAGREE → REASON → MAYBE → YES: I think it's too expensive. ·
+  I don't think so. · Because it's only one hour. · Maybe. I'm not sure. · Okay, let's do it. "Yes, I like it." is
+  verified prior (a confidence moment, never re-taught); "At six? That's strange." and "I'm tired" are secondary.
+- **🎟️ PICK A TOUR** — the one game object, and an information gap: most facts come from the friend, so each stays "?"
+  until heard (€50 · 1 hour · free · 06:00 · 2 hours); the learner watches the decision move: 🚤 👎 · 🚶 👍 → 🤔 → ✅.
+- **Same form ≠ same meaning** — "free" (no cost) is not the "free" (available) of Missions 12 and 16: taught on its card,
+  checked against the other sense, registered in `WORD_SENSES`.
+- **ANOTHER PLAN** — the final: the museum (twenty minutes) and the beach, another arc (maybe → no → yes), the same
+  five tools; no canonical fact, every detail verified prior.
+- **Budget** — 17 interactions, 54 taps; no grammar, no builder, no Flex, no vocabulary deck, no score.

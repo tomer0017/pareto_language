@@ -700,3 +700,13 @@ once, no help (4), the video, NEW PROBLEMS (5), the 🧰 FIX IT result) + `missi
 isn't what I ordered.", "I ordered the pasta.", "I was charged twice.", "No problem, thank you.", "Can you fix it?") is
 byte-identical; six short staff lines are archived (`retired.ts`, `fixing-problems`) — the staff's whole lines are the
 sentences now; "Can you help me?" and "Please speak slowly." are no longer bundled with Mission 22.
+
+## Mission 23 — Opinions, Feelings & Reactions — 2026-11-28
+
+`core/opinions.ts` (one locked scene; each learner turn has one wrong line → the friend asks again slowly; no recovery
+branch, no alternative answer) + `practiceOpinions.ts` (`m23Steps`: three whole-line card screens, each followed by an
+action; the 🎟️ PICK A TOUR board; two semantic taps; the conversation once; no help (5); the video; ANOTHER PLAN (5); the
+🎟️ PICK A TOUR result) + `mission23Coverage.ts`, registered in `priorLearning.MISSION_CONCEPTS`. Rules kept for later
+missions: every learner sentence the checkpoints reuse ("I think it's too expensive.", "I don't think so.", "Because
+it's only one hour.", "I'm not sure.", "Of course!", "I don't like it.") is byte-identical; five short friend lines are
+archived (`retired.ts`, `opinions-reactions`); EN "free" has two registered senses.

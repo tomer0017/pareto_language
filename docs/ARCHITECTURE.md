@@ -760,3 +760,19 @@ nothing under it at full scroll; at rest, scrolling content passes beneath it as
   four changed details, 21 interactions, no grammar / builder / Flex / score, audio never blocking, Missions 01–21 and
   23–30 pinned. Earlier tests' "later missions unchanged" pins now start at Mission 23.
 - **Companion** — `companionCoach` introduces the first board: "Listen — and tap what they did to fix it."
+
+## Mission 23 — Opinions, Feelings & Reactions (2026-11-28)
+
+- **Content** — `features/bootcamp/core/opinions.ts` (spec; `steps: m23Steps`, `numbered: true`; one locked scene, one
+  wrong line per turn → the friend asks again slowly) and `features/bootcamp/practiceOpinions.ts`. 🎟️ PICK A TOUR is the
+  existing two-column board (`splitTimeBoard`): `🚤 Boat tour: … ‖ 🚶 Walking tour: …`, every fact row "?" until heard;
+  `pickATour(state)`, `TOUR_STAGES` and the serialisable `tourState(state)`. Two `visualMatch` taps (`FRIEND_TILES`,
+  `FREE_TILES`); the friend's answered lines are the hear items, WHOLE (`reply.opin.*`). Options say the tools whole
+  (`TOOL_SAID`: the hesitation as "Maybe. I'm not sure."); the final's reason carries the museum's own fact (`F_TWENTY`).
+- **Senses** — `WORD_SENSES.en.free` (available ≠ no-cost). `PriorLearning` now carries its `lang`, and
+  `checkpointTransfer` resolves `form#sense` on the whole line, so checkpoint audits use the same sense model as
+  `unpreparedWords`.
+- **Guards** — `mission23.test.ts`: the locked dialogue (EN / ES / FR exact, pre-pass transcript print), the dialogue
+  tree, prior audit per language with the sense findings, strict teach-before-test, coverage (`mission23Coverage.ts`,
+  `M23_CONTEXT_ONLY`), the information gap (no fact before its line — board, tiles, artwork), the decision ladder, five
+  tools, No Help, ANOTHER PLAN, budgets (17 interactions, 54 taps), parity, audio, state, Missions 01–22 / 24–30 pins.

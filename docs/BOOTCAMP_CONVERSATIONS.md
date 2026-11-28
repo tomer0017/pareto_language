@@ -1362,8 +1362,8 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 
 ### Core phrases (you say)
 - **I think it's too expensive.** · אני חושב שזה יקר מדי. — _I think ___ — כל דעה מתחילה ככה._
-- **I don't think so.** · לא נראה לי.
 - **Because it's only one hour.** · כי זה רק שעה אחת. — _Because ___ — התשובה לכל "למה?"_
+- **I don't think so.** · לא נראה לי.
 - **Yes, I like it.** · כן, זה מוצא חן בעיניי.
 - **That's strange.** · זה מוזר.
 - **I'm not sure.** · אני לא בטוח. — _כשאתה לא יודע מה אתה חושב — זו תשובה שלמה._
@@ -1372,17 +1372,13 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **I don't like it.** · זה לא מוצא חן בעיניי.
 
 ### Expected replies (you hear)
-- **What do you think?** · מה אתה חושב?
-- **Really?** · באמת?
+- **Look — a boat tour, fifty euros. What do you think?** · תראה — סיור בסירה, חמישים יורו. מה אתה חושב?
+- **Really? I think it's a good price.** · באמת? אני חושב שזה מחיר טוב.
 - **Why?** · למה?
-- **That's true.** · נכון.
-- **Do you like it?** · מוצא חן בעיניך?
-- **Are you coming?** · אתה בא?
-
-_Reply-training drill:_ “Really?” · “Why?” · “That's true.” · “What do you think?”
-
-### Recovery tools reused
-`Can you repeat that?`
+- **That's true. Look at this one — a walking tour. Do you like it?** · נכון. תראה את זה — סיור רגלי. מוצא חן בעיניך?
+- **It's free. But it starts at six in the morning.** · זה בחינם. אבל זה מתחיל בשש בבוקר.
+- **It's because of the heat. Are you coming?** · זה בגלל החום. אתה בא?
+- **Come on — it's only two hours, and it's free.** · נו — זה רק שעתיים, וזה בחינם.
 
 ### Dialogue: `choosing-a-tour` — happy path
 - **🧑 Them:** “Look — a boat tour, fifty euros. What do you think?” · תראה — סיור בסירה, חמישים יורו. מה אתה חושב?
@@ -1400,6 +1396,15 @@ _Reply-training drill:_ “Really?” · “Why?” · “That's true.” · “
 - **🧑 Them:** “Come on — it's only two hours, and it's free.” · נו — זה רק שעתיים, וזה בחינם.
 - **🫵 You:** “Okay, let's do it.” · בסדר, הולכים על זה.
 - **🧑 Them:** “Great! See you at six!” · מעולה! נתראה בשש!
+
+#### Wrong / recovery branches
+- ⚠︎ less useful: 🫵 “Because it's only one hour.” → 🧑 “Look — a boat tour, fifty euros. What do you think?” · תראה — סיור בסירה, חמישים יורו. מה אתה חושב?
+- ⚠︎ less useful: 🫵 “Yes, I like it.” → 🧑 “Really? I think it's a good price.” · באמת? אני חושב שזה מחיר טוב.
+- ⚠︎ less useful: 🫵 “I don't think so.” → 🧑 “Why?” · למה?
+- ⚠︎ less useful: 🫵 “Because it's only one hour.” → 🧑 “That's true. Look at this one — a walking tour. Do you like it?” · נכון. תראה את זה — סיור רגלי. מוצא חן בעיניך?
+- ⚠︎ less useful: 🫵 “I think it's too expensive.” → 🧑 “It's free. But it starts at six in the morning.” · זה בחינם. אבל זה מתחיל בשש בבוקר.
+- ⚠︎ less useful: 🫵 “Because it's only one hour.” → 🧑 “It's because of the heat. Are you coming?” · זה בגלל החום. אתה בא?
+- ⚠︎ less useful: 🫵 “I think it's too expensive.” → 🧑 “Come on — it's only two hours, and it's free.” · נו — זה רק שעתיים, וזה בחינם.
 
 ### Review status
 - 🤖 AI-drafted (English + Hebrew) — **pending human / native-Hebrew review**

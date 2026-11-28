@@ -2374,3 +2374,37 @@ receipts (the board before the conversations, the result). The dessert, "Let me 
 key are context only (never tested); "I was charged twice" and "Can I change rooms?" are practised in the conversations,
 each against a real alternative. Four tools, No Help, the key transfer and the final are unchanged; both conversations
 exact.
+
+## Mission 23 — Opinions, Feelings & Reactions — 2026-11-28
+
+**What.** Mission 23 rebuilt as A REAL SOCIAL DECISION: a friend suggests a tour; the learner gives an opinion,
+disagrees, gives a reason, hesitates — and decides. Locked dialogue (EN / ES / FR exact — the canonical transcript is
+byte-identical to the pre-pass one; the brief's Hebrew support). Five production tools, the arc OPINION → DISAGREE →
+REASON → MAYBE → YES: I think it's too expensive. · I don't think so. · Because it's only one hour. · Maybe. I'm not
+sure. (the reusable core; "— I'm tired" is its reason, said in the conversation only) · Okay, let's do it. Secondary
+lines: "Yes, I like it." (verified prior — a confidence moment in the conversation, no card, no drill), "At six? That's
+strange." (a card and the conversation). 🎟️ PICK A TOUR: two tours, every fact "?" until the friend says it (€50 → 1 hour
+after the reason → 👎 · 👍 → 💰 free + 🕕 06:00 → 🤔 maybe → ⏱️ 2 hours → ✅). Two semantic taps only (what does your friend
+think? · "free" here = no cost ≠ available). Final: ANOTHER PLAN — the museum (twenty minutes) and the beach near my
+hotel, another arc (🤔 → 👎 → ✅), every detail verified prior; no canonical fact, not even as a wrong option.
+17 interactions (7 teaching / comprehension · 5 no help · 5 final); 54 measured taps on a clean run; three card screens,
+each followed by an action. Removed from the old Mission 23: the six tool cards, the listening drill, both ten-round
+chats, the "I think it's ___" swap, the sentence builder, the review deck and the canonical speed replay; five short
+friend lines archived (the friend's whole lines are the sentences).
+
+**Prior audit (learnedBefore(lang, 23)).** EN: I think (Mission 22), too expensive, I like it (Mission 11), maybe, six,
+morning, tired (Mission 13 "I'm just tired" — not Mission 20's "I was tired"), see you. ES: creo que (Mission 22), me
+gusta, quizás, solo, a pie, seis, estoy cansado, nos vemos. FR: trop cher, peut-être, seulement, à pied, six, fatigué,
+on y va (FR Mission 22 said "Je crois que…", so FR continuity lands on "Je ne crois pas"). "Yes, I like it.": a chunk in
+EN / ES; in FR word by word with the like sense ("Ça vous plaît ici ?", Mission 11).
+
+**Senses.** `WORD_SENSES` registers EN "free": available (Missions 12, 16, 18) ≠ no cost (this mission; Mission 24's
+"It's free." now resolves to it too). `checkpointTransfer` compares words WITH their sense (`PriorLearning.lang`), so a
+checkpoint line can no longer be satisfied by the other sense. "sure" / "sûr" (Sure! · Bien sûr) and "coming" (Coming
+right up!) are guaranteed at chunk level; FR "plaît" has both senses genuinely taught before (please · like).
+
+**Verification.** `mission23.test.ts` (73); full suite 115 files / 4034 tests; typecheck 0; lint 0 errors (2 old
+warnings); content validation, parity, build, smoke pass. Missions 01–22 and 24–30 byte-identical (computed on the
+pre-pass tree and on this one). Earlier tests' "later missions unchanged" pins now start at 24. Real click-through in
+Chrome: EN / ES / FR × HE / EN interface × 360 / 390 / 430, each with one deliberate miss. Artwork pending (Astra pass,
+`docs/MISSION23_ASSET_MANIFEST.md`); no Mission 23 video — the step is skipped.
