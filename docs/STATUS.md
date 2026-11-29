@@ -2434,10 +2434,8 @@ found and avoided: ES "vaya", ES "perdón"; FR "l'hôtel"; Spain / France / Ital
 "free" resolves to no-cost everywhere (the scan's trap is the available sense). Mission 24 teaches nothing:
 `learnedBefore(lang, 25)` equals `learnedBefore(lang, 24)`.
 
-**Reported, not hidden.** (1) "should" / "devriez" / "debería" is in the local's two locked lines and in the scan's
-recommendation line (the brief's line, verbatim); Missions 01–23 never teach it, and Mission 24 no longer pretends to.
-It never decides an answer (the old town + "It's free" do); the quick fix explains it only to a learner who missed that
-check. (2) "Dessert is on the house!" stays context only (as in Mission 22). (3) Scene 4's "Maybe. I'm not sure — I'm
+**Reported, not hidden.** (1) "should" / "devriez" / "debería" is in the local's two locked lines; Missions 01–23 never
+teach it, and Mission 24 no longer pretends to. (Superseded by the patch below: it is no longer in the scan.) (2) "Dessert is on the house!" stays context only (as in Mission 22). (3) Scene 4's "Maybe. I'm not sure — I'm
 tired." → "Great! See you at six!" is kept as written.
 
 **Re-scoped pins.** "Missions 24–30 unchanged" pins in mission16–23 tests now pin 25–30 (same value on the pre-pass
@@ -2450,3 +2448,24 @@ warnings); content validation, parity, build, smoke pass. Missions 01–23 and 2
 pre-pass tree and on this one). Real click-through in Chrome (CDP, real taps): EN / ES / FR, a clean path and a weak path
 (two scan misses → two quick fixes; a slow re-ask and a cue in the run; an unresolved ask-back and a mix miss → two final fixes), at 360 / 390 / 430.
 No artwork generated (`docs/MISSION24_ASSET_MANIFEST.md`); no Mission 24 video.
+
+### Mission 24 patch — no "should" cold test; one 💡 Recommendation chip (2026-11-29)
+
+**Why.** The scan's recommendation check used the locked line "Really? Then you should try the old town. It's free."
+Missions 01–23 never guarantee "should" / "debería" / "devriez", and a checkpoint must not cold-test new curriculum.
+
+**Scan 3** is now "It's free." / "Es gratis." / "C’est gratuit." (HE "זה בחינם."), the locked line's own last sentence.
+It tests FREE = NO COST (Mission 23's `free#no-cost`): 💰 "It costs nothing" ✓ · 🕒 "The person is available" (the other
+sense) · 💶 "It costs a lot". Its quick fix repairs only that meaning: the card replays "It's free." with
+"💰 It's free: it costs nothing — you don't pay.", then the market line as the fresh check (same options). Nothing in
+the fix mentions "should" or recommending.
+
+**Scene 2 chip.** The run's first recommendation line ("You should take the boat tour. It's fifty euros.") carries one
+non-blocking chip on the local's bubble: "💡 Recommendation" / "💡 המלצה" (`SayTask.gloss`, rendered by `Speaker` as
+`.city-gloss`). It names the function, never the word; no card, no Continue, no tap, not spoken. The old-town line has no
+chip. The four scenes, the engine logic, City Mix, the six scan checks, 28 interactions and 35 clean-path taps are
+unchanged. "should" stays comprehension-only context: `learnedBefore(lang, 25)` still equals `learnedBefore(lang, 24)`.
+
+**Verification.** `mission24.test.ts` 86 (16 new, the brief's list as P1–P21); full suite 116 files / 4103 tests;
+typecheck, lint (0 errors), build, smoke, content validation, parity pass. Real Chrome click-through (CDP): EN / ES / FR
+clean (35 taps) and a path that picks the wrong FREE sense (37 taps; only the FREE fix; result "Fixed during the run").

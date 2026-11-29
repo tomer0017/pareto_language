@@ -96,7 +96,7 @@ export function CityView({ plan, state, onChange, onAnswer, onDone }: {
           <Facts facts={screen.stop ? screen.stop.facts : screen.task.fact ? [screen.task.fact] : []} />
           {screen.task.before && <YouLine><TargetText text={screen.task.before} /></YouLine>}
           {youSaid && <YouLine><TargetText text={youSaid} /></YouLine>}
-          <Speaker cast={screen.stop ? STOP_CAST[screen.stop.id] : CAST[screen.task.skill]} line={screen.task.cue} slow={screen.slow} slowLabel={L(plan.copy.slow)} />
+          <Speaker cast={screen.stop ? STOP_CAST[screen.stop.id] : CAST[screen.task.skill]} line={screen.task.cue} slow={screen.slow} slowLabel={L(plan.copy.slow)} gloss={screen.task.gloss ? L(screen.task.gloss) : undefined} />
           {screen.hint && <p className="scene-note city-hint" data-hint>{L(screen.hint)}</p>}
           <div className="action-zone checkpoint-say city-options">
             {screen.options.map((o) => (
@@ -189,12 +189,13 @@ function Facts({ facts }: { facts: CityFact[] }) {
 }
 
 /** The other person's line: their figure, the words (never translated before the answer), a replay. */
-function Speaker({ cast, line, slow, slowLabel }: { cast: string | undefined; line: SpokenLine; slow: boolean; slowLabel?: string }) {
+function Speaker({ cast, line, slow, slowLabel, gloss }: { cast: string | undefined; line: SpokenLine; slow: boolean; slowLabel?: string; gloss?: string }) {
   return (
     <div className="convo-row npc" dir="ltr" data-slow={slow || undefined}>
       <NpcFigure npc={npcFor(cast)} />
       <div className="convo-bubble npc">
         {slow && slowLabel && <span className="city-slow" dir="auto">{slowLabel}</span>}
+        {gloss && <span className="city-gloss" dir="auto" data-gloss>{gloss}</span>}
         <div className="convo-text"><TargetText text={line.en} /></div>
         <button className="btn-ghost checkpoint-replay" onClick={() => void speakL(line.en, slow ? 0.72 : 0.9)} aria-label={t('hearAgain')}>🔊</button>
       </div>

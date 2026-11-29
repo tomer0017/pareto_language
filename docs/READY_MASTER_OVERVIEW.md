@@ -964,3 +964,7 @@ locals → 🍝 fix a problem → 💬 catch up — without freezing.
 - **🔧 Final Fix** — only what is still unresolved, one reminder and one fresh check each.
 - **✅ City Ready** — six capabilities, ✓ or "✓ Fixed during the run". No score, no percentage, no XP, no streak, no timer.
 - **Budget** — clean run: 28 interactions, 35 taps; repairs appear only for real gaps.
+
+**Patch (2026-11-29).** Scan 3 is now "It's free." (FREE = NO COST; "available" is the wrong sense), so no scan check
+needs "should". The run's first recommendation line carries one non-blocking chip, "💡 Recommendation" / "💡 המלצה";
+nothing else changed (28 interactions, 35 taps). "should" is comprehension-only context, not prior learning.

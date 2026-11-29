@@ -156,7 +156,7 @@ describe('⚡ CITY SCAN — six comprehension checks, nothing taught first', () 
       for (const t of p.scan) expect(npcLines.some((l) => l === t.cue.en || l.endsWith(` ${t.cue.en}`)), `${lang} ${t.id}: ${t.cue.en}`).toBe(true);
       for (const t of p.scan) { expect(t.kind, lang).toBe('meaning'); expect(t.options, lang).toHaveLength(3); }
     }
-    expect(planOf('en').scan.map((t) => t.cue.en)).toEqual(['Single or return?', 'It leaves every ten minutes.', "Really? Then you should try the old town. It's free.", "Oh no, I'm so sorry! What did you order?", 'Hey! Where were you yesterday?', 'Wow! How long will you be there?']);
+    expect(planOf('en').scan.map((t) => t.cue.en)).toEqual(['Single or return?', 'It leaves every ten minutes.', "It's free.", "Oh no, I'm so sorry! What did you order?", 'Hey! Where were you yesterday?', 'Wow! How long will you be there?']);
   });
   it('semantic choices — "what is the person asking / saying?", never a word-for-word translation', () => {
     for (const lang of LANGS) for (const t of planOf(lang).scan) {
@@ -417,18 +417,19 @@ describe('the semantic prior audit — every line, every option, in its own sens
       for (const s of p.stops) { const r = checkpointTransfer(s.closing.en, pr); if (r.how === 'unknown') unknown.push(`${r.unknown.join(',')} :: ${s.closing.en}`); }
       const gap = unknown.filter((u) => !u.endsWith(` :: ${DESSERT[lang]}`));
       expect(gap.every((u) => u.startsWith(`${SHOULD[lang]} :: `)), `${lang}: ${gap.join(' | ')}`).toBe(true);
-      expect(new Set(gap).size, lang).toBe(2); // the boat tour and the old town lines — the scan quotes the second one verbatim
+      expect(gap, lang).toHaveLength(2); // the boat tour and the old town lines, each once — in the run only, never in the scan
       expect(unknown.some((u) => u.endsWith(DESSERT[lang])), lang).toBe(true);
     }
   });
-  it('the reported gap: "should" only in the local’s two locked lines (and the scan’s quote of one) — never in a learner line, the mix, a fix check or a repair', () => {
+  it('the reported gap: "should" only in the local’s two locked lines — never in the scan, a learner line, the mix, a fix check or a repair', () => {
     for (const lang of LANGS) {
       const p = planOf(lang);
       const has = (t: string): boolean => new RegExp(`(^|[^\\p{L}])${SHOULD[lang]}([^\\p{L}]|$)`, 'iu').test(t);
       const where = allTasks(p).flatMap((t) => [...(has(t.cue.en) ? [`${t.id} cue`] : []), ...(t.kind === 'say' ? t.options.filter((o) => has(o.text)).map((o) => `${t.id} ${o.id}`) : [])]);
-      expect(where, lang).toEqual(['s.recommendation cue', 'r.boat cue', 'r.old-town cue']);
-      // The quick fix explains it — only to a learner who missed that check.
-      expect(p.fix.find((f) => f.capability === 'recommendation')!.meaning.he, lang).toContain('כדאי לך');
+      expect(where, lang).toEqual(['r.boat cue', 'r.old-town cue']);
+      // Nothing explains the word: no card, no meaning, no reminder carries "should" or its Hebrew gloss.
+      const copy = JSON.stringify([p.fix.map((f) => f.meaning), p.repair.map((r) => r.reminder), allTasks(p).map((t) => t.kind === 'say' ? [t.hint, t.gloss] : t.options.map((o) => o.label))]);
+      expect(copy, lang).not.toMatch(/\bshould\b|כדאי/);
     }
   });
   it('34. "free" is NO COST here — the M23 sense — and the scan’s trap is the other sense (available)', () => {
@@ -439,8 +440,9 @@ describe('the semantic prior audit — every line, every option, in its own sens
     expect(prior('en').words.has('free#no-cost')).toBe(true);
     for (const lang of LANGS) {
       const scan = planOf(lang).scan.find((t) => t.capability === 'recommendation')!;
-      expect(scan.correct).toBe('recommend-free');
-      expect(scan.options.find((o) => o.id === 'available')!.label.en).toMatch(/free to show you/);
+      expect(scan.correct).toBe('no-cost');
+      expect(scan.options.find((o) => o.id === 'no-cost')!.label.en).toBe('It costs nothing');
+      expect(scan.options.find((o) => o.id === 'available')!.label.en).toBe('The person is available');
     }
   });
   it('35. wrong options are teach-before-test clean: every one a taught line, or a taught line with a verified changed detail', () => {
@@ -708,6 +710,161 @@ describe('state, parity, scope', () => {
       expect(p.repair.map((r) => r.skill), lang).toEqual([...SKILLS]);
       expect(new Set(allTasks(p).map((t) => t.id)).size, lang).toBe(allTasks(p).length);
     }
+  });
+});
+
+/* ── the "should" patch: no cold test, one contextual chip ────────────────────────────────────── */
+
+describe('the "should" patch — the scan tests FREE = NO COST; Scene 2 carries one 💡 Recommendation chip', () => {
+  const SAYS_SHOULD = (lang: Lang, t: string): boolean => new RegExp(`(^|[^\\p{L}])${SHOULD[lang]}([^\\p{L}]|$)`, 'iu').test(t);
+  const FREE: Record<Lang, string> = { en: "It's free.", es: 'Es gratis.', fr: 'C’est gratuit.' };
+  const OLD_TOWN_LINE: Record<Lang, string> = { en: "Really? Then you should try the old town. It's free.", es: '¿De verdad? Entonces debería visitar el casco antiguo. Es gratis.', fr: 'Vraiment ? Alors vous devriez essayer la vieille ville. C’est gratuit.' };
+  const glossed = (p: CityPlan) => allTasks(p).filter((t) => t.kind === 'say' && t.gloss);
+
+  it('P1. the scan still has exactly six checks, one per scan capability', () => {
+    for (const lang of LANGS) {
+      expect(planOf(lang).scan, lang).toHaveLength(6);
+      expect(planOf(lang).scan.map((t) => t.capability), lang).toEqual([...SCAN_CAPABILITIES]);
+    }
+  });
+  it('P2. no scan line — cue or option — requires should / debería / devriez', () => {
+    for (const lang of LANGS) for (const t of planOf(lang).scan) {
+      expect(SAYS_SHOULD(lang, t.cue.en), `${lang} ${t.id}`).toBe(false);
+      for (const o of t.options) expect(o.label.en ?? '', `${lang} ${t.id}`).not.toMatch(/\bshould\b/i);
+    }
+  });
+  it('P3. Scan 3 is "It’s free." — the locked old-town line’s own last sentence — and asks what it means', () => {
+    for (const lang of LANGS) {
+      const s = planOf(lang).scan[2]!;
+      expect(s.capability, lang).toBe('recommendation');
+      expect(s.cue.en, lang).toBe(FREE[lang]);
+      expect(s.cue.he, lang).toBe('זה בחינם.');
+      expect(OLD_TOWN_LINE[lang].endsWith(` ${FREE[lang]}`), lang).toBe(true);
+      expect(s.options.map((o) => `${o.emoji} ${o.label.en}`), lang).toEqual(['💰 It costs nothing', '🕒 The person is available', '💶 It costs a lot']);
+      expect(s.correct, lang).toBe('no-cost');
+      // Every word of it is prior (Missions 01–23), in its own sense.
+      expect(knownLine(s.cue.en, prior(lang)), lang).toBe(true);
+    }
+  });
+  it('P4. in English free#available does NOT satisfy the scan line; free#no-cost does', () => {
+    const base = prior('en');
+    expect(senseOf("It's free.", 'free', 'en')).toBe('no-cost');
+    const availableOnly: PriorLearning = { ...base, words: new Set([...base.words].filter((w) => w !== 'free#no-cost').concat('free#available')), knowsChunk: () => false };
+    expect(checkpointTransfer("It's free.", availableOnly)).toMatchObject({ how: 'unknown', unknown: ['free#no-cost'] });
+    expect(checkpointTransfer("It's free.", base).how).not.toBe('unknown');
+    expect(base.words.has('free#no-cost')).toBe(true);
+    // ES / FR: gratis / gratuit — the no-cost word itself, prior.
+    expect(knownLine('Es gratis.', prior('es'))).toBe(true);
+    expect(knownLine('C’est gratuit.', prior('fr'))).toBe(true);
+  });
+  it('P5. Scene 2 is byte-for-byte the canonical one (and the whole transcript keeps its fingerprint)', () => {
+    for (const lang of LANGS) {
+      const brief = BRIEF[lang][1]!.map((l) => (lang === 'en' ? l.replace(/[’‘]/g, "'") : l));
+      expect(transcript(lang)[1]!.map(([, t]) => t), lang).toEqual(brief);
+    }
+    expect(Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(Object.values(day(l).dialogues).map((d) => cinematicTranscript(d).map((x) => [x.who, x.en, x.he]))))]))).toEqual(TRANSCRIPT_PRINT);
+  });
+  it('P6. exactly one cue in the whole checkpoint — on the FIRST recommendation line (the boat tour), not the old town', () => {
+    for (const lang of LANGS) {
+      const p = planOf(lang);
+      expect(glossed(p).map((t) => t.id), lang).toEqual(['r.boat']);
+      const firstShould = p.run.find((t) => SAYS_SHOULD(lang, t.cue.en))!;
+      expect(firstShould.id, lang).toBe('r.boat');
+      expect(p.run.find((t) => t.id === 'r.old-town')!.gloss, lang).toBeUndefined();
+    }
+  });
+  it('P7. the cue says the function: 💡 Recommendation / 💡 המלצה', () => {
+    for (const lang of LANGS) expect(planOf(lang).run.find((t) => t.id === 'r.boat')!.gloss, lang).toEqual({ he: '💡 המלצה', en: '💡 Recommendation' });
+  });
+  it('P8–P9. the cue adds no interaction and no tap: the boat turn is the same single answer, and a clean drive has the same screens', () => {
+    for (const lang of LANGS) {
+      const p = planOf(lang);
+      const { screens, state } = drive(p);
+      expect(Object.values(cityInteractions(state)).reduce((a, b) => a + b, 0), lang).toBe(28);
+      const boat = screens.filter((x) => x.kind === 'say' && x.task.id === 'r.boat');
+      expect(boat, lang).toHaveLength(1); // the chip rides on the answer screen — no screen of its own, no Continue
+      expect(boat[0]!.kind === 'say' && boat[0]!.task.gloss?.en, lang).toBe('💡 Recommendation');
+      // Every screen that needs a Continue tap is the same as without the chip: 4 stop endings + the result.
+      expect(screens.filter((x) => x.kind === 'card' || x.kind === 'reveal'), lang).toHaveLength(0);
+      expect(screens.filter((x) => x.kind === 'stop-end'), lang).toHaveLength(4);
+      // The audio is the line itself — the chip is never spoken, never waited for.
+      expect(screenSpeech(boat[0]!), lang).toEqual({ text: p.run.find((t) => t.id === 'r.boat')!.cue.en, rate: 0.95 });
+    }
+  });
+  it('P10–P12. the cue is not a grammar lesson: no word, no modal terminology, no "should" production target', () => {
+    const gloss = planOf('en').run.find((t) => t.id === 'r.boat')!.gloss!;
+    for (const c of [gloss.he ?? '', gloss.en ?? '']) {
+      expect(c.length, c).toBeLessThan(20);
+      expect(c, c).not.toMatch(/should|debería|devriez|כדאי|=|modal|verb|conditional|conjug|grammar|פועל|דקדוק|מודאלי|תנאי/i);
+    }
+    for (const lang of LANGS) {
+      const p = planOf(lang);
+      // No learner line (run, mix, fix, repair) says it; no item of the mission carries it.
+      for (const t of allTasks(p)) if (t.kind === 'say') for (const o of t.options) expect(SAYS_SHOULD(lang, o.text), `${lang} ${t.id} ${o.text}`).toBe(false);
+      for (const i of day(lang).items) expect(SAYS_SHOULD(lang, i.text), `${lang} ${i.id}`).toBe(false);
+    }
+  });
+  it('P13. the structure is frozen: scan 6 · quick fix 6 units · run 16 turns · mix 6 rounds · final fix 8 units · six capabilities', () => {
+    for (const lang of LANGS) {
+      const p = planOf(lang);
+      expect([p.scan.length, p.fix.length, p.run.length, p.mix.length, p.repair.length, p.capabilities.length], lang).toEqual([6, 6, 16, 6, 8, 6]);
+      expect(p.mix.map((m) => m.id), lang).toEqual(['x.ticket', 'x.recommend', 'x.problem', 'x.past', 'x.future', 'x.unsure']);
+      expect(p.mix[1]!.cue.en, lang).not.toMatch(/should|debería|devriez/);
+    }
+    expect(planOf('en').mix[1]!.cue.en).toBe("Look — the market. It's very good, and it's free. What do you think?");
+    expect(answerOf(planOf('en').mix[1]!).text).toBe("Okay, let's do it.");
+  });
+  it('P14. a clean run is still 28 interactions, and P16. a perfect scan still skips the quick fix completely', () => {
+    for (const lang of LANGS) {
+      const { screens, state } = drive(planOf(lang));
+      expect(Object.values(cityInteractions(state)).reduce((a, b) => a + b, 0), lang).toBe(28);
+      expect(phasesSeen(screens), lang).toEqual(['scan', 'run', 'mix', 'ready']);
+    }
+  });
+  it('P15. a clean run is still 35 measured taps: hub start + opening card + 28 answers + 4 stop endings + the result (the chip is not a button)', () => {
+    const { screens } = drive(planOf('en'));
+    const answers = screens.filter((x) => x.kind === 'meaning' || x.kind === 'say').length;
+    const continues = screens.filter((x) => x.kind === 'stop-end' || x.kind === 'card' || x.kind === 'reveal' || x.kind === 'ready').length;
+    expect(1 + answers + continues + 1).toBe(35);
+  });
+  it('P17. a miss on FREE repairs only the no-cost meaning — one card on "It’s free.", one fresh no-cost check; nothing about "should"', () => {
+    for (const lang of LANGS) {
+      const p = planOf(lang);
+      const { screens, trail } = drive(p, { 's.recommendation': 1 });
+      expect(trail.find((s) => s.phase === 'fix')!.agenda, lang).toEqual(['recommendation']);
+      const fix = screens.filter((x) => 'phase' in x && x.phase === 'fix');
+      expect(fix.map((x) => x.kind), lang).toEqual(['card', 'meaning']);
+      const card = fix[0]!;
+      expect(card.kind === 'card' && card.line?.en, lang).toBe(FREE[lang]);
+      expect(card.kind === 'card' && card.meaning, lang).toEqual({ he: '💰 זה בחינם: זה לא עולה כסף — לא משלמים.', en: '💰 It’s free: it costs nothing — you don’t pay.' });
+      const check = fix[1]!;
+      expect(check.kind === 'meaning' && check.task.correct, lang).toBe('no-cost');
+      if (lang === 'en') expect(check.kind === 'meaning' && senseOf(check.task.cue.en, 'free', 'en')).toBe('no-cost');
+      expect(check.kind === 'meaning' && SAYS_SHOULD(lang, check.task.cue.en), lang).toBe(false);
+      // What the learner sees in the fix — the card, the line, the meanings — says nothing about "should" or recommending.
+      const seen = JSON.stringify(check.kind === 'meaning' && card.kind === 'card' ? [card.line, card.meaning, check.task.cue, check.task.question, check.options.map((o) => o.label)] : null);
+      expect(seen, lang).not.toMatch(/should|debería|devriez|כדאי|המלצה|recommend|recomend/i);
+      // …and the rest of the run is unchanged: no final fix, the result shows it fixed.
+      expect(phasesSeen(screens), lang).toEqual(['scan', 'fix', 'run', 'mix', 'ready']);
+    }
+  });
+  it('P18. learnedBefore(lang, 25) is not expanded by the chip: same words as before Mission 24, still no "should"', () => {
+    for (const lang of LANGS) {
+      expect([...learnedBefore(lang, 25).words].sort(), lang).toEqual([...prior(lang).words].sort());
+      expect(learnedBefore(lang, 25).words.has(SHOULD[lang]), lang).toBe(false);
+      expect(teachingEncounters(day(lang)), lang).toEqual([]);
+    }
+  });
+  it('P19. checkpointTransfer stays sense-aware: the market line too needs free#no-cost, free#available does not do', () => {
+    const base = prior('en');
+    const availableOnly: PriorLearning = { ...base, words: new Set([...base.words].filter((w) => w !== 'free#no-cost').concat('free#available')), knowsChunk: () => false };
+    const market = planOf('en').fix.find((f) => f.capability === 'recommendation')!.check.cue.en;
+    expect(checkpointTransfer(market, availableOnly).unknown).toContain('free#no-cost');
+    expect(checkpointTransfer(market, base).how).not.toBe('unknown');
+  });
+  it('P20–P21. Missions 01–23 and 25–30 are unchanged by the patch', () => {
+    expect(raw(0, 23)).toEqual({ en: 'c29c5880', es: '783d282c', fr: 'a948fb97' });
+    expect(raw(24)).toEqual({ en: 'aee7fe64', es: '4b9c9cd9', fr: '6af8deb0' });
   });
 });
 

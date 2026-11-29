@@ -25,10 +25,10 @@ import { SMALL_TALK } from './smallTalk.js';
  * is a taught line that does not fit the moment. Nothing is taught on a clean path: no card, no deck, no
  * grammar. The meanings below are app-language interface copy, never a translation of the line.
  *
- * KNOWN GAP (reported, not hidden): "should" / "devriez" / "debería" is in the locked local's two lines
- * and so in the scan's recommendation check (the locked line, verbatim); Missions 01–23 never teach it.
- * It never decides an answer (the old town + "It's free" do), and the quick fix's card gives its meaning
- * to a learner who missed that check.
+ * "should" / "devriez" / "debería" is in the locked local's two lines, and Missions 01–23 never teach it.
+ * So it is never TESTED: the scan's recommendation check is "It's free." (free = no cost, the Mission 23
+ * sense), and the first recommendation line of the run carries one tiny non-blocking chip — 💡 Recommendation
+ * — that names the function, never the word. Comprehension-only context: it adds nothing to prior learning.
  */
 
 const EN = DAY18_ITEMS;
@@ -96,14 +96,16 @@ const S4_SIX = npc('Great! See you at six!', 'Super ! À six heures !', '¡Genia
 
 /* ── the run: every learner turn, its wrong options (taught lines that do not fit) and its cue ─── */
 
-interface TurnSpec { id: string; stop: CityStopId; cue: NpcLine; skill: CitySkill; answer: SpecItem; say?: L4; wrong: [SpecItem, SpecItem]; hint: Copy }
+interface TurnSpec { id: string; stop: CityStopId; cue: NpcLine; skill: CitySkill; answer: SpecItem; say?: L4; wrong: [SpecItem, SpecItem]; hint: Copy; gloss?: Copy }
+/** The one contextual chip of the run: the FUNCTION of the local's first "You should…" line — no word, no grammar. */
+const RECOMMENDATION_GLOSS: Copy = ['💡 המלצה', '💡 Recommendation'];
 const TURNS: readonly TurnSpec[] = [
   { id: 'r.headed', stop: 'transport', cue: S1_HEADED, skill: 'ticket', answer: ONE_TICKET, wrong: [DOES_STOP, WHICH_PLATFORM], hint: ['🧭 שואלים לאן אתה נוסע.', '🧭 They’re asking where you’re headed.'] },
   { id: 'r.single', stop: 'transport', cue: S1_SINGLE, skill: 'ticket', answer: SINGLE, wrong: [WHICH_PLATFORM, ONE_TICKET], hint: ['🎫 שואלים איזה כרטיס: לכיוון אחד, או הלוך וחזור.', '🎫 They’re asking which ticket: one way, or there and back.'] },
   { id: 'r.fare', stop: 'transport', cue: S1_FARE, skill: 'route', answer: WHICH_PLATFORM, wrong: [SINGLE, ONE_TICKET], hint: ['🚉 שילמת. עכשיו צריך למצוא את הרכבת.', '🚉 You’ve paid. Now you need to find the train.'] },
   { id: 'r.platform', stop: 'transport', cue: S1_PLATFORM, skill: 'route', answer: DOES_STOP, wrong: [WHICH_PLATFORM, SINGLE], hint: ['🏛️ מצאת את הרציף — ואתה רוצה להגיע למוזיאון.', '🏛️ You found the platform — and you want to get to the museum.'] },
   { id: 'r.welcome', stop: 'locals', cue: S2_WELCOME, skill: 'recommendation', answer: LIKE_A_LOT, say: LIKE_A_LOT_SAY, wrong: [NICE_TALKING, GOING_TO], hint: ['❤️ שואלים אם אתה אוהב את המקום.', '❤️ They’re asking if you like it here.'] },
-  { id: 'r.boat', stop: 'locals', cue: S2_BOAT, skill: 'recommendation', answer: TOO_EXPENSIVE, wrong: [BECAUSE, WAS_GOOD], hint: ['💶 מציעים לך סיור בסירה — חמישים יורו. מה דעתך?', '💶 They suggest a boat tour — fifty euros. What do you think?'] },
+  { id: 'r.boat', stop: 'locals', cue: S2_BOAT, skill: 'recommendation', answer: TOO_EXPENSIVE, wrong: [BECAUSE, WAS_GOOD], hint: ['💶 מציעים לך סיור בסירה — חמישים יורו. מה דעתך?', '💶 They suggest a boat tour — fifty euros. What do you think?'], gloss: RECOMMENDATION_GLOSS },
   { id: 'r.old-town', stop: 'locals', cue: S2_OLD_TOWN, skill: 'recommendation', answer: RECOMMEND, wrong: [TOO_EXPENSIVE, GOING_TO], hint: ['💡 העיר העתיקה בחינם — ואתה עוד מחפש מקום לאכול.', '💡 The old town is free — and you still want a place to eat.'] },
   { id: 'r.steak', stop: 'problem', cue: S3_STEAK, skill: 'problem', answer: NOT_ORDERED, wrong: [NO_PROBLEM, CHARGED_TWICE], hint: ['🥩 הביאו לך סטייק — ואתה הזמנת פסטה.', '🥩 They brought you a steak — and you ordered pasta.'] },
   { id: 'r.what', stop: 'problem', cue: S3_WHAT, skill: 'problem', answer: I_ORDERED, wrong: [NOT_ORDERED, CHARGED_TWICE], hint: ['🧾 שואלים מה הזמנת.', '🧾 They’re asking what you ordered.'] },
@@ -146,9 +148,10 @@ const SCAN: Record<ScanCapability, MeaningSpec> = {
     cue: npc('It leaves every ten minutes.', 'Ça part toutes les dix minutes.', 'Sale cada diez minutos.', 'יוצא כל עשר דקות.'), question: TELLING,
     options: [['every', '⏱️', 'יוצאת רכבת כל 10 דקות', 'There’s a train every 10 minutes'], ['takes', '⏳', 'הנסיעה לוקחת 10 דקות', 'The ride takes 10 minutes'], ['at-ten', '🕙', 'היא יוצאת בשעה 10', 'It leaves at 10 o’clock']],
   },
+  // The locked line's own last sentence — free = NO COST. The trap is the other sense of "free" (available).
   recommendation: {
-    cue: S2_OLD_TOWN, question: TELLING,
-    options: [['recommend-free', '💡', 'ממליצים על העיר העתיקה — והיא לא עולה כסף', 'They recommend the old town — it costs nothing'], ['available', '🙋', 'הם פנויים להראות לך את העיר העתיקה', 'They’re free to show you the old town'], ['expensive', '💶', 'העיר העתיקה יקרה', 'The old town is expensive']],
+    cue: npc("It's free.", 'C’est gratuit.', 'Es gratis.', 'זה בחינם.'), question: TELLING,
+    options: [['no-cost', '💰', 'זה לא עולה כסף', 'It costs nothing'], ['available', '🕒', 'האדם פנוי', 'The person is available'], ['expensive', '💶', 'זה עולה הרבה', 'It costs a lot']],
   },
   'ordered-item': { cue: S3_WHAT, question: ASKING, options: ORDER_OPTIONS },
   'past-location': {
@@ -175,10 +178,10 @@ const FIX: Record<ScanCapability, { meaning: Copy; check: MeaningSpec }> = {
     },
   },
   recommendation: {
-    meaning: ['💡 זו המלצה: כדאי לך ללכת לעיר העתיקה — וזה לא עולה כסף.', '💡 It’s a recommendation: go and see the old town — and it costs nothing.'],
+    meaning: ['💰 זה בחינם: זה לא עולה כסף — לא משלמים.', '💰 It’s free: it costs nothing — you don’t pay.'],
     check: {
       cue: npc("Try the market. It's very good, and it's free.", 'Essayez le marché. C’est très bon, et c’est gratuit.', 'Pruebe el mercado. Es muy bueno, y es gratis.', 'תנסה את השוק. הוא מאוד טוב, וזה בחינם.'), question: TELLING,
-      options: [['recommend-free', '💡', 'ממליצים על השוק — והוא לא עולה כסף', 'They recommend the market — it costs nothing'], ['available', '🙋', 'הם פנויים לבוא איתך לשוק', 'They’re free to come to the market with you'], ['expensive', '💶', 'השוק יקר', 'The market is expensive']],
+      options: [['no-cost', '💰', 'השוק לא עולה כסף', 'The market costs nothing'], ['available', '🕒', 'הם פנויים לבוא איתך לשוק', 'They’re available to come to the market with you'], ['expensive', '💶', 'השוק יקר', 'The market is expensive']],
     },
   },
   'ordered-item': {
@@ -369,7 +372,7 @@ export function cityDayPlan(lang: MissionLang): CityPlan {
   };
   const turn = (t: TurnSpec): RunTurn => {
     const answer = option(t.say ? { item: t.answer, say: t.say } : t.answer);
-    return { kind: 'say', id: t.id, stop: t.stop, skill: t.skill, cue: spoken(t.cue), options: [answer, ...t.wrong.map(option)], correct: answer.id, hint: T(t.hint) };
+    return { kind: 'say', id: t.id, stop: t.stop, skill: t.skill, cue: spoken(t.cue), options: [answer, ...t.wrong.map(option)], correct: answer.id, hint: T(t.hint), ...(t.gloss ? { gloss: T(t.gloss) } : {}) };
   };
 
   const scan: ScanTask[] = (Object.entries(SCAN) as [ScanCapability, MeaningSpec][]).map(([cap, m]) => ({ ...meaning(`s.${cap}`, SCAN_SKILL[cap], m), capability: cap }));

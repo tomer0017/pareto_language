@@ -66,6 +66,8 @@ export interface SayTask extends TaskBase {
   before?: string;
   /** The tiny cue a second miss shows ("🎫 They're asking which ticket.") — what is asked, never the answer. */
   hint: LocalizedText;
+  /** A tiny chip on the other person's line naming its FUNCTION ("💡 Recommendation") — shown with the line, never a gate. */
+  gloss?: LocalizedText;
 }
 export type CityTask = MeaningTask | SayTask;
 export interface ScanTask extends MeaningTask { capability: ScanCapability }

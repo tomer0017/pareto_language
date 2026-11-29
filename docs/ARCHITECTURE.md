@@ -794,3 +794,7 @@ nothing under it at full scroll; at rest, scrolling content passes beneath it as
   the semantic audit (sense-aware, the "should" gap and the dessert line named), wrong-option fairness, the legacy line
   gone, the final fix's scope, the result, no score / percentage / XP / streak / timer / grammar / builder / deck,
   audio, state, parity, Missions 01–23 / 25–30 pins. Earlier tests' "later missions unchanged" pins now start at 25.
+
+**Patch (2026-11-29).** Scan 3 is now "It's free." (FREE = NO COST; "available" is the wrong sense), so no scan check
+needs "should". The run's first recommendation line carries one non-blocking chip, "💡 Recommendation" / "💡 המלצה";
+nothing else changed (28 interactions, 35 taps). "should" is comprehension-only context, not prior learning.

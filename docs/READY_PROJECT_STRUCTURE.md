@@ -720,3 +720,7 @@ turns, mix rounds, repair units, stops, capabilities) + `cityCheckpoint.ts` (the
 sentence is an earlier mission's (same id and wording, `extra` keeps them in the mission's items); a changed detail is a
 `DetailSwap` on a taught line; the scan, the mix and the repairs never replay the canonical details; Mission 24 adds
 nothing to prior learning. `missionFlow.isAdaptiveCheckpoint` covers both checkpoint kinds.
+
+**Patch (2026-11-29).** Scan 3 is now "It's free." (FREE = NO COST; "available" is the wrong sense), so no scan check
+needs "should". The run's first recommendation line carries one non-blocking chip, "💡 Recommendation" / "💡 המלצה";
+nothing else changed (28 interactions, 35 taps). "should" is comprehension-only context, not prior learning.
