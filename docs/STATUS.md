@@ -2408,3 +2408,45 @@ warnings); content validation, parity, build, smoke pass. Missions 01–22 and 2
 pre-pass tree and on this one). Earlier tests' "later missions unchanged" pins now start at 24. Real click-through in
 Chrome: EN / ES / FR × HE / EN interface × 360 / 390 / 430, each with one deliberate miss. Artwork pending (Astra pass,
 `docs/MISSION23_ASSET_MANIFEST.md`); no Mission 23 video — the step is skipped.
+
+## Mission 24 — CHECKPOINT: City & Conversation — 2026-11-29
+
+**What.** Mission 24 rebuilt as an ADAPTIVE CITY CHECKPOINT — "can this learner handle a day in the city without
+freezing?" — on a new pure engine (`cityCheckpoint.ts`, step kind `cityCheckpoint`): ⚡ CITY SCAN (six comprehension
+checks of the other person's locked lines — ticket type, schedule, recommendation + free, what you ordered, yesterday,
+how long — nothing taught first, no verdict; a miss sets `needsRepair[capability]`) → 🩹 QUICK FIX (only the misses: the
+line with its meaning, then ONE fresh recognition check; zero misses → no screen at all) → 🗺️ CITY RUN (the four locked
+scenes once — 🚉 → 🧭 → 🍝 → 💬, 16 learner turns; a first miss re-asks the SAME line slowly, a second shows one tiny cue,
+the conversation then goes on) → 🔀 CITY MIX (six rounds, the same functions with new verified-prior details: the
+airport, the free market, the chicken, the beach this morning, Argentina for one week, Hanoi tomorrow morning) → 🔧
+FINAL FIX (only capabilities still unresolved — latest evidence a miss — one reminder + one fresh check each, at most
+one per capability) → ✅ CITY READY (six capabilities, ✓ or "✓ Fixed during the run"; never a score, a percentage, XP,
+a streak or a timer). Clean run: 28 interactions, 35 measured taps (no card, no reveal). The canonical transcript (who ·
+text · Hebrew) is byte-identical to the pre-pass Mission 24 in EN / ES / FR; English keeps the repository's straight
+apostrophe. Removed: the "should" context card, the legacy "You're going the wrong way." speed ambush, the recovery-tool
+offers, the receipts and the closing proof card. The four scenes stay the mission's dialogues (transcript, Listen after
+the pass); their wrong options live in the plan.
+
+**Prior audit (learnedBefore(lang, 24)).** Every scan / fix / mix / repair line, every option and every changed detail is
+retrievable in EN / ES / FR (`checkpointTransfer`, sense-aware); learner lines are taught lines (or taught chunks said in
+a row), or one taught line with ONE changed detail (`DetailSwap`, each detail verified per language). Unusable details
+found and avoided: ES "vaya", ES "perdón"; FR "l'hôtel"; Spain / France / Italy / Japan / Mexico; pizza / salad / soup.
+"free" resolves to no-cost everywhere (the scan's trap is the available sense). Mission 24 teaches nothing:
+`learnedBefore(lang, 25)` equals `learnedBefore(lang, 24)`.
+
+**Reported, not hidden.** (1) "should" / "devriez" / "debería" is in the local's two locked lines and in the scan's
+recommendation line (the brief's line, verbatim); Missions 01–23 never teach it, and Mission 24 no longer pretends to.
+It never decides an answer (the old town + "It's free" do); the quick fix explains it only to a learner who missed that
+check. (2) "Dessert is on the house!" stays context only (as in Mission 22). (3) Scene 4's "Maybe. I'm not sure — I'm
+tired." → "Great! See you at six!" is kept as written.
+
+**Re-scoped pins.** "Missions 24–30 unchanged" pins in mission16–23 tests now pin 25–30 (same value on the pre-pass
+tree); Mission 23's "01–22 unchanged" pin re-pinned after the Mission 21 / 22 artwork commits (it already failed on HEAD);
+`practiceCity.test.ts` hands Mission 24 to `mission24.test.ts`; Mission 15's and the vocabulary audit's "should card"
+assertions now state the honest gap.
+
+**Verification.** `mission24.test.ts` (70); full suite 116 files / 4087 tests; typecheck 0; lint 0 errors (2 old
+warnings); content validation, parity, build, smoke pass. Missions 01–23 and 25–30 byte-identical (computed on the
+pre-pass tree and on this one). Real click-through in Chrome (CDP, real taps): EN / ES / FR, a clean path and a weak path
+(two scan misses → two quick fixes; a slow re-ask and a cue in the run; an unresolved ask-back and a mix miss → two final fixes), at 360 / 390 / 430.
+No artwork generated (`docs/MISSION24_ASSET_MANIFEST.md`); no Mission 24 video.

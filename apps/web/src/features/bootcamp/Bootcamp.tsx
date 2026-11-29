@@ -17,6 +17,7 @@ import { completeChime } from '../../shared/audio/sfx.js';
 import { missionVideo } from '../videos/missionVideo.js';
 import { NpcLine, NpcSpeech, YouLine, useNpc } from './ConvoScene.js';
 import { CheckpointStep } from './CheckpointStep.js';
+import { CityCheckpointStep } from './CityCheckpointStep.js';
 import { CustomizeStep, MatchPairsStep, MiniMapStep, QuickReplyStep, SentenceBuilderStep, SwapStep, VisualMatchStep } from './PracticeSteps.js';
 import { isHelpToolId } from './practiceEngines.js';
 import { missionsFor, useBootcampStore } from './bootcampStore.js';
@@ -316,6 +317,7 @@ function MissionPlayer() {
         {step.kind === 'matchPairs' && <MatchPairsStep step={step} itemsById={itemsById} onDone={() => { pop(); advance(); }} />}
         {step.kind === 'sentenceBuilder' && <SentenceBuilderStep step={step} itemsById={itemsById} onDone={() => { pop(); advance(); }} />}
         {step.kind === 'checkpoint' && <CheckpointStep step={step} onDone={() => { pop(); advance(); }} />}
+        {step.kind === 'cityCheckpoint' && <CityCheckpointStep step={step} onDone={() => { pop(); advance(); }} />}
         {step.kind === 'receipt' && <ReceiptStep text={step.text} image={step.image} onNext={advance} />}
       </div>
     </div>

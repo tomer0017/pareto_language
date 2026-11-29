@@ -1426,41 +1426,29 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 
 ### Core phrases (you say)
 - **One ticket to the centre, please.** · כרטיס אחד למרכז, בבקשה. — _התבנית: One ticket to ___ — קונה כרטיס לכל יעד._
-- **Does this stop at the museum?** · זה עוצר במוזיאון? — _התבנית: Does this stop at ___? — מוודאת שאתה יורד נכון._
 - **Single, please.** · הלוך, בבקשה.
 - **Which platform?** · איזה רציף? — _שתי מילים שמונעות עלייה לרכבת הלא נכונה._
+- **Does this stop at the museum?** · זה עוצר במוזיאון? — _התבנית: Does this stop at ___? — מוודאת שאתה יורד נכון._
 - **I like it a lot.** · אני מאוד אוהב.
-- **It was nice talking to you.** · היה נעים לדבר איתך.
 - **I think it's too expensive.** · אני חושב שזה יקר מדי. — _I think ___ — כל דעה מתחילה ככה._
-- **Because it's only one hour.** · כי זה רק שעה אחת. — _Because ___ — התשובה לכל "למה?"_
 - **Can you recommend a place?** · אתה יכול להמליץ על מקום? — _מקומיים יודעים הכי טוב. תשאל._
-- **I don't think so.** · לא נראה לי.
 - **This isn't what I ordered.** · זה לא מה שהזמנתי. — _רגוע וברור. לא צריך להתנצל._
-- **No problem, thank you.** · אין בעיה, תודה.
 - **I ordered the pasta.** · הזמנתי את הפסטה.
+- **No problem, thank you.** · אין בעיה, תודה.
+- **I went to the old town.** · הלכתי לעיר העתיקה. — _I went to ___ — התשובה ל"איפה היית?"_
+- **Yes, it was great!** · כן, היה מעולה!
+- **I'm going to Vietnam.** · אני נוסע לווייטנאם. — _I’m going to ___ — מדינה, עיר, או המקום הבא._
+- **I'll be there for two weeks.** · אני אהיה שם שבועיים.
+- **Where are you going next?** · לאן אתה נוסע אחרי זה?
+- **I'm not sure.** · אני לא בטוח. — _כשאתה לא יודע מה אתה חושב — זו תשובה שלמה._
+- **It was nice talking to you.** · היה נעים לדבר איתך.
+- **Because it's only one hour.** · כי זה רק שעה אחת. — _Because ___ — התשובה לכל "למה?"_
+- **It was good.** · היה טוב.
 - **I was charged twice.** · חייבו אותי פעמיים.
 - **Can you fix it?** · אפשר לתקן את זה?
-- **I went to the old town.** · הלכתי לעיר העתיקה. — _I went to ___ — התשובה ל"איפה היית?"_
-- **I'm going to Vietnam.** · אני נוסע לווייטנאם. — _I’m going to ___ — מדינה, עיר, או המקום הבא._
-- **Yes, it was great!** · כן, היה מעולה!
 - **I stayed in a hostel.** · ישנתי בהוסטל. — _I stayed in ___ — hostel, hotel, apartment._
-- **I'll be there for two weeks.** · אני אהיה שם שבועיים.
 - **After that I'm going to Thailand.** · אחרי זה אני נוסע לתאילנד.
-- **Where are you going next?** · לאן אתה נוסע אחרי זה?
-- **It was good.** · היה טוב.
-- **I'm not sure.** · אני לא בטוח. — _כשאתה לא יודע מה אתה חושב — זו תשובה שלמה._
-
-### Expected replies (you hear)
-- **You're going the wrong way.** · אתה בכיוון הלא נכון.
-- **It's three stops.** · זה שלוש תחנות.
-
-### Recovery tools reused
-`Please speak slowly.` · `Can you repeat that?`
-
-### Cold open (ambush)
-- 🧑 (fast) “You're going the wrong way. Platform two — it leaves every ten minutes.” · אתה בכיוון הלא נכון. רציף שתיים — יוצא כל עשר דקות.
-  - ✅ best move: **You're going the wrong way.** · אתה בכיוון הלא נכון.
-  - ✗ distractor: It's three stops.
+- **Okay, let's do it.** · בסדר, הולכים על זה.
 
 ### Dialogue: `cold-transport` — happy path
 - **🧑 Them:** “Hello! Where are you headed?” · שלום! לאן אתה נוסע?
@@ -1473,12 +1461,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🫵 You:** “Does this stop at the museum?” · זה עוצר במוזיאון?
 - **🧑 Them:** “Yes — it's three stops. I'll tell you when.” · כן — זה שלוש תחנות. אני אגיד לך מתי.
 
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “Does this stop at the museum?” → 🧑 “Hello! Where are you headed?” · שלום! לאן אתה נוסע?
-- ⚠︎ less useful: 🫵 “Which platform?” → 🧑 “Single or return?” · הלוך או הלוך-חזור?
-- ⚠︎ less useful: 🫵 “One ticket to the centre, please.” → 🧑 “That's three euros. It leaves every ten minutes.” · זה שלושה יורו. יוצא כל עשר דקות.
-- ⚠︎ less useful: 🫵 “Single, please.” → 🧑 “Platform two. Straight ahead.” · רציף שתיים. ישר קדימה.
-
 ### Dialogue: `cold-chat` — happy path
 - **🧑 Them:** “Welcome! Do you like it here?” · ברוך הבא! אתה אוהב את המקום?
 - **🫵 You:** “Yes, I like it a lot.” · כן, אני מאוד אוהב.
@@ -1488,11 +1470,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🫵 You:** “Can you recommend a place?” · אתה יכול להמליץ על מקום?
 - **🧑 Them:** “Of course — try 'Mama Rosa', in the old town. It's very good.” · בטח — תנסה את 'מאמא רוזה', בעיר העתיקה. מאוד טוב שם.
 
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “It was nice talking to you.” → 🧑 “Welcome! Do you like it here?” · ברוך הבא! אתה אוהב את המקום?
-- ⚠︎ less useful: 🫵 “Because it's only one hour.” → 🧑 “You should take the boat tour. It's fifty euros.” · כדאי לך לעשות את הסיור בסירה. זה חמישים יורו.
-- ⚠︎ less useful: 🫵 “I don't think so.” → 🧑 “Really? Then you should try the old town. It's free.” · באמת? אז כדאי לך לנסות את העיר העתיקה. זה בחינם.
-
 ### Dialogue: `cold-problem` — happy path
 - **🧑 Them:** “Here's your meal — one steak!” · הנה הארוחה שלך — סטייק אחד!
 - **🫵 You:** “This isn't what I ordered.” · זה לא מה שהזמנתי.
@@ -1501,11 +1478,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🧑 Them:** “Of course — I'll bring the right one right away.” · כמובן — אביא את הנכון מיד.
 - **🫵 You:** “No problem, thank you.” · אין בעיה, תודה.
 - **🧑 Them:** “Thank you for your patience. Dessert is on the house!” · תודה על הסבלנות. הקינוח על חשבון הבית!
-
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “No problem, thank you.” → 🧑 “Here's your meal — one steak!” · הנה הארוחה שלך — סטייק אחד!
-- ⚠︎ less useful: 🫵 “I was charged twice.” → 🧑 “Oh no, I'm so sorry! What did you order?” · אוי לא, אני מצטער מאוד! מה הזמנת?
-- ⚠︎ less useful: 🫵 “Can you fix it?” → 🧑 “Of course — I'll bring the right one right away.” · כמובן — אביא את הנכון מיד.
 
 ### Dialogue: `cold-hostel` — happy path
 - **🧑 Them:** “Hey! Where were you yesterday?” · היי! איפה היית אתמול?
@@ -1521,14 +1493,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🧑 Them:** “Me? I'm going home. Are you coming?” · אני? אני חוזר הביתה. אתה בא?
 - **🫵 You:** “Maybe. I'm not sure — I'm tired.” · אולי. אני לא בטוח — אני עייף.
 - **🧑 Them:** “Great! See you at six!” · מעולה! נתראה בשש!
-
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “I'm going to Vietnam.” → 🧑 “Hey! Where were you yesterday?” · היי! איפה היית אתמול?
-- ⚠︎ less useful: 🫵 “I stayed in a hostel.” → 🧑 “Did you like it?” · אהבת?
-- ⚠︎ less useful: 🫵 “I went to the old town.” → 🧑 “So, where are you going next?” · אז לאן אתה נוסע אחרי זה?
-- ⚠︎ less useful: 🫵 “After that I'm going to Thailand.” → 🧑 “Wow! How long will you be there?” · וואו! כמה זמן תהיה שם?
-- ⚠︎ less useful: 🫵 “It was good.” → 🧑 “Already! We'll miss you.” · כבר! נתגעגע אליך.
-- ⚠︎ less useful: 🫵 “Because it's only one hour.” → 🧑 “Me? I'm going home. Are you coming?” · אני? אני חוזר הביתה. אתה בא?
 
 ### Review status
 - 🤖 AI-drafted (English + Hebrew) — **pending human / native-Hebrew review**

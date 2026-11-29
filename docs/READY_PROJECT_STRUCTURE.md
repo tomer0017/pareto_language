@@ -710,3 +710,13 @@ action; the 🎟️ PICK A TOUR board; two semantic taps; the conversation once;
 missions: every learner sentence the checkpoints reuse ("I think it's too expensive.", "I don't think so.", "Because
 it's only one hour.", "I'm not sure.", "Of course!", "I don't like it.") is byte-identical; five short friend lines are
 archived (`retired.ts`, `opinions-reactions`); EN "free" has two registered senses.
+
+## Mission 24 — CHECKPOINT: City & Conversation — 2026-11-29
+
+`core/cityDay.ts` (the spec: four locked scenes — the transcript — and `cityDayPlan(lang)`: scan, quick-fix units, run
+turns, mix rounds, repair units, stops, capabilities) + `cityCheckpoint.ts` (the pure engine: `startCity`, `respond`,
+`proceed`, `cityScreen`, `screenSpeech`, `cityReport`, `repairAgenda`, `routeProgress`, `isCityRestorable`) +
+`CityCheckpointStep.tsx` (presentation; state saved per mission through `saveCheckpoint`). Rules kept: every learner
+sentence is an earlier mission's (same id and wording, `extra` keeps them in the mission's items); a changed detail is a
+`DetailSwap` on a taught line; the scan, the mix and the repairs never replay the canonical details; Mission 24 adds
+nothing to prior learning. `missionFlow.isAdaptiveCheckpoint` covers both checkpoint kinds.

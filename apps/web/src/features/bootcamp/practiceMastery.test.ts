@@ -44,7 +44,7 @@ const reviewed = (day: BootcampDayContent): string[] => stepsOf(day, 'swipe').fl
 /* ── conversations: decisions, recovery, pace ────────────────────────────────────────────────── */
 
 /** The scenes a mission plays: its dialogue steps — or, for an adaptive checkpoint (Mission 10), the scenes its one step runs. */
-const scenes = (day: BootcampDayContent): BootcampDialogue[] => (day.steps.some((s) => s.kind === 'checkpoint') ? Object.values(day.dialogues) : stepsOf(day, 'dialogue').map((s) => day.dialogues[s.dialogueId]!));
+const scenes = (day: BootcampDayContent): BootcampDialogue[] => (day.steps.some((s) => s.kind === 'checkpoint' || s.kind === 'cityCheckpoint') ? Object.values(day.dialogues) : stepsOf(day, 'dialogue').map((s) => day.dialogues[s.dialogueId]!));
 const screens = (d: BootcampDialogue): DialogueNodeB[] => d.nodes.filter((n) => n.who === 'you' && (n.choices?.length ?? 0) > 0);
 const isTool = (id: string | undefined): boolean => isHelpToolId(id);
 /** A real decision: at least one option on the screen is wrong. */

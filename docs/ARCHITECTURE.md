@@ -776,3 +776,21 @@ nothing under it at full scroll; at rest, scrolling content passes beneath it as
   tree, prior audit per language with the sense findings, strict teach-before-test, coverage (`mission23Coverage.ts`,
   `M23_CONTEXT_ONLY`), the information gap (no fact before its line — board, tiles, artwork), the decision ladder, five
   tools, No Help, ANOTHER PLAN, budgets (17 interactions, 54 taps), parity, audio, state, Missions 01–22 / 24–30 pins.
+
+## Mission 24 — CHECKPOINT: City & Conversation (2026-11-29)
+
+- **Engine** — `features/bootcamp/cityCheckpoint.ts`, a new step kind `cityCheckpoint` (`types.ts`, rendered by
+  `CityCheckpointStep.tsx`), separate from `checkpoint.ts` so Missions 10 and 18 behave exactly as before. Phases
+  `scan → fix → run → mix → repair → ready`; beats `ask · card · reveal · stop-end`. Evidence is per SKILL (ticket ·
+  route · recommendation · problem · past · future · ask-back · uncertainty), mapped to six CAPABILITIES; a skill is
+  unresolved when its latest first-try evidence (scan → fix → run → mix) is a miss; the final fix takes one unit per
+  capability. The state is plain JSON (`isCityRestorable`), saved like the other checkpoints
+  (`ready.bootcamp.checkpoint.v1.<lang>`).
+- **Audio** — `screenSpeech(screen)` names what a screen says; the options are part of the same screen, so nothing waits
+  for the audio, and `speak` supersedes any line still playing (an answer mid-sentence interrupts it).
+- **Content** — `features/bootcamp/core/cityDay.ts`; `core/checkpoints.ts` re-exports `CITY_CONVERSATION`.
+- **Guards** — `mission24.test.ts` (70): the four scenes exact vs the brief (EN / ES / FR; Hebrew), the pre-pass transcript
+  print, the six scan checks, conditional quick fix, the run's miss behaviour, the mix's changed and verified details,
+  the semantic audit (sense-aware, the "should" gap and the dessert line named), wrong-option fairness, the legacy line
+  gone, the final fix's scope, the result, no score / percentage / XP / streak / timer / grammar / builder / deck,
+  audio, state, parity, Missions 01–23 / 25–30 pins. Earlier tests' "later missions unchanged" pins now start at 25.

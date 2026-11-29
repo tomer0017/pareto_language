@@ -1868,6 +1868,30 @@ div.jstep { box-shadow: none; border-color: var(--line); }
 .foundation-cat-icon:has(> .card-visual) { display: inline-grid; width: 32px; height: 32px; }
 .icon-tile > .card-visual { border-radius: 12px; }
 
+/* Mission 24 — the city checkpoint: one route strip, the learner's own facts, no score anywhere. */
+.city-checkpoint { gap: 12px; max-width: 680px; margin-inline: auto; width: 100%; }
+.city-route { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) auto; gap: 4px; width: 100%; margin: 0; padding: 0; list-style: none; font-size: .72rem; font-weight: 800; line-height: 1.25; }
+.city-route li { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; padding: 6px 2px; border-radius: 12px; background: var(--card-sunken); color: var(--ink-faint); text-align: center; overflow-wrap: anywhere; }
+.city-route li > span[aria-hidden] { font-size: 1.15rem; }
+.city-route li.is-current { background: var(--brand-soft); color: var(--brand-ink); }
+.city-route li.is-done { background: var(--good-soft); color: var(--good); }
+.city-route li.is-next > span[aria-hidden] { filter: grayscale(1); opacity: .5; }
+.city-route li[data-stop="ready"] { justify-content: center; padding-inline: 8px; }
+.city-phase { margin: 0; align-self: center; padding: 4px 12px; border-radius: 999px; background: var(--card-sunken); font-size: .85rem; font-weight: 800; color: var(--ink-dim); text-align: center; }
+.city-phase[data-phase="fix"], .city-phase[data-phase="repair"] { background: var(--warn-soft); color: var(--ink); }
+.city-question { margin: 4px 0 0; font-size: 1.12rem; font-weight: 800; text-align: center; }
+.city-options { width: 100%; }
+.city-options .btn-reply { width: 100%; min-height: 48px; text-align: start; overflow-wrap: anywhere; line-height: 1.4; }
+.city-facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: .85rem; font-weight: 700; }
+.city-facts li { padding: 4px 10px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 9%, var(--card)); color: var(--ink); }
+.city-slow { display: block; margin-bottom: 2px; font-size: .78rem; font-weight: 800; color: var(--ink-dim); }
+.city-hint { margin: 0; padding: 10px 12px; border-inline-start: 3px solid var(--warn, #c1a56a); border-radius: 10px; background: var(--warn-soft); text-align: start; }
+.city-meaning-text { margin: 0; font-size: 1.1rem; font-weight: 700; line-height: 1.45; text-align: center; }
+.city-capabilities { display: grid; gap: 6px; width: 100%; max-width: 440px; margin: 8px 0 0; padding: 0; list-style: none; }
+.city-capabilities li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 12px; border-radius: var(--r-sm); background: var(--card-sunken); font-weight: 800; text-align: start; }
+.city-outcome { color: var(--good); white-space: nowrap; }
+.city-outcome small { font-weight: 700; color: var(--ink-dim); }
+.city-capabilities li[data-outcome="practice"] .city-outcome { color: var(--ink-dim); }
 /* Mission 18: presentation only. Other checkpoint plans keep their existing layout. */
 .checkpoint-content { display: contents; }
 .checkpoint[data-checkpoint="everyday-day"] { --checkpoint-accent: #315d50; gap: 12px; max-width: 680px; margin-inline: auto; }

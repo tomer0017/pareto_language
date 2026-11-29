@@ -466,6 +466,7 @@ const STEP_NAME: Record<BootcampStep['kind'], string> = {
   matchPairs: 'match pairs (connect each question to its answer)', sentenceBuilder: 'sentence builder (put the chunks in order)',
   swipe: 'sentence review', ambush: 'cold open (fast line)', receipt: 'receipt (proof card)', summary: 'victory screen',
   checkpoint: 'adaptive checkpoint (diagnostic → quick fix of only the misses → one-take → final repair)',
+  cityCheckpoint: 'city checkpoint (city scan → quick fix of only the misses → 4-stop city run → city mix → final fix of only what is unresolved → city ready)',
 };
 
 interface MissionCounts {
@@ -527,6 +528,7 @@ function renderMission(plan: MissionPlan, index: number, use: Map<string, number
     if (s.kind === 'receipt') detail = ` — ${q(s.text.en)} / ${q(s.text.he)}`;
     if (s.kind === 'video') detail = ` — mode ${s.mode}`;
     if (s.kind === 'checkpoint') detail = ` — ${s.plan.turns.length} turns · ${s.plan.turns.flatMap((x) => (x.kind === 'say' ? [x.conceptId] : x.groups.map((g) => g.conceptId))).length} concepts · scenes ${s.plan.scenes.map((x) => x.id).join(' → ')}`;
+    if (s.kind === 'cityCheckpoint') detail = ` — scan ${s.plan.scan.length} · run ${s.plan.run.length} turns (${s.plan.stops.map((x) => x.icon).join(' → ')}) · mix ${s.plan.mix.length} · repairs only on a miss`;
     if (s.kind === 'talk') detail = ` — ${q(s.title.en)}`;
     o.push(`${i + 1}. \`${s.kind}\` — ${STEP_NAME[s.kind]}${detail}`);
   });

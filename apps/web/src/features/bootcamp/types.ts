@@ -1,5 +1,6 @@
 import type { LocalizedText } from '@ready/content-schema';
 import type { CheckpointPlan } from './checkpoint.js';
+import type { CityPlan } from './cityCheckpoint.js';
 
 /**
  * Mission content model (Sprint 7 — Deep Moment System).
@@ -279,6 +280,9 @@ export type BootcampStep =
   /** An ADAPTIVE checkpoint (`checkpoint.ts`): diagnostic → quick fix of only what was missed →
    *  one-take → final repair, as one step. Its state is saved by concept, outside the step. */
   | { kind: 'checkpoint'; plan: CheckpointPlan }
+  /** Mission 24's CITY checkpoint (`cityCheckpoint.ts`): scan → quick fix of only the misses → the four
+   *  scenes once → a transfer mix → a final fix of only what is unresolved → city ready, as one step. */
+  | { kind: 'cityCheckpoint'; plan: CityPlan }
   | { kind: 'video'; mode: 'intro' | 'again' }   // plays the mission's video if one exists, else is skipped (intro = before, again = after)
   | { kind: 'summary' };
 

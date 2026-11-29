@@ -655,13 +655,12 @@ describe('OPTIONAL EXPOSURE ≠ GUARANTEED LEARNING — the skippable "Thank you
       expect(learnedBefore(lang, 24, skipped).words.has(SHOULD[lang]), lang).toBe(false);
     }
   });
-  it('3. Mission 24 meets "should" itself: one context card, right before the chat that uses it', () => {
+  it('3. Mission 24 does not pretend to teach "should" either: its local says it (locked lines, never decisive), no card shows it — still not guaranteed after Mission 24 (mission24.test.ts)', () => {
     for (const lang of LANGS) {
       const d = missionContent(lang, 24);
-      const card = d.steps.findIndex((s) => s.kind === 'prime');
-      expect(d.steps[card + 1], lang).toEqual({ kind: 'dialogue', dialogueId: 'cold-chat' });
-      expect(hasChunk((d.steps[card] as Extract<BootcampStep, { kind: 'prime' }>).words[0]!.text, { en: 'You should', fr: 'Vous devriez', es: 'Debería' }[lang]), lang).toBe(true);
-      expect(learnedBefore(lang, 25).words.has(SHOULD[lang]), lang).toBe(true);
+      expect(d.steps.some((s) => s.kind === 'prime'), lang).toBe(false);
+      expect(hasChunk(d.dialogues['cold-chat']!.nodes.map((n) => n.en).join(' '), { en: 'You should', fr: 'Vous devriez', es: 'Debería' }[lang]), lang).toBe(true);
+      expect(learnedBefore(lang, 25).words.has(SHOULD[lang]), lang).toBe(false);
     }
   });
   it('4. opening the branch changes nothing guaranteed: prior learning after Mission 15, and its coverage, are identical without it', () => {

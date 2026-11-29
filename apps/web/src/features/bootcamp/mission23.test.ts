@@ -167,10 +167,13 @@ describe('the conversation is locked, and Mission 23 is in its place (1–5)', (
     expect(BOOTCAMP_PLAN[22]!.checkpoint).toBeUndefined();
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Opinions, Feelings & Reactions');
   });
+  /** Missions 25–30 (Mission 24 has its own pass since: mission24.test.ts) — the same value on the pre-pass tree. */
+  const M25_30 = { en: 'aee7fe64', es: '4b9c9cd9', fr: '6af8deb0' };
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]));
-  it('51. Missions 01–22 are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree)', () => { expect(raw(0, 22)).toEqual({ en: '48876cfd', es: '925e160e', fr: 'c40c9c47' }); });
-  it('52. Missions 24–30 are byte-for-byte unchanged — the learner sentences the checkpoints reuse keep their id and wording (all four languages)', () => {
-    expect(raw(23)).toEqual({ en: 'f235adda', es: '5460e207', fr: '5acecd51' });
+  // Re-pinned after the Mission 21 / 22 artwork commits (8277d92, bf14e7b) that followed this pass; the Mission 24 pass leaves it as it is.
+  it('51. Missions 01–22 are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree)', () => { expect(raw(0, 22)).toEqual({ en: 'a49c24ae', es: '673fb48d', fr: '6ceb469a' }); });
+  it('52. Missions 25–30 are byte-for-byte unchanged (Mission 24 has its own pass since: mission24.test.ts) — the learner sentences the checkpoints reuse keep their id and wording (all four languages)', () => {
+    expect(raw(24)).toEqual(M25_30);
     let reused = 0;
     for (const lang of LANGS) for (let n = 24; n <= 30; n++) for (const id of [...LEARNER, 'phrase.opin.of-course', 'phrase.opin.dont-like-it']) {
       const later = day(lang, n).items.find((i) => strip(i.id) === id);

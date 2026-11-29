@@ -241,9 +241,9 @@ describe('all built missions are structurally sound', () => {
     });
     it(`mission ${num} is dialogue-deep and ends with evidence + summary`, () => {
       const kinds = day.steps.map((s) => s.kind);
-      // An adaptive checkpoint (Mission 10) runs its scenes inside one step and proves by concept
-      // (mission10.test.ts); its scenes are still the mission's dialogues.
-      if (kinds.includes('checkpoint')) expect(Object.keys(day.dialogues).length).toBeGreaterThan(0);
+      // An adaptive checkpoint (Missions 10 / 18; Mission 24's city checkpoint) runs its scenes inside one
+      // step and proves by concept (mission10.test.ts, mission24.test.ts); its scenes are still the dialogues.
+      if (kinds.includes('checkpoint') || kinds.includes('cityCheckpoint')) expect(Object.keys(day.dialogues).length).toBeGreaterThan(0);
       else {
         expect(kinds).toContain('dialogue');
         expect(kinds.filter((k) => k === 'receipt').length).toBeGreaterThanOrEqual(2);

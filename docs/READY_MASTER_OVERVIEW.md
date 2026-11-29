@@ -948,3 +948,19 @@ tour? The conversation is locked word for word (EN / ES / FR; Hebrew support fro
 - **ANOTHER PLAN** — the final: the museum (twenty minutes) and the beach, another arc (maybe → no → yes), the same
   five tools; no canonical fact, every detail verified prior.
 - **Budget** — 17 interactions, 54 taps; no grammar, no builder, no Flex, no vocabulary deck, no score.
+
+## Mission 24 — CHECKPOINT: City & Conversation: a day in the city, adaptive (2026-11-29)
+
+Not a review lesson: a short, adaptive proof that the learner can handle one connected day — 🚉 get around → 🧭 talk to
+locals → 🍝 fix a problem → 💬 catch up — without freezing.
+- **⚡ City Scan** — six quick comprehension checks of what people actually say (ticket type, schedule, a free
+  recommendation, what you ordered, yesterday, how long). No teaching first, no verdict.
+- **🩹 Quick Fix** — only what the scan missed: the line and its meaning, then one fresh check. A strong learner never
+  sees it.
+- **🗺️ City Run** — the four locked scenes, once. A miss: the same line again, slowly; a second: one tiny cue; the
+  conversation goes on.
+- **🔀 City Mix** — transfer: the same functions with new, verified-prior details (airport, market, chicken, beach,
+  Argentina, Hanoi).
+- **🔧 Final Fix** — only what is still unresolved, one reminder and one fresh check each.
+- **✅ City Ready** — six capabilities, ✓ or "✓ Fixed during the run". No score, no percentage, no XP, no streak, no timer.
+- **Budget** — clean run: 28 interactions, 35 taps; repairs appear only for real gaps.
