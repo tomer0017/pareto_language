@@ -160,12 +160,12 @@ describe('the conversation is locked, and Mission 20 is in its place', () => {
     expect(BOOTCAMP_PLAN[19]!.checkpoint).toBeUndefined();
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Past & Recent Events');
   });
-  /** Missions 25–30 (Mission 24 has its own pass since: mission24.test.ts) — the same value on the pre-pass tree. */
-  const M25_30 = { en: 'aee7fe64', es: '4b9c9cd9', fr: '6af8deb0' };
+  /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
+  const M26_30 = { en: '0480ba30', es: '3a5514ad', fr: '67b3ee65' };
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]));
   it('40. Missions 01–19 are byte-for-byte unchanged by this pass', () => { expect(raw(0, 19)).toEqual({ en: '0d9746e5', es: '81799872', fr: '6a27eb52' }); });
-  it('Missions 25–30 are byte-for-byte unchanged (Missions 21–24 have their own passes since: mission21.test.ts … mission24.test.ts) — and Mission 24: the four sentences later missions reuse keep their id and wording (all four languages)', () => {
-    expect(raw(24)).toEqual(M25_30);
+  it('Missions 26–30 are byte-for-byte unchanged (Missions 21–25 have their own passes since: mission21.test.ts … mission25.test.ts) — and Mission 24: the four sentences later missions reuse keep their id and wording (all four languages)', () => {
+    expect(raw(25)).toEqual(M26_30);
     for (const lang of LANGS) for (const [n, id] of [[24, 'phrase.past.i-went'], [24, 'phrase.past.it-was-great'], [24, 'phrase.past.i-stayed'], [24, 'phrase.past.it-was-good'], [30, 'phrase.past.it-was-good']] as const) {
       const later = day(lang, n).items.find((i) => strip(i.id) === id)!;
       const here = day(lang).items.find((i) => strip(i.id) === id)!;

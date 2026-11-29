@@ -128,6 +128,10 @@ export interface QuickReplyRound {
   situation?: LocalizedText;
   /** Optional situation illustration, never an answer cue. */
   situationImage?: string;
+  /** A tiny chip on the other person's line naming its FUNCTION ("💡 Recommendation") — shown with the line, never
+   *  spoken, never a gate, never a translation. For a line whose wording the learner was never taught (Mission 25's
+   *  "You should go to the police."): the chip carries the function, the rest of the line carries the answer. */
+  note?: LocalizedText;
   options: { itemId: string; correct: boolean; /** what the button says, when it wraps the sentence */ text?: string }[];
 }
 

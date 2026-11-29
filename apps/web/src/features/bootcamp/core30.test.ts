@@ -10,6 +10,7 @@ import { BOOTCAMP_PLAN, EXTENDED_POOL, MERGED_MISSIONS, missionNumber } from './
 import { fromStored, toStored } from './progress.js';
 import { travelReadiness } from './readiness.js';
 import { MISSIONS_BY_LANG } from './registry.js';
+import { RETIRED_SENTENCES } from './retired.js';
 import { dialogueTranscript } from './transcript.js';
 import type { BootcampDayContent, BootcampDialogue } from './types.js';
 
@@ -245,10 +246,11 @@ describe('content repairs stay repaired', () => {
     expect(talk[asked + 1]).toMatch(/I'm from Israel/);
   });
 
-  it('the emergency call is one emergency — the lost passport moved to Lost / Stolen / Police', () => {
+  it('the emergency call is one emergency — the lost passport moved to Lost / Stolen / Police (and, since its pass, is archived there: the story is one stolen phone)', () => {
     expect(conversation('emergency')).not.toMatch(/passport|lost/i);
-    const lost = MISSIONS_BY_LANG.en![BOOTCAMP_PLAN.find((m) => m.id === 'lost-stolen-police')!.day]!;
-    expect(lost.items.some((i) => i.text === 'I lost my passport.')).toBe(true);
+    const emergency = MISSIONS_BY_LANG.en![BOOTCAMP_PLAN.find((m) => m.id === 'emergency')!.day]!;
+    expect(emergency.items.some((i) => i.text === 'I lost my passport.')).toBe(false);
+    expect(RETIRED_SENTENCES.en.find((r) => r.id === 'en.phrase.emerg.lost-passport')).toMatchObject({ text: 'I lost my passport.', retiredFrom: 'lost-stolen-police' });
   });
 
   it('the supermarket no longer weighs fruit nobody picked up', () => {

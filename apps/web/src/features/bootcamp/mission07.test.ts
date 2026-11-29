@@ -83,8 +83,8 @@ describe('the conversation is locked, and Mission 07 is in its place', () => {
     expect(print(5)).toEqual({ en: '50fa4cd1', es: '8d7d290d', fr: 'e539a4f6' });
     expect(print(6)).toEqual({ en: 'b5a24654', es: '658aff48', fr: '63405a6a' }); // since Mission 06's real-phone UX patch (its own pass; dialogue + sentences unchanged)
   });
-  it('Missions 08–30 are byte-for-byte unchanged by this pass', () => {
-    expect(Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(24).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]))).toEqual({ en: 'aee7fe64', es: '4b9c9cd9', fr: '6af8deb0' }); // Missions 20–23 left out: their own passes since (mission20.test.ts … mission23.test.ts). // Mission 24 left out: its own correction since (the "should" card — practiceCity.test.ts) // Missions 17–30 (Missions 14 and 15 have their own passes since: mission14.test.ts, mission15.test.ts) (Missions 08, 09, 10, 11, 12 and 13 have their own passes since)
+  it('Missions 08–30 are byte-for-byte unchanged by this pass (Mission 25 has its own pass since: mission25.test.ts)', () => {
+    expect(Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(25).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]))).toEqual({ en: '0480ba30', es: '3a5514ad', fr: '67b3ee65' }); // Missions 20–25 left out: their own passes since (mission20.test.ts … mission25.test.ts). // Mission 24 left out: its own correction since (the "should" card — practiceCity.test.ts) // Missions 17–30 (Missions 14 and 15 have their own passes since: mission14.test.ts, mission15.test.ts) (Missions 08, 09, 10, 11, 12 and 13 have their own passes since)
   });
 });
 

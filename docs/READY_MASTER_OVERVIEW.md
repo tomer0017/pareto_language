@@ -968,3 +968,12 @@ locals → 🍝 fix a problem → 💬 catch up — without freezing.
 **Patch (2026-11-29).** Scan 3 is now "It's free." (FREE = NO COST; "available" is the wrong sense), so no scan check
 needs "should". The run's first recommendation line carries one non-blocking chip, "💡 Recommendation" / "💡 המלצה";
 nothing else changed (28 interactions, 35 taps). "should" is comprehension-only context, not prior learning.
+
+## Mission 25 — Lost / Stolen / Police: one survival story (2026-11-29)
+
+📱 PHONE GONE → 🔎 LOST OR STOLEN? → 👮 FIND POLICE → 📝 FILE THE REPORT → two conversations → ⚡ NO HELP → 📁 ANOTHER CASE
+→ ✅ CASE STARTED. Five tools said whole (can't find · I think it was stolen · police station · my phone was stolen ·
+report it); a 📁 CASE FILE that reveals each fact only once said; two semantic taps (lost ≠ stolen · an official
+report); "should" carried by ONE non-blocking 💡 Recommendation chip (`QuickReplyRound.note`) — never taught, tested
+or prior; EN "report" registered as two senses (to report it ≠ the report). 18 interactions, 57 measured taps.
+`practiceLost.ts`, `core/lostStolen.ts`, `mission25Coverage.ts`, `mission25.test.ts`.

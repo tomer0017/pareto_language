@@ -145,12 +145,12 @@ describe('the conversation is locked, and Mission 19 is in its place', () => {
     expect(BOOTCAMP_PLAN[18]!.video).toBeUndefined(); // a normal mission: the standard video resolver
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Public Transport');
   });
-  /** Missions 25–30 (Mission 24 has its own pass since: mission24.test.ts) — the same value on the pre-pass tree. */
-  const M25_30 = { en: 'aee7fe64', es: '4b9c9cd9', fr: '6af8deb0' };
+  /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
+  const M26_30 = { en: '0480ba30', es: '3a5514ad', fr: '67b3ee65' };
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(beforeMission17Artwork(beforeMission16Artwork(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))))]));
   it('Missions 01–18 are unchanged by this pass (normalizing only the later Mission 16 artwork) (the Mission 18 checkpoint included)', () => { expect(raw(0, 18)).toEqual({ en: '31ca8ea9', es: 'a73b81d5', fr: 'd029bf2e' }); });
-  it('Missions 25–30 are unchanged by this pass (normalizing only the later Mission 16 artwork; Missions 20–24 have their own passes since: mission20.test.ts … mission24.test.ts) — and the City checkpoint (Mission 24) reuses the four tools, same id and wording; the legacy "wrong way" line is no longer in it', () => {
-    expect(raw(24)).toEqual(M25_30);
+  it('Missions 26–30 are unchanged by this pass (normalizing only the later Mission 16 artwork; Missions 20–24 have their own passes since: mission20.test.ts … mission24.test.ts) — and the City checkpoint (Mission 24) reuses the four tools, same id and wording; the legacy "wrong way" line is no longer in it', () => {
+    expect(raw(25)).toEqual(M26_30);
     for (const lang of LANGS) for (const id of TOOLS) {
       const later = day(lang, 24).items.find((i) => strip(i.id) === id);
       expect(later?.text, `${lang} ${id}`).toBe(text(day(lang), `${lang}.${id}`));

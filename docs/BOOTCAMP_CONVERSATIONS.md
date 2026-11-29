@@ -1513,32 +1513,25 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 **Video:** `videos/{language}/{language}_25.mp4` — played automatically when the file exists
 
 ### Core phrases (you say)
-- **I can't find my phone.** · אני לא מוצא את הטלפון שלי. — _I can’t find ___ — לפני שקובעים שזה אבד._
+- **I can't find my phone.** · אני לא מוצא את הטלפון שלי.
 - **I think it was stolen.** · אני חושב שגנבו לי אותו.
 - **Where is the police station?** · איפה תחנת המשטרה?
-- **My phone was stolen.** · גנבו לי את הטלפון. — _My ___ was stolen — phone, wallet, bag._
+- **My phone was stolen.** · גנבו לי את הטלפון.
 - **On the bus this morning.** · באוטובוס, הבוקר.
-- **Yes, I want to report it.** · כן, אני רוצה לדווח על זה.
+- **I want to report it.** · אני רוצה לדווח על זה.
 - **Yes, I have my passport.** · כן, יש לי את הדרכון.
-- **I lost my passport.** · איבדתי את הדרכון. — _I lost my ___ — passport, phone, wallet._
-- **I can't find my wallet.** · אני לא מוצא את הארנק שלי.
 
 ### Expected replies (you hear)
+- **Are you okay?** · הכל בסדר?
 - **Did you lose it?** · איבדת אותו?
 - **You should go to the police.** · כדאי לך ללכת למשטרה.
+- **Hello. How can I help you?** · שלום. איך אפשר לעזור?
 - **Where did it happen?** · איפה זה קרה?
 - **Do you want to report it?** · אתה רוצה לדווח על זה?
 - **Do you have your passport?** · יש לך את הדרכון?
 
-_Reply-training drill:_ “Where did it happen?” · “Do you want to report it?” · “Do you have your passport?” · “You should go to the police.”
-
 ### Recovery tools reused
-`Thank you!` · `What does that mean?` · `Please speak slowly.`
-
-### Cold open (ambush)
-- 🧑 (fast) “Okay. Was it here, near the station, or on the bus this morning? And do you have your passport?” · בסדר. זה היה כאן, ליד התחנה, או באוטובוס הבוקר? ויש לך את הדרכון?
-  - ✅ best move: **Please speak slowly.** · דבר לאט, בבקשה.
-  - ✗ distractor: Yes, I want to report it.
+`Thank you!` · `What does that mean?`
 
 ### Dialogue: `asking-for-help` — happy path
 - **🧑 Them:** “Are you okay?” · הכל בסדר?
@@ -1551,6 +1544,12 @@ _Reply-training drill:_ “Where did it happen?” · “Do you want to report i
 - **🫵 You:** “Thank you!” · תודה!
 - **🧑 Them:** “Good luck!” · בהצלחה!
 
+#### Wrong / recovery branches
+- ⚠︎ less useful: 🫵 “I think it was stolen.” → 🧑 “Are you okay?” · הכל בסדר?
+- ⚠︎ less useful: 🫵 “Where is the police station?” → 🧑 “Did you lose it?” · איבדת אותו?
+- ⚠︎ less useful: 🫵 “I can't find my phone.” → 🧑 “You should go to the police.” · כדאי לך ללכת למשטרה.
+- ⚠︎ less useful: 🫵 “Where is the police station?” → 🧑 “It's near here, on the left.” · זה קרוב, משמאל.
+
 ### Dialogue: `police-station` — happy path
 - **🧑 Them:** “Hello. How can I help you?” · שלום. איך אפשר לעזור?
 - **🫵 You:** “My phone was stolen.” · גנבו לי את הטלפון.
@@ -1561,6 +1560,12 @@ _Reply-training drill:_ “Where did it happen?” · “Do you want to report i
 - **🧑 Them:** “Do you have your passport?” · יש לך את הדרכון?
 - **🫵 You:** “Yes, I have my passport.” · כן, יש לי את הדרכון.
 - **🧑 Them:** “Okay. Let's start the report.” · בסדר. בוא נתחיל את הדיווח.
+
+#### Wrong / recovery branches
+- ⚠︎ less useful: 🫵 “Where is the police station?” → 🧑 “Hello. How can I help you?” · שלום. איך אפשר לעזור?
+- ⚠︎ less useful: 🫵 “I want to report it.” → 🧑 “Where did it happen?” · איפה זה קרה?
+- ⚠︎ less useful: 🫵 “On the bus this morning.” → 🧑 “Do you want to report it?” · אתה רוצה לדווח על זה?
+- ⚠︎ less useful: 🫵 “My phone was stolen.” → 🧑 “Do you have your passport?” · יש לך את הדרכון?
 
 ### Review status
 - 🤖 AI-drafted (English + Hebrew) — **pending human / native-Hebrew review**

@@ -60,7 +60,7 @@ Not a mission. Eight phrases shared by all missions; a mission bundles the ones 
 
 - `phrase.recovery.dont-understand` — EN "Sorry, I don't understand." · FR "Désolé, je ne comprends pas." · ES "Perdón, no entiendo." · HE "סליחה, אני לא מבין." — help tool — bundled in missions: 14
 - `phrase.recovery.repeat` — EN "Can you repeat that?" · FR "Vous pouvez répéter ?" · ES "¿Puede repetir, por favor?" · HE "אפשר לחזור על זה?" — help tool — bundled in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
-- `phrase.recovery.slowly` — EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · HE "דבר לאט, בבקשה." — help tool — bundled in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- `phrase.recovery.slowly` — EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · HE "דבר לאט, בבקשה." — help tool — bundled in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - `phrase.recovery.show-me` — EN "Can you show me?" · FR "Vous pouvez me montrer ?" · ES "¿Me lo puede mostrar?" · HE "אתה יכול להראות לי?" — help tool — bundled in missions: 04, 07
 - `phrase.recovery.one-moment` — EN "One moment, please." · FR "Un instant, s’il vous plaît." · ES "Un momento, por favor." · HE "רגע אחד, בבקשה." — help tool — bundled in missions: 02, 03, 06, 08, 14
 - `phrase.recovery.what-mean` — EN "What does that mean?" · FR "Qu’est-ce que ça veut dire ?" · ES "¿Qué significa eso?" · HE "מה זה אומר?" — help tool — bundled in missions: 25
@@ -311,7 +311,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: dialogue choice meeting-host/c3 (accepted)
 
 ## Expected replies / listening items
@@ -1271,7 +1271,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: sentence review (step 17); dialogue choice market-stall/c2 (accepted)
 
 ### Sentence: `phrase.recovery.one-moment`
@@ -2536,7 +2536,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: dialogue choice breakfast-order/c6 (accepted)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -3956,7 +3956,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: dialogue choice coffee-with-a-friend/c4 (accepted)
 
 ## Expected replies / listening items
@@ -6097,7 +6097,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: dialogue choice border-control/c4 (accepted)
 
 ### Sentence: `phrase.recovery.one-moment`
@@ -7339,7 +7339,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: dialogue choice taxi-ride/c3 (accepted)
 
 ### Sentence: `phrase.recovery.show-me`
@@ -9387,7 +9387,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: dialogue choice clothing-shop/c2 (accepted)
 
 ## Expected replies / listening items
@@ -14299,7 +14299,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: nothing (listed only)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -23728,7 +23728,7 @@ Learner sentences taught beside the dialogue (not a line in any scene):
 - Phase: 5 — Mastery / שליטה 🎖️
 - Source runtime file(s): `apps/web/src/features/bootcamp/core/lostStolen.ts` — one multilingual spec, built per language by `apps/web/src/features/bootcamp/author.ts`
 - Video: found by convention, never written into mission content — EN `videos/en/en_25.mp4` · FR `videos/fr/fr_25.mp4` · ES `videos/es/es_25.mp4`. Played only where that file exists (inventory: `docs/CORE30_FINAL_VIDEO_ACTION_MAP.md`).
-- Video steps inside the Practice flow: no
+- Video steps inside the Practice flow: yes (see flow)
 
 ## Learning goal / intro screen
 
@@ -23750,39 +23750,71 @@ Intro screen (first Practice step; identical in the English, French and Spanish 
 
 - Icon: 🚓
 - Title: "Mission 25: Lost / Stolen / Police" / "משימה 25: אבד, נגנב, משטרה"
-- Text 1: "Your phone is gone. It is not an emergency — but you need to explain what happened and ask for help." / "הטלפון נעלם. זה לא חירום — אבל צריך לדעת להסביר מה קרה ולבקש עזרה."
-- Text 2: "First you ask someone in the street, then you report it to the police." / "קודם שואלים מישהו ברחוב, אחר כך מדווחים במשטרה."
-- Button: "Ask for help" / "לבקש עזרה"
+- Text 1: "📱 Your phone is gone." / "📱 הטלפון שלך נעלם."
+- Text 2: "🆘 Get help." / "🆘 תשיג עזרה."
+- Button: "Get help" / "לבקש עזרה"
 
 ## Current Practice flow
 
 1. `talk` — intro screen — "Mission 25: Lost / Stolen / Police"
-2. `tool` — key sentence (listen → reveal → say aloud) — `phrase.lost.cant-find` “I can't find my phone.” · label "Can't find" / "לא מוצא" (1/5)
-3. `tool` — key sentence (listen → reveal → say aloud) — `phrase.lost.phone-stolen` “My phone was stolen.” · label "Stolen" / "נגנב" (2/5)
-4. `tool` — key sentence (listen → reveal → say aloud) — `phrase.emerg.lost-passport` “I lost my passport.” · label "I lost" / "איבדתי" (3/5)
-5. `tool` — key sentence (listen → reveal → say aloud) — `phrase.lost.where-police` “Where is the police station?” · label "Where the police are" / "איפה המשטרה" (4/5)
-6. `tool` — key sentence (listen → reveal → say aloud) — `phrase.lost.want-report` “Yes, I want to report it.” · label "Report it" / "לדווח" (5/5)
-7. `replies` — expected replies (listening drill) — after `phrase.lost.phone-stolen`: 4 replies
-8. `receipt` — receipt (proof card) — "You recognize the questions you will be asked: where it happened, and whether you want to report it." / "אתה מזהה את השאלות שישאלו אותך: איפה זה קרה, ואם אתה רוצה לדווח."
-9. `matchPairs` — match pairs (connect each question to its answer) — 3 pairs on one screen
-10. `quickReply` — quick reply (hear → pick your response) — 5 round(s)
-11. `swap` — swap it (one frame, several endings) — 3 round(s)
-12. `dialogue` — dialogue (choose your line) — scene `asking-for-help`
-13. `receipt` — receipt (proof card) — "You explained what happened and asked where the police are." / "הסברת מה קרה ושאלת איפה המשטרה."
-14. `dialogue` — dialogue (choose your line) — scene `police-station`
-15. `receipt` — receipt (proof card) — "You reported it: what was stolen, where, and that you want to report it. You have a script for this too." / "דיווחת במשטרה: מה נגנב, איפה, ושאתה רוצה לדווח. יש לך תסריט גם לזה."
-16. `swipe` — sentence review — 8 sentences
-17. `quickReply` — quick reply (hear → pick your response) — 4 round(s) · speed challenge
-18. `receipt` — receipt (proof card) — "Lost or stolen, help, report — in a row, at normal speed. You said what happened and answered what you were asked." / "אבד או נגנב, עזרה, דיווח — ברצף ובקצב רגיל. אמרת מה קרה וענית על מה ששאלו."
-19. `ambush` — cold open (fast line) — mode recovery · correct `phrase.recovery.slowly`, wrong `phrase.lost.want-report`
-20. `receipt` — receipt (proof card) — "Two questions at once, fast — and you asked for it slowly. In a report you do not guess: you ask again." / "שתי שאלות ברצף, מהר — וביקשת לאט. בדיווח לא מנחשים: שואלים שוב."
-21. `summary` — victory screen
+2. `prime` — before-we-speak (word intro) — 3 words → builds ``
+3. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+4. `visualMatch` — visual match (hear → tap the tile) — 1 round(s)
+5. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+6. `prime` — before-we-speak (word intro) — 3 words → builds ``
+7. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+8. `prime` — before-we-speak (word intro) — 5 words → builds ``
+9. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+10. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+11. `visualMatch` — visual match (hear → tap the tile) — 1 round(s)
+12. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+13. `receipt` — receipt (proof card) — "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → on the bus / 🌅 When → this morning / 📝 Report → yes / 🪪 Passport → ? ¦ 🪪 Only the passport is left. Now both conversations." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → באוטובוס / 🌅 מתי → הבוקר / 📝 דיווח → כן / 🪪 דרכון → ? ¦ 🪪 נשאר רק הדרכון. עכשיו שתי השיחות."
+14. `dialogue` — dialogue (choose your line) — scene `asking-for-help`
+15. `dialogue` — dialogue (choose your line) — scene `police-station`
+16. `quickReply` — quick reply (hear → pick your response) — 5 round(s) · speed challenge
+17. `video` — video — mode again
+18. `quickReply` — quick reply (hear → pick your response) — 5 round(s)
+19. `receipt` — receipt (proof card) — "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → on the bus / 🌅 When → this morning / 📝 Report → yes / 🪪 Passport → yes ¦ ✅ CASE STARTED — you said what happened, found the police and opened a report. In another case too." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → באוטובוס / 🌅 מתי → הבוקר / 📝 דיווח → כן / 🪪 דרכון → כן ¦ ✅ התיק נפתח — אמרת מה קרה, מצאת את המשטרה ופתחת דיווח. וגם במקרה אחר."
+20. `summary` — victory screen
 
 Step sequence identical in EN / FR / ES: yes.
 
 ## Before we speak / word intro
 
-No vocabulary pre-step.
+Step 2. Label: "📱 PHONE GONE" / "📱 הטלפון נעלם". Intro: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → ? / ⚠️ Lost or stolen → ? / 👮 Police → ? ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ Your phone isn’t in your pocket. Someone comes over. Tap to hear." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → ? / ⚠️ אבד או נגנב → ? / 👮 משטרה → ? ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ הטלפון שלך לא בכיס. מישהו ניגש אליך. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `lost.line.cant-find` — EN "No. I can't find my phone." · FR "Non. Je ne trouve pas mon téléphone." · ES "No. No encuentro mi teléfono." — meaning "לא. אני לא מוצא את הטלפון שלי. (📱 הטלפון חסר)" / "No. I can’t find my phone. (📱 your phone is missing)" — icon 📱 — new
+2. `lost.line.lose` — EN "Did you lose it?" · FR "Vous l’avez perdu ?" · ES "¿Lo ha perdido?" — meaning "איבדת אותו? (🔍 אבד = נפל, או ששכחת אותו)" / "Did you lose it? (🔍 lost = it fell, or you forgot it)" — icon 🔎 — new
+3. `lost.line.stolen` — EN "I don't know. I think it was stolen." · FR "Je ne sais pas. Je pense qu’on me l’a volé." · ES "No lo sé. Creo que me lo han robado." — meaning "אני לא יודע. אני חושב שגנבו לי אותו. (🏃 נגנב = מישהו לקח אותו)" / "I don’t know. I think it was stolen. (🏃 stolen = someone took it)" — icon 🔎 — new
+
+No build-sentence card.
+
+Step 6. Label: "👮 FIND POLICE" / "👮 למצוא משטרה". Intro: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → maybe stolen / 👮 Police → ? ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ Someone sends you to the police. Tap to hear." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → אולי נגנב / 👮 משטרה → ? ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ שולחים אותך למשטרה. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `lost.line.go-police` — EN "go to the police" · FR "aller à la police" · ES "ir a la policía" — meaning "ללכת למשטרה (👮 לאן הולכים)" / "go to the police (👮 where to go)" — icon 🚓 — new
+2. `lost.line.where-police` — EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" — meaning "איפה תחנת המשטרה? (👮 המקום של המשטרה)" / "Where is the police station? (👮 the police’s building)" — icon 🚓 — new
+3. `lost.line.near-left` — EN "It's near here, on the left." · FR "C’est tout près, à gauche." · ES "Está cerca de aquí, a la izquierda." — meaning "זה קרוב, משמאל. (📍 קרוב · ⬅️ משמאל)" / "It’s near here, on the left. (📍 near · ⬅️ on the left)" — icon 🚓 — new
+
+No build-sentence card.
+
+Step 8. Label: "📝 FILE THE REPORT" / "📝 לפתוח דיווח". Intro: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → maybe stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ You’re at the police station. Tap to hear." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → אולי נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ הגעת לתחנת המשטרה. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `lost.line.phone-stolen` — EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono." — meaning "גנבו לי את הטלפון. (🚨 מה שאומרים לשוטר)" / "My phone was stolen. (🚨 what you tell the police)" — icon 👮 — new
+2. `lost.line.where-happen` — EN "Where did it happen?" · FR "Ça s’est passé où ?" · ES "¿Dónde ha ocurrido?" — meaning "איפה זה קרה? (📍 שואלים על המקום)" / "Where did it happen? (📍 they ask about the place)" — icon 👮 — new
+3. `lost.line.bus` — EN "On the bus this morning." · FR "Dans le bus, ce matin." · ES "En el autobús, esta mañana." — meaning "באוטובוס, הבוקר. (🚌 איפה · 🌅 מתי)" / "On the bus this morning. (🚌 where · 🌅 when)" — icon 🚌 — new
+4. `lost.line.report-q` — EN "Do you want to report it?" · FR "Vous voulez faire une déclaration ?" · ES "¿Quiere denunciarlo?" — meaning "אתה רוצה לדווח על זה? (📝 לפתוח דיווח רשמי)" / "Do you want to report it? (📝 open an official report)" — icon 📝 — new
+5. `lost.line.want-report` — EN "Yes, I want to report it." · FR "Oui, je veux faire une déclaration." · ES "Sí, quiero denunciarlo." — meaning "כן, אני רוצה לדווח על זה. (✅ כן — פותחים דיווח)" / "Yes, I want to report it. (✅ yes — open the report)" — icon 📝 — new
+
+No build-sentence card.
 
 ## Every sentence in this mission
 
@@ -23795,9 +23827,9 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - FR: Je ne trouve pas mon téléphone.
 - ES: No encuentro mi teléfono.
 - Role: learner production
-- Tip / pattern note: "I can’t find ___ — before you decide it is lost." / "I can’t find ___ — לפני שקובעים שזה אבד."
+- Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: key sentence (step 2); match-pairs question tile (step 9, pair 1); match-pairs answer tile (step 9, pair 1); sentence review (step 16); quick-reply response (step 17, round 1, accepted); quick-reply response (step 17, round 4, wrong option); dialogue choice asking-for-help/c2 (accepted)
+- Exercised here as: quick-reply response (step 3, round 1, accepted); quick-reply response (step 5, round 1, wrong option); quick-reply response (step 7, round 1, wrong option); quick-reply response (step 12, round 1, wrong option); quick-reply response (step 16, round 1, accepted); quick-reply response (step 16, round 3, wrong option); quick-reply response (step 16, round 5, wrong option); quick-reply response (step 18, round 1, accepted); quick-reply response (step 18, round 3, wrong option); quick-reply response (step 18, round 5, wrong option); dialogue choice asking-for-help/c2 (accepted); dialogue choice asking-for-help/c6 (WRONG option)
 
 ### Sentence: `phrase.lost.was-stolen`
 
@@ -23808,7 +23840,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: dialogue choice asking-for-help/c4 (accepted)
+- Exercised here as: quick-reply response (step 3, round 1, wrong option); quick-reply response (step 5, round 1, accepted); quick-reply response (step 7, round 1, wrong option); quick-reply response (step 9, round 1, wrong option); quick-reply response (step 16, round 1, wrong option); quick-reply response (step 16, round 2, accepted); quick-reply response (step 16, round 3, wrong option); quick-reply response (step 16, round 4, wrong option); quick-reply response (step 18, round 1, wrong option); quick-reply response (step 18, round 2, accepted); quick-reply response (step 18, round 3, wrong option); dialogue choice asking-for-help/c2 (WRONG option); dialogue choice asking-for-help/c4 (accepted)
 
 ### Sentence: `phrase.lost.where-police`
 
@@ -23819,7 +23851,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: key sentence (step 5); quick-reply response (step 10, round 3, wrong option); quick-reply response (step 10, round 4, accepted); quick-reply response (step 10, round 5, wrong option); sentence review (step 16); quick-reply response (step 17, round 2, accepted); quick-reply response (step 17, round 4, wrong option); dialogue choice asking-for-help/c6 (accepted)
+- Exercised here as: quick-reply response (step 7, round 1, accepted); quick-reply response (step 9, round 1, wrong option); quick-reply response (step 10, round 1, wrong option); quick-reply response (step 12, round 1, wrong option); quick-reply response (step 16, round 2, wrong option); quick-reply response (step 16, round 3, accepted); quick-reply response (step 16, round 4, wrong option); quick-reply response (step 16, round 5, wrong option); quick-reply response (step 18, round 2, wrong option); quick-reply response (step 18, round 3, accepted); quick-reply response (step 18, round 4, wrong option); quick-reply response (step 18, round 5, wrong option); dialogue choice asking-for-help/c4 (WRONG option); dialogue choice asking-for-help/c6 (accepted); dialogue choice asking-for-help/c8 (WRONG option); dialogue choice police-station/c2 (WRONG option)
 
 ### Sentence: `phrase.lost.phone-stolen`
 
@@ -23828,9 +23860,9 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - FR: On m’a volé mon téléphone.
 - ES: Me han robado el teléfono.
 - Role: learner production
-- Tip / pattern note: "My ___ was stolen — phone, wallet, bag." / "My ___ was stolen — phone, wallet, bag."
+- Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: key sentence (step 3); "you said" lead-in of the expected-replies drill (step 7); match-pairs question tile (step 9, pair 2); match-pairs answer tile (step 9, pair 2); quick-reply response (step 10, round 1, accepted); quick-reply response (step 10, round 2, wrong option); sentence review (step 16); quick-reply response (step 17, round 3, accepted); dialogue choice police-station/c2 (accepted)
+- Exercised here as: quick-reply response (step 9, round 1, accepted); quick-reply response (step 10, round 1, wrong option); quick-reply response (step 16, round 4, accepted); dialogue choice police-station/c2 (accepted); dialogue choice police-station/c8 (WRONG option)
 
 ### Sentence: `phrase.lost.on-the-bus`
 
@@ -23841,18 +23873,18 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: quick-reply response (step 10, round 1, wrong option); quick-reply response (step 10, round 2, accepted); quick-reply response (step 10, round 3, wrong option); quick-reply response (step 10, round 5, wrong option); sentence review (step 16); quick-reply response (step 17, round 2, wrong option); quick-reply response (step 17, round 3, wrong option); dialogue choice police-station/c4 (accepted); dialogue choice police-station/c4b (accepted)
+- Exercised here as: quick-reply response (step 10, round 1, accepted); quick-reply response (step 18, round 4, accepted); dialogue choice police-station/c4 (accepted); dialogue choice police-station/c6 (WRONG option)
 
 ### Sentence: `phrase.lost.want-report`
 
-- EN: Yes, I want to report it.
-- HE: כן, אני רוצה לדווח על זה.
-- FR: Oui, je veux faire une déclaration.
-- ES: Sí, quiero denunciarlo.
+- EN: I want to report it.
+- HE: אני רוצה לדווח על זה.
+- FR: Je veux faire une déclaration.
+- ES: Quiero denunciarlo.
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: key sentence (step 6); quick-reply response (step 10, round 2, wrong option); quick-reply response (step 10, round 3, accepted); quick-reply response (step 10, round 4, wrong option); sentence review (step 16); quick-reply response (step 17, round 1, wrong option); quick-reply response (step 17, round 3, wrong option); quick-reply response (step 17, round 4, accepted); cold-open wrong option (step 19); dialogue choice police-station/c6 (accepted)
+- Exercised here as: quick-reply response (step 12, round 1, accepted); quick-reply response (step 16, round 1, wrong option); quick-reply response (step 16, round 2, wrong option); quick-reply response (step 16, round 5, accepted); quick-reply response (step 18, round 1, wrong option); quick-reply response (step 18, round 2, wrong option); quick-reply response (step 18, round 4, wrong option); quick-reply response (step 18, round 5, accepted); dialogue choice police-station/c4 (WRONG option); dialogue choice police-station/c6 (accepted)
 
 ### Sentence: `phrase.lost.have-passport`
 
@@ -23863,29 +23895,18 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: quick-reply response (step 10, round 1, wrong option); quick-reply response (step 10, round 4, wrong option); quick-reply response (step 10, round 5, accepted); quick-reply response (step 17, round 1, wrong option); quick-reply response (step 17, round 2, wrong option); dialogue choice police-station/c8 (accepted)
+- Exercised here as: dialogue choice police-station/c8 (accepted)
 
-### Sentence: `phrase.emerg.lost-passport`
+### Sentence: `reply.lost.are-you-okay`
 
-- EN: I lost my passport.
-- HE: איבדתי את הדרכון.
-- FR: J’ai perdu mon passeport.
-- ES: He perdido mi pasaporte.
-- Role: learner production
-- Tip / pattern note: "I lost my ___ — passport, phone, wallet." / "I lost my ___ — passport, phone, wallet."
-- Used in missions: 25
-- Exercised here as: key sentence (step 4); match-pairs question tile (step 9, pair 3); match-pairs answer tile (step 9, pair 3); swap-it frame (step 11, round 2); sentence review (step 16)
-
-### Sentence: `phrase.lost.cant-find-wallet`
-
-- EN: I can't find my wallet.
-- HE: אני לא מוצא את הארנק שלי.
-- FR: Je ne trouve pas mon portefeuille.
-- ES: No encuentro mi cartera.
-- Role: learner production
+- EN: Are you okay?
+- HE: הכל בסדר?
+- FR: Ça va ?
+- ES: ¿Está bien?
+- Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: swap-it frame (step 11, round 1)
+- Exercised here as: quick-reply prompt (step 3, round 1); quick-reply prompt (step 16, round 1)
 
 ### Sentence: `reply.lost.did-you-lose-it`
 
@@ -23896,7 +23917,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: nothing (listed only)
+- Exercised here as: quick-reply prompt (step 5, round 1); quick-reply prompt (step 16, round 2)
 
 ### Sentence: `reply.lost.go-to-police`
 
@@ -23907,7 +23928,18 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: expected-reply audio (step 7); quick-reply prompt (step 10, round 4)
+- Exercised here as: quick-reply prompt (step 7, round 1); quick-reply prompt (step 16, round 3)
+
+### Sentence: `reply.lost.how-can-i-help`
+
+- EN: Hello. How can I help you?
+- HE: שלום. איך אפשר לעזור?
+- FR: Bonjour. Comment puis-je vous aider ?
+- ES: Hola. ¿En qué puedo ayudarle?
+- Role: receptive — an expected reply the learner hears
+- Tip / pattern note: none
+- Used in missions: 25
+- Exercised here as: quick-reply prompt (step 9, round 1); quick-reply prompt (step 16, round 4)
 
 ### Sentence: `reply.lost.where-happen`
 
@@ -23918,7 +23950,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: expected-reply audio (step 7); quick-reply prompt (step 10, round 2); sentence review (step 16)
+- Exercised here as: quick-reply prompt (step 10, round 1)
 
 ### Sentence: `reply.lost.want-to-report`
 
@@ -23929,7 +23961,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: expected-reply audio (step 7); quick-reply prompt (step 10, round 3); sentence review (step 16)
+- Exercised here as: quick-reply prompt (step 12, round 1); quick-reply prompt (step 16, round 5)
 
 ### Sentence: `reply.lost.have-passport-q`
 
@@ -23940,7 +23972,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 25
-- Exercised here as: expected-reply audio (step 7); quick-reply prompt (step 10, round 5)
+- Exercised here as: nothing (listed only)
 
 ### Sentence: `phrase.recovery.thank-you`
 
@@ -23964,73 +23996,9 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Used in missions: 25
 - Exercised here as: dialogue choice police-station/c4 (accepted)
 
-### Sentence: `phrase.recovery.slowly`
-
-- EN: Please speak slowly.
-- HE: דבר לאט, בבקשה.
-- FR: Parlez lentement, s’il vous plaît.
-- ES: Más despacio, por favor.
-- Role: conversation-help tool (global Recovery Toolkit)
-- Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
-- Exercised here as: cold-open correct option (step 19)
-
 ## Expected replies / listening items
 
-Lead-in screen: "You said:" / "אמרת:" — EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono." — then "What might they answer? Learn the replies before they surprise you." / "מה הם עלולים לענות? נלמד את התשובות לפני שהן מפתיעות אותך." — button 👂 "I'm ready" / "אני מוכן".
-Linked learner sentence: `phrase.lost.phone-stolen`. Each reply below is played once automatically; the learner picks its MEANING from three buttons. Distractors are always the first two OTHER replies of this same drill, in drill order (runtime rule), so the three choices are shuffled per session.
-
-### M25-Q01 — expected-reply (step 7, reply 1 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (1/4)
-- Audio played: EN "Where did it happen?" · FR "Ça s’est passé où ?" · ES "¿Dónde ha ocurrido?"
-- Meaning of the audio (HE): "איפה זה קרה?"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "איפה זה קרה?" / EN "Where did it happen?" — `reply.lost.where-happen` — ✅ accepted
-  2. HE "אתה רוצה לדווח על זה?" / EN "Do you want to report it?" — `reply.lost.want-to-report` — ❌ wrong
-  3. HE "יש לך את הדרכון?" / EN "Do you have your passport?" — `reply.lost.have-passport-q` — ❌ wrong
-- Tests: reply.lost.where-happen
-- Explanation shown after answering: generic: “Where did it happen?” means “איפה זה קרה?”.
-
-### M25-Q02 — expected-reply (step 7, reply 2 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (2/4)
-- Audio played: EN "Do you want to report it?" · FR "Vous voulez faire une déclaration ?" · ES "¿Quiere denunciarlo?"
-- Meaning of the audio (HE): "אתה רוצה לדווח על זה?"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "אתה רוצה לדווח על זה?" / EN "Do you want to report it?" — `reply.lost.want-to-report` — ✅ accepted
-  2. HE "איפה זה קרה?" / EN "Where did it happen?" — `reply.lost.where-happen` — ❌ wrong
-  3. HE "יש לך את הדרכון?" / EN "Do you have your passport?" — `reply.lost.have-passport-q` — ❌ wrong
-- Tests: reply.lost.want-to-report
-- Explanation shown after answering: generic: “Do you want to report it?” means “אתה רוצה לדווח על זה?”.
-
-### M25-Q03 — expected-reply (step 7, reply 3 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (3/4)
-- Audio played: EN "Do you have your passport?" · FR "Vous avez votre passeport ?" · ES "¿Tiene su pasaporte?"
-- Meaning of the audio (HE): "יש לך את הדרכון?"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "יש לך את הדרכון?" / EN "Do you have your passport?" — `reply.lost.have-passport-q` — ✅ accepted
-  2. HE "איפה זה קרה?" / EN "Where did it happen?" — `reply.lost.where-happen` — ❌ wrong
-  3. HE "אתה רוצה לדווח על זה?" / EN "Do you want to report it?" — `reply.lost.want-to-report` — ❌ wrong
-- Tests: reply.lost.have-passport-q
-- Explanation shown after answering: generic: “Do you have your passport?” means “יש לך את הדרכון?”.
-
-### M25-Q04 — expected-reply (step 7, reply 4 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (4/4)
-- Audio played: EN "You should go to the police." · FR "Vous devriez aller à la police." · ES "Debería ir a la policía."
-- Meaning of the audio (HE): "כדאי לך ללכת למשטרה."
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "כדאי לך ללכת למשטרה." / EN "You should go to the police." — `reply.lost.go-to-police` — ✅ accepted
-  2. HE "איפה זה קרה?" / EN "Where did it happen?" — `reply.lost.where-happen` — ❌ wrong
-  3. HE "אתה רוצה לדווח על זה?" / EN "Do you want to report it?" — `reply.lost.want-to-report` — ❌ wrong
-- Tests: reply.lost.go-to-police
-- Explanation shown after answering: generic: “You should go to the police.” means “כדאי לך ללכת למשטרה.”.
+No expected-replies drill in this mission.
 
 ## Quizzes
 
@@ -24038,163 +24006,133 @@ No meaning quiz in this mission.
 
 ## Active practice — Quick Reply · Visual Match · Swap It · Mini Map
 
-### M25-Q05 — match-pairs (step 9, pair 1 of 3 (all pairs are on one screen))
+### M25-Q01 — quick-reply (step 3, round 1 of 1)
 
-- Prompt displayed: "What happened? Match each sentence to its situation" / "מה קרה? התאם כל משפט למצב" — tile to match (target language, no translation): EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono."
-- Audio played: EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono."
-- Meaning of the audio (HE): "אני לא מוצא את הטלפון שלי."
-- Buttons show: the ANSWER tiles, target language only; their order is shuffled; a matched pair locks and leaves the board, so later pairs have fewer live tiles
+- Prompt displayed: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → ? / ⚠️ Lost or stolen → ? / 👮 Police → ? ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 🙋 Someone sees something is wrong. What do you say?" / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → ? / ⚠️ אבד או נגנב → ? / 👮 משטרה → ? ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 🙋 מישהו שם לב שמשהו לא בסדר. מה אתה אומר?"
+- Audio played: EN "Are you okay?" · FR "Ça va ?" · ES "¿Está bien?"
+- Meaning of the audio (HE): "הכל בסדר?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
-  1. EN "🔍 Looking — it is not there / מחפש — ולא מוצא" · FR "🔍 Looking — it is not there / מחפש — ולא מוצא" · ES "🔍 Looking — it is not there / מחפש — ולא מוצא" · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ✅ accepted
-  2. EN "🏃 Someone took the phone / מישהו לקח את הטלפון" · FR "🏃 Someone took the phone / מישהו לקח את הטלפון" · ES "🏃 Someone took the phone / מישהו לקח את הטלפון" · (HE gloss "גנבו לי את הטלפון.") — `phrase.lost.phone-stolen` — ❌ wrong
-  3. EN "🛂 The passport is lost / הדרכון אבד" · FR "🛂 The passport is lost / הדרכון אבד" · ES "🛂 The passport is lost / הדרכון אבד" · (HE gloss "איבדתי את הדרכון.") — `phrase.emerg.lost-passport` — ❌ wrong
+  1. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ✅ accepted
+  2. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ❌ wrong
 - Tests: phrase.lost.cant-find
-- Explanation shown after answering: none — a correct match locks both tiles under a shared number and speaks the answer; a miss shakes, shows ✕ and clears (no penalty)
-
-### M25-Q06 — match-pairs (step 9, pair 2 of 3 (all pairs are on one screen))
-
-- Prompt displayed: "What happened? Match each sentence to its situation" / "מה קרה? התאם כל משפט למצב" — tile to match (target language, no translation): EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono."
-- Audio played: EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono."
-- Meaning of the audio (HE): "גנבו לי את הטלפון."
-- Buttons show: the ANSWER tiles, target language only; their order is shuffled; a matched pair locks and leaves the board, so later pairs have fewer live tiles
-- Choices:
-  1. EN "🔍 Looking — it is not there / מחפש — ולא מוצא" · FR "🔍 Looking — it is not there / מחפש — ולא מוצא" · ES "🔍 Looking — it is not there / מחפש — ולא מוצא" · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ❌ wrong
-  2. EN "🏃 Someone took the phone / מישהו לקח את הטלפון" · FR "🏃 Someone took the phone / מישהו לקח את הטלפון" · ES "🏃 Someone took the phone / מישהו לקח את הטלפון" · (HE gloss "גנבו לי את הטלפון.") — `phrase.lost.phone-stolen` — ✅ accepted
-  3. EN "🛂 The passport is lost / הדרכון אבד" · FR "🛂 The passport is lost / הדרכון אבד" · ES "🛂 The passport is lost / הדרכון אבד" · (HE gloss "איבדתי את הדרכון.") — `phrase.emerg.lost-passport` — ❌ wrong
-- Tests: phrase.lost.phone-stolen
-- Explanation shown after answering: none — a correct match locks both tiles under a shared number and speaks the answer; a miss shakes, shows ✕ and clears (no penalty)
-
-### M25-Q07 — match-pairs (step 9, pair 3 of 3 (all pairs are on one screen))
-
-- Prompt displayed: "What happened? Match each sentence to its situation" / "מה קרה? התאם כל משפט למצב" — tile to match (target language, no translation): EN "I lost my passport." · FR "J’ai perdu mon passeport." · ES "He perdido mi pasaporte."
-- Audio played: EN "I lost my passport." · FR "J’ai perdu mon passeport." · ES "He perdido mi pasaporte."
-- Meaning of the audio (HE): "איבדתי את הדרכון."
-- Buttons show: the ANSWER tiles, target language only; their order is shuffled; a matched pair locks and leaves the board, so later pairs have fewer live tiles
-- Choices:
-  1. EN "🔍 Looking — it is not there / מחפש — ולא מוצא" · FR "🔍 Looking — it is not there / מחפש — ולא מוצא" · ES "🔍 Looking — it is not there / מחפש — ולא מוצא" · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ❌ wrong
-  2. EN "🏃 Someone took the phone / מישהו לקח את הטלפון" · FR "🏃 Someone took the phone / מישהו לקח את הטלפון" · ES "🏃 Someone took the phone / מישהו לקח את הטלפון" · (HE gloss "גנבו לי את הטלפון.") — `phrase.lost.phone-stolen` — ❌ wrong
-  3. EN "🛂 The passport is lost / הדרכון אבד" · FR "🛂 The passport is lost / הדרכון אבד" · ES "🛂 The passport is lost / הדרכון אבד" · (HE gloss "איבדתי את הדרכון.") — `phrase.emerg.lost-passport` — ✅ accepted
-- Tests: phrase.emerg.lost-passport
-- Explanation shown after answering: none — a correct match locks both tiles under a shared number and speaks the answer; a miss shakes, shows ✕ and clears (no penalty)
-
-### M25-Q08 — quick-reply (step 10, round 1 of 5)
-
-- Prompt displayed: "Making the report — what do you answer?" / "מדווחים — מה עונים?"
-- Audio played: EN "Hello. How can I help you?" · FR "Bonjour. Comment puis-je vous aider ?" · ES "Hola. ¿En qué puedo ayudarle?"
-- Meaning of the audio (HE): "שלום. איך אפשר לעזור?"
-- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
-- Choices:
-  1. EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono." · (HE gloss "גנבו לי את הטלפון.") — `phrase.lost.phone-stolen` — ✅ accepted
-  2. EN "On the bus this morning." · FR "Dans le bus, ce matin." · ES "En el autobús, esta mañana." · (HE gloss "באוטובוס, הבוקר.") — `phrase.lost.on-the-bus` — ❌ wrong
-  3. EN "Yes, I have my passport." · FR "Oui, j’ai mon passeport." · ES "Sí, tengo mi pasaporte." · (HE gloss "כן, יש לי את הדרכון.") — `phrase.lost.have-passport` — ❌ wrong
-- Tests: phrase.lost.phone-stolen
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M25-Q09 — quick-reply (step 10, round 2 of 5)
+### M25-Q02 — visual-match (step 4, round 1 of 1)
 
-- Prompt displayed: "Making the report — what do you answer?" / "מדווחים — מה עונים?"
-- Audio played: EN "Where did it happen?" · FR "Ça s’est passé où ?" · ES "¿Dónde ha ocurrido?"
-- Meaning of the audio (HE): "איפה זה קרה?"
+- Prompt displayed: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → ? / 👮 Police → ? ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 🔎 What are they asking you? Listen — and tap." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → ? / 👮 משטרה → ? ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 🔎 מה שואלים אותך? שמע — והקש."
+- Audio played: EN "Did you lose it?" · FR "Vous l’avez perdu ?" · ES "¿Lo ha perdido?"
+- Meaning of the audio (HE): "איבדת אותו?"
+- Buttons show: a 3×3 board of 2 tiles (same in every language); positions shuffled once per step; the sentence and its translation appear only AFTER the tap
+- Choices:
+  1. "🔍 “If you lost it — it fell, or you forgot it” / “אם איבדת אותו — נפל או נשכח”" — no sentence id — ✅ accepted
+  2. "🏃 “If someone took it” / “אם מישהו לקח אותו”" — no sentence id — ❌ wrong
+- Tests: (no sentence id — not recorded)
+- Explanation shown after answering: after the tap: the spoken line and its translation
+
+### M25-Q03 — quick-reply (step 5, round 1 of 1)
+
+- Prompt displayed: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → ? / 👮 Police → ? ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 🔎 Lost or stolen? You’re not sure — but you have an idea." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → ? / 👮 משטרה → ? ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 🔎 אבד או נגנב? אתה לא בטוח — אבל יש לך מחשבה."
+- Audio played: EN "Did you lose it?" · FR "Vous l’avez perdu ?" · ES "¿Lo ha perdido?"
+- Meaning of the audio (HE): "איבדת אותו?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
-  1. EN "On the bus this morning." · FR "Dans le bus, ce matin." · ES "En el autobús, esta mañana." · (HE gloss "באוטובוס, הבוקר.") — `phrase.lost.on-the-bus` — ✅ accepted
-  2. EN "Yes, I want to report it." · FR "Oui, je veux faire une déclaration." · ES "Sí, quiero denunciarlo." · (HE gloss "כן, אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ❌ wrong
-  3. EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono." · (HE gloss "גנבו לי את הטלפון.") — `phrase.lost.phone-stolen` — ❌ wrong
-- Tests: phrase.lost.on-the-bus
+  1. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ✅ accepted
+  2. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ❌ wrong
+- Tests: phrase.lost.was-stolen
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M25-Q10 — quick-reply (step 10, round 3 of 5)
+### M25-Q04 — quick-reply (step 7, round 1 of 1)
 
-- Prompt displayed: "Making the report — what do you answer?" / "מדווחים — מה עונים?"
-- Audio played: EN "Do you want to report it?" · FR "Vous voulez faire une déclaration ?" · ES "¿Quiere denunciarlo?"
-- Meaning of the audio (HE): "אתה רוצה לדווח על זה?"
-- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
-- Choices:
-  1. EN "Yes, I want to report it." · FR "Oui, je veux faire une déclaration." · ES "Sí, quiero denunciarlo." · (HE gloss "כן, אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ✅ accepted
-  2. EN "On the bus this morning." · FR "Dans le bus, ce matin." · ES "En el autobús, esta mañana." · (HE gloss "באוטובוס, הבוקר.") — `phrase.lost.on-the-bus` — ❌ wrong
-  3. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong
-- Tests: phrase.lost.want-report
-- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
-
-### M25-Q11 — quick-reply (step 10, round 4 of 5)
-
-- Prompt displayed: "Making the report — what do you answer?" / "מדווחים — מה עונים?"
+- Prompt displayed: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → maybe stolen / 👮 Police → ? ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 💬 What do you ask?" / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → אולי נגנב / 👮 משטרה → ? ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 💬 מה אתה שואל?"
 - Audio played: EN "You should go to the police." · FR "Vous devriez aller à la police." · ES "Debería ir a la policía."
 - Meaning of the audio (HE): "כדאי לך ללכת למשטרה."
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ✅ accepted
-  2. EN "Yes, I want to report it." · FR "Oui, je veux faire une déclaration." · ES "Sí, quiero denunciarlo." · (HE gloss "כן, אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ❌ wrong
-  3. EN "Yes, I have my passport." · FR "Oui, j’ai mon passeport." · ES "Sí, tengo mi pasaporte." · (HE gloss "כן, יש לי את הדרכון.") — `phrase.lost.have-passport` — ❌ wrong
+  2. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ❌ wrong
+  3. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ❌ wrong
 - Tests: phrase.lost.where-police
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M25-Q12 — quick-reply (step 10, round 5 of 5)
+### M25-Q05 — quick-reply (step 9, round 1 of 1)
 
-- Prompt displayed: "Making the report — what do you answer?" / "מדווחים — מה עונים?"
-- Audio played: EN "Do you have your passport?" · FR "Vous avez votre passeport ?" · ES "¿Tiene su pasaporte?"
-- Meaning of the audio (HE): "יש לך את הדרכון?"
+- Prompt displayed: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → maybe stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 👮 The officer is ready to help. What happened?" / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → אולי נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 👮 השוטר מוכן לעזור. מה קרה?"
+- Audio played: EN "Hello. How can I help you?" · FR "Bonjour. Comment puis-je vous aider ?" · ES "Hola. ¿En qué puedo ayudarle?"
+- Meaning of the audio (HE): "שלום. איך אפשר לעזור?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
-  1. EN "Yes, I have my passport." · FR "Oui, j’ai mon passeport." · ES "Sí, tengo mi pasaporte." · (HE gloss "כן, יש לי את הדרכון.") — `phrase.lost.have-passport` — ✅ accepted
-  2. EN "On the bus this morning." · FR "Dans le bus, ce matin." · ES "En el autobús, esta mañana." · (HE gloss "באוטובוס, הבוקר.") — `phrase.lost.on-the-bus` — ❌ wrong
-  3. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong
-- Tests: phrase.lost.have-passport
+  1. EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono." · (HE gloss "גנבו לי את הטלפון.") — `phrase.lost.phone-stolen` — ✅ accepted
+  2. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong
+  3. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ❌ wrong
+- Tests: phrase.lost.phone-stolen
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M25-Q13 — swap-it (step 11, round 1 of 3)
+### M25-Q06 — quick-reply (step 10, round 1 of 1)
 
-- Prompt displayed: "Finish the sentence" / "השלם את המשפט" — cue 👛 "Your wallet is not in your bag" / "הארנק לא בתיק" — frame EN "I can't find my ___." · FR "Je ne trouve pas mon ___." · ES "No encuentro mi ___."
-- Audio played: EN "(nothing before the tap; the completed sentence is spoken after it)" · FR "(same)" · ES "(same)"
-- Meaning of the audio (HE): —
-- Buttons show: the SLOT VALUES in the target language (shown here as "value → completed sentence"); order shuffled; a "wrong" value still produces and speaks a real sentence, with its translation
+- Prompt displayed: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 📍 Now the details. What do you answer?" / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 📍 עכשיו הפרטים. מה אתה עונה?"
+- Audio played: EN "Where did it happen?" · FR "Ça s’est passé où ?" · ES "¿Dónde ha ocurrido?"
+- Meaning of the audio (HE): "איפה זה קרה?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
-  1. EN "wallet → I can't find my wallet." · FR "portefeuille → Je ne trouve pas mon portefeuille." · ES "cartera → No encuentro mi cartera." · (HE gloss "אני לא מוצא את הארנק שלי.") — `phrase.lost.cant-find-wallet` — ✅ accepted
-  2. EN "phone → I can't find my phone." · FR "téléphone → Je ne trouve pas mon téléphone." · ES "teléfono → No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — no sentence id — ❌ wrong
-  3. EN "passport → I can't find my passport." · FR "passeport → Je ne trouve pas mon passeport." · ES "pasaporte → No encuentro mi pasaporte." · (HE gloss "אני לא מוצא את הדרכון שלי.") — no sentence id — ❌ wrong
-- Tests: phrase.lost.cant-find-wallet
-- Explanation shown after answering: after the tap: the completed sentence, spoken, with its translation
+  1. EN "On the bus this morning." · FR "Dans le bus, ce matin." · ES "En el autobús, esta mañana." · (HE gloss "באוטובוס, הבוקר.") — `phrase.lost.on-the-bus` — ✅ accepted
+  2. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong
+  3. EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono." · (HE gloss "גנבו לי את הטלפון.") — `phrase.lost.phone-stolen` — ❌ wrong
+- Tests: phrase.lost.on-the-bus
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M25-Q14 — swap-it (step 11, round 2 of 3)
+### M25-Q07 — visual-match (step 11, round 1 of 1)
 
-- Prompt displayed: "Finish the sentence" / "השלם את המשפט" — cue 🛂 "Your passport is lost" / "הדרכון אבד" — frame EN "I lost my ___." · FR "J’ai perdu mon ___." · ES "He perdido mi ___."
-- Audio played: EN "(nothing before the tap; the completed sentence is spoken after it)" · FR "(same)" · ES "(same)"
-- Meaning of the audio (HE): —
-- Buttons show: the SLOT VALUES in the target language (shown here as "value → completed sentence"); order shuffled; a "wrong" value still produces and speaks a real sentence, with its translation
+- Prompt displayed: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → on the bus / 🌅 When → this morning / 📝 Report → ? / 🪪 Passport → ? ¦ 📝 What is the officer asking? Listen — and tap." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → באוטובוס / 🌅 מתי → הבוקר / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 📝 מה השוטר שואל? שמע — והקש."
+- Audio played: EN "Do you want to report it?" · FR "Vous voulez faire une déclaration ?" · ES "¿Quiere denunciarlo?"
+- Meaning of the audio (HE): "אתה רוצה לדווח על זה?"
+- Buttons show: a 3×3 board of 2 tiles (same in every language); positions shuffled once per step; the sentence and its translation appear only AFTER the tap
 - Choices:
-  1. EN "passport → I lost my passport." · FR "passeport → J’ai perdu mon passeport." · ES "pasaporte → He perdido mi pasaporte." · (HE gloss "איבדתי את הדרכון.") — `phrase.emerg.lost-passport` — ✅ accepted
-  2. EN "phone → I lost my phone." · FR "téléphone → J’ai perdu mon téléphone." · ES "teléfono → He perdido mi teléfono." · (HE gloss "איבדתי את הטלפון.") — no sentence id — ❌ wrong
-  3. EN "wallet → I lost my wallet." · FR "portefeuille → J’ai perdu mon portefeuille." · ES "cartera → He perdido mi cartera." · (HE gloss "איבדתי את הארנק.") — no sentence id — ❌ wrong
-- Tests: phrase.emerg.lost-passport
-- Explanation shown after answering: after the tap: the completed sentence, spoken, with its translation
-
-### M25-Q15 — swap-it (step 11, round 3 of 3)
-
-- Prompt displayed: "Finish the sentence" / "השלם את המשפט" — cue 📱 "Your phone is lost" / "הטלפון אבד" — frame EN "I lost my ___." · FR "J’ai perdu mon ___." · ES "He perdido mi ___."
-- Audio played: EN "(nothing before the tap; the completed sentence is spoken after it)" · FR "(same)" · ES "(same)"
-- Meaning of the audio (HE): —
-- Buttons show: the SLOT VALUES in the target language (shown here as "value → completed sentence"); order shuffled; a "wrong" value still produces and speaks a real sentence, with its translation
-- Choices:
-  1. EN "phone → I lost my phone." · FR "téléphone → J’ai perdu mon téléphone." · ES "teléfono → He perdido mi teléfono." · (HE gloss "איבדתי את הטלפון.") — no sentence id — ✅ accepted
-  2. EN "wallet → I lost my wallet." · FR "portefeuille → J’ai perdu mon portefeuille." · ES "cartera → He perdido mi cartera." · (HE gloss "איבדתי את הארנק.") — no sentence id — ❌ wrong
-  3. EN "passport → I lost my passport." · FR "passeport → J’ai perdu mon passeport." · ES "pasaporte → He perdido mi pasaporte." · (HE gloss "איבדתי את הדרכון.") — no sentence id — ❌ wrong
+  1. "📝 “If you want to make an official report” / “אם אתה רוצה להגיש דיווח רשמי”" — no sentence id — ✅ accepted
+  2. "🔍 “If you want to look for your phone again” / “אם אתה רוצה לחפש שוב את הטלפון”" — no sentence id — ❌ wrong
 - Tests: (no sentence id — not recorded)
-- Explanation shown after answering: after the tap: the completed sentence, spoken, with its translation
+- Explanation shown after answering: after the tap: the spoken line and its translation
 
-### M25-Q25 — quick-reply (step 17, round 1 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
+### M25-Q08 — quick-reply (step 12, round 1 of 1)
+
+- Prompt displayed: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → on the bus / 🌅 When → this morning / 📝 Report → ? / 🪪 Passport → ? ¦ 📝 What do you answer?" / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → באוטובוס / 🌅 מתי → הבוקר / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 📝 מה אתה עונה?"
+- Audio played: EN "Do you want to report it?" · FR "Vous voulez faire une déclaration ?" · ES "¿Quiere denunciarlo?"
+- Meaning of the audio (HE): "אתה רוצה לדווח על זה?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "I want to report it." · FR "Je veux faire une déclaration." · ES "Quiero denunciarlo." · (HE gloss "אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ✅ accepted
+  2. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong
+  3. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ❌ wrong
+- Tests: phrase.lost.want-report
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M25-Q17 — quick-reply (step 16, round 1 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "Are you okay?" · FR "Ça va ?" · ES "¿Está bien?"
 - Meaning of the audio (HE): "הכל בסדר?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
-  1. EN "No. I can't find my phone." · FR "Non. Je ne trouve pas mon téléphone." · ES "No. No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ✅ accepted
-  2. EN "Yes, I have my passport." · FR "Oui, j’ai mon passeport." · ES "Sí, tengo mi pasaporte." · (HE gloss "כן, יש לי את הדרכון.") — `phrase.lost.have-passport` — ❌ wrong
-  3. EN "Yes, I want to report it." · FR "Oui, je veux faire une déclaration." · ES "Sí, quiero denunciarlo." · (HE gloss "כן, אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ❌ wrong
+  1. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ✅ accepted
+  2. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ❌ wrong
+  3. EN "I want to report it." · FR "Je veux faire une déclaration." · ES "Quiero denunciarlo." · (HE gloss "אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ❌ wrong
 - Tests: phrase.lost.cant-find
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M25-Q26 — quick-reply (step 17, round 2 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
+### M25-Q18 — quick-reply (step 16, round 2 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
+
+- Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
+- Audio played: EN "Did you lose it?" · FR "Vous l’avez perdu ?" · ES "¿Lo ha perdido?"
+- Meaning of the audio (HE): "איבדת אותו?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ✅ accepted
+  2. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong
+  3. EN "I want to report it." · FR "Je veux faire une déclaration." · ES "Quiero denunciarlo." · (HE gloss "אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ❌ wrong
+- Tests: phrase.lost.was-stolen
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M25-Q19 — quick-reply (step 16, round 3 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "You should go to the police." · FR "Vous devriez aller à la police." · ES "Debería ir a la policía."
@@ -24202,12 +24140,12 @@ No meaning quiz in this mission.
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ✅ accepted
-  2. EN "On the bus this morning." · FR "Dans le bus, ce matin." · ES "En el autobús, esta mañana." · (HE gloss "באוטובוס, הבוקר.") — `phrase.lost.on-the-bus` — ❌ wrong
-  3. EN "Yes, I have my passport." · FR "Oui, j’ai mon passeport." · ES "Sí, tengo mi pasaporte." · (HE gloss "כן, יש לי את הדרכון.") — `phrase.lost.have-passport` — ❌ wrong
+  2. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ❌ wrong
+  3. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ❌ wrong
 - Tests: phrase.lost.where-police
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M25-Q27 — quick-reply (step 17, round 3 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
+### M25-Q20 — quick-reply (step 16, round 4 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "Hello. How can I help you?" · FR "Bonjour. Comment puis-je vous aider ?" · ES "Hola. ¿En qué puedo ayudarle?"
@@ -24215,21 +24153,86 @@ No meaning quiz in this mission.
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono." · (HE gloss "גנבו לי את הטלפון.") — `phrase.lost.phone-stolen` — ✅ accepted
-  2. EN "Yes, I want to report it." · FR "Oui, je veux faire une déclaration." · ES "Sí, quiero denunciarlo." · (HE gloss "כן, אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ❌ wrong
-  3. EN "On the bus this morning." · FR "Dans le bus, ce matin." · ES "En el autobús, esta mañana." · (HE gloss "באוטובוס, הבוקר.") — `phrase.lost.on-the-bus` — ❌ wrong
+  2. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong
+  3. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ❌ wrong
 - Tests: phrase.lost.phone-stolen
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M25-Q28 — quick-reply (step 17, round 4 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
+### M25-Q21 — quick-reply (step 16, round 5 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "Do you want to report it?" · FR "Vous voulez faire une déclaration ?" · ES "¿Quiere denunciarlo?"
 - Meaning of the audio (HE): "אתה רוצה לדווח על זה?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
-  1. EN "Yes, I want to report it." · FR "Oui, je veux faire une déclaration." · ES "Sí, quiero denunciarlo." · (HE gloss "כן, אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ✅ accepted
+  1. EN "I want to report it." · FR "Je veux faire une déclaration." · ES "Quiero denunciarlo." · (HE gloss "אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ✅ accepted
+  2. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ❌ wrong
+  3. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong
+- Tests: phrase.lost.want-report
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M25-Q22 — quick-reply (step 18, round 1 of 5)
+
+- Prompt displayed: "📁 ANOTHER CASE — 🏖️ yesterday, at the beach. 🎯 Another day, another case: follow it and answer." / "📁 מקרה אחר — 🏖️ אתמול, בחוף. 🎯 יום אחר, מקרה אחר: עקוב ותענה."
+- Audio played: EN "Is everything okay?" · FR "Tout va bien ?" · ES "¿Va todo bien?"
+- Meaning of the audio (HE): "הכל בסדר?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ✅ accepted
+  2. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ❌ wrong
+  3. EN "I want to report it." · FR "Je veux faire une déclaration." · ES "Quiero denunciarlo." · (HE gloss "אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ❌ wrong
+- Tests: phrase.lost.cant-find
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M25-Q23 — quick-reply (step 18, round 2 of 5)
+
+- Prompt displayed: "📁 ANOTHER CASE — 🏖️ yesterday, at the beach. 🎯 Another day, another case: follow it and answer." / "📁 מקרה אחר — 🏖️ אתמול, בחוף. 🎯 יום אחר, מקרה אחר: עקוב ותענה."
+- Audio played: EN "Did you lose your phone?" · FR "Vous avez perdu votre téléphone ?" · ES "¿Ha perdido su teléfono?"
+- Meaning of the audio (HE): "איבדת את הטלפון שלך?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ✅ accepted
   2. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong
-  3. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ❌ wrong
+  3. EN "I want to report it." · FR "Je veux faire une déclaration." · ES "Quiero denunciarlo." · (HE gloss "אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ❌ wrong
+- Tests: phrase.lost.was-stolen
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M25-Q24 — quick-reply (step 18, round 3 of 5)
+
+- Prompt displayed: "📁 ANOTHER CASE — 🏖️ yesterday, at the beach. 🎯 Another day, another case: follow it and answer." / "📁 מקרה אחר — 🏖️ אתמול, בחוף. 🎯 יום אחר, מקרה אחר: עקוב ותענה."
+- Audio played: EN "There's a police station near here." · FR "Il y a un commissariat tout près." · ES "Hay una comisaría cerca de aquí."
+- Meaning of the audio (HE): "יש תחנת משטרה קרוב לכאן."
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ✅ accepted
+  2. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ❌ wrong
+  3. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ❌ wrong
+- Tests: phrase.lost.where-police
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M25-Q25 — quick-reply (step 18, round 4 of 5)
+
+- Prompt displayed: "📁 ANOTHER CASE — 🏖️ yesterday, at the beach. 🎯 Another day, another case: follow it and answer." / "📁 מקרה אחר — 🏖️ אתמול, בחוף. 🎯 יום אחר, מקרה אחר: עקוב ותענה."
+- Audio played: EN "And where did it happen?" · FR "Et ça s’est passé où ?" · ES "¿Y dónde ha ocurrido?"
+- Meaning of the audio (HE): "ואיפה זה קרה?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "At the beach yesterday." · FR "À la plage, hier." · ES "En la playa, ayer." · (HE gloss "באוטובוס, הבוקר.") — `phrase.lost.on-the-bus` — ✅ accepted
+  2. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong
+  3. EN "I want to report it." · FR "Je veux faire une déclaration." · ES "Quiero denunciarlo." · (HE gloss "אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ❌ wrong
+- Tests: phrase.lost.on-the-bus
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M25-Q26 — quick-reply (step 18, round 5 of 5)
+
+- Prompt displayed: "📁 ANOTHER CASE — 🏖️ yesterday, at the beach. 🎯 Another day, another case: follow it and answer." / "📁 מקרה אחר — 🏖️ אתמול, בחוף. 🎯 יום אחר, מקרה אחר: עקוב ותענה."
+- Audio played: EN "And do you want to report it?" · FR "Et vous voulez faire une déclaration ?" · ES "¿Y quiere denunciarlo?"
+- Meaning of the audio (HE): "ואתה רוצה לדווח על זה?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "I want to report it." · FR "Je veux faire une déclaration." · ES "Quiero denunciarlo." · (HE gloss "אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ✅ accepted
+  2. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ❌ wrong
+  3. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong
 - Tests: phrase.lost.want-report
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
@@ -24248,6 +24251,16 @@ No meaning quiz in this mission.
     - FR: Non. Je ne trouve pas mon téléphone.
     - ES: No. No encuentro mi teléfono.
     - HE: לא. אני לא מוצא את הטלפון שלי.
+  - choice 2 — ❌ WRONG → m2 — `phrase.lost.was-stolen`
+    - EN: I think it was stolen.
+    - FR: Je pense qu’on me l’a volé.
+    - ES: Creo que me lo han robado.
+    - HE: אני חושב שגנבו לי אותו.
+- **m2** · NPC · slow (TTS rate 0.75) · off the happy path → c2
+  - EN: Are you okay?
+  - FR: Ça va ?
+  - ES: ¿Está bien?
+  - HE: הכל בסדר?
 - **n3** · NPC · normal (TTS rate 0.95) → c4
   - EN: Did you lose it?
   - FR: Vous l’avez perdu ?
@@ -24259,6 +24272,16 @@ No meaning quiz in this mission.
     - FR: Je ne sais pas. Je pense qu’on me l’a volé.
     - ES: No lo sé. Creo que me lo han robado.
     - HE: אני לא יודע. אני חושב שגנבו לי אותו.
+  - choice 2 — ❌ WRONG → m4 — `phrase.lost.where-police`
+    - EN: Where is the police station?
+    - FR: Où est le commissariat ?
+    - ES: ¿Dónde está la comisaría?
+    - HE: איפה תחנת המשטרה?
+- **m4** · NPC · slow (TTS rate 0.75) · off the happy path → c4
+  - EN: Did you lose it?
+  - FR: Vous l’avez perdu ?
+  - ES: ¿Lo ha perdido?
+  - HE: איבדת אותו?
 - **n5** · NPC · normal (TTS rate 0.95) → c6
   - EN: You should go to the police.
   - FR: Vous devriez aller à la police.
@@ -24270,6 +24293,16 @@ No meaning quiz in this mission.
     - FR: Où est le commissariat ?
     - ES: ¿Dónde está la comisaría?
     - HE: איפה תחנת המשטרה?
+  - choice 2 — ❌ WRONG → m6 — `phrase.lost.cant-find`
+    - EN: I can't find my phone.
+    - FR: Je ne trouve pas mon téléphone.
+    - ES: No encuentro mi teléfono.
+    - HE: אני לא מוצא את הטלפון שלי.
+- **m6** · NPC · slow (TTS rate 0.75) · off the happy path → c6
+  - EN: You should go to the police.
+  - FR: Vous devriez aller à la police.
+  - ES: Debería ir a la policía.
+  - HE: כדאי לך ללכת למשטרה.
 - **n7** · NPC · normal (TTS rate 0.95) → c8
   - EN: It's near here, on the left.
   - FR: C’est tout près, à gauche.
@@ -24281,6 +24314,16 @@ No meaning quiz in this mission.
     - FR: Merci !
     - ES: ¡Gracias!
     - HE: תודה!
+  - choice 2 — ❌ WRONG → m8 — `phrase.lost.where-police`
+    - EN: Where is the police station?
+    - FR: Où est le commissariat ?
+    - ES: ¿Dónde está la comisaría?
+    - HE: איפה תחנת המשטרה?
+- **m8** · NPC · slow (TTS rate 0.75) · off the happy path → c8
+  - EN: It's near here, on the left.
+  - FR: C’est tout près, à gauche.
+  - ES: Está cerca de aquí, a la izquierda.
+  - HE: זה קרוב, משמאל.
 - **n9** · NPC · normal (TTS rate 0.95) · END of scene
   - EN: Good luck!
   - FR: Bonne chance !
@@ -24321,6 +24364,16 @@ No meaning quiz in this mission.
     - FR: On m’a volé mon téléphone.
     - ES: Me han robado el teléfono.
     - HE: גנבו לי את הטלפון.
+  - choice 2 — ❌ WRONG → m2 — `phrase.lost.where-police`
+    - EN: Where is the police station?
+    - FR: Où est le commissariat ?
+    - ES: ¿Dónde está la comisaría?
+    - HE: איפה תחנת המשטרה?
+- **m2** · NPC · slow (TTS rate 0.75) · off the happy path → c2
+  - EN: Hello. How can I help you?
+  - FR: Bonjour. Comment puis-je vous aider ?
+  - ES: Hola. ¿En qué puedo ayudarle?
+  - HE: שלום. איך אפשר לעזור?
 - **n3** · NPC · fast (TTS rate 1.08) → c4
   - EN: Where did it happen?
   - FR: Ça s’est passé où ?
@@ -24332,22 +24385,26 @@ No meaning quiz in this mission.
     - FR: Dans le bus, ce matin.
     - ES: En el autobús, esta mañana.
     - HE: באוטובוס, הבוקר.
-  - choice 2 — 🛟 accepted — conversation-help tool → r4 — `phrase.recovery.what-mean`
+  - choice 2 — ❌ WRONG → m4 — `phrase.lost.want-report`
+    - EN: I want to report it.
+    - FR: Je veux faire une déclaration.
+    - ES: Quiero denunciarlo.
+    - HE: אני רוצה לדווח על זה.
+  - choice 3 — 🛟 accepted — conversation-help tool → r4 — `phrase.recovery.what-mean`
     - EN: What does that mean?
     - FR: Qu’est-ce que ça veut dire ?
     - ES: ¿Qué significa eso?
     - HE: מה זה אומר?
-- **r4** · NPC · slow (TTS rate 0.75) · off the happy path → c4b
-  - EN: Your phone. Where — was it?
-  - FR: Votre téléphone. Où — était-il ?
-  - ES: Su teléfono. ¿Dónde — estaba?
-  - HE: הטלפון שלך. איפה — הוא היה?
-- **c4b** · LEARNER choice screen · off the happy path
-  - choice 1 — ✅ accepted → n5 — `phrase.lost.on-the-bus`
-    - EN: On the bus this morning.
-    - FR: Dans le bus, ce matin.
-    - ES: En el autobús, esta mañana.
-    - HE: באוטובוס, הבוקר.
+- **m4** · NPC · slow (TTS rate 0.75) · off the happy path → c4
+  - EN: Where did it happen?
+  - FR: Ça s’est passé où ?
+  - ES: ¿Dónde ha ocurrido?
+  - HE: איפה זה קרה?
+- **r4** · NPC · slow (TTS rate 0.75) · off the happy path → c4
+  - EN: Where did it happen?
+  - FR: Ça s’est passé où ?
+  - ES: ¿Dónde ha ocurrido?
+  - HE: איפה זה קרה?
 - **n5** · NPC · normal (TTS rate 0.95) → c6
   - EN: Do you want to report it?
   - FR: Vous voulez faire une déclaration ?
@@ -24359,6 +24416,16 @@ No meaning quiz in this mission.
     - FR: Oui, je veux faire une déclaration.
     - ES: Sí, quiero denunciarlo.
     - HE: כן, אני רוצה לדווח על זה.
+  - choice 2 — ❌ WRONG → m6 — `phrase.lost.on-the-bus`
+    - EN: On the bus this morning.
+    - FR: Dans le bus, ce matin.
+    - ES: En el autobús, esta mañana.
+    - HE: באוטובוס, הבוקר.
+- **m6** · NPC · slow (TTS rate 0.75) · off the happy path → c6
+  - EN: Do you want to report it?
+  - FR: Vous voulez faire une déclaration ?
+  - ES: ¿Quiere denunciarlo?
+  - HE: אתה רוצה לדווח על זה?
 - **n7** · NPC · normal (TTS rate 0.95) → c8
   - EN: Do you have your passport?
   - FR: Vous avez votre passeport ?
@@ -24370,6 +24437,16 @@ No meaning quiz in this mission.
     - FR: Oui, j’ai mon passeport.
     - ES: Sí, tengo mi pasaporte.
     - HE: כן, יש לי את הדרכון.
+  - choice 2 — ❌ WRONG → m8 — `phrase.lost.phone-stolen`
+    - EN: My phone was stolen.
+    - FR: On m’a volé mon téléphone.
+    - ES: Me han robado el teléfono.
+    - HE: גנבו לי את הטלפון.
+- **m8** · NPC · slow (TTS rate 0.75) · off the happy path → c8
+  - EN: Do you have your passport?
+  - FR: Vous avez votre passeport ?
+  - ES: ¿Tiene su pasaporte?
+  - HE: יש לך את הדרכון?
 - **n9** · NPC · normal (TTS rate 0.95) · END of scene
   - EN: Okay. Let's start the report.
   - FR: D’accord. On commence la déclaration.
@@ -24401,7 +24478,7 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 
 ## Learner choice screens
 
-### M25-Q16 — dialogue-choice (step 12, scene "asking-for-help" · node c2)
+### M25-Q09 — dialogue-choice (step 14, scene "asking-for-help" · node c2)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Are you okay?" · FR "Ça va ?" · ES "¿Está bien?"
@@ -24409,10 +24486,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "No. I can't find my phone." · FR "Non. Je ne trouve pas mon téléphone." · ES "No. No encuentro mi teléfono." · (HE gloss "לא. אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ✅ accepted → n3
-- Tests: phrase.lost.cant-find
+  2. EN "I think it was stolen." · FR "Je pense qu’on me l’a volé." · ES "Creo que me lo han robado." · (HE gloss "אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ❌ wrong → m2
+- Tests: phrase.lost.cant-find, phrase.lost.was-stolen
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M25-Q17 — dialogue-choice (step 12, scene "asking-for-help" · node c4)
+### M25-Q10 — dialogue-choice (step 14, scene "asking-for-help" · node c4)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Did you lose it?" · FR "Vous l’avez perdu ?" · ES "¿Lo ha perdido?"
@@ -24420,10 +24498,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "I don't know. I think it was stolen." · FR "Je ne sais pas. Je pense qu’on me l’a volé." · ES "No lo sé. Creo que me lo han robado." · (HE gloss "אני לא יודע. אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen` — ✅ accepted → n5
-- Tests: phrase.lost.was-stolen
+  2. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong → m4
+- Tests: phrase.lost.was-stolen, phrase.lost.where-police
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M25-Q18 — dialogue-choice (step 12, scene "asking-for-help" · node c6)
+### M25-Q11 — dialogue-choice (step 14, scene "asking-for-help" · node c6)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "You should go to the police." · FR "Vous devriez aller à la police." · ES "Debería ir a la policía."
@@ -24431,10 +24510,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ✅ accepted → n7
-- Tests: phrase.lost.where-police
+  2. EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono." · (HE gloss "אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find` — ❌ wrong → m6
+- Tests: phrase.lost.where-police, phrase.lost.cant-find
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M25-Q19 — dialogue-choice (step 12, scene "asking-for-help" · node c8)
+### M25-Q12 — dialogue-choice (step 14, scene "asking-for-help" · node c8)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "It's near here, on the left." · FR "C’est tout près, à gauche." · ES "Está cerca de aquí, a la izquierda."
@@ -24442,10 +24522,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "Thank you!" · FR "Merci !" · ES "¡Gracias!" · (HE gloss "תודה!") — `phrase.recovery.thank-you` — ✅ accepted → n9
-- Tests: phrase.recovery.thank-you
+  2. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong → m8
+- Tests: phrase.recovery.thank-you, phrase.lost.where-police
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M25-Q20 — dialogue-choice (step 14, scene "police-station" · node c2)
+### M25-Q13 — dialogue-choice (step 15, scene "police-station" · node c2)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Hello. How can I help you?" · FR "Bonjour. Comment puis-je vous aider ?" · ES "Hola. ¿En qué puedo ayudarle?"
@@ -24453,10 +24534,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono." · (HE gloss "גנבו לי את הטלפון.") — `phrase.lost.phone-stolen` — ✅ accepted → n3
-- Tests: phrase.lost.phone-stolen
+  2. EN "Where is the police station?" · FR "Où est le commissariat ?" · ES "¿Dónde está la comisaría?" · (HE gloss "איפה תחנת המשטרה?") — `phrase.lost.where-police` — ❌ wrong → m2
+- Tests: phrase.lost.phone-stolen, phrase.lost.where-police
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M25-Q21 — dialogue-choice (step 14, scene "police-station" · node c4)
+### M25-Q14 — dialogue-choice (step 15, scene "police-station" · node c4)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Where did it happen?" · FR "Ça s’est passé où ?" · ES "¿Dónde ha ocurrido?"
@@ -24464,22 +24546,12 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "On the bus this morning." · FR "Dans le bus, ce matin." · ES "En el autobús, esta mañana." · (HE gloss "באוטובוס, הבוקר.") — `phrase.lost.on-the-bus` — ✅ accepted → n5
-  2. EN "What does that mean?" · FR "Qu’est-ce que ça veut dire ?" · ES "¿Qué significa eso?" · (HE gloss "מה זה אומר?") — `phrase.recovery.what-mean` — ✅ accepted → r4
-- Tests: phrase.lost.on-the-bus, phrase.recovery.what-mean
+  2. EN "I want to report it." · FR "Je veux faire une déclaration." · ES "Quiero denunciarlo." · (HE gloss "אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ❌ wrong → m4
+  3. EN "What does that mean?" · FR "Qu’est-ce que ça veut dire ?" · ES "¿Qué significa eso?" · (HE gloss "מה זה אומר?") — `phrase.recovery.what-mean` — ✅ accepted → r4
+- Tests: phrase.lost.on-the-bus, phrase.lost.want-report, phrase.recovery.what-mean
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M25-Q22 — dialogue-choice (step 14, scene "police-station" · node c4b)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Your phone. Where — was it?" · FR "Votre téléphone. Où — était-il ?" · ES "Su teléfono. ¿Dónde — estaba?"
-- Meaning of the audio (HE): "הטלפון שלך. איפה — הוא היה?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "On the bus this morning." · FR "Dans le bus, ce matin." · ES "En el autobús, esta mañana." · (HE gloss "באוטובוס, הבוקר.") — `phrase.lost.on-the-bus` — ✅ accepted → n5
-- Tests: phrase.lost.on-the-bus
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M25-Q23 — dialogue-choice (step 14, scene "police-station" · node c6)
+### M25-Q15 — dialogue-choice (step 15, scene "police-station" · node c6)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Do you want to report it?" · FR "Vous voulez faire une déclaration ?" · ES "¿Quiere denunciarlo?"
@@ -24487,10 +24559,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "Yes, I want to report it." · FR "Oui, je veux faire une déclaration." · ES "Sí, quiero denunciarlo." · (HE gloss "כן, אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ✅ accepted → n7
-- Tests: phrase.lost.want-report
+  2. EN "On the bus this morning." · FR "Dans le bus, ce matin." · ES "En el autobús, esta mañana." · (HE gloss "באוטובוס, הבוקר.") — `phrase.lost.on-the-bus` — ❌ wrong → m6
+- Tests: phrase.lost.want-report, phrase.lost.on-the-bus
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M25-Q24 — dialogue-choice (step 14, scene "police-station" · node c8)
+### M25-Q16 — dialogue-choice (step 15, scene "police-station" · node c8)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Do you have your passport?" · FR "Vous avez votre passeport ?" · ES "¿Tiene su pasaporte?"
@@ -24498,54 +24571,70 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "Yes, I have my passport." · FR "Oui, j’ai mon passeport." · ES "Sí, tengo mi pasaporte." · (HE gloss "כן, יש לי את הדרכון.") — `phrase.lost.have-passport` — ✅ accepted → n9
-- Tests: phrase.lost.have-passport
+  2. EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono." · (HE gloss "גנבו לי את הטלפון.") — `phrase.lost.phone-stolen` — ❌ wrong → m8
+- Tests: phrase.lost.have-passport, phrase.lost.phone-stolen
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
 ## Recovery tools in this mission
 
-Toolkit phrases bundled into this mission's sentence list: `phrase.recovery.thank-you` "Thank you!" · `phrase.recovery.what-mean` "What does that mean?" · `phrase.recovery.slowly` "Please speak slowly.".
+Toolkit phrases bundled into this mission's sentence list: `phrase.recovery.thank-you` "Thank you!" · `phrase.recovery.what-mean` "What does that mean?".
 
 Where a conversation-help tool can be selected, and what happens:
 
-- Scene `police-station`, c4 — `phrase.recovery.what-mean` "What does that mean?" ("מה זה אומר?") — after NPC "Where did it happen?" → r4: NPC "Your phone. Where — was it?" (slow) → r4 → c4b → rejoins the happy path at n5. Counts as success (recorded as "pass"); no feedback card — the dialogue simply continues.
+- Scene `police-station`, c4 — `phrase.recovery.what-mean` "What does that mean?" ("מה זה אומר?") — after NPC "Where did it happen?" → r4: NPC "Where did it happen?" (slow) → r4 → rejoins the happy path at c4. Counts as success (recorded as "pass"); no feedback card — the dialogue simply continues.
 
 ## Wrong answer branches
 
-None — no choice in this mission is marked wrong.
+8 reachable wrong-answer branch(es):
 
+- Scene `asking-for-help`, c2 — after NPC "Are you okay?"
+  - Wrong choice: "I think it was stolen." ("אני חושב שגנבו לי אותו.") — `phrase.lost.was-stolen`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("No. I can't find my phone."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m2): "Are you okay?" — HE "הכל בסדר?"
+  - Then: m2 → rejoins the happy path at c2. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `asking-for-help`, c4 — after NPC "Did you lose it?"
+  - Wrong choice: "Where is the police station?" ("איפה תחנת המשטרה?") — `phrase.lost.where-police`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("I don't know. I think it was stolen."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m4): "Did you lose it?" — HE "איבדת אותו?"
+  - Then: m4 → rejoins the happy path at c4. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `asking-for-help`, c6 — after NPC "You should go to the police."
+  - Wrong choice: "I can't find my phone." ("אני לא מוצא את הטלפון שלי.") — `phrase.lost.cant-find`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Where is the police station?"), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m6): "You should go to the police." — HE "כדאי לך ללכת למשטרה."
+  - Then: m6 → rejoins the happy path at c6. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `asking-for-help`, c8 — after NPC "It's near here, on the left."
+  - Wrong choice: "Where is the police station?" ("איפה תחנת המשטרה?") — `phrase.lost.where-police`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Thank you!"), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m8): "It's near here, on the left." — HE "זה קרוב, משמאל."
+  - Then: m8 → rejoins the happy path at c8. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `police-station`, c2 — after NPC "Hello. How can I help you?"
+  - Wrong choice: "Where is the police station?" ("איפה תחנת המשטרה?") — `phrase.lost.where-police`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("My phone was stolen."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m2): "Hello. How can I help you?" — HE "שלום. איך אפשר לעזור?"
+  - Then: m2 → rejoins the happy path at c2. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `police-station`, c4 — after NPC "Where did it happen?"
+  - Wrong choice: "I want to report it." ("אני רוצה לדווח על זה.") — `phrase.lost.want-report`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("On the bus this morning."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m4): "Where did it happen?" — HE "איפה זה קרה?"
+  - Then: m4 → rejoins the happy path at c4. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `police-station`, c6 — after NPC "Do you want to report it?"
+  - Wrong choice: "On the bus this morning." ("באוטובוס, הבוקר.") — `phrase.lost.on-the-bus`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Yes, I want to report it."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m6): "Do you want to report it?" — HE "אתה רוצה לדווח על זה?"
+  - Then: m6 → rejoins the happy path at c6. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `police-station`, c8 — after NPC "Do you have your passport?"
+  - Wrong choice: "My phone was stolen." ("גנבו לי את הטלפון.") — `phrase.lost.phone-stolen`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Yes, I have my passport."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m8): "Do you have your passport?" — HE "יש לך את הדרכון?"
+  - Then: m8 → rejoins the happy path at c8. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
 
 ## Sentence review
 
-Step 16. 8 sentences, in this fixed order. Each is played automatically (TTS), shown with its translation and tip; buttons: 🔊 "Hear again" / "לשמוע שוב" and Next. No speaking prompt, no grading, no scoring; nothing is recorded.
-
-1. `phrase.lost.cant-find` — I can't find my phone. — אני לא מוצא את הטלפון שלי.
-2. `phrase.lost.phone-stolen` — My phone was stolen. — גנבו לי את הטלפון.
-3. `phrase.emerg.lost-passport` — I lost my passport. — איבדתי את הדרכון.
-4. `phrase.lost.where-police` — Where is the police station? — איפה תחנת המשטרה?
-5. `phrase.lost.on-the-bus` — On the bus this morning. — באוטובוס, הבוקר.
-6. `phrase.lost.want-report` — Yes, I want to report it. — כן, אני רוצה לדווח על זה.
-7. `reply.lost.where-happen` — Where did it happen? — איפה זה קרה?
-8. `reply.lost.want-to-report` — Do you want to report it? — אתה רוצה לדווח על זה?
+No sentence-review step in this mission.
 
 ## Cold open / ambush
 
-### M25-Q29 — cold-open (step 19, single prompt · mode: recovery)
-
-- Prompt displayed: "Heads up: a fast one is coming. Use a tool." / "שים לב: מגיע משפט מהיר. השתמש בכלי."
-- Audio played: EN "Okay. Was it here, near the station, or on the bus this morning? And do you have your passport?" · FR "D’accord. C’était ici, près de la gare, ou dans le bus ce matin ? Et vous avez votre passeport ?" · ES "De acuerdo. ¿Estaba aquí, cerca de la estación, o en el autobús esta mañana? ¿Y tiene su pasaporte?"
-- Meaning of the audio (HE): "בסדר. זה היה כאן, ליד התחנה, או באוטובוס הבוקר? ויש לך את הדרכון?"
-- Buttons show: TARGET-LANGUAGE text of the two sentences; only the conversation-help tool carries 🛟; order shuffled
-- Choices:
-  1. EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · (HE gloss "דבר לאט, בבקשה.") — `phrase.recovery.slowly` — ✅ accepted
-  2. EN "Yes, I want to report it." · FR "Oui, je veux faire une déclaration." · ES "Sí, quiero denunciarlo." · (HE gloss "כן, אני רוצה לדווח על זה.") — `phrase.lost.want-report` — ❌ wrong
-- Tests: phrase.recovery.slowly
-- Explanation shown after answering: generic: “Please speak slowly.” means “דבר לאט, בבקשה.”.
-
-- Flow: screen shows ⚡ and "Heads up: a fast one is coming. Use a tool." / "שים לב: מגיע משפט מהיר. השתמש בכלי." with one button 👂 "I'm ready" / "אני מוכן"; on tap the line is spoken at TTS rate 1.12 and printed small; two shuffled buttons appear; 🔊 "Hear again" / "לשמוע שוב" replays at 0.85.
-- Success criterion: picking the accepted sentence. A wrong pick shows the feedback card (what you heard + translation, your answer, the sentence that fit) with Try again / Continue; Continue proceeds either way. Response time is recorded.
-- Recovery options offered: yes (see choices)
-- Receipt shown next: "Two questions at once, fast — and you asked for it slowly. In a report you do not guess: you ask again." / "שתי שאלות ברצף, מהר — וביקשת לאט. בדיווח לא מנחשים: שואלים שוב."
-- Potential new-language exposure: NO — every English word of the line appears in a sentence or dialogue line of Missions 01–25
+No cold open in this mission.
 
 ## Swap-in / variable content
 
@@ -24554,47 +24643,39 @@ The runtime has NO slot-substitution mechanism: no sentence is generated with a 
 No choice screen offers two accepted non-toolkit lines.
 
 
-Learner sentences taught beside the dialogue (not a line in any scene):
+Every learner sentence of this mission is a line in a scene.
 
-- `phrase.emerg.lost-passport` — I lost my passport.
-- `phrase.lost.cant-find-wallet` — I can't find my wallet.
 
 ## Receipts (proof cards)
 
-- Step 8: "You recognize the questions you will be asked: where it happened, and whether you want to report it." / "אתה מזהה את השאלות שישאלו אותך: איפה זה קרה, ואם אתה רוצה לדווח."
-- Step 13: "You explained what happened and asked where the police are." / "הסברת מה קרה ושאלת איפה המשטרה."
-- Step 15: "You reported it: what was stolen, where, and that you want to report it. You have a script for this too." / "דיווחת במשטרה: מה נגנב, איפה, ושאתה רוצה לדווח. יש לך תסריט גם לזה."
-- Step 18: "Lost or stolen, help, report — in a row, at normal speed. You said what happened and answered what you were asked." / "אבד או נגנב, עזרה, דיווח — ברצף ובקצב רגיל. אמרת מה קרה וענית על מה ששאלו."
-- Step 20: "Two questions at once, fast — and you asked for it slowly. In a report you do not guess: you ask again." / "שתי שאלות ברצף, מהר — וביקשת לאט. בדיווח לא מנחשים: שואלים שוב."
+- Step 13: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → on the bus / 🌅 When → this morning / 📝 Report → yes / 🪪 Passport → ? ¦ 🪪 Only the passport is left. Now both conversations." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → באוטובוס / 🌅 מתי → הבוקר / 📝 דיווח → כן / 🪪 דרכון → ? ¦ 🪪 נשאר רק הדרכון. עכשיו שתי השיחות."
+- Step 19: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → on the bus / 🌅 When → this morning / 📝 Report → yes / 🪪 Passport → yes ¦ ✅ CASE STARTED — you said what happened, found the police and opened a report. In another case too." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → באוטובוס / 🌅 מתי → הבוקר / 📝 דיווח → כן / 🪪 דרכון → כן ¦ ✅ התיק נפתח — אמרת מה קרה, מצאת את המשטרה ופתחת דיווח. וגם במקרה אחר."
 
 ## Audit Metadata — DO NOT FIX YET
 
-- Learner-production sentences: 9
-- Receptive (expected-reply) sentences: 5
-- Toolkit phrases bundled: 3
-- Key-sentence steps: 5
-- Expected-reply/listening items: 4
+- Learner-production sentences: 7
+- Receptive (expected-reply) sentences: 7
+- Toolkit phrases bundled: 2
+- Key-sentence steps: 0
+- Expected-reply/listening items: 0
 - Questions/quizzes (meaning quiz): 0
-- Active-practice questions (quick reply / visual match / swap it / mini map / match pairs / sentence builder): 15
-- Active retrieval opportunities (quick-reply rounds + swap rounds + match pairs + sentence-builder rounds + dialogue screens with a real choice): 16
-- One-button dialogue screens: 8
+- Active-practice questions (quick reply / visual match / swap it / mini map / match pairs / sentence builder): 18
+- Active retrieval opportunities (quick-reply rounds + swap rounds + match pairs + sentence-builder rounds + dialogue screens with a real choice): 24
+- One-button dialogue screens: 0
 - Learner sentences never actively retrieved: 0
-- Dialogue learner choices (screens): 9
-- Wrong-answer branches: 0
-- Cold-open prompts: 1
+- Dialogue learner choices (screens): 8
+- Wrong-answer branches: 8
+- Cold-open prompts: 0
 - Recovery opportunities: 1
-- Vocabulary pre-items: 0
+- Vocabulary pre-items: 11
 - Swap variants (extra accepted lines): 0
-- Sentences in review: 8
-- Total interactive questions: 29 (answer choices: 69)
-- Approximate total learner interactions: 42 (questions + key sentences + review cards + word-intro screen)
+- Sentences in review: 0
+- Total interactive questions: 26 (answer choices: 67)
+- Approximate total learner interactions: 27 (questions + key sentences + review cards + word-intro screen)
 
-### AUTO-FLAG — requires human review (4)
+### AUTO-FLAG — requires human review (0)
 
-- AUTO-FLAG — NPC question never trained for comprehension (no expected-reply sentence matches it): scene "asking-for-help" n1 — “Are you okay?”
-- AUTO-FLAG — NPC question never trained for comprehension (no expected-reply sentence matches it): scene "police-station" n1 — “Hello. How can I help you?”
-- AUTO-FLAG — 9 of 9 choice screens have NO wrong option (every button is accepted): asking-for-help/c2, asking-for-help/c4, asking-for-help/c6, asking-for-help/c8, police-station/c2, police-station/c4, police-station/c4b, police-station/c6, police-station/c8.
-- AUTO-FLAG — 8 choice screens offer exactly ONE button (no decision): asking-for-help/c2, asking-for-help/c4, asking-for-help/c6, asking-for-help/c8, police-station/c2, police-station/c4b, police-station/c6, police-station/c8.
+None raised by the mechanical checks.
 
 ---
 
@@ -24815,7 +24896,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: cold-open correct option (step 16); dialogue choice pharmacy/c1 (accepted)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -25638,7 +25719,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: dialogue choice emergency/c8 (accepted)
 
 ## Expected replies / listening items
@@ -26403,7 +26484,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: dialogue choice ns-diner/c4 (accepted)
 
 ## Expected replies / listening items
@@ -27340,7 +27421,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: dialogue choice dr-pay/c4 (accepted)
 
 ## Expected replies / listening items
@@ -28525,7 +28606,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 25, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
 - Exercised here as: dialogue choice fin-taxi/c6 (accepted); dialogue choice fin-evening/c2 (accepted)
 
 ### Sentence: `phrase.recovery.repeat`
@@ -29680,7 +29761,7 @@ Every learner sentence of this mission is a line in a scene.
 | 22 Fixing Problems | 18 (10 / 8 / 0) | 0 | 0 | 0 | 16 | 10 | 0 | 0 | 0 | 19 words | 0 | 26 | 1 |
 | 23 Opinions, Feelings & Reactions | 16 (9 / 7 / 0) | 0 | 0 | 0 | 17 | 7 | 0 | 0 | 0 | 14 words | 0 | 24 | 2 |
 | 24 CHECKPOINT: City & Conversation | 24 (24 / 0 / 0) | 0 | 0 | 0 | 0 | 0 | 16 | 0 | 0 | no | 0 | 0 | 20 |
-| 25 Lost / Stolen / Police | 17 (9 / 5 / 3) | 4 | 4 | 0 | 15 | 9 | 8 | 1 | 1 | no | 0 | 29 | 4 |
+| 25 Lost / Stolen / Police | 16 (7 / 7 / 2) | 0 | 0 | 0 | 18 | 8 | 0 | 1 | 0 | 11 words | 0 | 26 | 0 |
 | 26 Pharmacy & Health | 15 (6 / 6 / 3) | 3 | 3 | 0 | 14 | 8 | 4 | 2 | 1 | no | 1 | 26 | 5 |
 | 27 Emergency | 15 (8 / 6 / 1) | 4 | 4 | 0 | 11 | 6 | 4 | 1 | 0 | no | 1 | 21 | 4 |
 | 28 No Subtitles | 22 (20 / 0 / 2) | 0 | 0 | 0 | 0 | 12 | 0 | 2 | 0 | no | 0 | 12 | 9 |
@@ -29831,15 +29912,13 @@ Every learner-production sentence id of the Core, in order of first appearance. 
 | `phrase.opin.lets-do-it` | Okay, let's do it. | 23 | 24 | 0 | 1 / 0 | 5 | 0 | 0 | yes | no |  |
 | `phrase.opin.of-course` | Of course! | 23 | 30 | 0 | 0 / 1 | 0 | 0 | 0 | yes | no |  |
 | `phrase.opin.dont-like-it` | I don't like it. | 23 | 30 | 0 | 0 / 1 | 0 | 0 | 0 | yes | no |  |
-| `phrase.lost.cant-find` | I can't find my phone. | 25 | — | 1 | 1 / 0 | 3 | 0 | 1 | no | no |  |
-| `phrase.lost.was-stolen` | I think it was stolen. | 25 | — | 0 | 1 / 0 | 0 | 0 | 0 | no | no |  |
-| `phrase.lost.where-police` | Where is the police station? | 25 | — | 1 | 1 / 0 | 5 | 0 | 1 | no | no |  |
-| `phrase.lost.phone-stolen` | My phone was stolen. | 25 | — | 1 | 1 / 0 | 4 | 0 | 1 | no | no |  |
-| `phrase.lost.on-the-bus` | On the bus this morning. | 25 | — | 0 | 2 / 0 | 6 | 0 | 1 | no | no |  |
-| `phrase.lost.want-report` | Yes, I want to report it. | 25 | — | 1 | 1 / 0 | 6 | 1 | 1 | no | no |  |
-| `phrase.lost.have-passport` | Yes, I have my passport. | 25 | — | 0 | 1 / 0 | 5 | 0 | 0 | no | no |  |
-| `phrase.emerg.lost-passport` | I lost my passport. | 25 | — | 1 | 0 / 0 | 2 | 0 | 1 | no | no |  |
-| `phrase.lost.cant-find-wallet` | I can't find my wallet. | 25 | — | 0 | 0 / 0 | 1 | 0 | 0 | no | no |  |
+| `phrase.lost.cant-find` | I can't find my phone. | 25 | — | 0 | 1 / 1 | 10 | 0 | 0 | no | no |  |
+| `phrase.lost.was-stolen` | I think it was stolen. | 25 | — | 0 | 1 / 1 | 11 | 0 | 0 | no | no |  |
+| `phrase.lost.where-police` | Where is the police station? | 25 | — | 0 | 1 / 3 | 12 | 0 | 0 | no | no |  |
+| `phrase.lost.phone-stolen` | My phone was stolen. | 25 | — | 0 | 1 / 1 | 3 | 0 | 0 | no | no |  |
+| `phrase.lost.on-the-bus` | On the bus this morning. | 25 | — | 0 | 1 / 1 | 2 | 0 | 0 | no | no |  |
+| `phrase.lost.want-report` | I want to report it. | 25 | — | 0 | 1 / 1 | 8 | 0 | 0 | no | no |  |
+| `phrase.lost.have-passport` | Yes, I have my passport. | 25 | — | 0 | 1 / 0 | 0 | 0 | 0 | no | no |  |
 | `phrase.pharm.headache` | I have a headache. | 26 | — | 1 | 2 / 0 | 5 | 0 | 1 | no | no |  |
 | `phrase.pharm.something-for` | Do you have something for a cold? | 26 | — | 1 | 1 / 0 | 3 | 0 | 1 | no | no |  |
 | `phrase.pharm.how-often` | How often do I take it? | 26 | — | 1 | 2 / 0 | 6 | 0 | 1 | no | no |  |
@@ -29855,7 +29934,7 @@ Every learner-production sentence id of the Core, in order of first appearance. 
 | `phrase.emerg.call-police` | Call the police! | 27 | — | 1 | 0 / 0 | 4 | 0 | 1 | no | no |  |
 | `phrase.emerg.where-hospital` | Where is the hospital? | 27 | — | 0 | 0 / 0 | 2 | 0 | 0 | no | no |  |
 
-Learner-production sentence ids: 159. With 0 active retrieval opportunities: 2.
+Learner-production sentence ids: 157. With 0 active retrieval opportunities: 2.
 
 # NPC Comprehension Coverage
 
@@ -30025,11 +30104,13 @@ Every expected-reply sentence id. "Quick response" does not exist as an exercise
 | `reply.opin.free-at-six` | It's free. But it starts at six in the morning. | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.opin.heat-coming` | It's because of the heat. Are you coming? | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.opin.come-on` | Come on — it's only two hours, and it's free. | 23 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.lost.are-you-okay` | Are you okay? | 25 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.lost.did-you-lose-it` | Did you lose it? | 25 | — | no | 0 / 0 | 0 / 0 | no | yes |
-| `reply.lost.go-to-police` | You should go to the police. | 25 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.lost.where-happen` | Where did it happen? | 25 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.lost.want-to-report` | Do you want to report it? | 25 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.lost.have-passport-q` | Do you have your passport? | 25 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
+| `reply.lost.go-to-police` | You should go to the police. | 25 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.lost.how-can-i-help` | Hello. How can I help you? | 25 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.lost.where-happen` | Where did it happen? | 25 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.lost.want-to-report` | Do you want to report it? | 25 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.lost.have-passport-q` | Do you have your passport? | 25 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.pharm.whats-matter` | What's the matter? | 26 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
 | `reply.pharm.take-twice` | Take this twice a day. | 26 | — | no | 0 / 0 | 0 / 0 | no | **no** |
 | `reply.pharm.after-meals` | After meals. | 26 | — | no | 0 / 0 | 0 / 0 | no | yes |
@@ -30083,8 +30164,6 @@ Happy-path NPC lines containing a question, for which the mission has no expecte
 | 24 | cold-hostel / n5 | So, where are you going next? |
 | 24 | cold-hostel / n7 | Wow! How long will you be there? |
 | 24 | cold-hostel / n11 | Me? I'm going home. Are you coming? |
-| 25 | asking-for-help / n1 | Are you okay? |
-| 25 | police-station / n1 | Hello. How can I help you? |
 | 26 | pharmacy / n4 | Is there anything else you need? |
 | 27 | emergency / n5 | Do you need an ambulance or the police? |
 | 28 | ns-transit / n1 | Hello! Where to? |
@@ -30126,7 +30205,7 @@ Happy-path NPC lines containing a question, for which the mission has no expecte
 | 30 | fin-evening / n1 | Good evening! Is everything okay with your room? And breakfast tomorrow — is seven okay for you? |
 | 30 | fin-evening / n3 | Perfect. And how was your day? |
 
-Total: 76.
+Total: 74.
 
 # Complete Existing Question Bank
 
@@ -36897,248 +36976,228 @@ No questions.
 
 ## Mission 25 — Lost / Stolen / Police
 
-**M25-Q01** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (1/4)
-- Audio: Where did it happen? — (איפה זה קרה?)
-- A: איפה זה קרה? / Where did it happen? ✅
-- B: אתה רוצה לדווח על זה? / Do you want to report it?
-- C: יש לך את הדרכון? / Do you have your passport?
-- Correct: Where did it happen?
-- Tests: reply.lost.where-happen
-
-**M25-Q02** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (2/4)
-- Audio: Do you want to report it? — (אתה רוצה לדווח על זה?)
-- A: אתה רוצה לדווח על זה? / Do you want to report it? ✅
-- B: איפה זה קרה? / Where did it happen?
-- C: יש לך את הדרכון? / Do you have your passport?
-- Correct: Do you want to report it?
-- Tests: reply.lost.want-to-report
-
-**M25-Q03** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (3/4)
-- Audio: Do you have your passport? — (יש לך את הדרכון?)
-- A: יש לך את הדרכון? / Do you have your passport? ✅
-- B: איפה זה קרה? / Where did it happen?
-- C: אתה רוצה לדווח על זה? / Do you want to report it?
-- Correct: Do you have your passport?
-- Tests: reply.lost.have-passport-q
-
-**M25-Q04** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (4/4)
-- Audio: You should go to the police. — (כדאי לך ללכת למשטרה.)
-- A: כדאי לך ללכת למשטרה. / You should go to the police. ✅
-- B: איפה זה קרה? / Where did it happen?
-- C: אתה רוצה לדווח על זה? / Do you want to report it?
-- Correct: You should go to the police.
-- Tests: reply.lost.go-to-police
-
-**M25-Q05** — match-pairs
-- Prompt: "What happened? Match each sentence to its situation" / "מה קרה? התאם כל משפט למצב" — tile to match (target language, no translation): EN "I can't find my phone." · FR "Je ne trouve pas mon téléphone." · ES "No encuentro mi teléfono."
-- Audio: I can't find my phone. — (אני לא מוצא את הטלפון שלי.)
-- A: 🔍 Looking — it is not there / מחפש — ולא מוצא ✅
-- B: 🏃 Someone took the phone / מישהו לקח את הטלפון
-- C: 🛂 The passport is lost / הדרכון אבד
-- Correct: 🔍 Looking — it is not there / מחפש — ולא מוצא
+**M25-Q01** — quick-reply
+- Prompt: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → ? / ⚠️ Lost or stolen → ? / 👮 Police → ? ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 🙋 Someone sees something is wrong. What do you say?" / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → ? / ⚠️ אבד או נגנב → ? / 👮 משטרה → ? ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 🙋 מישהו שם לב שמשהו לא בסדר. מה אתה אומר?"
+- Audio: Are you okay? — (הכל בסדר?)
+- A: I can't find my phone. ✅
+- B: I think it was stolen.
+- Correct: I can't find my phone.
 - Tests: phrase.lost.cant-find
 
-**M25-Q06** — match-pairs
-- Prompt: "What happened? Match each sentence to its situation" / "מה קרה? התאם כל משפט למצב" — tile to match (target language, no translation): EN "My phone was stolen." · FR "On m’a volé mon téléphone." · ES "Me han robado el teléfono."
-- Audio: My phone was stolen. — (גנבו לי את הטלפון.)
-- A: 🔍 Looking — it is not there / מחפש — ולא מוצא
-- B: 🏃 Someone took the phone / מישהו לקח את הטלפון ✅
-- C: 🛂 The passport is lost / הדרכון אבד
-- Correct: 🏃 Someone took the phone / מישהו לקח את הטלפון
-- Tests: phrase.lost.phone-stolen
+**M25-Q02** — visual-match
+- Prompt: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → ? / 👮 Police → ? ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 🔎 What are they asking you? Listen — and tap." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → ? / 👮 משטרה → ? ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 🔎 מה שואלים אותך? שמע — והקש."
+- Audio: Did you lose it? — (איבדת אותו?)
+- A: 🔍 “If you lost it — it fell, or you forgot it” / “אם איבדת אותו — נפל או נשכח” ✅
+- B: 🏃 “If someone took it” / “אם מישהו לקח אותו”
+- Correct: 🔍 “If you lost it — it fell, or you forgot it” / “אם איבדת אותו — נפל או נשכח”
+- Tests: (no sentence id — not recorded)
 
-**M25-Q07** — match-pairs
-- Prompt: "What happened? Match each sentence to its situation" / "מה קרה? התאם כל משפט למצב" — tile to match (target language, no translation): EN "I lost my passport." · FR "J’ai perdu mon passeport." · ES "He perdido mi pasaporte."
-- Audio: I lost my passport. — (איבדתי את הדרכון.)
-- A: 🔍 Looking — it is not there / מחפש — ולא מוצא
-- B: 🏃 Someone took the phone / מישהו לקח את הטלפון
-- C: 🛂 The passport is lost / הדרכון אבד ✅
-- Correct: 🛂 The passport is lost / הדרכון אבד
-- Tests: phrase.emerg.lost-passport
+**M25-Q03** — quick-reply
+- Prompt: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → ? / 👮 Police → ? ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 🔎 Lost or stolen? You’re not sure — but you have an idea." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → ? / 👮 משטרה → ? ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 🔎 אבד או נגנב? אתה לא בטוח — אבל יש לך מחשבה."
+- Audio: Did you lose it? — (איבדת אותו?)
+- A: I think it was stolen. ✅
+- B: I can't find my phone.
+- Correct: I think it was stolen.
+- Tests: phrase.lost.was-stolen
 
-**M25-Q08** — quick-reply
-- Prompt: "Making the report — what do you answer?" / "מדווחים — מה עונים?"
+**M25-Q04** — quick-reply
+- Prompt: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → maybe stolen / 👮 Police → ? ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 💬 What do you ask?" / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → אולי נגנב / 👮 משטרה → ? ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 💬 מה אתה שואל?"
+- Audio: You should go to the police. — (כדאי לך ללכת למשטרה.)
+- A: Where is the police station? ✅
+- B: I can't find my phone.
+- C: I think it was stolen.
+- Correct: Where is the police station?
+- Tests: phrase.lost.where-police
+
+**M25-Q05** — quick-reply
+- Prompt: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → maybe stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 👮 The officer is ready to help. What happened?" / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → אולי נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 👮 השוטר מוכן לעזור. מה קרה?"
 - Audio: Hello. How can I help you? — (שלום. איך אפשר לעזור?)
 - A: My phone was stolen. ✅
-- B: On the bus this morning.
-- C: Yes, I have my passport.
+- B: Where is the police station?
+- C: I think it was stolen.
 - Correct: My phone was stolen.
 - Tests: phrase.lost.phone-stolen
 
-**M25-Q09** — quick-reply
-- Prompt: "Making the report — what do you answer?" / "מדווחים — מה עונים?"
+**M25-Q06** — quick-reply
+- Prompt: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → ? / 🌅 When → ? / 📝 Report → ? / 🪪 Passport → ? ¦ 📍 Now the details. What do you answer?" / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → ? / 🌅 מתי → ? / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 📍 עכשיו הפרטים. מה אתה עונה?"
 - Audio: Where did it happen? — (איפה זה קרה?)
 - A: On the bus this morning. ✅
-- B: Yes, I want to report it.
+- B: Where is the police station?
 - C: My phone was stolen.
 - Correct: On the bus this morning.
 - Tests: phrase.lost.on-the-bus
 
-**M25-Q10** — quick-reply
-- Prompt: "Making the report — what do you answer?" / "מדווחים — מה עונים?"
+**M25-Q07** — visual-match
+- Prompt: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → on the bus / 🌅 When → this morning / 📝 Report → ? / 🪪 Passport → ? ¦ 📝 What is the officer asking? Listen — and tap." / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → באוטובוס / 🌅 מתי → הבוקר / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 📝 מה השוטר שואל? שמע — והקש."
 - Audio: Do you want to report it? — (אתה רוצה לדווח על זה?)
-- A: Yes, I want to report it. ✅
-- B: On the bus this morning.
-- C: Where is the police station?
-- Correct: Yes, I want to report it.
-- Tests: phrase.lost.want-report
-
-**M25-Q11** — quick-reply
-- Prompt: "Making the report — what do you answer?" / "מדווחים — מה עונים?"
-- Audio: You should go to the police. — (כדאי לך ללכת למשטרה.)
-- A: Where is the police station? ✅
-- B: Yes, I want to report it.
-- C: Yes, I have my passport.
-- Correct: Where is the police station?
-- Tests: phrase.lost.where-police
-
-**M25-Q12** — quick-reply
-- Prompt: "Making the report — what do you answer?" / "מדווחים — מה עונים?"
-- Audio: Do you have your passport? — (יש לך את הדרכון?)
-- A: Yes, I have my passport. ✅
-- B: On the bus this morning.
-- C: Where is the police station?
-- Correct: Yes, I have my passport.
-- Tests: phrase.lost.have-passport
-
-**M25-Q13** — swap-it
-- Prompt: "Finish the sentence" / "השלם את המשפט" — cue 👛 "Your wallet is not in your bag" / "הארנק לא בתיק" — frame EN "I can't find my ___." · FR "Je ne trouve pas mon ___." · ES "No encuentro mi ___."
-- Audio: (nothing before the tap; the completed sentence is spoken after it) — ()
-- A: wallet → I can't find my wallet. ✅
-- B: phone → I can't find my phone.
-- C: passport → I can't find my passport.
-- Correct: wallet → I can't find my wallet.
-- Tests: phrase.lost.cant-find-wallet
-
-**M25-Q14** — swap-it
-- Prompt: "Finish the sentence" / "השלם את המשפט" — cue 🛂 "Your passport is lost" / "הדרכון אבד" — frame EN "I lost my ___." · FR "J’ai perdu mon ___." · ES "He perdido mi ___."
-- Audio: (nothing before the tap; the completed sentence is spoken after it) — ()
-- A: passport → I lost my passport. ✅
-- B: phone → I lost my phone.
-- C: wallet → I lost my wallet.
-- Correct: passport → I lost my passport.
-- Tests: phrase.emerg.lost-passport
-
-**M25-Q15** — swap-it
-- Prompt: "Finish the sentence" / "השלם את המשפט" — cue 📱 "Your phone is lost" / "הטלפון אבד" — frame EN "I lost my ___." · FR "J’ai perdu mon ___." · ES "He perdido mi ___."
-- Audio: (nothing before the tap; the completed sentence is spoken after it) — ()
-- A: phone → I lost my phone. ✅
-- B: wallet → I lost my wallet.
-- C: passport → I lost my passport.
-- Correct: phone → I lost my phone.
+- A: 📝 “If you want to make an official report” / “אם אתה רוצה להגיש דיווח רשמי” ✅
+- B: 🔍 “If you want to look for your phone again” / “אם אתה רוצה לחפש שוב את הטלפון”
+- Correct: 📝 “If you want to make an official report” / “אם אתה רוצה להגיש דיווח רשמי”
 - Tests: (no sentence id — not recorded)
 
-**M25-Q16** — dialogue-choice
+**M25-Q08** — quick-reply
+- Prompt: "📁 CASE FILE ¦ 🔎 What happened: 📱 Phone → missing / ⚠️ Lost or stolen → stolen / 👮 Police → near · on the left ‖ 📋 The report: 📍 Where → on the bus / 🌅 When → this morning / 📝 Report → ? / 🪪 Passport → ? ¦ 📝 What do you answer?" / "📁 תיק ¦ 🔎 מה קרה: 📱 טלפון → חסר / ⚠️ אבד או נגנב → נגנב / 👮 משטרה → קרוב · משמאל ‖ 📋 הדיווח: 📍 איפה → באוטובוס / 🌅 מתי → הבוקר / 📝 דיווח → ? / 🪪 דרכון → ? ¦ 📝 מה אתה עונה?"
+- Audio: Do you want to report it? — (אתה רוצה לדווח על זה?)
+- A: I want to report it. ✅
+- B: Where is the police station?
+- C: I can't find my phone.
+- Correct: I want to report it.
+- Tests: phrase.lost.want-report
+
+**M25-Q09** — dialogue-choice
 - Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio: Are you okay? — (הכל בסדר?)
 - A: No. I can't find my phone. ✅
+- B: I think it was stolen.
 - Correct: No. I can't find my phone.
-- Tests: phrase.lost.cant-find
+- Tests: phrase.lost.cant-find, phrase.lost.was-stolen
 
-**M25-Q17** — dialogue-choice
+**M25-Q10** — dialogue-choice
 - Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio: Did you lose it? — (איבדת אותו?)
 - A: I don't know. I think it was stolen. ✅
+- B: Where is the police station?
 - Correct: I don't know. I think it was stolen.
-- Tests: phrase.lost.was-stolen
+- Tests: phrase.lost.was-stolen, phrase.lost.where-police
 
-**M25-Q18** — dialogue-choice
+**M25-Q11** — dialogue-choice
 - Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio: You should go to the police. — (כדאי לך ללכת למשטרה.)
 - A: Where is the police station? ✅
+- B: I can't find my phone.
 - Correct: Where is the police station?
-- Tests: phrase.lost.where-police
+- Tests: phrase.lost.where-police, phrase.lost.cant-find
 
-**M25-Q19** — dialogue-choice
+**M25-Q12** — dialogue-choice
 - Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio: It's near here, on the left. — (זה קרוב, משמאל.)
 - A: Thank you! ✅
+- B: Where is the police station?
 - Correct: Thank you!
-- Tests: phrase.recovery.thank-you
+- Tests: phrase.recovery.thank-you, phrase.lost.where-police
 
-**M25-Q20** — dialogue-choice
+**M25-Q13** — dialogue-choice
 - Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio: Hello. How can I help you? — (שלום. איך אפשר לעזור?)
 - A: My phone was stolen. ✅
+- B: Where is the police station?
 - Correct: My phone was stolen.
-- Tests: phrase.lost.phone-stolen
+- Tests: phrase.lost.phone-stolen, phrase.lost.where-police
 
-**M25-Q21** — dialogue-choice
+**M25-Q14** — dialogue-choice
 - Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio: Where did it happen? — (איפה זה קרה?)
 - A: On the bus this morning. ✅
-- B: What does that mean? ✅
+- B: I want to report it.
+- C: What does that mean? ✅
 - Correct: On the bus this morning. | What does that mean?
-- Tests: phrase.lost.on-the-bus, phrase.recovery.what-mean
+- Tests: phrase.lost.on-the-bus, phrase.lost.want-report, phrase.recovery.what-mean
 
-**M25-Q22** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Your phone. Where — was it? — (הטלפון שלך. איפה — הוא היה?)
-- A: On the bus this morning. ✅
-- Correct: On the bus this morning.
-- Tests: phrase.lost.on-the-bus
-
-**M25-Q23** — dialogue-choice
+**M25-Q15** — dialogue-choice
 - Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio: Do you want to report it? — (אתה רוצה לדווח על זה?)
 - A: Yes, I want to report it. ✅
+- B: On the bus this morning.
 - Correct: Yes, I want to report it.
-- Tests: phrase.lost.want-report
+- Tests: phrase.lost.want-report, phrase.lost.on-the-bus
 
-**M25-Q24** — dialogue-choice
+**M25-Q16** — dialogue-choice
 - Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio: Do you have your passport? — (יש לך את הדרכון?)
 - A: Yes, I have my passport. ✅
+- B: My phone was stolen.
 - Correct: Yes, I have my passport.
-- Tests: phrase.lost.have-passport
+- Tests: phrase.lost.have-passport, phrase.lost.phone-stolen
 
-**M25-Q25** — quick-reply
+**M25-Q17** — quick-reply
 - Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio: Are you okay? — (הכל בסדר?)
-- A: No. I can't find my phone. ✅
-- B: Yes, I have my passport.
-- C: Yes, I want to report it.
-- Correct: No. I can't find my phone.
+- A: I can't find my phone. ✅
+- B: I think it was stolen.
+- C: I want to report it.
+- Correct: I can't find my phone.
 - Tests: phrase.lost.cant-find
 
-**M25-Q26** — quick-reply
+**M25-Q18** — quick-reply
+- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
+- Audio: Did you lose it? — (איבדת אותו?)
+- A: I think it was stolen. ✅
+- B: Where is the police station?
+- C: I want to report it.
+- Correct: I think it was stolen.
+- Tests: phrase.lost.was-stolen
+
+**M25-Q19** — quick-reply
 - Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio: You should go to the police. — (כדאי לך ללכת למשטרה.)
 - A: Where is the police station? ✅
-- B: On the bus this morning.
-- C: Yes, I have my passport.
+- B: I can't find my phone.
+- C: I think it was stolen.
 - Correct: Where is the police station?
 - Tests: phrase.lost.where-police
 
-**M25-Q27** — quick-reply
+**M25-Q20** — quick-reply
 - Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio: Hello. How can I help you? — (שלום. איך אפשר לעזור?)
 - A: My phone was stolen. ✅
-- B: Yes, I want to report it.
-- C: On the bus this morning.
+- B: Where is the police station?
+- C: I think it was stolen.
 - Correct: My phone was stolen.
 - Tests: phrase.lost.phone-stolen
 
-**M25-Q28** — quick-reply
+**M25-Q21** — quick-reply
 - Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio: Do you want to report it? — (אתה רוצה לדווח על זה?)
-- A: Yes, I want to report it. ✅
-- B: Where is the police station?
-- C: I can't find my phone.
-- Correct: Yes, I want to report it.
+- A: I want to report it. ✅
+- B: I can't find my phone.
+- C: Where is the police station?
+- Correct: I want to report it.
 - Tests: phrase.lost.want-report
 
-**M25-Q29** — cold-open
-- Prompt: "Heads up: a fast one is coming. Use a tool." / "שים לב: מגיע משפט מהיר. השתמש בכלי."
-- Audio: Okay. Was it here, near the station, or on the bus this morning? And do you have your passport? — (בסדר. זה היה כאן, ליד התחנה, או באוטובוס הבוקר? ויש לך את הדרכון?)
-- A: Please speak slowly. ✅
-- B: Yes, I want to report it.
-- Correct: Please speak slowly.
-- Tests: phrase.recovery.slowly
+**M25-Q22** — quick-reply
+- Prompt: "📁 ANOTHER CASE — 🏖️ yesterday, at the beach. 🎯 Another day, another case: follow it and answer." / "📁 מקרה אחר — 🏖️ אתמול, בחוף. 🎯 יום אחר, מקרה אחר: עקוב ותענה."
+- Audio: Is everything okay? — (הכל בסדר?)
+- A: I can't find my phone. ✅
+- B: I think it was stolen.
+- C: I want to report it.
+- Correct: I can't find my phone.
+- Tests: phrase.lost.cant-find
+
+**M25-Q23** — quick-reply
+- Prompt: "📁 ANOTHER CASE — 🏖️ yesterday, at the beach. 🎯 Another day, another case: follow it and answer." / "📁 מקרה אחר — 🏖️ אתמול, בחוף. 🎯 יום אחר, מקרה אחר: עקוב ותענה."
+- Audio: Did you lose your phone? — (איבדת את הטלפון שלך?)
+- A: I think it was stolen. ✅
+- B: Where is the police station?
+- C: I want to report it.
+- Correct: I think it was stolen.
+- Tests: phrase.lost.was-stolen
+
+**M25-Q24** — quick-reply
+- Prompt: "📁 ANOTHER CASE — 🏖️ yesterday, at the beach. 🎯 Another day, another case: follow it and answer." / "📁 מקרה אחר — 🏖️ אתמול, בחוף. 🎯 יום אחר, מקרה אחר: עקוב ותענה."
+- Audio: There's a police station near here. — (יש תחנת משטרה קרוב לכאן.)
+- A: Where is the police station? ✅
+- B: I can't find my phone.
+- C: I think it was stolen.
+- Correct: Where is the police station?
+- Tests: phrase.lost.where-police
+
+**M25-Q25** — quick-reply
+- Prompt: "📁 ANOTHER CASE — 🏖️ yesterday, at the beach. 🎯 Another day, another case: follow it and answer." / "📁 מקרה אחר — 🏖️ אתמול, בחוף. 🎯 יום אחר, מקרה אחר: עקוב ותענה."
+- Audio: And where did it happen? — (ואיפה זה קרה?)
+- A: At the beach yesterday. ✅
+- B: Where is the police station?
+- C: I want to report it.
+- Correct: At the beach yesterday.
+- Tests: phrase.lost.on-the-bus
+
+**M25-Q26** — quick-reply
+- Prompt: "📁 ANOTHER CASE — 🏖️ yesterday, at the beach. 🎯 Another day, another case: follow it and answer." / "📁 מקרה אחר — 🏖️ אתמול, בחוף. 🎯 יום אחר, מקרה אחר: עקוב ותענה."
+- Audio: And do you want to report it? — (ואתה רוצה לדווח על זה?)
+- A: I want to report it. ✅
+- B: I can't find my phone.
+- C: Where is the police station?
+- Correct: I want to report it.
+- Tests: phrase.lost.want-report
 
 ## Mission 26 — Pharmacy & Health
 
@@ -37938,17 +37997,17 @@ No questions.
 # Totals
 
 - Missions exported: 30
-- Learner-production sentence ids: 159
-- Expected-reply (receptive) sentence ids: 177
-- Sentence listings across missions (with reuse): 505
-- Expected-reply questions: 46
+- Learner-production sentence ids: 157
+- Expected-reply (receptive) sentence ids: 179
+- Sentence listings across missions (with reuse): 504
+- Expected-reply questions: 42
 - Meaning quizzes: 7
-- Active-practice questions: 614
-- Dialogue choice screens: 210
-- Cold opens: 3
-- Total interactive questions: 880
-- Total answer choices: 2457
-- Wrong-answer branches: 130
+- Active-practice questions: 617
+- Dialogue choice screens: 209
+- Cold opens: 2
+- Total interactive questions: 877
+- Total answer choices: 2455
+- Wrong-answer branches: 138
 - Recovery opportunities: 30
 - Learner sentences with 0 active retrieval opportunities: 2
-- Auto-flags: 196
+- Auto-flags: 192

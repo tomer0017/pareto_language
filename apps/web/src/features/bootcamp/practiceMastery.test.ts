@@ -105,17 +105,17 @@ describe('scope: only Missions 25–30 changed', () => {
   const slice = (lang: Lang, a: number, b: number): BootcampDayContent[] => BOOTCAMP_PLAN.slice(a, b).map((m) => beforeCueFreeze(MISSIONS_BY_LANG[lang]![m.day]!, lang));
   const print = (f: (lang: Lang) => unknown): Record<Lang, string> => ({ en: fnv(JSON.stringify(f('en'))), fr: fnv(JSON.stringify(f('fr'))), es: fnv(JSON.stringify(f('es'))) });
 
-  it('Missions 08–24 are pinned by their own passes since (mission08.test.ts … mission23.test.ts; Mission 24 its "should" card — practiceCity.test.ts)', async () => {
+  it('Missions 08–25 are pinned by their own passes since (mission08.test.ts … mission25.test.ts; Mission 24 its "should" card — practiceCity.test.ts)', async () => {
     const { existsSync } = await import('node:fs');
     const { fileURLToPath } = await import('node:url');
-    for (let n = 8; n <= 23; n++) expect(existsSync(fileURLToPath(new URL(`./mission${String(n).padStart(2, '0')}.test.ts`, import.meta.url))), `M${n}`).toBe(true);
+    for (const n of [...Array.from({ length: 16 }, (_, i) => i + 8), 25]) expect(existsSync(fileURLToPath(new URL(`./mission${String(n).padStart(2, '0')}.test.ts`, import.meta.url))), `M${n}`).toBe(true);
   });
-  it('the conversations of Missions 25–27 are byte-for-byte unchanged', () => {
-    expect(print((l) => slice(l, 24, 27).map((d) => d.dialogues))).toEqual({ en: '11c6f921', fr: 'e9d141b0', es: '8531d080' });
+  // Mission 25 has its own pass since (mission25.test.ts): its conversations are pinned word for word there.
+  it('the conversations of Missions 26–27 are byte-for-byte unchanged (the same value computed on the pre-Mission-25-pass tree)', () => {
+    expect(print((l) => slice(l, 25, 27).map((d) => d.dialogues))).toEqual({ en: 'b2a2c4e7', fr: '82a2818d', es: '10e481a0' });
   });
-  it('the sentences of Missions 25–27 are unchanged — one conversation-help phrase joined Mission 25 for its final challenge', () => {
-    expect(print((l) => slice(l, 24, 27).map((d) => d.items.filter((i) => !(d.day === 37 && strip(i.id) === 'phrase.recovery.slowly'))))).toEqual({ en: 'f44df283', fr: '9732faed', es: '6f3cbe39' });
-    for (const lang of LANGS) expect(mission(25, lang).items.map((i) => strip(i.id)).slice(-3), lang).toEqual(['phrase.recovery.thank-you', 'phrase.recovery.what-mean', 'phrase.recovery.slowly']);
+  it('the sentences of Missions 26–27 are unchanged (the same value computed on the pre-Mission-25-pass tree)', () => {
+    expect(print((l) => slice(l, 25, 27).map((d) => d.items))).toEqual({ en: '2b97e503', fr: '1d61a9db', es: 'b0a2c569' });
   });
   it('mission order, ids and registry keys are unchanged', () => {
     expect(BOOTCAMP_PLAN.slice(24).map((m) => `${m.id}:${m.day}`)).toEqual(['lost-stolen-police:37', 'pharmacy-health:25', 'emergency:26', 'no-subtitles:27', 'dress-rehearsal:28', 'complete-day-abroad:29']);
@@ -132,7 +132,7 @@ describe('scope: only Missions 25–30 changed', () => {
   });
   it('archived sentences stay archived: the archive still holds the same seven (plus the Mission 03 pass\'s three), none of them back in a mission', () => {
     for (const lang of LANGS) {
-      expect(RETIRED_SENTENCES[lang].filter((r) => !M15_PASS_RETIRED.includes(r.id.slice(3)) && r.retiredFrom !== 'coffee-shop' && r.retiredFrom !== 'directions' && r.retiredFrom !== 'airport-border' && r.retiredFrom !== 'taxi' && r.retiredFrom !== 'public-transport' && r.retiredFrom !== 'past-events' && r.retiredFrom !== 'future-plans' && r.retiredFrom !== 'fixing-problems' && r.retiredFrom !== 'opinions-reactions' && r.retiredFrom !== 'shopping' && r.retiredFrom !== 'hobbies-free-time' && !['reply.super.over-there', 'reply.super.sold-out'].includes(r.id.slice(3)) && !['reply.hotel.sign-here', 'reply.hotel.second-floor'].includes(r.id.slice(3))), lang).toHaveLength(7);
+      expect(RETIRED_SENTENCES[lang].filter((r) => !M15_PASS_RETIRED.includes(r.id.slice(3)) && r.retiredFrom !== 'coffee-shop' && r.retiredFrom !== 'directions' && r.retiredFrom !== 'airport-border' && r.retiredFrom !== 'taxi' && r.retiredFrom !== 'public-transport' && r.retiredFrom !== 'past-events' && r.retiredFrom !== 'future-plans' && r.retiredFrom !== 'fixing-problems' && r.retiredFrom !== 'opinions-reactions' && r.retiredFrom !== 'lost-stolen-police' && r.retiredFrom !== 'shopping' && r.retiredFrom !== 'hobbies-free-time' && !['reply.super.over-there', 'reply.super.sold-out'].includes(r.id.slice(3)) && !['reply.hotel.sign-here', 'reply.hotel.second-floor'].includes(r.id.slice(3))), lang).toHaveLength(7);
       expect(RETIRED_SENTENCES[lang].filter((r) => r.retiredFrom === 'airport-border').map((r) => r.id.slice(3)), lang).toEqual(['reply.border.passport-please']);
       expect(RETIRED_SENTENCES[lang].filter((r) => r.retiredFrom === 'taxi').map((r) => r.id.slice(3)), lang).toEqual(['reply.taxi.first-visit']);
       expect(RETIRED_SENTENCES[lang].filter((r) => r.retiredFrom === 'shopping').map((r) => r.id.slice(3)), lang).toEqual(['reply.shop.out-of-stock', 'reply.shop.on-sale', 'reply.shop.anything-else']);
@@ -305,7 +305,8 @@ describe('all three languages get the same practice, each in its own words', () 
       }),
       Object.values(day.dialogues).map((d) => [d.id, d.cold ?? false, d.audioOnly ?? false, d.nodes.map((n) => [n.id, n.who, n.next, n.fast ?? false, n.slow ?? false, n.end ?? false, (n.choices ?? []).map((c) => [strip(c.itemId), c.correct, c.next])])]),
     ];
-    for (let n = 25; n <= 30; n++) for (const lang of ['fr', 'es'] as const) expect(shape(mission(n, lang)), `${lang} M${n}`).toEqual(shape(mission(n)));
+    // (Mission 25's parity — its cards, boards and chip — is mission25.test.ts #53.)
+    for (let n = 26; n <= 30; n++) for (const lang of ['fr', 'es'] as const) expect(shape(mission(n, lang)), `${lang} M${n}`).toEqual(shape(mission(n)));
   });
   it('French and Spanish lines are not left in English', () => {
     for (let n = 25; n <= 30; n++) {
@@ -323,13 +324,15 @@ describe('all three languages get the same practice, each in its own words', () 
 describe('scaffolding decreases across the phase', () => {
   it('25–27 teach; 28–30 do not — no key sentences, word intro, expected replies, quiz, review or cold open', () => {
     for (const lang of LANGS) {
-      for (const n of [25, 26, 27]) expect(stepsOf(mission(n, lang), 'tool').length, `${lang} M${n}`).toBeGreaterThan(0);
+      // Mission 25 teaches with whole-line cards since its own pass (mission25.test.ts); 26–27 with key sentences.
+      expect(stepsOf(mission(25, lang), 'prime').length, `${lang} M25`).toBeGreaterThan(0);
+      for (const n of [26, 27]) expect(stepsOf(mission(n, lang), 'tool').length, `${lang} M${n}`).toBeGreaterThan(0);
       for (const n of [28, 29, 30]) expect(new Set(mission(n, lang).steps.map((s) => s.kind)), `${lang} M${n}`).toEqual(new Set(['talk', 'dialogue', 'receipt', 'summary']));
     }
   });
   it('no mission of the phase has a meaning quiz, and the reviews are short (25–27) or gone (28–30)', () => {
     for (let n = 25; n <= 30; n++) expect(stepsOf(mission(n), 'quiz'), `M${n}`).toHaveLength(0);
-    expect([25, 26, 27, 28, 29, 30].map((n) => reviewed(mission(n)).length)).toEqual([8, 8, 6, 0, 0, 0]);
+    expect([25, 26, 27, 28, 29, 30].map((n) => reviewed(mission(n)).length)).toEqual([0, 8, 6, 0, 0, 0]); // Mission 25: no review deck since its pass (no vocabulary deck)
   });
   it('translation before the answer: still there in 25–27, never in 28–30', () => {
     for (const n of [25, 26, 27]) expect(translatedBeforeAnswer(mission(n)), `M${n}`).toBeGreaterThan(0);
@@ -344,7 +347,7 @@ describe('scaffolding decreases across the phase', () => {
       + stepsOf(day, 'swap').reduce((k, s) => k + s.rounds.length, 0) + stepsOf(day, 'matchPairs').reduce((k, s) => k + s.pairs.length, 0)
       + stepsOf(day, 'ambush').length + scenes(day).flatMap(screens).length;
     const totals = [25, 26, 27, 28, 29, 30].map((n) => count(mission(n)));
-    expect(totals).toEqual([29, 26, 21, 12, 13, 22]);
+    expect(totals).toEqual([24, 26, 21, 12, 13, 22]); // Mission 25: 18 interactions + 8 conversation turns since its pass (mission25.test.ts)
     for (const t of totals) expect(t).toBeLessThan(40);
     expect(totals[2]!).toBeLessThan(Math.min(totals[0]!, totals[1]!)); // Emergency is the tight one
   });
@@ -399,11 +402,12 @@ describe('high-stakes missions (25–27): language practice, not advice', () => 
   it('no country emergency number anywhere', () => {
     for (const lang of LANGS) for (const n of [25, 26, 27]) expect(allCopy(mission(n, lang)), `${lang} M${n}`).not.toMatch(/\b(911|112|999|100|101|102|103|15|17|18|061|091)\b/);
   });
-  it('Recovery is the better move than guessing: each mission keeps it inside the conversation, and 25–26 end on it', () => {
+  it('Recovery is the better move than guessing: each mission keeps it inside the conversation, and 26 ends on it (Mission 25, since its pass, ends on ANOTHER CASE — mission25.test.ts)', () => {
     expect(withRecovery(mission(25))).toEqual(['police-station:phrase.recovery.what-mean']);
     expect(withRecovery(mission(26))).toEqual(['pharmacy:phrase.recovery.slowly', 'pharmacy:phrase.recovery.repeat']);
     expect(withRecovery(mission(27))).toEqual(['emergency:phrase.recovery.slowly']);
-    for (const n of [25, 26]) {
+    expect(stepsOf(mission(25), 'ambush')).toHaveLength(0);
+    for (const n of [26]) {
       const last = stepsOf(mission(n), 'ambush');
       expect(last.map((s) => [s.mode, strip(s.correctItemId)]), `M${n}`).toEqual([['recovery', 'phrase.recovery.slowly']]);
     }
@@ -414,68 +418,10 @@ describe('high-stakes missions (25–27): language practice, not advice', () => 
 /* ── Mission 25 ──────────────────────────────────────────────────────────────────────────────── */
 
 describe('Mission 25 — Lost / Stolen / Police', () => {
-  const day = mission(25);
-  it('flow: key sentences → expected replies → situation match → the report → swap → two scenes → short review → speed chain → one fast follow-up', () => {
-    expect(kinds(day)).toEqual(['talk', 'tool', 'tool', 'tool', 'tool', 'tool', 'replies', 'receipt', 'matchPairs', 'quickReply', 'swap', 'dialogue', 'receipt', 'dialogue', 'receipt', 'swipe', 'quickReply:speed', 'receipt', 'ambush:recovery', 'receipt', 'summary']);
-    expect(Object.keys(day.dialogues)).toEqual(['asking-for-help', 'police-station']);
-  });
-  it('"Where did it happen?" is drilled once, then only answered in context', () => {
-    const drilled = stepsOf(day, 'replies').flatMap((s) => s.replyIds.map(strip)).filter((id) => id === 'reply.lost.where-happen');
-    expect(drilled).toHaveLength(1);
-    expect(stepsOf(day, 'quiz')).toHaveLength(0);
-    for (const lang of LANGS) {
-      const d = mission(25, lang);
-      const q = d.items.find((i) => strip(i.id) === 'reply.lost.where-happen')!.text;
-      for (const s of stepsOf(d, 'ambush')) expect(s.npc.en.includes(q.replace(/[¿?]/g, '').trim()), lang).toBe(false);
-      for (const s of stepsOf(d, 'ambush')) expect([strip(s.correctItemId), strip(s.wrongItemId)]).not.toContain('reply.lost.where-happen');
-      expect(rush(d).rounds.some((r) => r.npc?.en === q), lang).toBe(false);
-    }
-    // In context: the question is asked, and the learner answers with the place.
-    expect(mapOf(chats(day)[0]!).find(([q]) => q === 'reply.lost.where-happen')![1]).toEqual(['phrase.lost.on-the-bus']);
-  });
-  it('situation → statement: can\'t find / stolen / lost, each with words beside the icon', () => {
-    const match = stepsOf(day, 'matchPairs')[0]!;
-    expect(match.pairs.map((p) => [strip(p.promptItemId), p.answerLabel, p.answerGloss?.en])).toEqual([
-      ['phrase.lost.cant-find', '🔍', 'Looking — it is not there'],
-      ['phrase.lost.phone-stolen', '🏃', 'Someone took the phone'],
-      ['phrase.emerg.lost-passport', '🛂', 'The passport is lost'],
-    ]);
-    for (const p of match.pairs) { expect((p.answerGloss?.he ?? '').trim()).not.toBe(''); expect((p.answerGloss?.en ?? '').trim()).not.toBe(''); }
-  });
-  it('the report: what happened → stolen; where → the place; report it → yes; police → where is the station; passport → yes', () => {
-    expect(mapOf(chats(day)[0]!)).toEqual([
-      ['Hello. How can I help you?', ['phrase.lost.phone-stolen']],
-      ['reply.lost.where-happen', ['phrase.lost.on-the-bus']],
-      ['reply.lost.want-to-report', ['phrase.lost.want-report']],
-      ['reply.lost.go-to-police', ['phrase.lost.where-police']],
-      ['reply.lost.have-passport-q', ['phrase.lost.have-passport']],
-    ]);
-    for (const r of chats(day)[0]!.rounds) expect(r.options).toHaveLength(3);
-  });
-  it('Swap It: "I can\'t find ___" and "I lost ___" with objects the learner knows', () => {
-    const swap = stepsOf(day, 'swap')[0]!;
-    expect(swap.rounds.map((r) => fillFrame(r.frame, r.options.find((o) => o.correct)!.slot))).toEqual(["I can't find my wallet.", 'I lost my passport.', 'I lost my phone.']);
-    expect(fillFrame(swap.rounds[0]!.frame, swap.rounds[0]!.options.find((o) => o.correct)!.slot)).toBe(day.items.find((i) => strip(i.id) === 'phrase.lost.cant-find-wallet')!.text);
-    for (const lang of LANGS) {
-      const s = stepsOf(mission(25, lang), 'swap')[0]!;
-      expect(fillFrame(s.rounds[1]!.frame, s.rounds[1]!.options.find((o) => o.correct)!.slot), lang).toBe(mission(25, lang).items.find((i) => strip(i.id) === 'phrase.emerg.lost-passport')!.text);
-    }
-  });
-  it('the final challenge is lost/stolen → help → report, in the conversations\' own words', () => {
-    for (const lang of LANGS) {
-      const d = mission(25, lang);
-      const said = new Set(Object.values(d.dialogues).flatMap((x) => x.nodes.filter((n) => n.who === 'npc').map((n) => n.en)));
-      for (const r of rush(d).rounds) expect(said.has(r.npc!.en), `${lang}: ${r.npc!.en}`).toBe(true);
-    }
-    expect(mapOf(rush(day)).map(([, a]) => a[0])).toEqual(['phrase.lost.cant-find', 'phrase.lost.where-police', 'phrase.lost.phone-stolen', 'phrase.lost.want-report']);
-  });
-  it('one fast follow-up where asking for it slowly is what works — and answering blindly is the miss', () => {
-    const last = stepsOf(day, 'ambush')[0]!;
-    expect(last.npc.en).toBe('Okay. Was it here, near the station, or on the bus this morning? And do you have your passport?');
-    expect([strip(last.correctItemId), strip(last.wrongItemId)]).toEqual(['phrase.recovery.slowly', 'phrase.lost.want-report']);
-  });
-  it('the review is trimmed to what the mission is about', () => {
-    expect(reviewed(day)).toEqual(['phrase.lost.cant-find', 'phrase.lost.phone-stolen', 'phrase.emerg.lost-passport', 'phrase.lost.where-police', 'phrase.lost.on-the-bus', 'phrase.lost.want-report', 'reply.lost.where-happen', 'reply.lost.want-to-report']);
+  it('has its own pass since: one survival story with a 📁 CASE FILE — mission25.test.ts (its flow, tools, audits and final)', async () => {
+    const { existsSync } = await import('node:fs');
+    expect(existsSync(fileURLToPath(new URL('./mission25.test.ts', import.meta.url)))).toBe(true);
+    expect(kinds(mission(25)).filter((k) => k === 'dialogue')).toHaveLength(2);
   });
 });
 

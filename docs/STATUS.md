@@ -2469,3 +2469,50 @@ unchanged. "should" stays comprehension-only context: `learnedBefore(lang, 25)` 
 **Verification.** `mission24.test.ts` 86 (16 new, the brief's list as P1–P21); full suite 116 files / 4103 tests;
 typecheck, lint (0 errors), build, smoke, content validation, parity pass. Real Chrome click-through (CDP): EN / ES / FR
 clean (35 taps) and a path that picks the wrong FREE sense (37 taps; only the FREE fix; result "Fixed during the run").
+
+## Mission 25 — Lost / Stolen / Police: one short survival story — 2026-11-29
+
+**What.** Rebuilt as ONE story with a 📁 CASE FILE: 📱 PHONE GONE → 🔎 LOST OR STOLEN? → 👮 FIND POLICE → 📝 FILE THE
+REPORT → 🎬 the two locked conversations (once each, supported) → ⚡ NO HELP (5) → 📁 ANOTHER CASE (5) → ✅ CASE STARTED.
+Spec `core/lostStolen.ts`; journey `practiceLost.ts` (`m25Steps`); coverage `mission25Coverage.ts`; tests
+`mission25.test.ts` (80); manifest `docs/MISSION25_ASSET_MANIFEST.md` (artwork pending — Astra pass).
+
+**Tools (5, said whole, never explained).** I can't find my phone. · I think it was stolen. · Where is the police
+station? · My phone was stolen. · I want to report it. "I think it was stolen." (what probably happened) and "My phone
+was stolen." (the statement to the police) are two tools with two moments. The conversation wraps three of them
+("No. …", "I don't know. …", "Yes, …"); outside it they are retrieved as their core.
+
+**Prior audit (learnedBefore(lang, 25), EN / ES / FR).** Verified prior: Are you okay? · I don't know · I think · How
+can I help you? · near · on the left · this morning · passport / my passport · I have · Thank you · okay. New
+everywhere (taught on cards): phone, lose / lost-it, stolen, police, police station (Mission 05's "station" is the train
+station — not assumed), happen, bus, report. "Good luck!" and "Okay. Let's start the report." are context only.
+"Yes, I have my passport." is verified prior word by word in every language: a confidence moment in the conversation
+(no card, no drill). EN "report" registered in WORD_SENSES: `report#tell-police` ("to report it", taught) ≠
+`report#the-file` ("the report", context only).
+
+**"should" / "debería" / "devriez".** Never taught, never tested, never prior: no card carries it; its destination is
+taught on its own card ("go to the police"); the first time "You should go to the police." is heard it wears ONE
+non-blocking chip — 💡 Recommendation / 💡 המלצה (`QuickReplyRound.note`, rendered as `.line-gloss`: never spoken, no
+tap, not a button). It is the one unprepared word of the strict audit, on the chip line only;
+`learnedBefore(lang, 26)` does not contain it.
+
+**Comprehension.** Two semantic taps: "Did you lose it?" — 🔍 lost (it fell, you forgot it) ≠ 🏃 stolen (someone took
+it); "Do you want to report it?" — 📝 an official report ≠ 🔍 look for the phone again.
+
+**CASE FILE.** Seven rows, all "?" at the start, forward only: 📱 missing → ⚠️ maybe stolen → 👮 near · on the left
+(after the passer-by says it) → ⚠️ stolen → 📍 on the bus / 🌅 this morning → 📝 report yes → 🪪 passport yes (after the
+conversation) → ✅ CASE STARTED.
+
+**Final — ANOTHER CASE.** Same phone, another place and time, other people's words, verified prior: "Is everything
+okay?" (Mission 14) · "Did you lose your phone?" · "There's a police station near here." · "And where did it happen?" →
+"At the beach yesterday." · "And do you want to report it?". No bus, morning or left anywhere in it.
+
+**Kept on purpose.** "Where did it happen?" (natural speed) still offers "What does that mean?" — the officer repeats the
+SAME line slowly. It is the only mission that uses this help tool, and the toolkit must recur in the Core dialogues
+(core30.test.ts). **Archived.** "I lost my passport." and "I can't find my wallet." (retired.ts): "lost" and "wallet"
+are guaranteed nowhere, and the story is one phone. **Removed.** The key-sentence / listening drills, the situation
+match, the swap, the review deck and the recovery ambush.
+
+**Budget.** 18 interactions (8 teaching · 5 No Help · 5 final); 58 taps by the model, 57 measured in Chrome (+1 hub
+start). **Scope.** Missions 01–24 and 26–30 byte-identical (computed on the pre-pass tree and on this one); earlier
+tests' "later missions unchanged" pins now start at 26; practiceMastery.test.ts hands Mission 25 to mission25.test.ts.

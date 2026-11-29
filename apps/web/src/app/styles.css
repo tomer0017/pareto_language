@@ -1886,7 +1886,8 @@ div.jstep { box-shadow: none; border-color: var(--line); }
 .city-facts li { padding: 4px 10px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 9%, var(--card)); color: var(--ink); }
 .city-slow { display: block; margin-bottom: 2px; font-size: .78rem; font-weight: 800; color: var(--ink-dim); }
 /* Mission 24: the one contextual chip on a line — its function ("💡 Recommendation"), never a gate. */
-.city-gloss { display: inline-block; margin-bottom: 4px; padding: 1px 8px; border-radius: 999px; font-size: .76rem; font-weight: 800; color: var(--ink-dim); background: color-mix(in srgb, currentColor 8%, transparent); }
+.line-gloss-row { margin: 2px 0 0; text-align: center; }
+.city-gloss, .line-gloss { display: inline-block; margin-bottom: 4px; padding: 1px 8px; border-radius: 999px; font-size: .76rem; font-weight: 800; color: var(--ink-dim); background: color-mix(in srgb, currentColor 8%, transparent); }
 .city-hint { margin: 0; padding: 10px 12px; border-inline-start: 3px solid var(--warn, #c1a56a); border-radius: 10px; background: var(--warn-soft); text-align: start; }
 .city-meaning-text { margin: 0; font-size: 1.1rem; font-weight: 700; line-height: 1.45; text-align: center; }
 .city-capabilities { display: grid; gap: 6px; width: 100%; max-width: 440px; margin: 8px 0 0; padding: 0; list-style: none; }

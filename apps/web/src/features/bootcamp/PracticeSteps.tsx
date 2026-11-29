@@ -123,6 +123,8 @@ export function QuickReplyStep({ step, itemsById, onDone }: { step: StepOf<'quic
             {prompt.spoken && <AudioBubble onPlay={() => void speakL(prompt.spoken!.en, step.challenge ? 0.85 : undefined)} />}
           </div>
         )}
+        {/* The line's function, as a chip — never spoken, never a gate (`QuickReplyRound.note`). */}
+        {round.note && <p className="line-gloss-row"><span className="line-gloss" dir="auto" data-gloss>{L(round.note)}</span></p>}
         <div className="convo-aside"><CompanionWatch mood="listening" /></div>
       </div>
       <div className="action-zone">

@@ -122,6 +122,8 @@ export interface QuickReplySpec {
     /** …a situation described in the app language (nothing is played). */
     situation?: Copy;
     situationImage?: string;
+    /** A tiny chip on the line naming its function (`QuickReplyRound.note`) — never spoken, never a gate. */
+    note?: Copy;
     /** How the `npc` line is said: at natural speed, or slowed down (`SpokenLine.pace`). */
     pace?: 'fast' | 'slow';
     /** [sentence id, accepted?, what the button says when it wraps the sentence] */
@@ -388,6 +390,7 @@ export function buildPractice(p: PracticeSpec, lang: MissionLang): BootcampStep 
         ...(r.npc ? { npc: paced(spoken(r.npc, lang), r.pace) } : {}),
         ...(r.situation ? { situation: T(r.situation) } : {}),
         ...(r.situationImage ? { situationImage: r.situationImage } : {}),
+        ...(r.note ? { note: T(r.note) } : {}),
         options: r.options.map(([itemId, correct, text]) => ({ itemId: id(itemId), correct, ...(text ? { text: text[ix] } : {}) })),
       })),
     };

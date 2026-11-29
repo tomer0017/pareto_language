@@ -162,7 +162,7 @@ describe('the conversation is locked, and Mission 15 is in its place', () => {
   });
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]));
   it('Missions 01–14 are byte-for-byte unchanged by this pass', () => { expect(raw(0, 14)).toEqual({ en: 'ff40b97d', es: '81eb2485', fr: '18e0f495' }); });
-  it('Missions 24–30 (Missions 16–23 have their own passes since: mission16.test.ts … mission23.test.ts) are byte-for-byte unchanged by this pass', () => { expect(raw(24)).toEqual({ en: 'aee7fe64', es: '4b9c9cd9', fr: '6af8deb0' }); }); // Missions 20–23 left out: their own passes since (mission20.test.ts … mission23.test.ts). // Mission 24 left out: its own correction since (the "should" card — practiceCity.test.ts)
+  it('Missions 26–30 (Missions 16–23 have their own passes since: mission16.test.ts … mission23.test.ts) are byte-for-byte unchanged by this pass', () => { expect(raw(25)).toEqual({ en: '0480ba30', es: '3a5514ad', fr: '67b3ee65' }); }); // Missions 20–25 left out: their own passes since (mission20.test.ts … mission25.test.ts). // Mission 24 left out: its own correction since (the "should" card — practiceCity.test.ts)
   it('EN / ES / FR parity: the same journey, step for step, each in its own words', () => {
     const shape = (d: BootcampDayContent): unknown => d.steps.map((s) => {
       if (s.kind === 'quickReply') return [s.kind, s.challenge ?? false, s.transferOnly ?? false, s.label, s.rounds.map((r) => [strip(r.promptItemId), Boolean(r.npc), r.situation, r.options.map((o) => [strip(o.itemId), o.correct, Boolean(o.text)])])];
