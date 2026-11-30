@@ -12,7 +12,6 @@ import { DAY10_ES } from './day10.js';
 import { DAY13_ES } from './day13.js';
 import { DAY16_ES } from './day16.js';
 import { DAY18_ES } from './day18.js';
-import { DAY25_ES } from './day25.js';
 
 /**
  * Spanish Bootcamp missions (content-only). Same `BootcampDayContent` shape as the English and French
@@ -36,6 +35,5 @@ export const DAYS_ES: Record<number, BootcampDayContent> = {
   13: DAY13_ES,
   16: DAY16_ES,
   18: DAY18_ES,
-  25: DAY25_ES,
   ...specMissions('es'),
 };

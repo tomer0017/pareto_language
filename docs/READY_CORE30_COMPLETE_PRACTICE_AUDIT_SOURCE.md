@@ -59,8 +59,8 @@ Not present in the runtime (so not exported): free sentence construction, typing
 Not a mission. Eight phrases shared by all missions; a mission bundles the ones it uses. Selecting one in a dialogue is always accepted.
 
 - `phrase.recovery.dont-understand` — EN "Sorry, I don't understand." · FR "Désolé, je ne comprends pas." · ES "Perdón, no entiendo." · HE "סליחה, אני לא מבין." — help tool — bundled in missions: 14
-- `phrase.recovery.repeat` — EN "Can you repeat that?" · FR "Vous pouvez répéter ?" · ES "¿Puede repetir, por favor?" · HE "אפשר לחזור על זה?" — help tool — bundled in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
-- `phrase.recovery.slowly` — EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · HE "דבר לאט, בבקשה." — help tool — bundled in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- `phrase.recovery.repeat` — EN "Can you repeat that?" · FR "Vous pouvez répéter ?" · ES "¿Puede repetir, por favor?" · HE "אפשר לחזור על זה?" — help tool — bundled in missions: 01, 03, 05, 06, 08, 14, 28, 29, 30
+- `phrase.recovery.slowly` — EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · HE "דבר לאט, בבקשה." — help tool — bundled in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - `phrase.recovery.show-me` — EN "Can you show me?" · FR "Vous pouvez me montrer ?" · ES "¿Me lo puede mostrar?" · HE "אתה יכול להראות לי?" — help tool — bundled in missions: 04, 07
 - `phrase.recovery.one-moment` — EN "One moment, please." · FR "Un instant, s’il vous plaît." · ES "Un momento, por favor." · HE "רגע אחד, בבקשה." — help tool — bundled in missions: 02, 03, 06, 08, 14
 - `phrase.recovery.what-mean` — EN "What does that mean?" · FR "Qu’est-ce que ça veut dire ?" · ES "¿Qué significa eso?" · HE "מה זה אומר?" — help tool — bundled in missions: 25
@@ -300,7 +300,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 28, 29, 30
 - Exercised here as: sentence review (step 17); cold-open correct option (step 20); dialogue choice meeting-host/c1 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -311,7 +311,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: dialogue choice meeting-host/c3 (accepted)
 
 ## Expected replies / listening items
@@ -1271,7 +1271,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: sentence review (step 17); dialogue choice market-stall/c2 (accepted)
 
 ### Sentence: `phrase.recovery.one-moment`
@@ -2525,7 +2525,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 28, 29, 30
 - Exercised here as: sentence review (step 20); dialogue choice breakfast-order/c2 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -2536,7 +2536,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: dialogue choice breakfast-order/c6 (accepted)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -3956,7 +3956,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: dialogue choice coffee-with-a-friend/c4 (accepted)
 
 ## Expected replies / listening items
@@ -5122,7 +5122,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 28, 29, 30
 - Exercised here as: dialogue choice lost-in-town/c1 (accepted)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -6086,7 +6086,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 28, 29, 30
 - Exercised here as: dialogue choice border-control/c2 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -6097,7 +6097,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: dialogue choice border-control/c4 (accepted)
 
 ### Sentence: `phrase.recovery.one-moment`
@@ -7339,7 +7339,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: dialogue choice taxi-ride/c3 (accepted)
 
 ### Sentence: `phrase.recovery.show-me`
@@ -8417,7 +8417,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 28, 29, 30
 - Exercised here as: dialogue choice hotel-checkin/c1 (accepted)
 
 ### Sentence: `phrase.recovery.one-moment`
@@ -9387,7 +9387,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: dialogue choice clothing-shop/c2 (accepted)
 
 ## Expected replies / listening items
@@ -14288,7 +14288,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 28, 29, 30
 - Exercised here as: nothing (listed only)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -14299,7 +14299,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: nothing (listed only)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -24686,9 +24686,9 @@ None raised by the mechanical checks.
 - Registry key/day: 25
 - Checkpoint: no
 - Phase: 5 — Mastery / שליטה 🎖️
-- Source runtime file(s): `apps/web/src/features/bootcamp/day25.ts` · `apps/web/src/features/bootcamp/fr/day25.ts` · `apps/web/src/features/bootcamp/es/day25.ts`
+- Source runtime file(s): `apps/web/src/features/bootcamp/core/pharmacy.ts` — one multilingual spec, built per language by `apps/web/src/features/bootcamp/author.ts`
 - Video: found by convention, never written into mission content — EN `videos/en/en_26.mp4` · FR `videos/fr/fr_26.mp4` · ES `videos/es/es_26.mp4`. Played only where that file exists (inventory: `docs/CORE30_FINAL_VIDEO_ACTION_MAP.md`).
-- Video steps inside the Practice flow: no
+- Video steps inside the Practice flow: yes (see flow)
 
 ## Learning goal / intro screen
 
@@ -24710,36 +24710,66 @@ Intro screen (first Practice step; identical in the English, French and Spanish 
 
 - Icon: 💊
 - Title: "Mission 26: Pharmacy & Health" / "משימה 26: בית מרקחת ובריאות"
-- Text 1: "Some words you hope never to need — but if you do, they matter a great deal." / "יש מילים שתקווה לא להזדקק להן — אבל אם כן, הן חשובות מאוד."
-- Text 2: "Describe a symptom, state an allergy, understand the dosage. Even sick, you manage in any language." / "לתאר תסמין, להצהיר על אלרגיה, להבין מינון. גם חולה, אתה מסתדר בכל שפה."
-- Button: "Walk into the pharmacy" / "להיכנס לבית המרקחת"
+- Text 1: "💊 You’re at a pharmacy." / "💊 אתה בבית מרקחת."
+- Text 2: "🤕 Tell them what’s wrong." / "🤕 תגיד מה קרה."
+- Button: "Walk in" / "להיכנס"
 
 ## Current Practice flow
 
 1. `talk` — intro screen — "Mission 26: Pharmacy & Health"
-2. `tool` — key sentence (listen → reveal → say aloud) — `phrase.pharm.headache` “I have a headache.” · label "Describe a symptom" / "לתאר תסמין" (1/4)
-3. `tool` — key sentence (listen → reveal → say aloud) — `phrase.pharm.something-for` “Do you have something for a cold?” · label "Ask for a remedy" / "לבקש תרופה" (2/4)
-4. `tool` — key sentence (listen → reveal → say aloud) — `phrase.pharm.allergic-penicillin` “I'm allergic to penicillin.” · label "State an allergy" / "להצהיר על אלרגיה" (3/4)
-5. `tool` — key sentence (listen → reveal → say aloud) — `phrase.pharm.how-often` “How often do I take it?” · label "Ask how often" / "לשאול כל כמה זמן" (4/4)
-6. `replies` — expected replies (listening drill) — after `phrase.pharm.headache`: 3 replies
-7. `receipt` — receipt (proof card) — "You recognize what the pharmacist asks: what is the matter, and whether you have allergies." / "אתה מזהה את מה שהרוקח שואל: מה קרה, ואם יש אלרגיות."
-8. `matchPairs` — match pairs (connect each question to its answer) — 4 pairs on one screen
-9. `quickReply` — quick reply (hear → pick your response) — 4 round(s)
-10. `matchPairs` — match pairs (connect each question to its answer) — 3 pairs on one screen
-11. `dialogue` — dialogue (choose your line) — scene `pharmacy`
-12. `receipt` — receipt (proof card) — "You described a symptom, stated your allergy, and asked how often. You ask — you do not guess." / "תיארת תסמין, אמרת על האלרגיה, ושאלת כל כמה זמן. שואלים — ולא מנחשים."
-13. `swipe` — sentence review — 8 sentences
-14. `quickReply` — quick reply (hear → pick your response) — 3 round(s) · speed challenge
-15. `receipt` — receipt (proof card) — "Symptom, allergy, and the question about the medicine — in a row, at normal speed." / "תסמין, אלרגיה, והשאלה על התרופה — ברצף ובקצב רגיל."
-16. `ambush` — cold open (fast line) — mode recovery · correct `phrase.recovery.slowly`, wrong `phrase.recovery.thank-you`
-17. `receipt` — receipt (proof card) — "A fast instruction — and you asked for it slowly instead of nodding. With health you understand first, and only then act." / "הוראה מהירה — וביקשת לאט במקום להנהן. עם בריאות קודם מבינים, ורק אז פועלים."
-18. `summary` — victory screen
+2. `prime` — before-we-speak (word intro) — 4 words → builds ``
+3. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+4. `visualMatch` — visual match (hear → tap the tile) — 1 round(s)
+5. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+6. `prime` — before-we-speak (word intro) — 2 words → builds ``
+7. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+8. `visualMatch` — visual match (hear → tap the tile) — 1 round(s)
+9. `prime` — before-we-speak (word intro) — 1 words → builds ``
+10. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+11. `receipt` — receipt (proof card) — "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → something for a cold ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → 2× a day / 🍽️ When → after meals ¦ ✅ The card is complete. Now the whole visit — once." / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → משהו לצינון ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → 2× ביום / 🍽️ מתי → אחרי הארוחות ¦ ✅ הכרטיס מלא. עכשיו כל הביקור — פעם אחת."
+12. `dialogue` — dialogue (choose your line) — scene `pharmacy`
+13. `quickReply` — quick reply (hear → pick your response) — 4 round(s) · speed challenge
+14. `video` — video — mode again
+15. `quickReply` — quick reply (hear → pick your response) — 3 round(s)
+16. `visualMatch` — visual match (hear → tap the tile) — 1 round(s)
+17. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+18. `receipt` — receipt (proof card) — "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → something for a cold ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → 2× a day / 🍽️ When → after meals ¦ ✅ PHARMACY READY — you said what’s wrong and your allergy, asked how often and understood the instructions, and asked for one more thing. At another pharmacy too." / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → משהו לצינון ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → 2× ביום / 🍽️ מתי → אחרי הארוחות ¦ ✅ מוכן לבית מרקחת — אמרת מה קרה ועל האלרגיה, שאלת כל כמה זמן והבנת את ההוראות, וביקשת עוד דבר. וגם בבית מרקחת אחר."
+19. `summary` — victory screen
 
 Step sequence identical in EN / FR / ES: yes.
 
 ## Before we speak / word intro
 
-No vocabulary pre-step.
+Step 2. Label: "🤕 WHAT’S WRONG?" / "🤕 מה קרה?". Intro: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → ? / ⚠️ Allergy → ? / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ You walk into a pharmacy. Tap to hear." / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → ? / ⚠️ אלרגיה → ? / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ נכנסת לבית מרקחת. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `pharm.line.matter` — EN "Hello! What's the matter?" · FR "Bonjour ! Qu’est-ce qui ne va pas ?" · ES "¡Hola! ¿Qué le pasa?" — meaning "שלום! מה קרה? (🤕 מה לא בסדר איתך?)" / "Hello! What’s the matter? (🤕 what’s wrong with you?)" — icon 🧑‍⚕️ — new
+2. `pharm.line.headache` — EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." — meaning "יש לי כאב ראש. (🤕 הבעיה שלך)" / "I have a headache. (🤕 your problem)" — icon 🤕 — new
+3. `pharm.line.allergies-q` — EN "I see. Before I give you anything — any allergies?" · FR "Je vois. Avant de vous donner quelque chose — des allergies ?" · ES "Entiendo. Antes de darle algo — ¿alguna alergia?" — meaning "הבנתי. לפני שאתן לך משהו — יש אלרגיות? (⚠️ בדיקת בטיחות לפני תרופה)" / "I see. Before I give you anything — any allergies? (⚠️ a safety check before any medicine)" — icon ⚠️ — new
+4. `pharm.line.allergic` — EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." — meaning "אני אלרגי לפניצילין. (💊 פניצילין = תרופה · השאר כמו במסעדה: “אני אלרגי ל…”)" / "I’m allergic to penicillin. (💊 penicillin = a medicine · the rest is the restaurant’s “I’m allergic to …”)" — icon ⚠️ — new
+
+No build-sentence card.
+
+Step 6. Label: "💊 HOW DO I TAKE IT?" / "💊 איך לוקחים?". Intro: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ The pharmacist gives you a medicine. Tap to hear." / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ הרוקח נותן לך תרופה. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `pharm.line.how-often` — EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" — meaning "כל כמה זמן לוקחים? (💊 כמה פעמים לוקחים את התרופה)" / "How often do I take it? (💊 how many times you take the medicine)" — icon 💊 — new
+2. `pharm.line.dose` — EN "Twice a day, after meals." · FR "Deux fois par jour, après les repas." · ES "Dos veces al día, después de las comidas." — meaning "פעמיים ביום, אחרי הארוחות. (💊 2× ביום · 🍽️ → 💊 אחרי האוכל)" / "Twice a day, after meals. (💊 2× a day · 🍽️ → 💊 after you eat)" — icon 💊 — new
+
+No build-sentence card.
+
+Step 9. Label: "🤧 ONE MORE THING" / "🤧 עוד דבר אחד". Intro: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → 2× a day / 🍽️ When → after meals ¦ Your instructions are on the card. One more thing — tap to hear." / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → 2× ביום / 🍽️ מתי → אחרי הארוחות ¦ ההוראות על הכרטיס. ועוד דבר — הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `pharm.line.cold` — EN "Do you have something for a cold?" · FR "Vous avez quelque chose pour un rhume ?" · ES "¿Tienen algo para el resfriado?" — meaning "יש לכם משהו לצינון? (🤧 צינון = המחלה, לא מזג האוויר)" / "Do you have something for a cold? (🤧 a cold = the illness, not the weather)" — icon 🤧 — new
+
+No build-sentence card.
 
 ## Every sentence in this mission
 
@@ -24752,20 +24782,9 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - FR: J’ai mal à la tête.
 - ES: Me duele la cabeza.
 - Role: learner production
-- Tip / pattern note: "Template: I have a ___ — describes any symptom. headache / cough / fever." / "התבנית: I have a ___ — מתארת כל תסמין. headache / cough / fever."
+- Tip / pattern note: none
 - Used in missions: 26
-- Exercised here as: key sentence (step 2); "you said" lead-in of the expected-replies drill (step 6); match-pairs question tile (step 8, pair 1); match-pairs answer tile (step 8, pair 1); quick-reply response (step 9, round 1, accepted); quick-reply response (step 9, round 3, wrong option); sentence review (step 13); quick-reply response (step 14, round 1, accepted); quick-reply response (step 14, round 2, wrong option); dialogue choice pharmacy/c1 (accepted); dialogue choice pharmacy/c1b (accepted)
-
-### Sentence: `phrase.pharm.something-for`
-
-- EN: Do you have something for a cold?
-- HE: יש לכם משהו לצינון?
-- FR: Vous avez quelque chose pour un rhume ?
-- ES: ¿Tienen algo para el resfriado?
-- Role: learner production
-- Tip / pattern note: "Template: something for ___ — asks for medicine without knowing its name." / "התבנית: something for ___ — מבקשת תרופה בלי לדעת את השם שלה."
-- Used in missions: 26
-- Exercised here as: key sentence (step 3); match-pairs question tile (step 8, pair 4); match-pairs answer tile (step 8, pair 4); quick-reply response (step 9, round 4, accepted); sentence review (step 13); quick-reply response (step 14, round 1, wrong option); dialogue choice pharmacy/c4 (accepted)
+- Exercised here as: quick-reply response (step 3, round 1, accepted); quick-reply response (step 5, round 1, wrong option); quick-reply response (step 7, round 1, wrong option); quick-reply response (step 10, round 1, wrong option); quick-reply response (step 13, round 1, accepted); quick-reply response (step 13, round 2, wrong option); quick-reply response (step 13, round 3, wrong option); quick-reply response (step 13, round 4, wrong option); quick-reply response (step 15, round 1, accepted); quick-reply response (step 15, round 2, wrong option); quick-reply response (step 15, round 3, wrong option); quick-reply response (step 17, round 1, wrong option); dialogue choice pharmacy/c2 (accepted); dialogue choice pharmacy/c4 (WRONG option); dialogue choice pharmacy/c8 (WRONG option)
 
 ### Sentence: `phrase.pharm.how-often`
 
@@ -24774,9 +24793,9 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - FR: Je le prends tous les combien ?
 - ES: ¿Cada cuánto lo tomo?
 - Role: learner production
-- Tip / pattern note: "The one question you never skip with medicine. Always confirm the dosage." / "השאלה שאסור לוותר עליה עם תרופה. תמיד מוודאים מינון."
+- Tip / pattern note: none
 - Used in missions: 26
-- Exercised here as: key sentence (step 5); quick-reply response (step 9, round 1, wrong option); quick-reply response (step 9, round 2, wrong option); quick-reply response (step 9, round 3, accepted); quick-reply response (step 9, round 4, wrong option); sentence review (step 13); quick-reply response (step 14, round 1, wrong option); quick-reply response (step 14, round 3, accepted); dialogue choice pharmacy/c3 (accepted); dialogue choice pharmacy/c3b2 (accepted)
+- Exercised here as: quick-reply response (step 7, round 1, accepted); quick-reply response (step 10, round 1, wrong option); quick-reply response (step 13, round 1, wrong option); quick-reply response (step 13, round 2, wrong option); quick-reply response (step 13, round 3, accepted); quick-reply response (step 13, round 4, wrong option); quick-reply response (step 15, round 1, wrong option); quick-reply response (step 15, round 2, wrong option); quick-reply response (step 15, round 3, accepted); quick-reply response (step 17, round 1, wrong option); dialogue choice pharmacy/c2 (WRONG option); dialogue choice pharmacy/c6 (accepted)
 
 ### Sentence: `phrase.pharm.allergic-penicillin`
 
@@ -24787,117 +24806,73 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 26
-- Exercised here as: key sentence (step 4); quick-reply response (step 9, round 1, wrong option); quick-reply response (step 9, round 2, accepted); quick-reply response (step 9, round 4, wrong option); sentence review (step 13); quick-reply response (step 14, round 2, accepted); quick-reply response (step 14, round 3, wrong option); dialogue choice pharmacy/c2 (accepted); dialogue choice pharmacy/c2b (accepted)
+- Exercised here as: quick-reply response (step 3, round 1, wrong option); quick-reply response (step 5, round 1, accepted); quick-reply response (step 7, round 1, wrong option); quick-reply response (step 13, round 1, wrong option); quick-reply response (step 13, round 2, accepted); quick-reply response (step 13, round 3, wrong option); quick-reply response (step 15, round 1, wrong option); quick-reply response (step 15, round 2, accepted); dialogue choice pharmacy/c4 (accepted); dialogue choice pharmacy/c6 (WRONG option); dialogue choice pharmacy/c10 (WRONG option)
 
-### Sentence: `phrase.pharm.stomach-ache`
+### Sentence: `phrase.pharm.something-for`
 
-- EN: I have a stomach ache.
-- HE: יש לי כאב בטן.
-- FR: J’ai mal au ventre.
-- ES: Me duele el estómago.
+- EN: Do you have something for a cold?
+- HE: יש לכם משהו לצינון?
+- FR: Vous avez quelque chose pour un rhume ?
+- ES: ¿Tienen algo para el resfriado?
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 26
-- Exercised here as: match-pairs question tile (step 8, pair 2); match-pairs answer tile (step 8, pair 2); quick-reply response (step 9, round 2, wrong option); sentence review (step 13); quick-reply response (step 14, round 3, wrong option); dialogue choice pharmacy/c2 (WRONG option)
-
-### Sentence: `phrase.pharm.hurts-here`
-
-- EN: It hurts here.
-- HE: כואב לי כאן.
-- FR: J’ai mal ici.
-- ES: Me duele aquí.
-- Role: learner production
-- Tip / pattern note: "Point at the spot and say it. You do not need its name." / "מצביעים על המקום ואומרים את זה. לא צריך לדעת איך קוראים לו."
-- Used in missions: 26
-- Exercised here as: match-pairs question tile (step 8, pair 3); match-pairs answer tile (step 8, pair 3); quick-reply response (step 9, round 3, wrong option); sentence review (step 13); quick-reply response (step 14, round 2, wrong option); dialogue choice pharmacy/c1 (accepted)
+- Exercised here as: quick-reply response (step 10, round 1, accepted); quick-reply response (step 13, round 4, accepted); quick-reply response (step 17, round 1, accepted); dialogue choice pharmacy/c10 (accepted)
 
 ### Sentence: `reply.pharm.whats-matter`
 
-- EN: What's the matter?
-- HE: מה קרה?
-- FR: Qu’est-ce qui ne va pas ?
-- ES: ¿Qué le pasa?
+- EN: Hello! What's the matter?
+- HE: שלום! מה קרה?
+- FR: Bonjour ! Qu’est-ce qui ne va pas ?
+- ES: ¡Hola! ¿Qué le pasa?
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 26
-- Exercised here as: expected-reply audio (step 6); quick-reply prompt (step 9, round 1)
-
-### Sentence: `reply.pharm.take-twice`
-
-- EN: Take this twice a day.
-- HE: קח את זה פעמיים ביום.
-- FR: Prenez-en deux fois par jour.
-- ES: Tómelo dos veces al día.
-- Role: receptive — an expected reply the learner hears
-- Tip / pattern note: none
-- Used in missions: 26
-- Exercised here as: match-pairs question tile (step 10, pair 1); match-pairs answer tile (step 10, pair 1); sentence review (step 13)
-
-### Sentence: `reply.pharm.after-meals`
-
-- EN: After meals.
-- HE: אחרי הארוחות.
-- FR: Après les repas.
-- ES: Después de las comidas.
-- Role: receptive — an expected reply the learner hears
-- Tip / pattern note: none
-- Used in missions: 26
-- Exercised here as: match-pairs question tile (step 10, pair 2); match-pairs answer tile (step 10, pair 2); sentence review (step 13)
+- Exercised here as: quick-reply prompt (step 3, round 1); quick-reply prompt (step 13, round 1)
 
 ### Sentence: `reply.pharm.any-allergies`
 
-- EN: Any allergies?
-- HE: יש אלרגיות?
-- FR: Des allergies ?
-- ES: ¿Alguna alergia?
+- EN: I see. Before I give you anything — any allergies?
+- HE: הבנתי. לפני שאתן לך משהו — יש אלרגיות?
+- FR: Je vois. Avant de vous donner quelque chose — des allergies ?
+- ES: Entiendo. Antes de darle algo — ¿alguna alergia?
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 26
-- Exercised here as: expected-reply audio (step 6); quick-reply prompt (step 9, round 2)
+- Exercised here as: quick-reply prompt (step 5, round 1); quick-reply prompt (step 13, round 2)
 
-### Sentence: `reply.pharm.see-doctor`
+### Sentence: `reply.pharm.may-help`
 
-- EN: You should see a doctor.
-- HE: כדאי לך לראות רופא.
-- FR: Vous devriez voir un médecin.
-- ES: Debería ver a un médico.
+- EN: Good to know. This may help.
+- HE: טוב לדעת. זה יכול לעזור.
+- FR: Bon à savoir. Ceci peut vous aider.
+- ES: Gracias por decírmelo. Esto puede ayudarle.
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 26
-- Exercised here as: match-pairs question tile (step 10, pair 3); match-pairs answer tile (step 10, pair 3)
+- Exercised here as: quick-reply prompt (step 13, round 3)
 
-### Sentence: `reply.pharm.feel-better`
+### Sentence: `reply.pharm.instructions`
 
-- EN: Feel better soon!
-- HE: תרגיש טוב יותר!
-- FR: Bon rétablissement !
-- ES: ¡Que se mejore!
+- EN: Twice a day, after meals. Please follow the instructions.
+- HE: פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות.
+- FR: Deux fois par jour, après les repas. Suivez bien les instructions.
+- ES: Dos veces al día, después de las comidas. Siga las instrucciones.
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 26
-- Exercised here as: expected-reply audio (step 6)
+- Exercised here as: nothing (listed only)
 
-### Sentence: `phrase.recovery.repeat`
+### Sentence: `reply.pharm.anything-else`
 
-- EN: Can you repeat that?
-- HE: אפשר לחזור על זה?
-- FR: Vous pouvez répéter ?
-- ES: ¿Puede repetir, por favor?
-- Role: conversation-help tool (global Recovery Toolkit)
+- EN: Is there anything else you need?
+- HE: עוד משהו שאתה צריך?
+- FR: Vous avez besoin d’autre chose ?
+- ES: ¿Necesita algo más?
+- Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
-- Exercised here as: dialogue choice pharmacy/c3 (accepted)
-
-### Sentence: `phrase.recovery.slowly`
-
-- EN: Please speak slowly.
-- HE: דבר לאט, בבקשה.
-- FR: Parlez lentement, s’il vous plaît.
-- ES: Más despacio, por favor.
-- Role: conversation-help tool (global Recovery Toolkit)
-- Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
-- Exercised here as: cold-open correct option (step 16); dialogue choice pharmacy/c1 (accepted)
+- Used in missions: 26
+- Exercised here as: quick-reply prompt (step 10, round 1); quick-reply prompt (step 13, round 4)
 
 ### Sentence: `phrase.recovery.thank-you`
 
@@ -24908,51 +24883,11 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: courtesy from the Recovery Toolkit
 - Tip / pattern note: none
 - Used in missions: 03, 05, 06, 07, 10, 14, 15, 17, 18, 19, 25, 26, 30
-- Exercised here as: cold-open wrong option (step 16); dialogue choice pharmacy/c3b (accepted); dialogue choice pharmacy/c4 (accepted)
+- Exercised here as: dialogue choice pharmacy/c8 (accepted)
 
 ## Expected replies / listening items
 
-Lead-in screen: "You said:" / "אמרת:" — EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." — then "What might they answer? Learn the replies before they surprise you." / "מה הם עלולים לענות? נלמד את התשובות לפני שהן מפתיעות אותך." — button 👂 "I'm ready" / "אני מוכן".
-Linked learner sentence: `phrase.pharm.headache`. Each reply below is played once automatically; the learner picks its MEANING from three buttons. Distractors are always the first two OTHER replies of this same drill, in drill order (runtime rule), so the three choices are shuffled per session.
-
-### M26-Q01 — expected-reply (step 6, reply 1 of 3)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (1/3)
-- Audio played: EN "What's the matter?" · FR "Qu’est-ce qui ne va pas ?" · ES "¿Qué le pasa?"
-- Meaning of the audio (HE): "מה קרה?"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "מה קרה?" / EN "What's the matter?" — `reply.pharm.whats-matter` — ✅ accepted
-  2. HE "יש אלרגיות?" / EN "Any allergies?" — `reply.pharm.any-allergies` — ❌ wrong
-  3. HE "תרגיש טוב יותר!" / EN "Feel better soon!" — `reply.pharm.feel-better` — ❌ wrong
-- Tests: reply.pharm.whats-matter
-- Explanation shown after answering: generic: “What's the matter?” means “מה קרה?”.
-
-### M26-Q02 — expected-reply (step 6, reply 2 of 3)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (2/3)
-- Audio played: EN "Any allergies?" · FR "Des allergies ?" · ES "¿Alguna alergia?"
-- Meaning of the audio (HE): "יש אלרגיות?"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "יש אלרגיות?" / EN "Any allergies?" — `reply.pharm.any-allergies` — ✅ accepted
-  2. HE "מה קרה?" / EN "What's the matter?" — `reply.pharm.whats-matter` — ❌ wrong
-  3. HE "תרגיש טוב יותר!" / EN "Feel better soon!" — `reply.pharm.feel-better` — ❌ wrong
-- Tests: reply.pharm.any-allergies
-- Explanation shown after answering: generic: “Any allergies?” means “יש אלרגיות?”.
-
-### M26-Q03 — expected-reply (step 6, reply 3 of 3)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (3/3)
-- Audio played: EN "Feel better soon!" · FR "Bon rétablissement !" · ES "¡Que se mejore!"
-- Meaning of the audio (HE): "תרגיש טוב יותר!"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "תרגיש טוב יותר!" / EN "Feel better soon!" — `reply.pharm.feel-better` — ✅ accepted
-  2. HE "מה קרה?" / EN "What's the matter?" — `reply.pharm.whats-matter` — ❌ wrong
-  3. HE "יש אלרגיות?" / EN "Any allergies?" — `reply.pharm.any-allergies` — ❌ wrong
-- Tests: reply.pharm.feel-better
-- Explanation shown after answering: generic: “Feel better soon!” means “תרגיש טוב יותר!”.
+No expected-replies drill in this mission.
 
 ## Quizzes
 
@@ -24960,154 +24895,82 @@ No meaning quiz in this mission.
 
 ## Active practice — Quick Reply · Visual Match · Swap It · Mini Map
 
-### M26-Q04 — match-pairs (step 8, pair 1 of 4 (all pairs are on one screen))
+### M26-Q01 — quick-reply (step 3, round 1 of 1)
 
-- Prompt displayed: "What are you saying? Match each sentence to what it describes" / "מה אתה אומר? התאם כל משפט למה שהוא מתאר" — tile to match (target language, no translation): EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza."
-- Audio played: EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza."
-- Meaning of the audio (HE): "יש לי כאב ראש."
-- Buttons show: the ANSWER tiles, target language only; their order is shuffled; a matched pair locks and leaves the board, so later pairs have fewer live tiles
-- Choices:
-  1. EN "🤕 A headache / כאב ראש" · FR "🤕 A headache / כאב ראש" · ES "🤕 A headache / כאב ראש" · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ✅ accepted
-  2. EN "🤢 A stomach ache / כאב בטן" · FR "🤢 A stomach ache / כאב בטן" · ES "🤢 A stomach ache / כאב בטן" · (HE gloss "יש לי כאב בטן.") — `phrase.pharm.stomach-ache` — ❌ wrong
-  3. EN "👉 It hurts here — you point / כואב כאן — מצביעים" · FR "👉 It hurts here — you point / כואב כאן — מצביעים" · ES "👉 It hurts here — you point / כואב כאן — מצביעים" · (HE gloss "כואב לי כאן.") — `phrase.pharm.hurts-here` — ❌ wrong
-  4. EN "🤧 Something for a cold / משהו לצינון" · FR "🤧 Something for a cold / משהו לצינון" · ES "🤧 Something for a cold / משהו לצינון" · (HE gloss "יש לכם משהו לצינון?") — `phrase.pharm.something-for` — ❌ wrong
-- Tests: phrase.pharm.headache
-- Explanation shown after answering: none — a correct match locks both tiles under a shared number and speaks the answer; a miss shakes, shows ✕ and clears (no penalty)
-
-### M26-Q05 — match-pairs (step 8, pair 2 of 4 (all pairs are on one screen))
-
-- Prompt displayed: "What are you saying? Match each sentence to what it describes" / "מה אתה אומר? התאם כל משפט למה שהוא מתאר" — tile to match (target language, no translation): EN "I have a stomach ache." · FR "J’ai mal au ventre." · ES "Me duele el estómago."
-- Audio played: EN "I have a stomach ache." · FR "J’ai mal au ventre." · ES "Me duele el estómago."
-- Meaning of the audio (HE): "יש לי כאב בטן."
-- Buttons show: the ANSWER tiles, target language only; their order is shuffled; a matched pair locks and leaves the board, so later pairs have fewer live tiles
-- Choices:
-  1. EN "🤕 A headache / כאב ראש" · FR "🤕 A headache / כאב ראש" · ES "🤕 A headache / כאב ראש" · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
-  2. EN "🤢 A stomach ache / כאב בטן" · FR "🤢 A stomach ache / כאב בטן" · ES "🤢 A stomach ache / כאב בטן" · (HE gloss "יש לי כאב בטן.") — `phrase.pharm.stomach-ache` — ✅ accepted
-  3. EN "👉 It hurts here — you point / כואב כאן — מצביעים" · FR "👉 It hurts here — you point / כואב כאן — מצביעים" · ES "👉 It hurts here — you point / כואב כאן — מצביעים" · (HE gloss "כואב לי כאן.") — `phrase.pharm.hurts-here` — ❌ wrong
-  4. EN "🤧 Something for a cold / משהו לצינון" · FR "🤧 Something for a cold / משהו לצינון" · ES "🤧 Something for a cold / משהו לצינון" · (HE gloss "יש לכם משהו לצינון?") — `phrase.pharm.something-for` — ❌ wrong
-- Tests: phrase.pharm.stomach-ache
-- Explanation shown after answering: none — a correct match locks both tiles under a shared number and speaks the answer; a miss shakes, shows ✕ and clears (no penalty)
-
-### M26-Q06 — match-pairs (step 8, pair 3 of 4 (all pairs are on one screen))
-
-- Prompt displayed: "What are you saying? Match each sentence to what it describes" / "מה אתה אומר? התאם כל משפט למה שהוא מתאר" — tile to match (target language, no translation): EN "It hurts here." · FR "J’ai mal ici." · ES "Me duele aquí."
-- Audio played: EN "It hurts here." · FR "J’ai mal ici." · ES "Me duele aquí."
-- Meaning of the audio (HE): "כואב לי כאן."
-- Buttons show: the ANSWER tiles, target language only; their order is shuffled; a matched pair locks and leaves the board, so later pairs have fewer live tiles
-- Choices:
-  1. EN "🤕 A headache / כאב ראש" · FR "🤕 A headache / כאב ראש" · ES "🤕 A headache / כאב ראש" · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
-  2. EN "🤢 A stomach ache / כאב בטן" · FR "🤢 A stomach ache / כאב בטן" · ES "🤢 A stomach ache / כאב בטן" · (HE gloss "יש לי כאב בטן.") — `phrase.pharm.stomach-ache` — ❌ wrong
-  3. EN "👉 It hurts here — you point / כואב כאן — מצביעים" · FR "👉 It hurts here — you point / כואב כאן — מצביעים" · ES "👉 It hurts here — you point / כואב כאן — מצביעים" · (HE gloss "כואב לי כאן.") — `phrase.pharm.hurts-here` — ✅ accepted
-  4. EN "🤧 Something for a cold / משהו לצינון" · FR "🤧 Something for a cold / משהו לצינון" · ES "🤧 Something for a cold / משהו לצינון" · (HE gloss "יש לכם משהו לצינון?") — `phrase.pharm.something-for` — ❌ wrong
-- Tests: phrase.pharm.hurts-here
-- Explanation shown after answering: none — a correct match locks both tiles under a shared number and speaks the answer; a miss shakes, shows ✕ and clears (no penalty)
-
-### M26-Q07 — match-pairs (step 8, pair 4 of 4 (all pairs are on one screen))
-
-- Prompt displayed: "What are you saying? Match each sentence to what it describes" / "מה אתה אומר? התאם כל משפט למה שהוא מתאר" — tile to match (target language, no translation): EN "Do you have something for a cold?" · FR "Vous avez quelque chose pour un rhume ?" · ES "¿Tienen algo para el resfriado?"
-- Audio played: EN "Do you have something for a cold?" · FR "Vous avez quelque chose pour un rhume ?" · ES "¿Tienen algo para el resfriado?"
-- Meaning of the audio (HE): "יש לכם משהו לצינון?"
-- Buttons show: the ANSWER tiles, target language only; their order is shuffled; a matched pair locks and leaves the board, so later pairs have fewer live tiles
-- Choices:
-  1. EN "🤕 A headache / כאב ראש" · FR "🤕 A headache / כאב ראש" · ES "🤕 A headache / כאב ראש" · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
-  2. EN "🤢 A stomach ache / כאב בטן" · FR "🤢 A stomach ache / כאב בטן" · ES "🤢 A stomach ache / כאב בטן" · (HE gloss "יש לי כאב בטן.") — `phrase.pharm.stomach-ache` — ❌ wrong
-  3. EN "👉 It hurts here — you point / כואב כאן — מצביעים" · FR "👉 It hurts here — you point / כואב כאן — מצביעים" · ES "👉 It hurts here — you point / כואב כאן — מצביעים" · (HE gloss "כואב לי כאן.") — `phrase.pharm.hurts-here` — ❌ wrong
-  4. EN "🤧 Something for a cold / משהו לצינון" · FR "🤧 Something for a cold / משהו לצינון" · ES "🤧 Something for a cold / משהו לצינון" · (HE gloss "יש לכם משהו לצינון?") — `phrase.pharm.something-for` — ✅ accepted
-- Tests: phrase.pharm.something-for
-- Explanation shown after answering: none — a correct match locks both tiles under a shared number and speaks the answer; a miss shakes, shows ✕ and clears (no penalty)
-
-### M26-Q08 — quick-reply (step 9, round 1 of 4)
-
-- Prompt displayed: "At the pharmacy — what do you say?" / "בבית המרקחת — מה עונים?"
-- Audio played: EN "What's the matter?" · FR "Qu’est-ce qui ne va pas ?" · ES "¿Qué le pasa?"
-- Meaning of the audio (HE): "מה קרה?"
+- Prompt displayed: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → ? / ⚠️ Allergy → ? / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ 🧑‍⚕️ The pharmacist asks. What do you say?" / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → ? / ⚠️ אלרגיה → ? / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ 🧑‍⚕️ הרוקח שואל. מה אתה אומר?"
+- Audio played: EN "Hello! What's the matter?" · FR "Bonjour ! Qu’est-ce qui ne va pas ?" · ES "¡Hola! ¿Qué le pasa?"
+- Meaning of the audio (HE): "שלום! מה קרה?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ✅ accepted
-  2. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ❌ wrong
-  3. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ❌ wrong
+  2. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ❌ wrong
 - Tests: phrase.pharm.headache
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M26-Q09 — quick-reply (step 9, round 2 of 4)
+### M26-Q02 — visual-match (step 4, round 1 of 1)
 
-- Prompt displayed: "At the pharmacy — what do you say?" / "בבית המרקחת — מה עונים?"
-- Audio played: EN "Any allergies?" · FR "Des allergies ?" · ES "¿Alguna alergia?"
-- Meaning of the audio (HE): "יש אלרגיות?"
+- Prompt displayed: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → ? / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ ⚠️ What are they asking you? Listen — and tap." / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → ? / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ ⚠️ מה שואלים אותך? שמע — והקש."
+- Audio played: EN "I see. Before I give you anything — any allergies?" · FR "Je vois. Avant de vous donner quelque chose — des allergies ?" · ES "Entiendo. Antes de darle algo — ¿alguna alergia?"
+- Meaning of the audio (HE): "הבנתי. לפני שאתן לך משהו — יש אלרגיות?"
+- Buttons show: a 3×3 board of 2 tiles (same in every language); positions shuffled once per step; the sentence and its translation appear only AFTER the tap
+- Choices:
+  1. "⚠️ “If anything is dangerous for you — allergies” / “אם משהו מסוכן בשבילך — אלרגיות”" — no sentence id — ✅ accepted
+  2. "🤕 “What is wrong with you — the problem” / “מה קרה לך — מה הבעיה”" — no sentence id — ❌ wrong
+- Tests: (no sentence id — not recorded)
+- Explanation shown after answering: after the tap: the spoken line and its translation
+
+### M26-Q03 — quick-reply (step 5, round 1 of 1)
+
+- Prompt displayed: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → ? / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ ⚠️ What do you answer?" / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → ? / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ ⚠️ מה אתה עונה?"
+- Audio played: EN "I see. Before I give you anything — any allergies?" · FR "Je vois. Avant de vous donner quelque chose — des allergies ?" · ES "Entiendo. Antes de darle algo — ¿alguna alergia?"
+- Meaning of the audio (HE): "הבנתי. לפני שאתן לך משהו — יש אלרגיות?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ✅ accepted
-  2. EN "I have a stomach ache." · FR "J’ai mal au ventre." · ES "Me duele el estómago." · (HE gloss "יש לי כאב בטן.") — `phrase.pharm.stomach-ache` — ❌ wrong
-  3. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ❌ wrong
+  2. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
 - Tests: phrase.pharm.allergic-penicillin
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M26-Q10 — quick-reply (step 9, round 3 of 4)
+### M26-Q04 — quick-reply (step 7, round 1 of 1)
 
-- Prompt displayed: "At the pharmacy — what do you say?" / "בבית המרקחת — מה עונים?"
-- Audio played: EN "Good to know. This may help." · FR "Bon à savoir. Ceci peut vous aider." · ES "Gracias por decírmelo. Esto puede ayudarle."
-- Meaning of the audio (HE): "טוב לדעת. זה יכול לעזור."
-- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
-- Choices:
-  1. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ✅ accepted
-  2. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
-  3. EN "It hurts here." · FR "J’ai mal ici." · ES "Me duele aquí." · (HE gloss "כואב לי כאן.") — `phrase.pharm.hurts-here` — ❌ wrong
-- Tests: phrase.pharm.how-often
-- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
-
-### M26-Q11 — quick-reply (step 9, round 4 of 4)
-
-- Prompt displayed: "At the pharmacy — what do you say?" / "בבית המרקחת — מה עונים?" — situation shown: "You have a cold, and you do not know what the medicine is called." / "יש לך צינון, ואתה לא יודע איך קוראים לתרופה."
+- Prompt displayed: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ 💊 What do you ask?" / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ 💊 מה אתה שואל?" — situation shown: "💊 You told them about your allergy. The pharmacist hands you a medicine. What do you ask?" / "💊 אמרת על האלרגיה. הרוקח נותן לך תרופה. מה אתה שואל?"
 - Audio played: EN "(nothing is played — a situation is shown)" · FR "(nothing is played — a situation is shown)" · ES "(nothing is played — a situation is shown)"
 - Meaning of the audio (HE): —
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
+  1. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ✅ accepted
+  2. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
+  3. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ❌ wrong
+- Tests: phrase.pharm.how-often
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M26-Q05 — visual-match (step 8, round 1 of 1)
+
+- Prompt displayed: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ 👀 YOUR INSTRUCTIONS — listen, and tap what they mean." / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ 👀 ההוראות שלך — שמע, והקש על מה שהן אומרות."
+- Audio played: EN "Twice a day, after meals." · FR "Deux fois par jour, après les repas." · ES "Dos veces al día, después de las comidas."
+- Meaning of the audio (HE): "פעמיים ביום, אחרי הארוחות."
+- Buttons show: a 3×3 board of 3 tiles (same in every language); positions shuffled once per step; the sentence and its translation appear only AFTER the tap
+- Choices:
+  1. "⁦2×⁩⁦🍽️ → 💊⁩ “Twice a day — after meals” / “פעמיים ביום — אחרי האוכל”" — no sentence id — ✅ accepted
+  2. "⁦1×⁩⁦🍽️ → 💊⁩ “Once a day — after meals” / “פעם ביום — אחרי האוכל”" — no sentence id — ❌ wrong
+  3. "⁦2×⁩⁦🕐⁩ “Twice a day — any time” / “פעמיים ביום — מתי שרוצים”" — no sentence id — ❌ wrong
+- Tests: (no sentence id — not recorded)
+- Explanation shown after answering: after the tap: the spoken line and its translation
+
+### M26-Q06 — quick-reply (step 10, round 1 of 1)
+
+- Prompt displayed: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → 2× a day / 🍽️ When → after meals ¦ 🧑‍⚕️ What else do you need?" / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → 2× ביום / 🍽️ מתי → אחרי הארוחות ¦ 🧑‍⚕️ מה עוד אתה צריך?"
+- Audio played: EN "Is there anything else you need?" · FR "Vous avez besoin d’autre chose ?" · ES "¿Necesita algo más?"
+- Meaning of the audio (HE): "עוד משהו שאתה צריך?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
   1. EN "Do you have something for a cold?" · FR "Vous avez quelque chose pour un rhume ?" · ES "¿Tienen algo para el resfriado?" · (HE gloss "יש לכם משהו לצינון?") — `phrase.pharm.something-for` — ✅ accepted
   2. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ❌ wrong
-  3. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ❌ wrong
+  3. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
 - Tests: phrase.pharm.something-for
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M26-Q12 — match-pairs (step 10, pair 1 of 3 (all pairs are on one screen))
-
-- Prompt displayed: "What did the pharmacist say? Match each instruction to its meaning" / "מה הרוקח אמר? התאם כל הוראה למשמעות שלה" — tile to match (target language, no translation): EN "Take this twice a day." · FR "Prenez-en deux fois par jour." · ES "Tómelo dos veces al día."
-- Audio played: EN "Take this twice a day." · FR "Prenez-en deux fois par jour." · ES "Tómelo dos veces al día."
-- Meaning of the audio (HE): "קח את זה פעמיים ביום."
-- Buttons show: the ANSWER tiles, target language only; their order is shuffled; a matched pair locks and leaves the board, so later pairs have fewer live tiles
-- Choices:
-  1. EN "2× Twice a day / פעמיים ביום" · FR "2× Twice a day / פעמיים ביום" · ES "2× Twice a day / פעמיים ביום" · (HE gloss "קח את זה פעמיים ביום.") — `reply.pharm.take-twice` — ✅ accepted
-  2. EN "🍽️ After meals / אחרי הארוחות" · FR "🍽️ After meals / אחרי הארוחות" · ES "🍽️ After meals / אחרי הארוחות" · (HE gloss "אחרי הארוחות.") — `reply.pharm.after-meals` — ❌ wrong
-  3. EN "👩‍⚕️ You should see a doctor / כדאי לראות רופא" · FR "👩‍⚕️ You should see a doctor / כדאי לראות רופא" · ES "👩‍⚕️ You should see a doctor / כדאי לראות רופא" · (HE gloss "כדאי לך לראות רופא.") — `reply.pharm.see-doctor` — ❌ wrong
-- Tests: reply.pharm.take-twice
-- Explanation shown after answering: none — a correct match locks both tiles under a shared number and speaks the answer; a miss shakes, shows ✕ and clears (no penalty)
-
-### M26-Q13 — match-pairs (step 10, pair 2 of 3 (all pairs are on one screen))
-
-- Prompt displayed: "What did the pharmacist say? Match each instruction to its meaning" / "מה הרוקח אמר? התאם כל הוראה למשמעות שלה" — tile to match (target language, no translation): EN "After meals." · FR "Après les repas." · ES "Después de las comidas."
-- Audio played: EN "After meals." · FR "Après les repas." · ES "Después de las comidas."
-- Meaning of the audio (HE): "אחרי הארוחות."
-- Buttons show: the ANSWER tiles, target language only; their order is shuffled; a matched pair locks and leaves the board, so later pairs have fewer live tiles
-- Choices:
-  1. EN "2× Twice a day / פעמיים ביום" · FR "2× Twice a day / פעמיים ביום" · ES "2× Twice a day / פעמיים ביום" · (HE gloss "קח את זה פעמיים ביום.") — `reply.pharm.take-twice` — ❌ wrong
-  2. EN "🍽️ After meals / אחרי הארוחות" · FR "🍽️ After meals / אחרי הארוחות" · ES "🍽️ After meals / אחרי הארוחות" · (HE gloss "אחרי הארוחות.") — `reply.pharm.after-meals` — ✅ accepted
-  3. EN "👩‍⚕️ You should see a doctor / כדאי לראות רופא" · FR "👩‍⚕️ You should see a doctor / כדאי לראות רופא" · ES "👩‍⚕️ You should see a doctor / כדאי לראות רופא" · (HE gloss "כדאי לך לראות רופא.") — `reply.pharm.see-doctor` — ❌ wrong
-- Tests: reply.pharm.after-meals
-- Explanation shown after answering: none — a correct match locks both tiles under a shared number and speaks the answer; a miss shakes, shows ✕ and clears (no penalty)
-
-### M26-Q14 — match-pairs (step 10, pair 3 of 3 (all pairs are on one screen))
-
-- Prompt displayed: "What did the pharmacist say? Match each instruction to its meaning" / "מה הרוקח אמר? התאם כל הוראה למשמעות שלה" — tile to match (target language, no translation): EN "You should see a doctor." · FR "Vous devriez voir un médecin." · ES "Debería ver a un médico."
-- Audio played: EN "You should see a doctor." · FR "Vous devriez voir un médecin." · ES "Debería ver a un médico."
-- Meaning of the audio (HE): "כדאי לך לראות רופא."
-- Buttons show: the ANSWER tiles, target language only; their order is shuffled; a matched pair locks and leaves the board, so later pairs have fewer live tiles
-- Choices:
-  1. EN "2× Twice a day / פעמיים ביום" · FR "2× Twice a day / פעמיים ביום" · ES "2× Twice a day / פעמיים ביום" · (HE gloss "קח את זה פעמיים ביום.") — `reply.pharm.take-twice` — ❌ wrong
-  2. EN "🍽️ After meals / אחרי הארוחות" · FR "🍽️ After meals / אחרי הארוחות" · ES "🍽️ After meals / אחרי הארוחות" · (HE gloss "אחרי הארוחות.") — `reply.pharm.after-meals` — ❌ wrong
-  3. EN "👩‍⚕️ You should see a doctor / כדאי לראות רופא" · FR "👩‍⚕️ You should see a doctor / כדאי לראות רופא" · ES "👩‍⚕️ You should see a doctor / כדאי לראות רופא" · (HE gloss "כדאי לך לראות רופא.") — `reply.pharm.see-doctor` — ✅ accepted
-- Tests: reply.pharm.see-doctor
-- Explanation shown after answering: none — a correct match locks both tiles under a shared number and speaks the answer; a miss shakes, shows ✕ and clears (no penalty)
-
-### M26-Q23 — quick-reply (step 14, round 1 of 3 · SPEED CHALLENGE (spoken at rate 1.12))
+### M26-Q12 — quick-reply (step 13, round 1 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "Hello! What's the matter?" · FR "Bonjour ! Qu’est-ce qui ne va pas ?" · ES "¡Hola! ¿Qué le pasa?"
@@ -25116,11 +24979,11 @@ No meaning quiz in this mission.
 - Choices:
   1. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ✅ accepted
   2. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ❌ wrong
-  3. EN "Do you have something for a cold?" · FR "Vous avez quelque chose pour un rhume ?" · ES "¿Tienen algo para el resfriado?" · (HE gloss "יש לכם משהו לצינון?") — `phrase.pharm.something-for` — ❌ wrong
+  3. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ❌ wrong
 - Tests: phrase.pharm.headache
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M26-Q24 — quick-reply (step 14, round 2 of 3 · SPEED CHALLENGE (spoken at rate 1.12))
+### M26-Q13 — quick-reply (step 13, round 2 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "I see. Before I give you anything — any allergies?" · FR "Je vois. Avant de vous donner quelque chose — des allergies ?" · ES "Entiendo. Antes de darle algo — ¿alguna alergia?"
@@ -25129,11 +24992,11 @@ No meaning quiz in this mission.
 - Choices:
   1. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ✅ accepted
   2. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
-  3. EN "It hurts here." · FR "J’ai mal ici." · ES "Me duele aquí." · (HE gloss "כואב לי כאן.") — `phrase.pharm.hurts-here` — ❌ wrong
+  3. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ❌ wrong
 - Tests: phrase.pharm.allergic-penicillin
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M26-Q25 — quick-reply (step 14, round 3 of 3 · SPEED CHALLENGE (spoken at rate 1.12))
+### M26-Q14 — quick-reply (step 13, round 3 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "Good to know. This may help." · FR "Bon à savoir. Ceci peut vous aider." · ES "Gracias por decírmelo. Esto puede ayudarle."
@@ -25141,129 +25004,198 @@ No meaning quiz in this mission.
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ✅ accepted
-  2. EN "I have a stomach ache." · FR "J’ai mal au ventre." · ES "Me duele el estómago." · (HE gloss "יש לי כאב בטן.") — `phrase.pharm.stomach-ache` — ❌ wrong
+  2. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
   3. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ❌ wrong
 - Tests: phrase.pharm.how-often
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M26-Q15 — quick-reply (step 13, round 4 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
+
+- Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
+- Audio played: EN "Is there anything else you need?" · FR "Vous avez besoin d’autre chose ?" · ES "¿Necesita algo más?"
+- Meaning of the audio (HE): "עוד משהו שאתה צריך?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "Do you have something for a cold?" · FR "Vous avez quelque chose pour un rhume ?" · ES "¿Tienen algo para el resfriado?" · (HE gloss "יש לכם משהו לצינון?") — `phrase.pharm.something-for` — ✅ accepted
+  2. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
+  3. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ❌ wrong
+- Tests: phrase.pharm.something-for
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M26-Q16 — quick-reply (step 15, round 1 of 3)
+
+- Prompt displayed: "💊 ANOTHER PHARMACY — another day, another pharmacist: follow it and answer." / "💊 בית מרקחת אחר — יום אחר, רוקח אחר: עקוב ותענה."
+- Audio played: EN "Good morning! How can I help you?" · FR "Bonjour ! Comment puis-je vous aider ?" · ES "¡Buenos días! ¿En qué puedo ayudarle?"
+- Meaning of the audio (HE): "בוקר טוב! איך אפשר לעזור?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ✅ accepted
+  2. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ❌ wrong
+  3. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ❌ wrong
+- Tests: phrase.pharm.headache
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M26-Q17 — quick-reply (step 15, round 2 of 3)
+
+- Prompt displayed: "💊 ANOTHER PHARMACY — another day, another pharmacist: follow it and answer." / "💊 בית מרקחת אחר — יום אחר, רוקח אחר: עקוב ותענה."
+- Audio played: EN "Do you have any allergies?" · FR "Vous avez des allergies ?" · ES "¿Tiene alguna alergia?"
+- Meaning of the audio (HE): "יש לך אלרגיות?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ✅ accepted
+  2. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
+  3. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ❌ wrong
+- Tests: phrase.pharm.allergic-penicillin
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M26-Q18 — quick-reply (step 15, round 3 of 3)
+
+- Prompt displayed: "💊 ANOTHER PHARMACY — another day, another pharmacist: follow it and answer." / "💊 בית מרקחת אחר — יום אחר, רוקח אחר: עקוב ותענה."
+- Audio played: EN "Here you go." · FR "Voilà, tenez." · ES "Aquí tiene."
+- Meaning of the audio (HE): "הנה לך."
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ✅ accepted
+  2. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
+- Tests: phrase.pharm.how-often
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M26-Q19 — visual-match (step 16, round 1 of 1)
+
+- Prompt displayed: "👀 The instructions — another way. Listen, and tap what they mean." / "👀 ההוראות — בדרך אחרת. שמע, והקש על מה שהן אומרות."
+- Audio played: EN "After meals, twice a day." · FR "Après les repas, deux fois par jour." · ES "Después de las comidas, dos veces al día."
+- Meaning of the audio (HE): "אחרי הארוחות, פעמיים ביום."
+- Buttons show: a 3×3 board of 3 tiles (same in every language); positions shuffled once per step; the sentence and its translation appear only AFTER the tap
+- Choices:
+  1. "⁦🍽️→💊⁩⁦2×⁩ “After meals — twice a day” / “אחרי האוכל — פעמיים ביום”" — no sentence id — ✅ accepted
+  2. "⁦🕐⁩⁦2×⁩ “Any time — twice a day” / “מתי שרוצים — פעמיים ביום”" — no sentence id — ❌ wrong
+  3. "⁦🍽️→💊⁩⁦1×⁩ “After meals — once a day” / “אחרי האוכל — פעם ביום”" — no sentence id — ❌ wrong
+- Tests: (no sentence id — not recorded)
+- Explanation shown after answering: after the tap: the spoken line and its translation
+
+### M26-Q20 — quick-reply (step 17, round 1 of 1)
+
+- Prompt displayed: "💊 ANOTHER PHARMACY — another day, another pharmacist: follow it and answer." / "💊 בית מרקחת אחר — יום אחר, רוקח אחר: עקוב ותענה."
+- Audio played: EN "Anything else?" · FR "Autre chose ?" · ES "¿Algo más?"
+- Meaning of the audio (HE): "עוד משהו?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "Do you have something for a cold?" · FR "Vous avez quelque chose pour un rhume ?" · ES "¿Tienen algo para el resfriado?" · (HE gloss "יש לכם משהו לצינון?") — `phrase.pharm.something-for` — ✅ accepted
+  2. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong
+  3. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ❌ wrong
+- Tests: phrase.pharm.something-for
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
 ## Dialogue — full tree
 
 ### Scene 1 — `pharmacy` (start: n1; coaching mode: off)
 
-- **n1** · NPC · normal (TTS rate 0.95) → c1
+- **n1** · NPC · normal (TTS rate 0.95) → c2
   - EN: Hello! What's the matter?
   - FR: Bonjour ! Qu’est-ce qui ne va pas ?
   - ES: ¡Hola! ¿Qué le pasa?
   - HE: שלום! מה קרה?
-- **c1** · LEARNER choice screen
-  - choice 1 — ✅ accepted → n2 — `phrase.pharm.headache`
+- **c2** · LEARNER choice screen
+  - choice 1 — ✅ accepted → n3 — `phrase.pharm.headache`
     - EN: I have a headache.
     - FR: J’ai mal à la tête.
     - ES: Me duele la cabeza.
     - HE: יש לי כאב ראש.
-  - choice 2 — ✅ accepted → n2 — `phrase.pharm.hurts-here`
-    - EN: It hurts here.
-    - FR: J’ai mal ici.
-    - ES: Me duele aquí.
-    - HE: כואב לי כאן.
-  - choice 3 — 🛟 accepted — conversation-help tool → r1 — `phrase.recovery.slowly`
-    - EN: Please speak slowly.
-    - FR: Parlez lentement, s’il vous plaît.
-    - ES: Más despacio, por favor.
-    - HE: דבר לאט, בבקשה.
-- **r1** · NPC · slow (TTS rate 0.75) · off the happy path → c1b
-  - EN: What's — the — matter?
-  - FR: Qu’est-ce — qui — ne va pas ?
-  - ES: ¿Qué — le — pasa?
-  - HE: מה — קרה?
-- **c1b** · LEARNER choice screen · off the happy path
-  - choice 1 — ✅ accepted → n2 — `phrase.pharm.headache`
-    - EN: I have a headache.
-    - FR: J’ai mal à la tête.
-    - ES: Me duele la cabeza.
-    - HE: יש לי כאב ראש.
-- **n2** · NPC · normal (TTS rate 0.95) → c2
+  - choice 2 — ❌ WRONG → m2 — `phrase.pharm.how-often`
+    - EN: How often do I take it?
+    - FR: Je le prends tous les combien ?
+    - ES: ¿Cada cuánto lo tomo?
+    - HE: כל כמה זמן לוקחים?
+- **m2** · NPC · slow (TTS rate 0.75) · off the happy path → c2
+  - EN: Hello! What's the matter?
+  - FR: Bonjour ! Qu’est-ce qui ne va pas ?
+  - ES: ¡Hola! ¿Qué le pasa?
+  - HE: שלום! מה קרה?
+- **n3** · NPC · normal (TTS rate 0.95) → c4
   - EN: I see. Before I give you anything — any allergies?
   - FR: Je vois. Avant de vous donner quelque chose — des allergies ?
   - ES: Entiendo. Antes de darle algo — ¿alguna alergia?
   - HE: הבנתי. לפני שאתן לך משהו — יש אלרגיות?
-- **c2** · LEARNER choice screen
-  - choice 1 — ✅ accepted → n3 — `phrase.pharm.allergic-penicillin`
+- **c4** · LEARNER choice screen
+  - choice 1 — ✅ accepted → n5 — `phrase.pharm.allergic-penicillin`
     - EN: I'm allergic to penicillin.
     - FR: Je suis allergique à la pénicilline.
     - ES: Soy alérgico a la penicilina.
     - HE: אני אלרגי לפניצילין.
-  - choice 2 — ❌ WRONG → r2 — `phrase.pharm.stomach-ache`
-    - EN: I have a stomach ache.
-    - FR: J’ai mal au ventre.
-    - ES: Me duele el estómago.
-    - HE: יש לי כאב בטן. (חשוב — אבל הוא שאל על אלרגיות)
-- **r2** · NPC · normal (TTS rate 0.95) · off the happy path → c2b
-  - EN: I'll note that — but first, any allergies to medicine?
-  - FR: Je le note — mais d’abord, une allergie aux médicaments ?
-  - ES: Lo anoto — pero primero, ¿alguna alergia a medicamentos?
-  - HE: ארשום את זה — אבל קודם, יש אלרגיה לתרופות?
-- **c2b** · LEARNER choice screen · off the happy path
-  - choice 1 — ✅ accepted → n3 — `phrase.pharm.allergic-penicillin`
-    - EN: I'm allergic to penicillin.
-    - FR: Je suis allergique à la pénicilline.
-    - ES: Soy alérgico a la penicilina.
-    - HE: אני אלרגי לפניצילין.
-- **n3** · NPC · normal (TTS rate 0.95) → c3
+  - choice 2 — ❌ WRONG → m4 — `phrase.pharm.headache`
+    - EN: I have a headache.
+    - FR: J’ai mal à la tête.
+    - ES: Me duele la cabeza.
+    - HE: יש לי כאב ראש.
+- **m4** · NPC · slow (TTS rate 0.75) · off the happy path → c4
+  - EN: I see. Before I give you anything — any allergies?
+  - FR: Je vois. Avant de vous donner quelque chose — des allergies ?
+  - ES: Entiendo. Antes de darle algo — ¿alguna alergia?
+  - HE: הבנתי. לפני שאתן לך משהו — יש אלרגיות?
+- **n5** · NPC · normal (TTS rate 0.95) → c6
   - EN: Good to know. This may help.
   - FR: Bon à savoir. Ceci peut vous aider.
   - ES: Gracias por decírmelo. Esto puede ayudarle.
   - HE: טוב לדעת. זה יכול לעזור.
-- **c3** · LEARNER choice screen
-  - choice 1 — ✅ accepted → n3b — `phrase.pharm.how-often`
+- **c6** · LEARNER choice screen
+  - choice 1 — ✅ accepted → n7 — `phrase.pharm.how-often`
     - EN: How often do I take it?
     - FR: Je le prends tous les combien ?
     - ES: ¿Cada cuánto lo tomo?
     - HE: כל כמה זמן לוקחים?
-  - choice 2 — 🛟 accepted — conversation-help tool → r3 — `phrase.recovery.repeat`
-    - EN: Can you repeat that?
-    - FR: Vous pouvez répéter ?
-    - ES: ¿Puede repetir, por favor?
-    - HE: אפשר לחזור על זה?
-- **r3** · NPC · slow (TTS rate 0.75) · off the happy path → c3b2
-  - EN: Take it — twice — a day.
-  - FR: Prenez-le — deux fois — par jour.
-  - ES: Tómelo — dos veces — al día.
-  - HE: קח — פעמיים — ביום.
-- **c3b2** · LEARNER choice screen · off the happy path
-  - choice 1 — ✅ accepted → n3b — `phrase.pharm.how-often`
-    - EN: How often do I take it?
-    - FR: Je le prends tous les combien ?
-    - ES: ¿Cada cuánto lo tomo?
-    - HE: כל כמה זמן לוקחים?
-- **n3b** · NPC · normal (TTS rate 0.95) → c3b
-  - EN: Twice a day, after meals. Please follow the instructions on the label.
-  - FR: Deux fois par jour, après les repas. Suivez bien les instructions de la notice.
-  - ES: Dos veces al día, después de las comidas. Siga las instrucciones del prospecto.
-  - HE: פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות בעלון.
-- **c3b** · LEARNER choice screen
-  - choice 1 — ✅ accepted → n4 — `phrase.recovery.thank-you`
+  - choice 2 — ❌ WRONG → m6 — `phrase.pharm.allergic-penicillin`
+    - EN: I'm allergic to penicillin.
+    - FR: Je suis allergique à la pénicilline.
+    - ES: Soy alérgico a la penicilina.
+    - HE: אני אלרגי לפניצילין.
+- **m6** · NPC · slow (TTS rate 0.75) · off the happy path → c6
+  - EN: Good to know. This may help.
+  - FR: Bon à savoir. Ceci peut vous aider.
+  - ES: Gracias por decírmelo. Esto puede ayudarle.
+  - HE: טוב לדעת. זה יכול לעזור.
+- **n7** · NPC · normal (TTS rate 0.95) → c8
+  - EN: Twice a day, after meals. Please follow the instructions.
+  - FR: Deux fois par jour, après les repas. Suivez bien les instructions.
+  - ES: Dos veces al día, después de las comidas. Siga las instrucciones.
+  - HE: פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות.
+- **c8** · LEARNER choice screen
+  - choice 1 — ✅ accepted → n9 — `phrase.recovery.thank-you`
     - EN: Thank you!
     - FR: Merci !
     - ES: ¡Gracias!
     - HE: תודה!
-- **n4** · NPC · normal (TTS rate 0.95) → c4
+  - choice 2 — ❌ WRONG → m8 — `phrase.pharm.headache`
+    - EN: I have a headache.
+    - FR: J’ai mal à la tête.
+    - ES: Me duele la cabeza.
+    - HE: יש לי כאב ראש.
+- **m8** · NPC · slow (TTS rate 0.75) · off the happy path → c8
+  - EN: Twice a day, after meals. Please follow the instructions.
+  - FR: Deux fois par jour, après les repas. Suivez bien les instructions.
+  - ES: Dos veces al día, después de las comidas. Siga las instrucciones.
+  - HE: פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות.
+- **n9** · NPC · normal (TTS rate 0.95) → c10
   - EN: Is there anything else you need?
   - FR: Vous avez besoin d’autre chose ?
   - ES: ¿Necesita algo más?
   - HE: עוד משהו שאתה צריך?
-- **c4** · LEARNER choice screen
-  - choice 1 — ✅ accepted → n5 — `phrase.pharm.something-for`
+- **c10** · LEARNER choice screen
+  - choice 1 — ✅ accepted → n11 — `phrase.pharm.something-for`
     - EN: Do you have something for a cold?
     - FR: Vous avez quelque chose pour un rhume ?
     - ES: ¿Tienen algo para el resfriado?
     - HE: יש לכם משהו לצינון?
-  - choice 2 — ✅ accepted → n5 — `phrase.recovery.thank-you`
-    - EN: Thank you!
-    - FR: Merci !
-    - ES: ¡Gracias!
-    - HE: תודה!
-- **n5** · NPC · normal (TTS rate 0.95) · END of scene
+  - choice 2 — ❌ WRONG → m10 — `phrase.pharm.allergic-penicillin`
+    - EN: I'm allergic to penicillin.
+    - FR: Je suis allergique à la pénicilline.
+    - ES: Soy alérgico a la penicilina.
+    - HE: אני אלרגי לפניצילין.
+- **m10** · NPC · slow (TTS rate 0.75) · off the happy path → c10
+  - EN: Is there anything else you need?
+  - FR: Vous avez besoin d’autre chose ?
+  - ES: ¿Necesita algo más?
+  - HE: עוד משהו שאתה צריך?
+- **n11** · NPC · normal (TTS rate 0.95) · END of scene
   - EN: Here you go. Feel better soon!
   - FR: Tenez. Bon rétablissement !
   - ES: Tenga. ¡Que se mejore!
@@ -25283,8 +25215,8 @@ No meaning quiz in this mission.
   - FR: Bon à savoir. Ceci peut vous aider. · ES: Gracias por decírmelo. Esto puede ayudarle. · HE: טוב לדעת. זה יכול לעזור.
 - **You:** How often do I take it?
   - FR: Je le prends tous les combien ? · ES: ¿Cada cuánto lo tomo? · HE: כל כמה זמן לוקחים?
-- **NPC:** Twice a day, after meals. Please follow the instructions on the label.
-  - FR: Deux fois par jour, après les repas. Suivez bien les instructions de la notice. · ES: Dos veces al día, después de las comidas. Siga las instrucciones del prospecto. · HE: פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות בעלון.
+- **NPC:** Twice a day, after meals. Please follow the instructions.
+  - FR: Deux fois par jour, après les repas. Suivez bien les instructions. · ES: Dos veces al día, después de las comidas. Siga las instrucciones. · HE: פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות.
 - **You:** Thank you!
   - FR: Merci ! · ES: ¡Gracias! · HE: תודה!
 - **NPC:** Is there anything else you need?
@@ -25298,198 +25230,151 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 
 ## Learner choice screens
 
-### M26-Q15 — dialogue-choice (step 11, scene "pharmacy" · node c1)
+### M26-Q07 — dialogue-choice (step 12, scene "pharmacy" · node c2)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Hello! What's the matter?" · FR "Bonjour ! Qu’est-ce qui ne va pas ?" · ES "¡Hola! ¿Qué le pasa?"
 - Meaning of the audio (HE): "שלום! מה קרה?"
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
-  1. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ✅ accepted → n2
-  2. EN "It hurts here." · FR "J’ai mal ici." · ES "Me duele aquí." · (HE gloss "כואב לי כאן.") — `phrase.pharm.hurts-here` — ✅ accepted → n2
-  3. EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · (HE gloss "דבר לאט, בבקשה.") — `phrase.recovery.slowly` — ✅ accepted → r1
-- Tests: phrase.pharm.headache, phrase.pharm.hurts-here, phrase.recovery.slowly
+  1. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ✅ accepted → n3
+  2. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ❌ wrong → m2
+- Tests: phrase.pharm.headache, phrase.pharm.how-often
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M26-Q16 — dialogue-choice (step 11, scene "pharmacy" · node c1b)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "What's — the — matter?" · FR "Qu’est-ce — qui — ne va pas ?" · ES "¿Qué — le — pasa?"
-- Meaning of the audio (HE): "מה — קרה?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ✅ accepted → n2
-- Tests: phrase.pharm.headache
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M26-Q17 — dialogue-choice (step 11, scene "pharmacy" · node c2)
+### M26-Q08 — dialogue-choice (step 12, scene "pharmacy" · node c4)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "I see. Before I give you anything — any allergies?" · FR "Je vois. Avant de vous donner quelque chose — des allergies ?" · ES "Entiendo. Antes de darle algo — ¿alguna alergia?"
 - Meaning of the audio (HE): "הבנתי. לפני שאתן לך משהו — יש אלרגיות?"
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
-  1. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ✅ accepted → n3
-  2. EN "I have a stomach ache." · FR "J’ai mal au ventre." · ES "Me duele el estómago." · (HE gloss "יש לי כאב בטן. (חשוב — אבל הוא שאל על אלרגיות)") — `phrase.pharm.stomach-ache` — ❌ wrong → r2
-- Tests: phrase.pharm.allergic-penicillin, phrase.pharm.stomach-ache
+  1. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ✅ accepted → n5
+  2. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong → m4
+- Tests: phrase.pharm.allergic-penicillin, phrase.pharm.headache
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M26-Q18 — dialogue-choice (step 11, scene "pharmacy" · node c2b)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "I'll note that — but first, any allergies to medicine?" · FR "Je le note — mais d’abord, une allergie aux médicaments ?" · ES "Lo anoto — pero primero, ¿alguna alergia a medicamentos?"
-- Meaning of the audio (HE): "ארשום את זה — אבל קודם, יש אלרגיה לתרופות?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ✅ accepted → n3
-- Tests: phrase.pharm.allergic-penicillin
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M26-Q19 — dialogue-choice (step 11, scene "pharmacy" · node c3)
+### M26-Q09 — dialogue-choice (step 12, scene "pharmacy" · node c6)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Good to know. This may help." · FR "Bon à savoir. Ceci peut vous aider." · ES "Gracias por decírmelo. Esto puede ayudarle."
 - Meaning of the audio (HE): "טוב לדעת. זה יכול לעזור."
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
-  1. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ✅ accepted → n3b
-  2. EN "Can you repeat that?" · FR "Vous pouvez répéter ?" · ES "¿Puede repetir, por favor?" · (HE gloss "אפשר לחזור על זה?") — `phrase.recovery.repeat` — ✅ accepted → r3
-- Tests: phrase.pharm.how-often, phrase.recovery.repeat
+  1. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ✅ accepted → n7
+  2. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ❌ wrong → m6
+- Tests: phrase.pharm.how-often, phrase.pharm.allergic-penicillin
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M26-Q20 — dialogue-choice (step 11, scene "pharmacy" · node c3b2)
+### M26-Q10 — dialogue-choice (step 12, scene "pharmacy" · node c8)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Take it — twice — a day." · FR "Prenez-le — deux fois — par jour." · ES "Tómelo — dos veces — al día."
-- Meaning of the audio (HE): "קח — פעמיים — ביום."
+- Audio played: EN "Twice a day, after meals. Please follow the instructions." · FR "Deux fois par jour, après les repas. Suivez bien les instructions." · ES "Dos veces al día, después de las comidas. Siga las instrucciones."
+- Meaning of the audio (HE): "פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות."
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
-  1. EN "How often do I take it?" · FR "Je le prends tous les combien ?" · ES "¿Cada cuánto lo tomo?" · (HE gloss "כל כמה זמן לוקחים?") — `phrase.pharm.how-often` — ✅ accepted → n3b
-- Tests: phrase.pharm.how-often
+  1. EN "Thank you!" · FR "Merci !" · ES "¡Gracias!" · (HE gloss "תודה!") — `phrase.recovery.thank-you` — ✅ accepted → n9
+  2. EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza." · (HE gloss "יש לי כאב ראש.") — `phrase.pharm.headache` — ❌ wrong → m8
+- Tests: phrase.recovery.thank-you, phrase.pharm.headache
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M26-Q21 — dialogue-choice (step 11, scene "pharmacy" · node c3b)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Twice a day, after meals. Please follow the instructions on the label." · FR "Deux fois par jour, après les repas. Suivez bien les instructions de la notice." · ES "Dos veces al día, después de las comidas. Siga las instrucciones del prospecto."
-- Meaning of the audio (HE): "פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות בעלון."
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "Thank you!" · FR "Merci !" · ES "¡Gracias!" · (HE gloss "תודה!") — `phrase.recovery.thank-you` — ✅ accepted → n4
-- Tests: phrase.recovery.thank-you
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M26-Q22 — dialogue-choice (step 11, scene "pharmacy" · node c4)
+### M26-Q11 — dialogue-choice (step 12, scene "pharmacy" · node c10)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Is there anything else you need?" · FR "Vous avez besoin d’autre chose ?" · ES "¿Necesita algo más?"
 - Meaning of the audio (HE): "עוד משהו שאתה צריך?"
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
-  1. EN "Do you have something for a cold?" · FR "Vous avez quelque chose pour un rhume ?" · ES "¿Tienen algo para el resfriado?" · (HE gloss "יש לכם משהו לצינון?") — `phrase.pharm.something-for` — ✅ accepted → n5
-  2. EN "Thank you!" · FR "Merci !" · ES "¡Gracias!" · (HE gloss "תודה!") — `phrase.recovery.thank-you` — ✅ accepted → n5
-- Tests: phrase.pharm.something-for, phrase.recovery.thank-you
+  1. EN "Do you have something for a cold?" · FR "Vous avez quelque chose pour un rhume ?" · ES "¿Tienen algo para el resfriado?" · (HE gloss "יש לכם משהו לצינון?") — `phrase.pharm.something-for` — ✅ accepted → n11
+  2. EN "I'm allergic to penicillin." · FR "Je suis allergique à la pénicilline." · ES "Soy alérgico a la penicilina." · (HE gloss "אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin` — ❌ wrong → m10
+- Tests: phrase.pharm.something-for, phrase.pharm.allergic-penicillin
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
 ## Recovery tools in this mission
 
-Toolkit phrases bundled into this mission's sentence list: `phrase.recovery.repeat` "Can you repeat that?" · `phrase.recovery.slowly` "Please speak slowly." · `phrase.recovery.thank-you` "Thank you!".
+Toolkit phrases bundled into this mission's sentence list: `phrase.recovery.thank-you` "Thank you!".
 
-Where a conversation-help tool can be selected, and what happens:
+No conversation-help tool is selectable in this mission's dialogues.
 
-- Scene `pharmacy`, c1 — `phrase.recovery.slowly` "Please speak slowly." ("דבר לאט, בבקשה.") — after NPC "Hello! What's the matter?" → r1: NPC "What's — the — matter?" (slow) → r1 → c1b → rejoins the happy path at n2. Counts as success (recorded as "pass"); no feedback card — the dialogue simply continues.
-- Scene `pharmacy`, c3 — `phrase.recovery.repeat` "Can you repeat that?" ("אפשר לחזור על זה?") — after NPC "Good to know. This may help." → r3: NPC "Take it — twice — a day." (slow) → r3 → c3b2 → rejoins the happy path at n3b. Counts as success (recorded as "pass"); no feedback card — the dialogue simply continues.
 
 ## Wrong answer branches
 
-1 reachable wrong-answer branch(es):
+5 reachable wrong-answer branch(es):
 
-- Scene `pharmacy`, c2 — after NPC "I see. Before I give you anything — any allergies?"
-  - Wrong choice: "I have a stomach ache." ("יש לי כאב בטן. (חשוב — אבל הוא שאל על אלרגיות)") — `phrase.pharm.stomach-ache`
+- Scene `pharmacy`, c2 — after NPC "Hello! What's the matter?"
+  - Wrong choice: "How often do I take it?" ("כל כמה זמן לוקחים?") — `phrase.pharm.how-often`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("I have a headache."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m2): "Hello! What's the matter?" — HE "שלום! מה קרה?"
+  - Then: m2 → rejoins the happy path at c2. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `pharmacy`, c4 — after NPC "I see. Before I give you anything — any allergies?"
+  - Wrong choice: "I have a headache." ("יש לי כאב ראש.") — `phrase.pharm.headache`
   - Feedback card: ❌ header, what you heard, your answer, what you should answer ("I'm allergic to penicillin."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (r2): "I'll note that — but first, any allergies to medicine?" — HE "ארשום את זה — אבל קודם, יש אלרגיה לתרופות?"
-  - Then: r2 → c2b → rejoins the happy path at n3. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+  - NPC response (m4): "I see. Before I give you anything — any allergies?" — HE "הבנתי. לפני שאתן לך משהו — יש אלרגיות?"
+  - Then: m4 → rejoins the happy path at c4. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `pharmacy`, c6 — after NPC "Good to know. This may help."
+  - Wrong choice: "I'm allergic to penicillin." ("אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("How often do I take it?"), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m6): "Good to know. This may help." — HE "טוב לדעת. זה יכול לעזור."
+  - Then: m6 → rejoins the happy path at c6. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `pharmacy`, c8 — after NPC "Twice a day, after meals. Please follow the instructions."
+  - Wrong choice: "I have a headache." ("יש לי כאב ראש.") — `phrase.pharm.headache`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Thank you!"), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m8): "Twice a day, after meals. Please follow the instructions." — HE "פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות."
+  - Then: m8 → rejoins the happy path at c8. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `pharmacy`, c10 — after NPC "Is there anything else you need?"
+  - Wrong choice: "I'm allergic to penicillin." ("אני אלרגי לפניצילין.") — `phrase.pharm.allergic-penicillin`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Do you have something for a cold?"), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m10): "Is there anything else you need?" — HE "עוד משהו שאתה צריך?"
+  - Then: m10 → rejoins the happy path at c10. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
 
 ## Sentence review
 
-Step 13. 8 sentences, in this fixed order. Each is played automatically (TTS), shown with its translation and tip; buttons: 🔊 "Hear again" / "לשמוע שוב" and Next. No speaking prompt, no grading, no scoring; nothing is recorded.
-
-1. `phrase.pharm.headache` — I have a headache. — יש לי כאב ראש.
-2. `phrase.pharm.stomach-ache` — I have a stomach ache. — יש לי כאב בטן.
-3. `phrase.pharm.hurts-here` — It hurts here. — כואב לי כאן.
-4. `phrase.pharm.something-for` — Do you have something for a cold? — יש לכם משהו לצינון?
-5. `phrase.pharm.allergic-penicillin` — I'm allergic to penicillin. — אני אלרגי לפניצילין.
-6. `phrase.pharm.how-often` — How often do I take it? — כל כמה זמן לוקחים?
-7. `reply.pharm.take-twice` — Take this twice a day. — קח את זה פעמיים ביום.
-8. `reply.pharm.after-meals` — After meals. — אחרי הארוחות.
+No sentence-review step in this mission.
 
 ## Cold open / ambush
 
-### M26-Q26 — cold-open (step 16, single prompt · mode: recovery)
-
-- Prompt displayed: "Heads up: a fast one is coming. Use a tool." / "שים לב: מגיע משפט מהיר. השתמש בכלי."
-- Audio played: EN "Take this twice a day, after meals, and please follow the instructions on the label. Any other allergies?" · FR "Prenez-en deux fois par jour, après les repas, et suivez bien les instructions de la notice. D’autres allergies ?" · ES "Tómelo dos veces al día, después de las comidas, y siga las instrucciones del prospecto. ¿Alguna otra alergia?"
-- Meaning of the audio (HE): "קח את זה פעמיים ביום, אחרי הארוחות, ותפעל לפי ההוראות בעלון. יש עוד אלרגיות?"
-- Buttons show: TARGET-LANGUAGE text of the two sentences; only the conversation-help tool carries 🛟; order shuffled
-- Choices:
-  1. EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · (HE gloss "דבר לאט, בבקשה.") — `phrase.recovery.slowly` — ✅ accepted
-  2. EN "Thank you!" · FR "Merci !" · ES "¡Gracias!" · (HE gloss "תודה!") — `phrase.recovery.thank-you` — ❌ wrong
-- Tests: phrase.recovery.slowly
-- Explanation shown after answering: generic: “Please speak slowly.” means “דבר לאט, בבקשה.”.
-
-- Flow: screen shows ⚡ and "Heads up: a fast one is coming. Use a tool." / "שים לב: מגיע משפט מהיר. השתמש בכלי." with one button 👂 "I'm ready" / "אני מוכן"; on tap the line is spoken at TTS rate 1.12 and printed small; two shuffled buttons appear; 🔊 "Hear again" / "לשמוע שוב" replays at 0.85.
-- Success criterion: picking the accepted sentence. A wrong pick shows the feedback card (what you heard + translation, your answer, the sentence that fit) with Try again / Continue; Continue proceeds either way. Response time is recorded.
-- Recovery options offered: yes (see choices)
-- Receipt shown next: "A fast instruction — and you asked for it slowly instead of nodding. With health you understand first, and only then act." / "הוראה מהירה — וביקשת לאט במקום להנהן. עם בריאות קודם מבינים, ורק אז פועלים."
-- Potential new-language exposure: NO — every English word of the line appears in a sentence or dialogue line of Missions 01–26
+No cold open in this mission.
 
 ## Swap-in / variable content
 
 The runtime has NO slot-substitution mechanism: no sentence is generated with a different word. "Variants" exist only as (a) alternative accepted lines on one choice screen and (b) extra sentences taught beside the dialogue. Templates are mentioned only in tips.
 
-Alternative accepted lines:
+No choice screen offers two accepted non-toolkit lines.
 
-- Scene `pharmacy`, c1: "I have a headache." OR "It hurts here." — all accepted, same continuation unless the routes above differ.
 
 Every learner sentence of this mission is a line in a scene.
 
 
 ## Receipts (proof cards)
 
-- Step 7: "You recognize what the pharmacist asks: what is the matter, and whether you have allergies." / "אתה מזהה את מה שהרוקח שואל: מה קרה, ואם יש אלרגיות."
-- Step 12: "You described a symptom, stated your allergy, and asked how often. You ask — you do not guess." / "תיארת תסמין, אמרת על האלרגיה, ושאלת כל כמה זמן. שואלים — ולא מנחשים."
-- Step 15: "Symptom, allergy, and the question about the medicine — in a row, at normal speed." / "תסמין, אלרגיה, והשאלה על התרופה — ברצף ובקצב רגיל."
-- Step 17: "A fast instruction — and you asked for it slowly instead of nodding. With health you understand first, and only then act." / "הוראה מהירה — וביקשת לאט במקום להנהן. עם בריאות קודם מבינים, ורק אז פועלים."
+- Step 11: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → something for a cold ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → 2× a day / 🍽️ When → after meals ¦ ✅ The card is complete. Now the whole visit — once." / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → משהו לצינון ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → 2× ביום / 🍽️ מתי → אחרי הארוחות ¦ ✅ הכרטיס מלא. עכשיו כל הביקור — פעם אחת."
+- Step 18: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → something for a cold ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → 2× a day / 🍽️ When → after meals ¦ ✅ PHARMACY READY — you said what’s wrong and your allergy, asked how often and understood the instructions, and asked for one more thing. At another pharmacy too." / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → משהו לצינון ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → 2× ביום / 🍽️ מתי → אחרי הארוחות ¦ ✅ מוכן לבית מרקחת — אמרת מה קרה ועל האלרגיה, שאלת כל כמה זמן והבנת את ההוראות, וביקשת עוד דבר. וגם בבית מרקחת אחר."
 
 ## Audit Metadata — DO NOT FIX YET
 
-- Learner-production sentences: 6
-- Receptive (expected-reply) sentences: 6
-- Toolkit phrases bundled: 3
-- Key-sentence steps: 4
-- Expected-reply/listening items: 3
+- Learner-production sentences: 4
+- Receptive (expected-reply) sentences: 5
+- Toolkit phrases bundled: 1
+- Key-sentence steps: 0
+- Expected-reply/listening items: 0
 - Questions/quizzes (meaning quiz): 0
-- Active-practice questions (quick reply / visual match / swap it / mini map / match pairs / sentence builder): 14
-- Active retrieval opportunities (quick-reply rounds + swap rounds + match pairs + sentence-builder rounds + dialogue screens with a real choice): 18
-- One-button dialogue screens: 4
+- Active-practice questions (quick reply / visual match / swap it / mini map / match pairs / sentence builder): 15
+- Active retrieval opportunities (quick-reply rounds + swap rounds + match pairs + sentence-builder rounds + dialogue screens with a real choice): 17
+- One-button dialogue screens: 0
 - Learner sentences never actively retrieved: 0
-- Dialogue learner choices (screens): 8
-- Wrong-answer branches: 1
-- Cold-open prompts: 1
-- Recovery opportunities: 2
-- Vocabulary pre-items: 0
-- Swap variants (extra accepted lines): 1
-- Sentences in review: 8
-- Total interactive questions: 26 (answer choices: 70)
-- Approximate total learner interactions: 38 (questions + key sentences + review cards + word-intro screen)
+- Dialogue learner choices (screens): 5
+- Wrong-answer branches: 5
+- Cold-open prompts: 0
+- Recovery opportunities: 0
+- Vocabulary pre-items: 7
+- Swap variants (extra accepted lines): 0
+- Sentences in review: 0
+- Total interactive questions: 20 (answer choices: 51)
+- Approximate total learner interactions: 21 (questions + key sentences + review cards + word-intro screen)
 
-### AUTO-FLAG — requires human review (5)
+### AUTO-FLAG — requires human review (0)
 
-- AUTO-FLAG — NPC question never trained for comprehension (no expected-reply sentence matches it): scene "pharmacy" n4 — “Is there anything else you need?”
-- AUTO-FLAG — Practice item wording not in this mission's dialogue: `reply.pharm.take-twice` “Take this twice a day.” (drilled as an expected reply / distractor, but no NPC line here says it).
-- AUTO-FLAG — Practice item wording not in this mission's dialogue: `reply.pharm.see-doctor` “You should see a doctor.” (drilled as an expected reply / distractor, but no NPC line here says it).
-- AUTO-FLAG — 7 of 8 choice screens have NO wrong option (every button is accepted): pharmacy/c1, pharmacy/c1b, pharmacy/c2b, pharmacy/c3, pharmacy/c3b2, pharmacy/c3b, pharmacy/c4.
-- AUTO-FLAG — 4 choice screens offer exactly ONE button (no decision): pharmacy/c1b, pharmacy/c2b, pharmacy/c3b2, pharmacy/c3b.
+None raised by the mechanical checks.
 
 ---
 
@@ -25719,7 +25604,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: dialogue choice emergency/c8 (accepted)
 
 ## Expected replies / listening items
@@ -26473,7 +26358,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 28, 29, 30
 - Exercised here as: dialogue choice ns-transit/c8 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -26484,7 +26369,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: dialogue choice ns-diner/c4 (accepted)
 
 ## Expected replies / listening items
@@ -27410,7 +27295,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 28, 29, 30
 - Exercised here as: dialogue choice dr-problem/c2 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -27421,7 +27306,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: dialogue choice dr-pay/c4 (accepted)
 
 ## Expected replies / listening items
@@ -28606,7 +28491,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 26, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
 - Exercised here as: dialogue choice fin-taxi/c6 (accepted); dialogue choice fin-evening/c2 (accepted)
 
 ### Sentence: `phrase.recovery.repeat`
@@ -28617,7 +28502,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 26, 28, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 28, 29, 30
 - Exercised here as: dialogue choice fin-lunch/c6 (accepted)
 
 ## Expected replies / listening items
@@ -29762,7 +29647,7 @@ Every learner sentence of this mission is a line in a scene.
 | 23 Opinions, Feelings & Reactions | 16 (9 / 7 / 0) | 0 | 0 | 0 | 17 | 7 | 0 | 0 | 0 | 14 words | 0 | 24 | 2 |
 | 24 CHECKPOINT: City & Conversation | 24 (24 / 0 / 0) | 0 | 0 | 0 | 0 | 0 | 16 | 0 | 0 | no | 0 | 0 | 20 |
 | 25 Lost / Stolen / Police | 16 (7 / 7 / 2) | 0 | 0 | 0 | 18 | 8 | 0 | 1 | 0 | 11 words | 0 | 26 | 0 |
-| 26 Pharmacy & Health | 15 (6 / 6 / 3) | 3 | 3 | 0 | 14 | 8 | 4 | 2 | 1 | no | 1 | 26 | 5 |
+| 26 Pharmacy & Health | 10 (4 / 5 / 1) | 0 | 0 | 0 | 15 | 5 | 0 | 0 | 0 | 7 words | 0 | 20 | 0 |
 | 27 Emergency | 15 (8 / 6 / 1) | 4 | 4 | 0 | 11 | 6 | 4 | 1 | 0 | no | 1 | 21 | 4 |
 | 28 No Subtitles | 22 (20 / 0 / 2) | 0 | 0 | 0 | 0 | 12 | 0 | 2 | 0 | no | 0 | 12 | 9 |
 | 29 Dress Rehearsal: Full Evening | 20 (18 / 0 / 2) | 0 | 0 | 0 | 0 | 13 | 0 | 2 | 0 | no | 0 | 13 | 11 |
@@ -29919,12 +29804,10 @@ Every learner-production sentence id of the Core, in order of first appearance. 
 | `phrase.lost.on-the-bus` | On the bus this morning. | 25 | — | 0 | 1 / 1 | 2 | 0 | 0 | no | no |  |
 | `phrase.lost.want-report` | I want to report it. | 25 | — | 0 | 1 / 1 | 8 | 0 | 0 | no | no |  |
 | `phrase.lost.have-passport` | Yes, I have my passport. | 25 | — | 0 | 1 / 0 | 0 | 0 | 0 | no | no |  |
-| `phrase.pharm.headache` | I have a headache. | 26 | — | 1 | 2 / 0 | 5 | 0 | 1 | no | no |  |
-| `phrase.pharm.something-for` | Do you have something for a cold? | 26 | — | 1 | 1 / 0 | 3 | 0 | 1 | no | no |  |
-| `phrase.pharm.how-often` | How often do I take it? | 26 | — | 1 | 2 / 0 | 6 | 0 | 1 | no | no |  |
-| `phrase.pharm.allergic-penicillin` | I'm allergic to penicillin. | 26 | — | 1 | 2 / 0 | 5 | 0 | 1 | no | no |  |
-| `phrase.pharm.stomach-ache` | I have a stomach ache. | 26 | — | 0 | 0 / 1 | 3 | 0 | 1 | no | no |  |
-| `phrase.pharm.hurts-here` | It hurts here. | 26 | — | 0 | 1 / 0 | 3 | 0 | 1 | no | no |  |
+| `phrase.pharm.headache` | I have a headache. | 26 | — | 0 | 1 / 2 | 12 | 0 | 0 | no | no |  |
+| `phrase.pharm.how-often` | How often do I take it? | 26 | — | 0 | 1 / 1 | 10 | 0 | 0 | no | no |  |
+| `phrase.pharm.allergic-penicillin` | I'm allergic to penicillin. | 26 | — | 0 | 1 / 2 | 8 | 0 | 0 | no | no |  |
+| `phrase.pharm.something-for` | Do you have something for a cold? | 26 | — | 0 | 1 / 0 | 3 | 0 | 0 | no | no |  |
 | `phrase.emerg.need-help` | I need help. | 27 | — | 1 | 1 / 0 | 4 | 0 | 1 | no | no |  |
 | `phrase.emerg.someone-hurt` | Someone is hurt. | 27 | — | 1 | 1 / 0 | 3 | 0 | 1 | no | no |  |
 | `phrase.emerg.call-ambulance` | Please call an ambulance. | 27 | — | 1 | 1 / 0 | 4 | 0 | 1 | no | no |  |
@@ -29934,7 +29817,7 @@ Every learner-production sentence id of the Core, in order of first appearance. 
 | `phrase.emerg.call-police` | Call the police! | 27 | — | 1 | 0 / 0 | 4 | 0 | 1 | no | no |  |
 | `phrase.emerg.where-hospital` | Where is the hospital? | 27 | — | 0 | 0 / 0 | 2 | 0 | 0 | no | no |  |
 
-Learner-production sentence ids: 157. With 0 active retrieval opportunities: 2.
+Learner-production sentence ids: 155. With 0 active retrieval opportunities: 2.
 
 # NPC Comprehension Coverage
 
@@ -30111,12 +29994,11 @@ Every expected-reply sentence id. "Quick response" does not exist as an exercise
 | `reply.lost.where-happen` | Where did it happen? | 25 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.lost.want-to-report` | Do you want to report it? | 25 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.lost.have-passport-q` | Do you have your passport? | 25 | — | no | 0 / 0 | 0 / 0 | no | yes |
-| `reply.pharm.whats-matter` | What's the matter? | 26 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.pharm.take-twice` | Take this twice a day. | 26 | — | no | 0 / 0 | 0 / 0 | no | **no** |
-| `reply.pharm.after-meals` | After meals. | 26 | — | no | 0 / 0 | 0 / 0 | no | yes |
-| `reply.pharm.any-allergies` | Any allergies? | 26 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.pharm.see-doctor` | You should see a doctor. | 26 | — | no | 0 / 0 | 0 / 0 | no | **no** |
-| `reply.pharm.feel-better` | Feel better soon! | 26 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
+| `reply.pharm.whats-matter` | Hello! What's the matter? | 26 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.pharm.any-allergies` | I see. Before I give you anything — any allergies? | 26 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.pharm.may-help` | Good to know. This may help. | 26 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.pharm.instructions` | Twice a day, after meals. Please follow the instructions. | 26 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.pharm.anything-else` | Is there anything else you need? | 26 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.emerg.whats-wrong` | What's wrong? | 27 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
 | `reply.emerg.stay-calm` | Stay calm, help is coming. | 27 | — | no | 0 / 0 | 0 / 0 | no | **no** |
 | `reply.emerg.where-you` | Where are you? | 27 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
@@ -30164,7 +30046,6 @@ Happy-path NPC lines containing a question, for which the mission has no expecte
 | 24 | cold-hostel / n5 | So, where are you going next? |
 | 24 | cold-hostel / n7 | Wow! How long will you be there? |
 | 24 | cold-hostel / n11 | Me? I'm going home. Are you coming? |
-| 26 | pharmacy / n4 | Is there anything else you need? |
 | 27 | emergency / n5 | Do you need an ambulance or the police? |
 | 28 | ns-transit / n1 | Hello! Where to? |
 | 28 | ns-transit / n3 | Single or return? |
@@ -30205,7 +30086,7 @@ Happy-path NPC lines containing a question, for which the mission has no expecte
 | 30 | fin-evening / n1 | Good evening! Is everything okay with your room? And breakfast tomorrow — is seven okay for you? |
 | 30 | fin-evening / n3 | Perfect. And how was your day? |
 
-Total: 74.
+Total: 73.
 
 # Complete Existing Question Bank
 
@@ -37201,231 +37082,176 @@ No questions.
 
 ## Mission 26 — Pharmacy & Health
 
-**M26-Q01** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (1/3)
-- Audio: What's the matter? — (מה קרה?)
-- A: מה קרה? / What's the matter? ✅
-- B: יש אלרגיות? / Any allergies?
-- C: תרגיש טוב יותר! / Feel better soon!
-- Correct: What's the matter?
-- Tests: reply.pharm.whats-matter
-
-**M26-Q02** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (2/3)
-- Audio: Any allergies? — (יש אלרגיות?)
-- A: יש אלרגיות? / Any allergies? ✅
-- B: מה קרה? / What's the matter?
-- C: תרגיש טוב יותר! / Feel better soon!
-- Correct: Any allergies?
-- Tests: reply.pharm.any-allergies
-
-**M26-Q03** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (3/3)
-- Audio: Feel better soon! — (תרגיש טוב יותר!)
-- A: תרגיש טוב יותר! / Feel better soon! ✅
-- B: מה קרה? / What's the matter?
-- C: יש אלרגיות? / Any allergies?
-- Correct: Feel better soon!
-- Tests: reply.pharm.feel-better
-
-**M26-Q04** — match-pairs
-- Prompt: "What are you saying? Match each sentence to what it describes" / "מה אתה אומר? התאם כל משפט למה שהוא מתאר" — tile to match (target language, no translation): EN "I have a headache." · FR "J’ai mal à la tête." · ES "Me duele la cabeza."
-- Audio: I have a headache. — (יש לי כאב ראש.)
-- A: 🤕 A headache / כאב ראש ✅
-- B: 🤢 A stomach ache / כאב בטן
-- C: 👉 It hurts here — you point / כואב כאן — מצביעים
-- D: 🤧 Something for a cold / משהו לצינון
-- Correct: 🤕 A headache / כאב ראש
+**M26-Q01** — quick-reply
+- Prompt: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → ? / ⚠️ Allergy → ? / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ 🧑‍⚕️ The pharmacist asks. What do you say?" / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → ? / ⚠️ אלרגיה → ? / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ 🧑‍⚕️ הרוקח שואל. מה אתה אומר?"
+- Audio: Hello! What's the matter? — (שלום! מה קרה?)
+- A: I have a headache. ✅
+- B: I'm allergic to penicillin.
+- Correct: I have a headache.
 - Tests: phrase.pharm.headache
 
-**M26-Q05** — match-pairs
-- Prompt: "What are you saying? Match each sentence to what it describes" / "מה אתה אומר? התאם כל משפט למה שהוא מתאר" — tile to match (target language, no translation): EN "I have a stomach ache." · FR "J’ai mal au ventre." · ES "Me duele el estómago."
-- Audio: I have a stomach ache. — (יש לי כאב בטן.)
-- A: 🤕 A headache / כאב ראש
-- B: 🤢 A stomach ache / כאב בטן ✅
-- C: 👉 It hurts here — you point / כואב כאן — מצביעים
-- D: 🤧 Something for a cold / משהו לצינון
-- Correct: 🤢 A stomach ache / כאב בטן
-- Tests: phrase.pharm.stomach-ache
+**M26-Q02** — visual-match
+- Prompt: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → ? / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ ⚠️ What are they asking you? Listen — and tap." / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → ? / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ ⚠️ מה שואלים אותך? שמע — והקש."
+- Audio: I see. Before I give you anything — any allergies? — (הבנתי. לפני שאתן לך משהו — יש אלרגיות?)
+- A: ⚠️ “If anything is dangerous for you — allergies” / “אם משהו מסוכן בשבילך — אלרגיות” ✅
+- B: 🤕 “What is wrong with you — the problem” / “מה קרה לך — מה הבעיה”
+- Correct: ⚠️ “If anything is dangerous for you — allergies” / “אם משהו מסוכן בשבילך — אלרגיות”
+- Tests: (no sentence id — not recorded)
 
-**M26-Q06** — match-pairs
-- Prompt: "What are you saying? Match each sentence to what it describes" / "מה אתה אומר? התאם כל משפט למה שהוא מתאר" — tile to match (target language, no translation): EN "It hurts here." · FR "J’ai mal ici." · ES "Me duele aquí."
-- Audio: It hurts here. — (כואב לי כאן.)
-- A: 🤕 A headache / כאב ראש
-- B: 🤢 A stomach ache / כאב בטן
-- C: 👉 It hurts here — you point / כואב כאן — מצביעים ✅
-- D: 🤧 Something for a cold / משהו לצינון
-- Correct: 👉 It hurts here — you point / כואב כאן — מצביעים
-- Tests: phrase.pharm.hurts-here
+**M26-Q03** — quick-reply
+- Prompt: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → ? / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ ⚠️ What do you answer?" / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → ? / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ ⚠️ מה אתה עונה?"
+- Audio: I see. Before I give you anything — any allergies? — (הבנתי. לפני שאתן לך משהו — יש אלרגיות?)
+- A: I'm allergic to penicillin. ✅
+- B: I have a headache.
+- Correct: I'm allergic to penicillin.
+- Tests: phrase.pharm.allergic-penicillin
 
-**M26-Q07** — match-pairs
-- Prompt: "What are you saying? Match each sentence to what it describes" / "מה אתה אומר? התאם כל משפט למה שהוא מתאר" — tile to match (target language, no translation): EN "Do you have something for a cold?" · FR "Vous avez quelque chose pour un rhume ?" · ES "¿Tienen algo para el resfriado?"
-- Audio: Do you have something for a cold? — (יש לכם משהו לצינון?)
-- A: 🤕 A headache / כאב ראש
-- B: 🤢 A stomach ache / כאב בטן
-- C: 👉 It hurts here — you point / כואב כאן — מצביעים
-- D: 🤧 Something for a cold / משהו לצינון ✅
-- Correct: 🤧 Something for a cold / משהו לצינון
+**M26-Q04** — quick-reply
+- Prompt: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ 💊 What do you ask?" / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ 💊 מה אתה שואל?" — situation shown: "💊 You told them about your allergy. The pharmacist hands you a medicine. What do you ask?" / "💊 אמרת על האלרגיה. הרוקח נותן לך תרופה. מה אתה שואל?"
+- Audio: (nothing is played — a situation is shown) — ()
+- A: How often do I take it? ✅
+- B: I have a headache.
+- C: I'm allergic to penicillin.
+- Correct: How often do I take it?
+- Tests: phrase.pharm.how-often
+
+**M26-Q05** — visual-match
+- Prompt: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → ? / 🍽️ When → ? ¦ 👀 YOUR INSTRUCTIONS — listen, and tap what they mean." / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → ? / 🍽️ מתי → ? ¦ 👀 ההוראות שלך — שמע, והקש על מה שהן אומרות."
+- Audio: Twice a day, after meals. — (פעמיים ביום, אחרי הארוחות.)
+- A: ⁦2×⁩⁦🍽️ → 💊⁩ “Twice a day — after meals” / “פעמיים ביום — אחרי האוכל” ✅
+- B: ⁦1×⁩⁦🍽️ → 💊⁩ “Once a day — after meals” / “פעם ביום — אחרי האוכל”
+- C: ⁦2×⁩⁦🕐⁩ “Twice a day — any time” / “פעמיים ביום — מתי שרוצים”
+- Correct: ⁦2×⁩⁦🍽️ → 💊⁩ “Twice a day — after meals” / “פעמיים ביום — אחרי האוכל”
+- Tests: (no sentence id — not recorded)
+
+**M26-Q06** — quick-reply
+- Prompt: "💊 PHARMACY CARD ¦ 🙋 What you said: 🤕 Problem → headache / ⚠️ Allergy → penicillin / 🤧 Also need → ? ‖ 🧑‍⚕️ What the pharmacist said: 💊 How often → 2× a day / 🍽️ When → after meals ¦ 🧑‍⚕️ What else do you need?" / "💊 כרטיס בית מרקחת ¦ 🙋 מה אמרת: 🤕 הבעיה → כאב ראש / ⚠️ אלרגיה → פניצילין / 🤧 צריך גם → ? ‖ 🧑‍⚕️ מה הרוקח אמר: 💊 כל כמה זמן → 2× ביום / 🍽️ מתי → אחרי הארוחות ¦ 🧑‍⚕️ מה עוד אתה צריך?"
+- Audio: Is there anything else you need? — (עוד משהו שאתה צריך?)
+- A: Do you have something for a cold? ✅
+- B: How often do I take it?
+- C: I have a headache.
+- Correct: Do you have something for a cold?
 - Tests: phrase.pharm.something-for
 
-**M26-Q08** — quick-reply
-- Prompt: "At the pharmacy — what do you say?" / "בבית המרקחת — מה עונים?"
-- Audio: What's the matter? — (מה קרה?)
+**M26-Q07** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: Hello! What's the matter? — (שלום! מה קרה?)
+- A: I have a headache. ✅
+- B: How often do I take it?
+- Correct: I have a headache.
+- Tests: phrase.pharm.headache, phrase.pharm.how-often
+
+**M26-Q08** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: I see. Before I give you anything — any allergies? — (הבנתי. לפני שאתן לך משהו — יש אלרגיות?)
+- A: I'm allergic to penicillin. ✅
+- B: I have a headache.
+- Correct: I'm allergic to penicillin.
+- Tests: phrase.pharm.allergic-penicillin, phrase.pharm.headache
+
+**M26-Q09** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: Good to know. This may help. — (טוב לדעת. זה יכול לעזור.)
+- A: How often do I take it? ✅
+- B: I'm allergic to penicillin.
+- Correct: How often do I take it?
+- Tests: phrase.pharm.how-often, phrase.pharm.allergic-penicillin
+
+**M26-Q10** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: Twice a day, after meals. Please follow the instructions. — (פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות.)
+- A: Thank you! ✅
+- B: I have a headache.
+- Correct: Thank you!
+- Tests: phrase.recovery.thank-you, phrase.pharm.headache
+
+**M26-Q11** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: Is there anything else you need? — (עוד משהו שאתה צריך?)
+- A: Do you have something for a cold? ✅
+- B: I'm allergic to penicillin.
+- Correct: Do you have something for a cold?
+- Tests: phrase.pharm.something-for, phrase.pharm.allergic-penicillin
+
+**M26-Q12** — quick-reply
+- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
+- Audio: Hello! What's the matter? — (שלום! מה קרה?)
 - A: I have a headache. ✅
 - B: How often do I take it?
 - C: I'm allergic to penicillin.
 - Correct: I have a headache.
 - Tests: phrase.pharm.headache
 
-**M26-Q09** — quick-reply
-- Prompt: "At the pharmacy — what do you say?" / "בבית המרקחת — מה עונים?"
-- Audio: Any allergies? — (יש אלרגיות?)
+**M26-Q13** — quick-reply
+- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
+- Audio: I see. Before I give you anything — any allergies? — (הבנתי. לפני שאתן לך משהו — יש אלרגיות?)
 - A: I'm allergic to penicillin. ✅
-- B: I have a stomach ache.
+- B: I have a headache.
 - C: How often do I take it?
 - Correct: I'm allergic to penicillin.
 - Tests: phrase.pharm.allergic-penicillin
 
-**M26-Q10** — quick-reply
-- Prompt: "At the pharmacy — what do you say?" / "בבית המרקחת — מה עונים?"
+**M26-Q14** — quick-reply
+- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio: Good to know. This may help. — (טוב לדעת. זה יכול לעזור.)
 - A: How often do I take it? ✅
 - B: I have a headache.
-- C: It hurts here.
+- C: I'm allergic to penicillin.
 - Correct: How often do I take it?
 - Tests: phrase.pharm.how-often
 
-**M26-Q11** — quick-reply
-- Prompt: "At the pharmacy — what do you say?" / "בבית המרקחת — מה עונים?" — situation shown: "You have a cold, and you do not know what the medicine is called." / "יש לך צינון, ואתה לא יודע איך קוראים לתרופה."
-- Audio: (nothing is played — a situation is shown) — ()
+**M26-Q15** — quick-reply
+- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
+- Audio: Is there anything else you need? — (עוד משהו שאתה צריך?)
 - A: Do you have something for a cold? ✅
-- B: How often do I take it?
-- C: I'm allergic to penicillin.
+- B: I have a headache.
+- C: How often do I take it?
 - Correct: Do you have something for a cold?
 - Tests: phrase.pharm.something-for
 
-**M26-Q12** — match-pairs
-- Prompt: "What did the pharmacist say? Match each instruction to its meaning" / "מה הרוקח אמר? התאם כל הוראה למשמעות שלה" — tile to match (target language, no translation): EN "Take this twice a day." · FR "Prenez-en deux fois par jour." · ES "Tómelo dos veces al día."
-- Audio: Take this twice a day. — (קח את זה פעמיים ביום.)
-- A: 2× Twice a day / פעמיים ביום ✅
-- B: 🍽️ After meals / אחרי הארוחות
-- C: 👩‍⚕️ You should see a doctor / כדאי לראות רופא
-- Correct: 2× Twice a day / פעמיים ביום
-- Tests: reply.pharm.take-twice
-
-**M26-Q13** — match-pairs
-- Prompt: "What did the pharmacist say? Match each instruction to its meaning" / "מה הרוקח אמר? התאם כל הוראה למשמעות שלה" — tile to match (target language, no translation): EN "After meals." · FR "Après les repas." · ES "Después de las comidas."
-- Audio: After meals. — (אחרי הארוחות.)
-- A: 2× Twice a day / פעמיים ביום
-- B: 🍽️ After meals / אחרי הארוחות ✅
-- C: 👩‍⚕️ You should see a doctor / כדאי לראות רופא
-- Correct: 🍽️ After meals / אחרי הארוחות
-- Tests: reply.pharm.after-meals
-
-**M26-Q14** — match-pairs
-- Prompt: "What did the pharmacist say? Match each instruction to its meaning" / "מה הרוקח אמר? התאם כל הוראה למשמעות שלה" — tile to match (target language, no translation): EN "You should see a doctor." · FR "Vous devriez voir un médecin." · ES "Debería ver a un médico."
-- Audio: You should see a doctor. — (כדאי לך לראות רופא.)
-- A: 2× Twice a day / פעמיים ביום
-- B: 🍽️ After meals / אחרי הארוחות
-- C: 👩‍⚕️ You should see a doctor / כדאי לראות רופא ✅
-- Correct: 👩‍⚕️ You should see a doctor / כדאי לראות רופא
-- Tests: reply.pharm.see-doctor
-
-**M26-Q15** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Hello! What's the matter? — (שלום! מה קרה?)
-- A: I have a headache. ✅
-- B: It hurts here. ✅
-- C: Please speak slowly. ✅
-- Correct: I have a headache. | It hurts here. | Please speak slowly.
-- Tests: phrase.pharm.headache, phrase.pharm.hurts-here, phrase.recovery.slowly
-
-**M26-Q16** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: What's — the — matter? — (מה — קרה?)
-- A: I have a headache. ✅
-- Correct: I have a headache.
-- Tests: phrase.pharm.headache
-
-**M26-Q17** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: I see. Before I give you anything — any allergies? — (הבנתי. לפני שאתן לך משהו — יש אלרגיות?)
-- A: I'm allergic to penicillin. ✅
-- B: I have a stomach ache.
-- Correct: I'm allergic to penicillin.
-- Tests: phrase.pharm.allergic-penicillin, phrase.pharm.stomach-ache
-
-**M26-Q18** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: I'll note that — but first, any allergies to medicine? — (ארשום את זה — אבל קודם, יש אלרגיה לתרופות?)
-- A: I'm allergic to penicillin. ✅
-- Correct: I'm allergic to penicillin.
-- Tests: phrase.pharm.allergic-penicillin
-
-**M26-Q19** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Good to know. This may help. — (טוב לדעת. זה יכול לעזור.)
-- A: How often do I take it? ✅
-- B: Can you repeat that? ✅
-- Correct: How often do I take it? | Can you repeat that?
-- Tests: phrase.pharm.how-often, phrase.recovery.repeat
-
-**M26-Q20** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Take it — twice — a day. — (קח — פעמיים — ביום.)
-- A: How often do I take it? ✅
-- Correct: How often do I take it?
-- Tests: phrase.pharm.how-often
-
-**M26-Q21** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Twice a day, after meals. Please follow the instructions on the label. — (פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות בעלון.)
-- A: Thank you! ✅
-- Correct: Thank you!
-- Tests: phrase.recovery.thank-you
-
-**M26-Q22** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Is there anything else you need? — (עוד משהו שאתה צריך?)
-- A: Do you have something for a cold? ✅
-- B: Thank you! ✅
-- Correct: Do you have something for a cold? | Thank you!
-- Tests: phrase.pharm.something-for, phrase.recovery.thank-you
-
-**M26-Q23** — quick-reply
-- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio: Hello! What's the matter? — (שלום! מה קרה?)
+**M26-Q16** — quick-reply
+- Prompt: "💊 ANOTHER PHARMACY — another day, another pharmacist: follow it and answer." / "💊 בית מרקחת אחר — יום אחר, רוקח אחר: עקוב ותענה."
+- Audio: Good morning! How can I help you? — (בוקר טוב! איך אפשר לעזור?)
 - A: I have a headache. ✅
 - B: How often do I take it?
-- C: Do you have something for a cold?
+- C: I'm allergic to penicillin.
 - Correct: I have a headache.
 - Tests: phrase.pharm.headache
 
-**M26-Q24** — quick-reply
-- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio: I see. Before I give you anything — any allergies? — (הבנתי. לפני שאתן לך משהו — יש אלרגיות?)
+**M26-Q17** — quick-reply
+- Prompt: "💊 ANOTHER PHARMACY — another day, another pharmacist: follow it and answer." / "💊 בית מרקחת אחר — יום אחר, רוקח אחר: עקוב ותענה."
+- Audio: Do you have any allergies? — (יש לך אלרגיות?)
 - A: I'm allergic to penicillin. ✅
 - B: I have a headache.
-- C: It hurts here.
+- C: How often do I take it?
 - Correct: I'm allergic to penicillin.
 - Tests: phrase.pharm.allergic-penicillin
 
-**M26-Q25** — quick-reply
-- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio: Good to know. This may help. — (טוב לדעת. זה יכול לעזור.)
+**M26-Q18** — quick-reply
+- Prompt: "💊 ANOTHER PHARMACY — another day, another pharmacist: follow it and answer." / "💊 בית מרקחת אחר — יום אחר, רוקח אחר: עקוב ותענה."
+- Audio: Here you go. — (הנה לך.)
 - A: How often do I take it? ✅
-- B: I have a stomach ache.
-- C: I'm allergic to penicillin.
+- B: I have a headache.
 - Correct: How often do I take it?
 - Tests: phrase.pharm.how-often
 
-**M26-Q26** — cold-open
-- Prompt: "Heads up: a fast one is coming. Use a tool." / "שים לב: מגיע משפט מהיר. השתמש בכלי."
-- Audio: Take this twice a day, after meals, and please follow the instructions on the label. Any other allergies? — (קח את זה פעמיים ביום, אחרי הארוחות, ותפעל לפי ההוראות בעלון. יש עוד אלרגיות?)
-- A: Please speak slowly. ✅
-- B: Thank you!
-- Correct: Please speak slowly.
-- Tests: phrase.recovery.slowly
+**M26-Q19** — visual-match
+- Prompt: "👀 The instructions — another way. Listen, and tap what they mean." / "👀 ההוראות — בדרך אחרת. שמע, והקש על מה שהן אומרות."
+- Audio: After meals, twice a day. — (אחרי הארוחות, פעמיים ביום.)
+- A: ⁦🍽️→💊⁩⁦2×⁩ “After meals — twice a day” / “אחרי האוכל — פעמיים ביום” ✅
+- B: ⁦🕐⁩⁦2×⁩ “Any time — twice a day” / “מתי שרוצים — פעמיים ביום”
+- C: ⁦🍽️→💊⁩⁦1×⁩ “After meals — once a day” / “אחרי האוכל — פעם ביום”
+- Correct: ⁦🍽️→💊⁩⁦2×⁩ “After meals — twice a day” / “אחרי האוכל — פעמיים ביום”
+- Tests: (no sentence id — not recorded)
+
+**M26-Q20** — quick-reply
+- Prompt: "💊 ANOTHER PHARMACY — another day, another pharmacist: follow it and answer." / "💊 בית מרקחת אחר — יום אחר, רוקח אחר: עקוב ותענה."
+- Audio: Anything else? — (עוד משהו?)
+- A: Do you have something for a cold? ✅
+- B: I have a headache.
+- C: How often do I take it?
+- Correct: Do you have something for a cold?
+- Tests: phrase.pharm.something-for
 
 ## Mission 27 — Emergency
 
@@ -37997,17 +37823,17 @@ No questions.
 # Totals
 
 - Missions exported: 30
-- Learner-production sentence ids: 157
-- Expected-reply (receptive) sentence ids: 179
-- Sentence listings across missions (with reuse): 504
-- Expected-reply questions: 42
+- Learner-production sentence ids: 155
+- Expected-reply (receptive) sentence ids: 178
+- Sentence listings across missions (with reuse): 499
+- Expected-reply questions: 39
 - Meaning quizzes: 7
-- Active-practice questions: 617
-- Dialogue choice screens: 209
-- Cold opens: 2
-- Total interactive questions: 877
-- Total answer choices: 2455
-- Wrong-answer branches: 138
-- Recovery opportunities: 30
+- Active-practice questions: 618
+- Dialogue choice screens: 206
+- Cold opens: 1
+- Total interactive questions: 871
+- Total answer choices: 2436
+- Wrong-answer branches: 142
+- Recovery opportunities: 28
 - Learner sentences with 0 active retrieval opportunities: 2
-- Auto-flags: 192
+- Auto-flags: 187

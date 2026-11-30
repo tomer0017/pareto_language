@@ -1586,30 +1586,20 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 **Video:** `videos/{language}/{language}_26.mp4` — played automatically when the file exists
 
 ### Core phrases (you say)
-- **I have a headache.** · יש לי כאב ראש. — _התבנית: I have a ___ — מתארת כל תסמין. headache / cough / fever._
-- **Do you have something for a cold?** · יש לכם משהו לצינון? — _התבנית: something for ___ — מבקשת תרופה בלי לדעת את השם שלה._
-- **How often do I take it?** · כל כמה זמן לוקחים? — _השאלה שאסור לוותר עליה עם תרופה. תמיד מוודאים מינון._
+- **I have a headache.** · יש לי כאב ראש.
+- **How often do I take it?** · כל כמה זמן לוקחים?
 - **I'm allergic to penicillin.** · אני אלרגי לפניצילין.
-- **I have a stomach ache.** · יש לי כאב בטן.
-- **It hurts here.** · כואב לי כאן. — _מצביעים על המקום ואומרים את זה. לא צריך לדעת איך קוראים לו._
+- **Do you have something for a cold?** · יש לכם משהו לצינון?
 
 ### Expected replies (you hear)
-- **What's the matter?** · מה קרה?
-- **Take this twice a day.** · קח את זה פעמיים ביום.
-- **After meals.** · אחרי הארוחות.
-- **Any allergies?** · יש אלרגיות?
-- **You should see a doctor.** · כדאי לך לראות רופא.
-- **Feel better soon!** · תרגיש טוב יותר!
-
-_Reply-training drill:_ “What's the matter?” · “Any allergies?” · “Feel better soon!”
+- **Hello! What's the matter?** · שלום! מה קרה?
+- **I see. Before I give you anything — any allergies?** · הבנתי. לפני שאתן לך משהו — יש אלרגיות?
+- **Good to know. This may help.** · טוב לדעת. זה יכול לעזור.
+- **Twice a day, after meals. Please follow the instructions.** · פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות.
+- **Is there anything else you need?** · עוד משהו שאתה צריך?
 
 ### Recovery tools reused
-`Can you repeat that?` · `Please speak slowly.` · `Thank you!`
-
-### Cold open (ambush)
-- 🧑 (fast) “Take this twice a day, after meals, and please follow the instructions on the label. Any other allergies?” · קח את זה פעמיים ביום, אחרי הארוחות, ותפעל לפי ההוראות בעלון. יש עוד אלרגיות?
-  - ✅ best move: **Please speak slowly.** · דבר לאט, בבקשה.
-  - ✗ distractor: Thank you!
+`Thank you!`
 
 ### Dialogue: `pharmacy` — happy path
 - **🧑 Them:** “Hello! What's the matter?” · שלום! מה קרה?
@@ -1618,14 +1608,18 @@ _Reply-training drill:_ “What's the matter?” · “Any allergies?” · “F
 - **🫵 You:** “I'm allergic to penicillin.” · אני אלרגי לפניצילין.
 - **🧑 Them:** “Good to know. This may help.” · טוב לדעת. זה יכול לעזור.
 - **🫵 You:** “How often do I take it?” · כל כמה זמן לוקחים?
-- **🧑 Them:** “Twice a day, after meals. Please follow the instructions on the label.” · פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות בעלון.
+- **🧑 Them:** “Twice a day, after meals. Please follow the instructions.” · פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות.
 - **🫵 You:** “Thank you!” · תודה!
 - **🧑 Them:** “Is there anything else you need?” · עוד משהו שאתה צריך?
 - **🫵 You:** “Do you have something for a cold?” · יש לכם משהו לצינון?
 - **🧑 Them:** “Here you go. Feel better soon!” · הנה לך. תרגיש טוב יותר!
 
 #### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “I have a stomach ache.” → 🧑 “I'll note that — but first, any allergies to medicine?” · ארשום את זה — אבל קודם, יש אלרגיה לתרופות?
+- ⚠︎ less useful: 🫵 “How often do I take it?” → 🧑 “Hello! What's the matter?” · שלום! מה קרה?
+- ⚠︎ less useful: 🫵 “I have a headache.” → 🧑 “I see. Before I give you anything — any allergies?” · הבנתי. לפני שאתן לך משהו — יש אלרגיות?
+- ⚠︎ less useful: 🫵 “I'm allergic to penicillin.” → 🧑 “Good to know. This may help.” · טוב לדעת. זה יכול לעזור.
+- ⚠︎ less useful: 🫵 “I have a headache.” → 🧑 “Twice a day, after meals. Please follow the instructions.” · פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות.
+- ⚠︎ less useful: 🫵 “I'm allergic to penicillin.” → 🧑 “Is there anything else you need?” · עוד משהו שאתה צריך?
 
 ### Review status
 - 🤖 AI-drafted (English + Hebrew) — **pending human / native-Hebrew review**

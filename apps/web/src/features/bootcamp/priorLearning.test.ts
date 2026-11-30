@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { CoverageLang } from './mission01Coverage.js';
 import {
-  auditWords, learnedBefore, MISSION_CONCEPTS, missionContent, missionWalk, teachingEncounters, unpreparedWords,
+  auditWords, learnedBefore, MISSION_CONCEPTS, missionContent, missionWalk, senseWords, teachingEncounters, unpreparedWords,
 } from './priorLearning.js';
 import type { BootcampDayContent, BootcampStep } from './types.js';
 
@@ -87,7 +87,8 @@ describe('what DOES count as learned before', () => {
     for (const lang of LANGS) {
       const prior = learnedBefore(lang, 5);
       expect(prior.missions).toEqual([1, 2, 3, 4]);
-      for (const n of [1, 2, 3, 4]) for (const e of teachingEncounters(missionContent(lang, n))) for (const w of auditWords(e.text)) expect(prior.words.has(w), `${lang} M0${n} “${w}”`).toBe(true);
+      // (each word in its own sense — Mission 02's "take your time" is `take#general`, Mission 04's "No pasa nada" `pasa#no-problem`: priorLearning.ts WORD_SENSES)
+      for (const n of [1, 2, 3, 4]) for (const e of teachingEncounters(missionContent(lang, n))) for (const w of senseWords(e.text, lang)) expect(prior.words.has(w), `${lang} M0${n} “${w}”`).toBe(true);
       // Missions 01–04 cover every chunk of their conversations, so every concept is verified
       expect(prior.concepts.length, lang).toBe([1, 2, 3, 4].reduce((k, n) => k + MISSION_CONCEPTS[n]!.length, 0));
     }
@@ -106,10 +107,13 @@ describe('what DOES count as learned before', () => {
       const prior = learnedBefore(lang, 5);
       const cardWords = new Set([1, 2, 3, 4].flatMap((n) => teachingEncounters(missionContent(lang, n)).filter((e) => e.how === 'building block').flatMap((e) => auditWords(e.text)))
         .concat(prior.concepts.flatMap((c) => auditWords(c.chunk)))); // e.g. French “d'” — Mission 01’s covered “Je viens d'”
-      const added = [...prior.words].filter((x) => !seen.has(x));
+      // A sense tag (`take#general`) is the same word with its meaning pinned, not an added word: compare forms.
+      const form = (w: string): string => w.split('#')[0]!;
+      const priorForms = new Set([...prior.words].map(form));
+      const added = [...priorForms].filter((x) => !seen.has(x));
       for (const w of added) expect(cardWords.has(w), `${lang} “${w}” added without a card or covered chunk`).toBe(true);
       expect(added.length, `${lang}: ${added.join(', ')}`).toBeLessThanOrEqual(3);
-      expect([...seen].filter((w) => !prior.words.has(w)).length, `${lang} words only seen are dropped`).toBeGreaterThanOrEqual(9);
+      expect([...seen].filter((w) => !priorForms.has(w)).length, `${lang} words only seen are dropped`).toBeGreaterThanOrEqual(9);
     }
   });
 });

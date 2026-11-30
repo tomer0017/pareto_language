@@ -807,3 +807,15 @@ report it); a 📁 CASE FILE that reveals each fact only once said; two semantic
 report); "should" carried by ONE non-blocking 💡 Recommendation chip (`QuickReplyRound.note`) — never taught, tested
 or prior; EN "report" registered as two senses (to report it ≠ the report). 18 interactions, 57 measured taps.
 `practiceLost.ts`, `core/lostStolen.ts`, `mission25Coverage.ts`, `mission25.test.ts`.
+
+## Mission 26 — Pharmacy & Health: one short pharmacy visit (2026-11-30)
+
+🤕 WHAT'S WRONG? → ⚠️ SAFETY CHECK → 💊 HOW DO I TAKE IT? → 👀 YOUR INSTRUCTIONS → 🤧 ONE MORE THING → the conversation →
+⚡ NO HELP (4) → 💊 ANOTHER PHARMACY (5) → ✅ PHARMACY READY. Four lines said whole (headache · allergic to penicillin —
+the frame verified prior from Mission 15, only "penicillin" new · how often do I take it · something for a cold); the
+pharmacist's safety question and instruction are comprehension (one meaning tap each; the dosage is deterministic UI);
+"This may help.", "Please follow the instructions." and "Feel better soon!" are context only. A 💊 PHARMACY CARD reveals
+each fact only once said. New senses: EN take (general ≠ medicine), cold (temperature ≠ illness), matter; FR prends; ES
+pasa. The instruction no longer names an object (no label / leaflet / notice / prospecto). Now a multilingual spec
+(`core/pharmacy.ts`; the hand-written `day25.ts` files and `practiceMastery.ts` are gone). 15 interactions, 45
+measured taps. `practicePharmacy.ts`, `core/pharmacy.ts`, `mission26Coverage.ts`, `mission26.test.ts`.

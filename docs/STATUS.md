@@ -2516,3 +2516,65 @@ match, the swap, the review deck and the recovery ambush.
 **Budget.** 18 interactions (8 teaching · 5 No Help · 5 final); 58 taps by the model, 57 measured in Chrome (+1 hub
 start). **Scope.** Missions 01–24 and 26–30 byte-identical (computed on the pre-pass tree and on this one); earlier
 tests' "later missions unchanged" pins now start at 26; practiceMastery.test.ts hands Mission 25 to mission25.test.ts.
+
+## Mission 26 — Pharmacy & Health: one short pharmacy visit — 2026-11-30
+
+**What.** Rebuilt as ONE light visit with a 💊 PHARMACY CARD: 🤕 WHAT'S WRONG? → ⚠️ SAFETY CHECK → 💊 HOW DO I TAKE IT? →
+👀 YOUR INSTRUCTIONS → 🤧 ONE MORE THING → the card, complete → the locked conversation (once, supported) → ⚡ NO HELP
+(4) → 💊 ANOTHER PHARMACY (5) → ✅ PHARMACY READY. Now a multilingual spec like Mission 25: `core/pharmacy.ts` (replaces
+the three hand-written `day25.ts` files and `practiceMastery.ts`); journey `practicePharmacy.ts` (`m26Steps`); coverage
+`mission26Coverage.ts`; tests `mission26.test.ts` (75); manifest `docs/MISSION26_ASSET_MANIFEST.md` (artwork pending —
+Astra pass).
+
+**Canonical normalisation (the only one, approved).** The instruction refers to no object in any support version: EN
+"Please follow the instructions." (was "…on the label"), FR "Suivez bien les instructions." (was "…de la notice"), ES
+"Siga las instrucciones." (was "…del prospecto"), HE "תפעל לפי ההוראות." (was "…בעלון"). Every other line is unchanged.
+
+**Production (4, said whole, never explained).** I have a headache. · I'm allergic to penicillin. · How often do I take
+it? · Do you have something for a cold?
+
+**Prior audit (learnedBefore(lang, 26), EN / ES / FR).** "I'm allergic to ___" is verified prior in every language
+(Mission 15: "I'm allergic to nuts.") — not taught again: one card, the whole line, whose meaning names only what is new
+("penicillin") and points back to the restaurant. Also verified prior: I have · allergies · anything · anything else ·
+need · something · help · twice (Mission 22) · after · day (EN / ES; FR "jour" is new) · Thank you. New everywhere (on
+cards): what's the matter / qué le pasa / qu'est-ce qui ne va pas, headache, penicillin, give / before, how often,
+meals, cold. "Is there anything else you need?" is verified prior word by word in every language (no card).
+
+**Senses (WORD_SENSES, minimal).** EN `take#general` (take your time · I'll take it · take the boat tour — what was
+already counted as known) ≠ `take#medicine`; EN `cold#temperature` ≠ `cold#illness` (only the illness is taught; a
+synthetic "It's cold today." never satisfies it); EN `matter#whats-wrong` (any other "matter" stays unresolved); FR
+`prends#general` (je le prends = I'll buy it) ≠ `prends#medicine` (je le prends tous les combien) — one small optional
+`unless` guard on a sense, because the first chunk sits inside the second; ES `pasa#no-problem` / `pasa#come-in` ≠
+`pasa#whats-wrong` ("¿Qué le pasa?" is taught whole, never satisfied by "No pasa nada" or "¡Hola! Pasa."). ES "tomo" and
+"resfriado", FR "rhume" are new forms.
+
+**Comprehension, not production.** Two meaning taps: "…any allergies?" — ⚠️ is anything dangerous for you ≠ 🤕 what is
+wrong; 👀 YOUR INSTRUCTIONS — "Twice a day, after meals." → `2× · 🍽️ → 💊` (wrong tiles change one thing: `1× · 🍽️ → 💊`,
+`2× · 🕐` any time — app-language captions, no target word; "before", "once" and "three times" are never used). The dosage
+is deterministic UI, never artwork, and never a production target.
+
+**Context only (never on a card, never tested before the conversation, not prior after).** "Good to know. This may
+help." (before the conversation the medicine is handed over as a SITUATION — no "may" lesson; after it, the line is No
+Help's prompt), "Please follow the instructions.", "Here you go. Feel better soon!". "Thank you!" is verified prior,
+said in the conversation only.
+
+**PHARMACY CARD.** Five rows, all "?" at the start, forward only, drawn from plain serialisable state (`problem ·
+allergy · frequency · mealTiming · additionalNeed`): 🤕 headache and ⚠️ penicillin after the learner says them; 💊 2× a
+day and 🍽️ after meals after the pharmacist says it (the instruction tap); 🤧 something for a cold after the learner
+asks → ✅ PHARMACY READY.
+
+**No Help (exactly 4).** What's the matter? · …any allergies? · This may help. · Is there anything else you need? → the
+four production lines. **Final — ANOTHER PHARMACY (5).** "Good morning! How can I help you?" · "Do you have any
+allergies?" · "Here you go." · the instruction in another order and picture ("After meals, twice a day.") · "Anything
+else?" — all verified prior or this mission's own words; no new symptom, medicine or frequency.
+
+**Archived.** "I have a stomach ache.", "It hurts here.", "Take this twice a day.", "After meals.", "You should see a
+doctor.", "Feel better soon!" (retired.ts — one visit, no symptom list, no "should", context only). **Removed.** The
+key-sentence / listening drills, the two match boards, the review deck, the recovery ambush and the help tools in the
+conversation (a miss is asked again slowly; the global toolkit still recurs: repeat 8 missions, slowly 11).
+
+**Budget.** 15 interactions (6 teaching / comprehension · 4 No Help · 5 final); 46 taps by the model, 45 measured
+in Chrome (+1 hub start). **Video.** Standard resolver (`{lang}_26.mp4`); the unrelated local `en_26.mp4` / `es_26.mp4` /
+`fr_26.mp4` stay untracked and are excluded from the release build, so production has no Mission 26 video and the step
+is skipped. **Scope.** Missions 01–25 and 27–30 byte-identical (computed on the pre-pass tree and on this one); earlier
+tests' "later missions unchanged" pins now start at 27; practiceMastery.test.ts hands Mission 26 to mission26.test.ts.

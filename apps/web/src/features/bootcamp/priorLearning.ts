@@ -21,6 +21,7 @@ import { M21_CONCEPTS } from './mission21Coverage.js';
 import { M22_CONCEPTS } from './mission22Coverage.js';
 import { M23_CONCEPTS } from './mission23Coverage.js';
 import { M25_CONCEPTS } from './mission25Coverage.js';
+import { M26_CONCEPTS } from './mission26Coverage.js';
 import { BOOTCAMP_PLAN } from './plan.js';
 import { fillFrame } from './practiceEngines.js';
 import { MISSIONS_BY_LANG } from './registry.js';
@@ -72,7 +73,7 @@ export function teachingEncounters(day: BootcampDayContent): TeachingEncounter[]
 }
 
 /** The coverage concepts of each mission that has its own coverage specification (by mission number). */
-export const MISSION_CONCEPTS: Readonly<Record<number, readonly CoverageConcept[]>> = { 1: M01_CONCEPTS, 2: M02_CONCEPTS, 3: M03_CONCEPTS, 4: M04_CONCEPTS, 5: M05_CONCEPTS, 6: M06_CONCEPTS, 7: M07_CONCEPTS, 8: M08_CONCEPTS, 9: M09_CONCEPTS, 11: M11_CONCEPTS, 12: M12_CONCEPTS, 13: M13_CONCEPTS, 14: M14_CONCEPTS, 15: M15_CONCEPTS, 16: M16_CONCEPTS, 17: M17_CONCEPTS, 19: M19_CONCEPTS, 20: M20_CONCEPTS, 21: M21_CONCEPTS, 22: M22_CONCEPTS, 23: M23_CONCEPTS, 25: M25_CONCEPTS };
+export const MISSION_CONCEPTS: Readonly<Record<number, readonly CoverageConcept[]>> = { 1: M01_CONCEPTS, 2: M02_CONCEPTS, 3: M03_CONCEPTS, 4: M04_CONCEPTS, 5: M05_CONCEPTS, 6: M06_CONCEPTS, 7: M07_CONCEPTS, 8: M08_CONCEPTS, 9: M09_CONCEPTS, 11: M11_CONCEPTS, 12: M12_CONCEPTS, 13: M13_CONCEPTS, 14: M14_CONCEPTS, 15: M15_CONCEPTS, 16: M16_CONCEPTS, 17: M17_CONCEPTS, 19: M19_CONCEPTS, 20: M20_CONCEPTS, 21: M21_CONCEPTS, 22: M22_CONCEPTS, 23: M23_CONCEPTS, 25: M25_CONCEPTS, 26: M26_CONCEPTS };
 
 /** A mission's runtime content, by its number on the journey (1-based). */
 export const missionContent = (lang: CoverageLang, n: number): BootcampDayContent => MISSIONS_BY_LANG[lang]![BOOTCAMP_PLAN[n - 1]!.day]!;
@@ -88,7 +89,13 @@ export const auditWords = (s: string): string[] => plain(s).trim().split(' ').fi
  * that matches no cue — or the cues of two senses — leaves the form UNRESOLVED (`#?`): it then never
  * counts as prior learning and is never satisfied by it.
  */
-export interface WordSense { sense: string; cues: readonly string[] }
+export interface WordSense {
+  sense: string;
+  cues: readonly string[];
+  /** A cue does not count in a line that also holds one of these — the cue is then part of a longer, different
+   *  expression (FR "je le prends" = I'll buy it, but "je le prends tous les combien ?" = a medicine). */
+  unless?: readonly string[];
+}
 export type SenseRegistry = Readonly<Partial<Record<CoverageLang, Readonly<Record<string, readonly WordSense[]>>>>>;
 
 /** The polysemous forms the curriculum actually uses, per language (checked against every mission's text by test). */
@@ -110,12 +117,37 @@ export const WORD_SENSES: SenseRegistry = {
       { sense: 'tell-police', cues: ['to report'] },
       { sense: 'the-file', cues: ['the report'] },
     ],
+    // Missions 02 / 03 / 09 "take your time", Mission 09 "I'll take it" (I'll buy it), Mission 24 "take the boat tour" — the
+    // everyday "take" the curriculum already counted as known — ≠ Mission 26 "How often do I take it?" (take a MEDICINE).
+    // "take it" is a chunk of both "I'll take it." and the medicine question.
+    take: [
+      { sense: 'general', cues: ['take your time', "i'll take it", 'i’ll take it', 'take the boat tour'] },
+      { sense: 'medicine', cues: ['do i take it'] },
+    ],
+    // Mission 26 "something for a cold" (the illness) ≠ the weather / a drink ("it's cold") — no mission teaches the
+    // temperature sense today; it is registered so it can never satisfy the illness.
+    cold: [
+      { sense: 'temperature', cues: ["it's cold", 'it’s cold', 'is cold', 'too cold', 'cold water', 'cold drink'] },
+      { sense: 'illness', cues: ['for a cold', 'have a cold'] },
+    ],
+    // Mission 26 "What's the matter?" = what's wrong. Any other "matter" (a subject, "it doesn't matter") stays
+    // unresolved — never prior, never satisfied by this one.
+    matter: [
+      { sense: 'whats-wrong', cues: ["what's the matter", 'what’s the matter'] },
+    ],
   },
   es: {
     // Mission 14 "La cuenta, por favor" (the bill) ≠ Mission 22 "corre por cuenta de la casa" (on the house — an idiom).
     cuenta: [
       { sense: 'bill', cues: ['la cuenta'] },
       { sense: 'on-the-house', cues: ['por cuenta de'] },
+    ],
+    // Missions 04 / 22 "No pasa nada" (no problem) and Mission 13 "¡Hola! Pasa." (come in) ≠ Mission 26 "¿Qué le pasa?"
+    // (what's wrong with you?) — the pharmacist's question is taught whole, never satisfied by the other two.
+    pasa: [
+      { sense: 'no-problem', cues: ['no pasa nada'] },
+      { sense: 'come-in', cues: ['¡hola! pasa', 'hola pasa'] },
+      { sense: 'whats-wrong', cues: ['qué le pasa'] },
     ],
   },
   fr: {
@@ -129,6 +161,12 @@ export const WORD_SENSES: SenseRegistry = {
       { sense: 'not-notice', cues: ['pouvez pas la manquer'] },
       { sense: 'feel-absence', cues: ['nous manquer'] },
     ],
+    // Mission 09 "Je le prends." (I'll buy it) ≠ Mission 26 "Je le prends tous les combien ?" (take a medicine): the
+    // whole of the first is inside the second, so the buying cue steps aside there.
+    prends: [
+      { sense: 'general', cues: ['je le prends'], unless: ['tous les combien'] },
+      { sense: 'medicine', cues: ['tous les combien'] },
+    ],
   },
 };
 
@@ -136,7 +174,7 @@ export const WORD_SENSES: SenseRegistry = {
 export function senseOf(text: string, word: string, lang: CoverageLang, senses: SenseRegistry = WORD_SENSES): string | undefined {
   const known = senses[lang]?.[word];
   if (!known) return undefined;
-  const hits = known.filter((k) => k.cues.some((c) => hasChunk(text, c)));
+  const hits = known.filter((k) => k.cues.some((c) => hasChunk(text, c)) && !(k.unless ?? []).some((u) => hasChunk(text, u)));
   return hits.length === 1 ? hits[0]!.sense : '?';
 }
 

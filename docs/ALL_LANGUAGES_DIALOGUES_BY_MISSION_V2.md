@@ -1947,7 +1947,7 @@ english:
 **You:** I'm allergic to penicillin.
 **NPC:** Good to know. This may help.
 **You:** How often do I take it?
-**NPC:** Twice a day, after meals. Please follow the instructions on the label.
+**NPC:** Twice a day, after meals. Please follow the instructions.
 **You:** Thank you!
 **NPC:** Is there anything else you need?
 **You:** Do you have something for a cold?
@@ -1960,7 +1960,7 @@ franch:
 **You:** Je suis allergique à la pénicilline.
 **NPC:** Bon à savoir. Ceci peut vous aider.
 **You:** Je le prends tous les combien ?
-**NPC:** Deux fois par jour, après les repas. Suivez bien les instructions de la notice.
+**NPC:** Deux fois par jour, après les repas. Suivez bien les instructions.
 **You:** Merci !
 **NPC:** Vous avez besoin d’autre chose ?
 **You:** Vous avez quelque chose pour un rhume ?
@@ -1973,7 +1973,7 @@ spanish:
 **You:** Soy alérgico a la penicilina.
 **NPC:** Gracias por decírmelo. Esto puede ayudarle.
 **You:** ¿Cada cuánto lo tomo?
-**NPC:** Dos veces al día, después de las comidas. Siga las instrucciones del prospecto.
+**NPC:** Dos veces al día, después de las comidas. Siga las instrucciones.
 **You:** ¡Gracias!
 **NPC:** ¿Necesita algo más?
 **You:** ¿Tienen algo para el resfriado?
@@ -1986,7 +1986,7 @@ spanish:
 **You:** אני אלרגי לפניצילין.
 **NPC:** טוב לדעת. זה יכול לעזור.
 **You:** כל כמה זמן לוקחים?
-**NPC:** פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות בעלון.
+**NPC:** פעמיים ביום, אחרי הארוחות. תפעל לפי ההוראות.
 **You:** תודה!
 **NPC:** עוד משהו שאתה צריך?
 **You:** יש לכם משהו לצינון?

@@ -9,6 +9,7 @@ import { HOBBIES } from './hobbies.js';
 import { HOME_FAMILY } from './homeFamily.js';
 import { LOST_STOLEN } from './lostStolen.js';
 import { OPINIONS } from './opinions.js';
+import { PHARMACY } from './pharmacy.js';
 import { PAST_EVENTS } from './pastEvents.js';
 import { SMALL_TALK } from './smallTalk.js';
 import { TIME_PLANS } from './timePlans.js';
@@ -20,7 +21,7 @@ import { TIME_PLANS } from './timePlans.js';
  * registry spreads in — so these missions can never exist in one language and not another.
  */
 export const CORE_SPECS: readonly MissionSpec[] = [
-  EVERYDAY_CORE, TIME_PLANS, HOME_FAMILY, HOBBIES, PAST_EVENTS, FUTURE_PLANS, OPINIONS, LOST_STOLEN,
+  EVERYDAY_CORE, TIME_PLANS, HOME_FAMILY, HOBBIES, PAST_EVENTS, FUTURE_PLANS, OPINIONS, LOST_STOLEN, PHARMACY,
   SMALL_TALK, FIXING_PROBLEMS, EMERGENCY,
   ARRIVAL_DAY, EVERYDAY_DAY, CITY_CONVERSATION, NO_SUBTITLES, DRESS_REHEARSAL, COMPLETE_DAY,
 ];

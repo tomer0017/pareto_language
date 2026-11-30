@@ -391,7 +391,9 @@ describe('Curriculum V1.0 lock — the final audit decisions stay decided', () =
   it('Mission 26 gives no medical guarantee', () => {
     for (const lang of LANGS) expect(text('pharmacy-health', lang)).not.toMatch(/safe for you|is safe|sans danger|es seguro|definitely|will work/i);
     expect(text('pharmacy-health')).toMatch(/This may help/);
-    expect(text('pharmacy-health')).toMatch(/follow the instructions on the label/);
+    // The one approved normalisation (Mission 26 pass): the instruction refers to no object — no label, leaflet, notice or prospecto (mission26.test.ts #5).
+    expect(text('pharmacy-health')).toMatch(/Please follow the instructions\./);
+    for (const lang of LANGS) expect(text('pharmacy-health', lang)).not.toMatch(/label|leaflet|notice|prospecto/i);
   });
 
   it('Mission 28 uses only known language, drops the idioms, and answers what was asked', () => {

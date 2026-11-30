@@ -82,6 +82,7 @@ export const MISSION_GAME_INTRO: Record<string, Record<string, LocalizedText>> =
   'opinions-reactions': { visualMatch: T('שמע — והקש מה החבר חושב.', 'Listen — and tap what your friend thinks.') },
   // Mission 25: the two taps are comprehension — lost or stolen? · an official report? — never the learner's answer.
   'lost-stolen-police': { visualMatch: T('שמע — והקש על מה ששואלים אותך.', 'Listen — and tap what they are asking you.') },
+  'pharmacy-health': { visualMatch: T('שמע — והקש על מה ששואלים אותך.', 'Listen — and tap what they are asking you.') },
 };
 
 export interface CoachLine {

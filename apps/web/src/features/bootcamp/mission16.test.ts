@@ -176,10 +176,10 @@ describe('the conversation is locked, and Mission 16 is in its place', () => {
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Hobbies & Free Time');
   });
   /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
-  const M26_30 = { en: '0480ba30', es: '3a5514ad', fr: '67b3ee65' };
+  const M27_30 = { en: '54f286a1', es: '56fc09bb', fr: 'c5cd0adf' }; // Mission 26 has its own pass since (mission26.test.ts)
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]));
   it('Missions 01–15 are byte-for-byte unchanged by this pass', () => { expect(raw(0, 15)).toEqual({ en: 'dd4a7cca', es: '6a50181c', fr: 'd49d989c' }); });
-  it('Missions 26–30 are byte-for-byte unchanged by this pass (Missions 17–25 have their own passes since: mission17.test.ts … mission25.test.ts)', () => { expect(raw(25)).toEqual(M26_30); });
+  it('Missions 27–30 (Mission 26 has its own pass since: mission26.test.ts) are byte-for-byte unchanged by this pass (Missions 17–25 have their own passes since: mission17.test.ts … mission25.test.ts)', () => { expect(raw(26)).toEqual(M27_30); });
   it('the Everyday checkpoint still reuses the same two sentences, word for word', () => {
     for (const lang of LANGS) {
       expect(text(day(lang), `${lang}.phrase.hobby.i-love-surfing`)).toBe(at(Y_LOVE, lang));
