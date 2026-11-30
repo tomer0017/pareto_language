@@ -22,6 +22,7 @@ import { M22_CONCEPTS } from './mission22Coverage.js';
 import { M23_CONCEPTS } from './mission23Coverage.js';
 import { M25_CONCEPTS } from './mission25Coverage.js';
 import { M26_CONCEPTS } from './mission26Coverage.js';
+import { M27_CONCEPTS } from './mission27Coverage.js';
 import { BOOTCAMP_PLAN } from './plan.js';
 import { fillFrame } from './practiceEngines.js';
 import { MISSIONS_BY_LANG } from './registry.js';
@@ -73,7 +74,7 @@ export function teachingEncounters(day: BootcampDayContent): TeachingEncounter[]
 }
 
 /** The coverage concepts of each mission that has its own coverage specification (by mission number). */
-export const MISSION_CONCEPTS: Readonly<Record<number, readonly CoverageConcept[]>> = { 1: M01_CONCEPTS, 2: M02_CONCEPTS, 3: M03_CONCEPTS, 4: M04_CONCEPTS, 5: M05_CONCEPTS, 6: M06_CONCEPTS, 7: M07_CONCEPTS, 8: M08_CONCEPTS, 9: M09_CONCEPTS, 11: M11_CONCEPTS, 12: M12_CONCEPTS, 13: M13_CONCEPTS, 14: M14_CONCEPTS, 15: M15_CONCEPTS, 16: M16_CONCEPTS, 17: M17_CONCEPTS, 19: M19_CONCEPTS, 20: M20_CONCEPTS, 21: M21_CONCEPTS, 22: M22_CONCEPTS, 23: M23_CONCEPTS, 25: M25_CONCEPTS, 26: M26_CONCEPTS };
+export const MISSION_CONCEPTS: Readonly<Record<number, readonly CoverageConcept[]>> = { 1: M01_CONCEPTS, 2: M02_CONCEPTS, 3: M03_CONCEPTS, 4: M04_CONCEPTS, 5: M05_CONCEPTS, 6: M06_CONCEPTS, 7: M07_CONCEPTS, 8: M08_CONCEPTS, 9: M09_CONCEPTS, 11: M11_CONCEPTS, 12: M12_CONCEPTS, 13: M13_CONCEPTS, 14: M14_CONCEPTS, 15: M15_CONCEPTS, 16: M16_CONCEPTS, 17: M17_CONCEPTS, 19: M19_CONCEPTS, 20: M20_CONCEPTS, 21: M21_CONCEPTS, 22: M22_CONCEPTS, 23: M23_CONCEPTS, 25: M25_CONCEPTS, 26: M26_CONCEPTS, 27: M27_CONCEPTS };
 
 /** A mission's runtime content, by its number on the journey (1-based). */
 export const missionContent = (lang: CoverageLang, n: number): BootcampDayContent => MISSIONS_BY_LANG[lang]![BOOTCAMP_PLAN[n - 1]!.day]!;
@@ -135,6 +136,13 @@ export const WORD_SENSES: SenseRegistry = {
     matter: [
       { sense: 'whats-wrong', cues: ["what's the matter", 'what’s the matter'] },
     ],
+    // Missions 01 / 06 / 08 "Enjoy your stay!" (the visit) and Mission 20 "Where did you stay?" (where you slept) ≠
+    // Mission 27 "Stay there, and stay with the person." / "I'll stay here." (do not leave this place).
+    stay: [
+      { sense: 'visit', cues: ['your stay'] },
+      { sense: 'lodge', cues: ['did you stay'] },
+      { sense: 'remain', cues: ['stay calm', 'stay there', 'stay with', 'stay here'] },
+    ],
   },
   es: {
     // Mission 14 "La cuenta, por favor" (the bill) ≠ Mission 22 "corre por cuenta de la casa" (on the house — an idiom).
@@ -148,6 +156,11 @@ export const WORD_SENSES: SenseRegistry = {
       { sense: 'no-problem', cues: ['no pasa nada'] },
       { sense: 'come-in', cues: ['¡hola! pasa', 'hola pasa'] },
       { sense: 'whats-wrong', cues: ['qué le pasa'] },
+    ],
+    // Mission 07 "Quédese con el cambio." (keep the change) ≠ Mission 27 "Quédese ahí, y quédese con la persona." (stay).
+    quédese: [
+      { sense: 'keep', cues: ['quédese con el cambio'] },
+      { sense: 'stay', cues: ['quédese ahí', 'quédese con la persona'] },
     ],
   },
   fr: {
@@ -166,6 +179,21 @@ export const WORD_SENSES: SenseRegistry = {
     prends: [
       { sense: 'general', cues: ['je le prends'], unless: ['tous les combien'] },
       { sense: 'medicine', cues: ['tous les combien'] },
+    ],
+    // Mission 06 "Vous restez combien de temps ?" / "…combien de temps vous restez" (how long you are staying) ≠ Mission 27 "Restez là" (do not leave).
+    restez: [
+      { sense: 'how-long', cues: ['vous restez combien', 'temps vous restez'] },
+      { sense: 'remain', cues: ['restez calme', 'restez là', 'restez avec'] },
+    ],
+    // Missions 11 / 22 "du reste de votre voyage", "Tout le reste" (the rest) ≠ Mission 27 "je reste ici" (I stay).
+    reste: [
+      { sense: 'the-rest', cues: ['du reste', 'le reste'] },
+      { sense: 'stay', cues: ['je reste'] },
+    ],
+    // Mission 01 "Comment vous appelez-vous ?" (your name) ≠ Mission 27 "Appelez une ambulance" (call for one).
+    appelez: [
+      { sense: 'name', cues: ['vous appelez vous'] },
+      { sense: 'summon', cues: ['appelez une ambulance', 'appelez la police'] },
     ],
   },
 };

@@ -110,11 +110,11 @@ describe('the conversation is locked, and Mission 18 is in its place', () => {
     expect([BOOTCAMP_PLAN[17]!.id, BOOTCAMP_PLAN[17]!.day, missionNumber(17), BOOTCAMP_PLAN[17]!.checkpoint, BOOTCAMP_PLAN[17]!.video]).toEqual(['food-day-checkpoint', 17, 18, true, false]);
   });
   /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
-  const M27_30 = { en: '54f286a1', es: '56fc09bb', fr: 'c5cd0adf' }; // Mission 26 has its own pass since (mission26.test.ts)
+  const M28_30 = { en: '20dac8de', es: 'ab8f2259', fr: 'df3746f5' }; // Missions 26–27 have their own passes since (mission26.test.ts, mission27.test.ts)
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(beforeMission17Artwork(beforeMission16Artwork(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))))]));
-  it('Missions 01–17 and 27–30 (Mission 26 has its own pass since: mission26.test.ts) are unchanged by this pass (normalizing only the later Mission 16 artwork) (Missions 19–25 have their own passes since: mission19.test.ts … mission25.test.ts)', () => {
+  it('Missions 01–17 and 28–30 (Missions 26–27 have their own passes since: mission26.test.ts, mission27.test.ts) are unchanged by this pass (normalizing only the later Mission 16 artwork) (Missions 19–25 have their own passes since: mission19.test.ts … mission25.test.ts)', () => {
     expect(raw(0, 17)).toEqual({ en: '920ae8f5', es: 'a24f698d', fr: 'e56da638' });
-    expect(raw(26)).toEqual(M27_30);
+    expect(raw(27)).toEqual(M28_30);
   });
 });
 

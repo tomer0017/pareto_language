@@ -989,3 +989,16 @@ each fact only once said. New senses: EN take (general ≠ medicine), cold (temp
 pasa. The instruction no longer names an object (no label / leaflet / notice / prospecto). Now a multilingual spec
 (`core/pharmacy.ts`; the hand-written `day25.ts` files and `practiceMastery.ts` are gone). 15 interactions, 45
 measured taps. `practicePharmacy.ts`, `core/pharmacy.ts`, `mission26Coverage.ts`, `mission26.test.ts`.
+
+## Mission 27 — Emergency: one short SOS call (2026-11-30)
+
+🆘 ASK FOR HELP → 🙋 who is hurt → 🚑 GET AN AMBULANCE → 📍 GIVE YOUR LOCATION → ⏳ WHAT TO DO NOW → the call → ⚡ NO HELP
+(4) → 🚨 ANOTHER EMERGENCY (5) → ✅ CALL COMPLETE. Four lines said whole (I need help · No, but someone is hurt — the
+reusable tool "Someone is hurt." · Please call an ambulance · I'm at the train station) and one supported line ("Okay,
+I'll stay here." — one card, said once in the call); "Are you hurt?" and the instruction to stay are comprehension (one
+meaning tap each), "an ambulance or the police?" is a real choice, "Where are you?" is verified prior; "Okay, stay
+calm.", "An ambulance is on the way." and "Help is on the way. You're doing everything right." are context only. A 🚨
+EMERGENCY CALL board reveals each fact only once said. New senses: EN stay (visit · lodge ≠ remain); ES quédese (keep ≠
+stay); FR restez, reste, appelez. No first aid, no emergency number. Now a step-authored spec (`core/emergency.ts` +
+`practiceEmergency.ts`). 15 interactions, 47 taps by the model (measured: 47 clean, 49 with one miss). `practiceEmergency.ts`,
+`core/emergency.ts`, `mission27Coverage.ts`, `mission27.test.ts`.

@@ -60,7 +60,7 @@ Not a mission. Eight phrases shared by all missions; a mission bundles the ones 
 
 - `phrase.recovery.dont-understand` — EN "Sorry, I don't understand." · FR "Désolé, je ne comprends pas." · ES "Perdón, no entiendo." · HE "סליחה, אני לא מבין." — help tool — bundled in missions: 14
 - `phrase.recovery.repeat` — EN "Can you repeat that?" · FR "Vous pouvez répéter ?" · ES "¿Puede repetir, por favor?" · HE "אפשר לחזור על זה?" — help tool — bundled in missions: 01, 03, 05, 06, 08, 14, 28, 29, 30
-- `phrase.recovery.slowly` — EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · HE "דבר לאט, בבקשה." — help tool — bundled in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- `phrase.recovery.slowly` — EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · HE "דבר לאט, בבקשה." — help tool — bundled in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - `phrase.recovery.show-me` — EN "Can you show me?" · FR "Vous pouvez me montrer ?" · ES "¿Me lo puede mostrar?" · HE "אתה יכול להראות לי?" — help tool — bundled in missions: 04, 07
 - `phrase.recovery.one-moment` — EN "One moment, please." · FR "Un instant, s’il vous plaît." · ES "Un momento, por favor." · HE "רגע אחד, בבקשה." — help tool — bundled in missions: 02, 03, 06, 08, 14
 - `phrase.recovery.what-mean` — EN "What does that mean?" · FR "Qu’est-ce que ça veut dire ?" · ES "¿Qué significa eso?" · HE "מה זה אומר?" — help tool — bundled in missions: 25
@@ -311,7 +311,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - Exercised here as: dialogue choice meeting-host/c3 (accepted)
 
 ## Expected replies / listening items
@@ -1271,7 +1271,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - Exercised here as: sentence review (step 17); dialogue choice market-stall/c2 (accepted)
 
 ### Sentence: `phrase.recovery.one-moment`
@@ -2536,7 +2536,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - Exercised here as: dialogue choice breakfast-order/c6 (accepted)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -3956,7 +3956,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - Exercised here as: dialogue choice coffee-with-a-friend/c4 (accepted)
 
 ## Expected replies / listening items
@@ -5987,7 +5987,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Estoy de vacaciones.
 - Role: learner production
 - Tip / pattern note: "The answer to “purpose of your visit?” — friendly and safe." / "התשובה ל-"מטרת הביקור?". ידידותית ובטוחה."
-- Used in missions: 06, 10
+- Used in missions: 06, 10, 27
 - Exercised here as: visual-match audio (step 8, round 2); sentence-builder target (step 9, round 1); match-pairs answer tile (step 22, pair 1); quick-reply response (step 24, round 2, accepted); quick-reply response (step 24, round 3, wrong option); quick-reply response (step 24, round 5, wrong option); quick-reply response (step 28, round 1, wrong option); quick-reply response (step 28, round 2, accepted); quick-reply response (step 28, round 3, wrong option); dialogue choice border-control/c2 (accepted); dialogue choice border-control/c2b (accepted)
 
 ### Sentence: `phrase.border.two-weeks`
@@ -6097,7 +6097,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - Exercised here as: dialogue choice border-control/c4 (accepted)
 
 ### Sentence: `phrase.recovery.one-moment`
@@ -7339,7 +7339,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - Exercised here as: dialogue choice taxi-ride/c3 (accepted)
 
 ### Sentence: `phrase.recovery.show-me`
@@ -9387,7 +9387,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - Exercised here as: dialogue choice clothing-shop/c2 (accepted)
 
 ## Expected replies / listening items
@@ -10161,7 +10161,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Estoy de vacaciones.
 - Role: learner production
 - Tip / pattern note: "The answer to “purpose of your visit?” — friendly and safe." / "התשובה ל-"מטרת הביקור?". ידידותית ובטוחה."
-- Used in missions: 06, 10
+- Used in missions: 06, 10, 27
 - Exercised here as: dialogue choice cold-border/c4 (accepted)
 
 ### Sentence: `phrase.border.two-weeks`
@@ -14299,7 +14299,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - Exercised here as: nothing (listed only)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -25387,7 +25387,7 @@ None raised by the mechanical checks.
 - Phase: 5 — Mastery / שליטה 🎖️
 - Source runtime file(s): `apps/web/src/features/bootcamp/core/emergency.ts` — one multilingual spec, built per language by `apps/web/src/features/bootcamp/author.ts`
 - Video: found by convention, never written into mission content — EN `videos/en/en_27.mp4` · FR `videos/fr/fr_27.mp4` · ES `videos/es/es_27.mp4`. Played only where that file exists (inventory: `docs/CORE30_FINAL_VIDEO_ACTION_MAP.md`).
-- Video steps inside the Practice flow: no
+- Video steps inside the Practice flow: yes (see flow)
 
 ## Learning goal / intro screen
 
@@ -25409,34 +25409,76 @@ Intro screen (first Practice step; identical in the English, French and Spanish 
 
 - Icon: 🚨
 - Title: "Mission 27: Emergency" / "משימה 27: חירום"
-- Text 1: "Someone is hurt. You make the call. Under stress, only what is automatic survives." / "מישהו נפצע. אתה מתקשר. תחת לחץ נשאר רק מה שאוטומטי."
-- Text 2: "Four things: I need help, what happened, where I am, and I am staying here." / "ארבעה דברים: אני צריך עזרה, מה קרה, איפה אני, ואני נשאר כאן."
-- Button: "Make the call" / "להתקשר"
+- Text 1: "🚨 Emergency call." / "🚨 שיחת חירום."
+- Text 2: "🆘 Get help." / "🆘 תשיג עזרה."
+- Button: "Call" / "להתקשר"
 
 ## Current Practice flow
 
 1. `talk` — intro screen — "Mission 27: Emergency"
-2. `tool` — key sentence (listen → reveal → say aloud) — `phrase.emerg.need-help` “I need help.” · label "Help" / "עזרה" (1/5)
-3. `tool` — key sentence (listen → reveal → say aloud) — `phrase.emerg.someone-hurt` “Someone is hurt.” · label "What happened" / "מה קרה" (2/5)
-4. `tool` — key sentence (listen → reveal → say aloud) — `phrase.emerg.call-ambulance` “Please call an ambulance.” · label "Ambulance" / "אמבולנס" (3/5)
-5. `tool` — key sentence (listen → reveal → say aloud) — `phrase.emerg.call-police` “Call the police!” · label "Police" / "משטרה" (4/5)
-6. `tool` — key sentence (listen → reveal → say aloud) — `phrase.emerg.im-at-station` “I'm at the train station.” · label "Where I am" / "איפה אני" (5/5)
-7. `replies` — expected replies (listening drill) — after `phrase.emerg.need-help`: 4 replies
-8. `receipt` — receipt (proof card) — "You recognize the dispatcher’s questions: what’s wrong, are you hurt, where are you." / "אתה מזהה את שאלות המוקד: מה קרה, אתה פצוע, איפה אתה."
-9. `quickReply` — quick reply (hear → pick your response) — 4 round(s)
-10. `quickReply` — quick reply (hear → pick your response) — 2 round(s)
-11. `dialogue` — dialogue (choose your line) — scene `emergency`
-12. `receipt` — receipt (proof card) — "A complete emergency call: help, what happened, where you are, and that you are staying put." / "שיחת חירום שלמה: עזרה, מה קרה, איפה אתה, ואתה נשאר במקום."
-13. `swipe` — sentence review — 6 sentences
-14. `quickReply` — quick reply (hear → pick your response) — 5 round(s) · speed challenge
-15. `receipt` — receipt (proof card) — "A whole call at normal speed: help, what happened, which service, where you are, and that you are staying. These lines come out without thinking." / "שיחה שלמה בקצב רגיל: עזרה, מה קרה, איזה שירות, איפה אתה, ואתה נשאר. המשפטים האלה יוצאים לך בלי לחשוב."
-16. `summary` — victory screen
+2. `prime` — before-we-speak (word intro) — 4 words → builds ``
+3. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+4. `visualMatch` — visual match (hear → tap the tile) — 1 round(s)
+5. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+6. `prime` — before-we-speak (word intro) — 2 words → builds ``
+7. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+8. `prime` — before-we-speak (word intro) — 1 words → builds ``
+9. `quickReply` — quick reply (hear → pick your response) — 1 round(s)
+10. `prime` — before-we-speak (word intro) — 2 words → builds ``
+11. `visualMatch` — visual match (hear → tap the tile) — 1 round(s)
+12. `receipt` — receipt (proof card) — "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → AMBULANCE / 📍 Location → TRAIN STATION ‖ 🎧 What the dispatcher said: ⏳ Next → STAY HERE ¦ ✅ The board is complete. Now the whole call — once." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → אמבולנס / 📍 מיקום → תחנת הרכבת ‖ 🎧 מה המוקד אמר: ⏳ הלאה → נשארים כאן ¦ ✅ הלוח מלא. עכשיו כל השיחה — פעם אחת."
+13. `dialogue` — dialogue (choose your line) — scene `emergency`
+14. `quickReply` — quick reply (hear → pick your response) — 4 round(s) · speed challenge
+15. `video` — video — mode again
+16. `quickReply` — quick reply (hear → pick your response) — 4 round(s)
+17. `visualMatch` — visual match (hear → tap the tile) — 1 round(s)
+18. `receipt` — receipt (proof card) — "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → AMBULANCE / 📍 Location → TRAIN STATION ‖ 🎧 What the dispatcher said: ⏳ Next → STAY HERE ¦ ✅ CALL COMPLETE — you asked for help, said someone is hurt, asked for an ambulance, said where you are, and understood that you stay. In another emergency too." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → אמבולנס / 📍 מיקום → תחנת הרכבת ‖ 🎧 מה המוקד אמר: ⏳ הלאה → נשארים כאן ¦ ✅ השיחה הושלמה — ביקשת עזרה, אמרת שמישהו נפצע, ביקשת אמבולנס, אמרת איפה אתה, והבנת שנשארים במקום. וגם בחירום אחר."
+19. `summary` — victory screen
 
 Step sequence identical in EN / FR / ES: yes.
 
 ## Before we speak / word intro
 
-No vocabulary pre-step.
+Step 2. Label: "🆘 ASK FOR HELP" / "🆘 לבקש עזרה". Intro: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → ? / 🤕 Who is hurt → ? / 🚑 Service → ? / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ You call emergency services. Tap to hear." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → ? / 🤕 מי נפצע → ? / 🚑 שירות → ? / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ אתה מתקשר למוקד החירום. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `emerg.line.services` — EN "Emergency services — what's wrong?" · FR "Services d’urgence — qu’est-ce qui se passe ?" · ES "Emergencias — ¿qué ocurre?" — meaning "שירותי חירום — מה קרה? (🚨 המוקד עונה)" / "Emergency services — what’s wrong? (🚨 the dispatcher answers)" — icon 🚨 — new
+2. `emerg.line.need-help` — EN "I need help." · FR "J’ai besoin d’aide." · ES "Necesito ayuda." — meaning "אני צריך עזרה. (🆘 הדבר הראשון שאומרים)" / "I need help. (🆘 the first thing you say)" — icon 🚨 — new
+3. `emerg.line.are-you-hurt` — EN "Are you hurt?" · FR "Vous êtes blessé ?" · ES "¿Está herido?" — meaning "אתה פצוע? (🙋 שואלים עליך)" / "Are you hurt? (🙋 they ask about YOU)" — icon 🚨 — new
+4. `emerg.line.someone-hurt` — EN "No, but someone is hurt." · FR "Non, mais quelqu’un est blessé." · ES "No, pero hay alguien herido." — meaning "לא, אבל מישהו נפצע. (👤 לא אני — מישהו אחר)" / "No, but someone is hurt. (👤 not me — someone else)" — icon 🤕 — new
+
+No build-sentence card.
+
+Step 6. Label: "🚑 GET AN AMBULANCE" / "🚑 אמבולנס". Intro: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → ? / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ The dispatcher asks which service. Tap to hear." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → ? / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ המוקד שואל איזה שירות. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `emerg.line.which-service` — EN "Do you need an ambulance or the police?" · FR "Vous avez besoin d’une ambulance ou de la police ?" · ES "¿Necesita una ambulancia o a la policía?" — meaning "אתה צריך אמבולנס או משטרה? (🚑 או 🚓 — אתה בוחר)" / "Do you need an ambulance or the police? (🚑 or 🚓 — you choose)" — icon 🚨 — new
+2. `emerg.line.call-ambulance` — EN "Please call an ambulance." · FR "Appelez une ambulance, s’il vous plaît." · ES "Llame a una ambulancia, por favor." — meaning "תזמינו אמבולנס, בבקשה. (🚑 מישהו נפצע → אמבולנס)" / "Please call an ambulance. (🚑 someone is hurt → an ambulance)" — icon 🚑 — new
+
+No build-sentence card.
+
+Step 8. Label: "📍 GIVE YOUR LOCATION" / "📍 איפה אתה". Intro: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → AMBULANCE / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ Now — where you are. Tap to hear." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → אמבולנס / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ עכשיו — המקום שלך. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `emerg.line.station` — EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." — meaning "אני בתחנת הרכבת. (📍 המקום שלך — המידע הכי חשוב)" / "I’m at the train station. (📍 where you are — the most important information)" — icon 🚉 — new
+
+No build-sentence card.
+
+Step 10. Label: "⏳ WHAT TO DO NOW" / "⏳ מה עושים עכשיו". Intro: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → AMBULANCE / 📍 Location → TRAIN STATION ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ The dispatcher tells you what to do. Tap to hear." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → אמבולנס / 📍 מיקום → תחנת הרכבת ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ המוקד אומר לך מה לעשות. הקש כדי לשמוע.".
+The learner READS each word with its meaning always visible and may TAP it to HEAR it (TTS). Nothing is selected or scored. No internal ids exist for these words.
+
+Words are paired across languages by their concept KEY (not by position).
+
+1. `emerg.line.stay-there` — EN "Good. Stay there, and stay with the person." · FR "Très bien. Restez là, et restez avec la personne." · ES "Muy bien. Quédese ahí, y quédese con la persona." — meaning "טוב. תישאר שם, ותישאר עם האדם. (📍 לא זזים · 👤 נשארים איתו)" / "Good. Stay there, and stay with the person. (📍 don’t leave · 👤 stay with them)" — icon 🧍 — new
+2. `emerg.line.stay-here` — EN "Okay, I'll stay here." · FR "D’accord, je reste ici." · ES "De acuerdo, me quedo aquí." — meaning "בסדר, אני נשאר כאן. (✅ אתה מאשר)" / "Okay, I’ll stay here. (✅ you confirm)" — icon 🧍 — new
+
+No build-sentence card.
 
 ## Every sentence in this mission
 
@@ -25449,9 +25491,20 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - FR: J’ai besoin d’aide.
 - ES: Necesito ayuda.
 - Role: learner production
-- Tip / pattern note: "Three words. Say this first." / "שלוש מילים. קודם כל אומרים את זה."
+- Tip / pattern note: none
 - Used in missions: 27
-- Exercised here as: key sentence (step 2); "you said" lead-in of the expected-replies drill (step 7); quick-reply response (step 9, round 1, accepted); quick-reply response (step 9, round 3, wrong option); sentence review (step 13); quick-reply response (step 14, round 1, accepted); quick-reply response (step 14, round 4, wrong option); dialogue choice emergency/c2 (accepted)
+- Exercised here as: quick-reply response (step 3, round 1, accepted); quick-reply response (step 5, round 1, wrong option); quick-reply response (step 9, round 1, wrong option); quick-reply response (step 14, round 1, accepted); quick-reply response (step 14, round 2, wrong option); quick-reply response (step 14, round 4, wrong option); quick-reply response (step 16, round 1, accepted); quick-reply response (step 16, round 4, wrong option); dialogue choice emergency/c2 (accepted)
+
+### Sentence: `phrase.border.on-holiday`
+
+- EN: I'm here on holiday.
+- HE: אני כאן בחופשה.
+- FR: Je suis en vacances.
+- ES: Estoy de vacaciones.
+- Role: learner production
+- Tip / pattern note: "The answer to “purpose of your visit?” — friendly and safe." / "התשובה ל-"מטרת הביקור?". ידידותית ובטוחה."
+- Used in missions: 06, 10, 27
+- Exercised here as: quick-reply response (step 3, round 1, wrong option); quick-reply response (step 14, round 1, wrong option); dialogue choice emergency/c2 (WRONG option)
 
 ### Sentence: `phrase.emerg.someone-hurt`
 
@@ -25462,40 +25515,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 27
-- Exercised here as: key sentence (step 3); quick-reply response (step 9, round 2, accepted); sentence review (step 13); quick-reply response (step 14, round 2, accepted); quick-reply response (step 14, round 4, wrong option); dialogue choice emergency/c4 (accepted)
-
-### Sentence: `phrase.emerg.call-ambulance`
-
-- EN: Please call an ambulance.
-- HE: תזמינו אמבולנס, בבקשה.
-- FR: Appelez une ambulance, s’il vous plaît.
-- ES: Llame a una ambulancia, por favor.
-- Role: learner production
-- Tip / pattern note: none
-- Used in missions: 27
-- Exercised here as: key sentence (step 4); quick-reply response (step 9, round 3, wrong option); quick-reply response (step 10, round 1, accepted); quick-reply response (step 10, round 2, wrong option); sentence review (step 13); quick-reply response (step 14, round 3, accepted); dialogue choice emergency/c6 (accepted)
-
-### Sentence: `phrase.emerg.call-doctor`
-
-- EN: Please call a doctor.
-- HE: תקראו לרופא, בבקשה.
-- FR: Appelez un médecin, s’il vous plaît.
-- ES: Llame a un médico, por favor.
-- Role: learner production
-- Tip / pattern note: none
-- Used in missions: 27
-- Exercised here as: quick-reply response (step 14, round 5, wrong option); dialogue choice emergency/c6 (accepted)
-
-### Sentence: `phrase.emerg.im-at-station`
-
-- EN: I'm at the train station.
-- HE: אני בתחנת הרכבת.
-- FR: Je suis à la gare.
-- ES: Estoy en la estación de tren.
-- Role: learner production
-- Tip / pattern note: "I’m at ___ — the place is the most important information." / "I’m at ___ — המקום הוא המידע הכי חשוב."
-- Used in missions: 27
-- Exercised here as: key sentence (step 6); quick-reply response (step 9, round 1, wrong option); quick-reply response (step 9, round 3, accepted); quick-reply response (step 9, round 4, wrong option); sentence review (step 13); quick-reply response (step 14, round 1, wrong option); quick-reply response (step 14, round 2, wrong option); quick-reply response (step 14, round 4, accepted); quick-reply response (step 14, round 5, wrong option); dialogue choice emergency/c8 (accepted); dialogue choice emergency/c8b (accepted)
+- Exercised here as: quick-reply response (step 5, round 1, accepted); quick-reply response (step 14, round 2, accepted); quick-reply response (step 16, round 2, accepted); dialogue choice emergency/c4 (accepted)
 
 ### Sentence: `phrase.emerg.stay-here`
 
@@ -25506,7 +25526,18 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 27
-- Exercised here as: quick-reply response (step 9, round 1, wrong option); quick-reply response (step 9, round 2, wrong option); quick-reply response (step 9, round 4, accepted); sentence review (step 13); quick-reply response (step 14, round 1, wrong option); quick-reply response (step 14, round 2, wrong option); quick-reply response (step 14, round 5, accepted); dialogue choice emergency/c10 (accepted)
+- Exercised here as: quick-reply response (step 16, round 1, wrong option); quick-reply response (step 16, round 2, wrong option); dialogue choice emergency/c4 (WRONG option); dialogue choice emergency/c10 (accepted)
+
+### Sentence: `phrase.emerg.call-ambulance`
+
+- EN: Please call an ambulance.
+- HE: תזמינו אמבולנס, בבקשה.
+- FR: Appelez une ambulance, s’il vous plaît.
+- ES: Llame a una ambulancia, por favor.
+- Role: learner production
+- Tip / pattern note: none
+- Used in missions: 27
+- Exercised here as: quick-reply response (step 7, round 1, accepted); quick-reply response (step 9, round 1, wrong option); quick-reply response (step 14, round 3, accepted); quick-reply response (step 14, round 4, wrong option); quick-reply response (step 16, round 3, accepted); quick-reply response (step 16, round 4, wrong option); dialogue choice emergency/c6 (accepted); dialogue choice emergency/c8 (WRONG option)
 
 ### Sentence: `phrase.emerg.call-police`
 
@@ -25517,18 +25548,29 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 27
-- Exercised here as: key sentence (step 5); quick-reply response (step 9, round 4, wrong option); quick-reply response (step 10, round 1, wrong option); quick-reply response (step 10, round 2, accepted); sentence review (step 13); quick-reply response (step 14, round 3, wrong option)
+- Exercised here as: quick-reply response (step 7, round 1, wrong option); quick-reply response (step 14, round 3, wrong option); quick-reply response (step 16, round 3, wrong option); dialogue choice emergency/c6 (WRONG option)
 
-### Sentence: `phrase.emerg.where-hospital`
+### Sentence: `phrase.emerg.im-at-station`
 
-- EN: Where is the hospital?
-- HE: איפה בית החולים?
-- FR: Où est l’hôpital ?
-- ES: ¿Dónde está el hospital?
+- EN: I'm at the train station.
+- HE: אני בתחנת הרכבת.
+- FR: Je suis à la gare.
+- ES: Estoy en la estación de tren.
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 27
-- Exercised here as: quick-reply response (step 9, round 2, wrong option); quick-reply response (step 14, round 3, wrong option)
+- Exercised here as: quick-reply response (step 9, round 1, accepted); quick-reply response (step 14, round 1, wrong option); quick-reply response (step 14, round 2, wrong option); quick-reply response (step 14, round 3, wrong option); quick-reply response (step 14, round 4, accepted); quick-reply response (step 16, round 1, wrong option); quick-reply response (step 16, round 2, wrong option); quick-reply response (step 16, round 3, wrong option); quick-reply response (step 16, round 4, accepted); dialogue choice emergency/c8 (accepted); dialogue choice emergency/c10 (WRONG option)
+
+### Sentence: `reply.emerg.services`
+
+- EN: Emergency services — what's wrong?
+- HE: שירותי חירום — מה קרה?
+- FR: Services d’urgence — qu’est-ce qui se passe ?
+- ES: Emergencias — ¿qué ocurre?
+- Role: receptive — an expected reply the learner hears
+- Tip / pattern note: none
+- Used in missions: 27
+- Exercised here as: quick-reply prompt (step 3, round 1)
 
 ### Sentence: `reply.emerg.whats-wrong`
 
@@ -25539,29 +25581,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 27
-- Exercised here as: expected-reply audio (step 7); quick-reply prompt (step 9, round 1)
-
-### Sentence: `reply.emerg.stay-calm`
-
-- EN: Stay calm, help is coming.
-- HE: תישאר רגוע, עזרה בדרך.
-- FR: Restez calme, les secours arrivent.
-- ES: Mantenga la calma, la ayuda va en camino.
-- Role: receptive — an expected reply the learner hears
-- Tip / pattern note: none
-- Used in missions: 27
-- Exercised here as: nothing (listed only)
-
-### Sentence: `reply.emerg.where-you`
-
-- EN: Where are you?
-- HE: איפה אתה?
-- FR: Où êtes-vous ?
-- ES: ¿Dónde está?
-- Role: receptive — an expected reply the learner hears
-- Tip / pattern note: none
-- Used in missions: 27
-- Exercised here as: expected-reply audio (step 7); quick-reply prompt (step 9, round 3)
+- Exercised here as: quick-reply prompt (step 14, round 1)
 
 ### Sentence: `reply.emerg.are-you-hurt`
 
@@ -25572,97 +25592,33 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 27
-- Exercised here as: expected-reply audio (step 7); quick-reply prompt (step 9, round 2)
+- Exercised here as: quick-reply prompt (step 5, round 1); quick-reply prompt (step 14, round 2)
 
-### Sentence: `reply.emerg.on-the-way`
+### Sentence: `reply.emerg.ambulance-or-police`
 
-- EN: An ambulance is on the way.
-- HE: אמבולנס בדרך.
-- FR: Une ambulance arrive.
-- ES: Una ambulancia va en camino.
+- EN: Do you need an ambulance or the police?
+- HE: אתה צריך אמבולנס או משטרה?
+- FR: Vous avez besoin d’une ambulance ou de la police ?
+- ES: ¿Necesita una ambulancia o a la policía?
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 27
-- Exercised here as: nothing (listed only)
+- Exercised here as: quick-reply prompt (step 7, round 1); quick-reply prompt (step 14, round 3)
 
-### Sentence: `reply.emerg.stay-there`
+### Sentence: `reply.emerg.where-you`
 
-- EN: Stay there.
-- HE: תישאר שם.
-- FR: Restez là.
-- ES: Quédese ahí.
+- EN: Where are you?
+- HE: איפה אתה?
+- FR: Où êtes-vous ?
+- ES: ¿Dónde está?
 - Role: receptive — an expected reply the learner hears
 - Tip / pattern note: none
 - Used in missions: 27
-- Exercised here as: expected-reply audio (step 7); quick-reply prompt (step 9, round 4)
-
-### Sentence: `phrase.recovery.slowly`
-
-- EN: Please speak slowly.
-- HE: דבר לאט, בבקשה.
-- FR: Parlez lentement, s’il vous plaît.
-- ES: Más despacio, por favor.
-- Role: conversation-help tool (global Recovery Toolkit)
-- Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
-- Exercised here as: dialogue choice emergency/c8 (accepted)
+- Exercised here as: quick-reply prompt (step 9, round 1); quick-reply prompt (step 14, round 4)
 
 ## Expected replies / listening items
 
-Lead-in screen: "You said:" / "אמרת:" — EN "I need help." · FR "J’ai besoin d’aide." · ES "Necesito ayuda." — then "What might they answer? Learn the replies before they surprise you." / "מה הם עלולים לענות? נלמד את התשובות לפני שהן מפתיעות אותך." — button 👂 "I'm ready" / "אני מוכן".
-Linked learner sentence: `phrase.emerg.need-help`. Each reply below is played once automatically; the learner picks its MEANING from three buttons. Distractors are always the first two OTHER replies of this same drill, in drill order (runtime rule), so the three choices are shuffled per session.
-
-### M27-Q01 — expected-reply (step 7, reply 1 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (1/4)
-- Audio played: EN "What's wrong?" · FR "Qu’est-ce qui se passe ?" · ES "¿Qué ocurre?"
-- Meaning of the audio (HE): "מה קרה?"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "מה קרה?" / EN "What's wrong?" — `reply.emerg.whats-wrong` — ✅ accepted
-  2. HE "אתה פצוע?" / EN "Are you hurt?" — `reply.emerg.are-you-hurt` — ❌ wrong
-  3. HE "איפה אתה?" / EN "Where are you?" — `reply.emerg.where-you` — ❌ wrong
-- Tests: reply.emerg.whats-wrong
-- Explanation shown after answering: generic: “What's wrong?” means “מה קרה?”.
-
-### M27-Q02 — expected-reply (step 7, reply 2 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (2/4)
-- Audio played: EN "Are you hurt?" · FR "Vous êtes blessé ?" · ES "¿Está herido?"
-- Meaning of the audio (HE): "אתה פצוע?"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "אתה פצוע?" / EN "Are you hurt?" — `reply.emerg.are-you-hurt` — ✅ accepted
-  2. HE "מה קרה?" / EN "What's wrong?" — `reply.emerg.whats-wrong` — ❌ wrong
-  3. HE "איפה אתה?" / EN "Where are you?" — `reply.emerg.where-you` — ❌ wrong
-- Tests: reply.emerg.are-you-hurt
-- Explanation shown after answering: generic: “Are you hurt?” means “אתה פצוע?”.
-
-### M27-Q03 — expected-reply (step 7, reply 3 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (3/4)
-- Audio played: EN "Where are you?" · FR "Où êtes-vous ?" · ES "¿Dónde está?"
-- Meaning of the audio (HE): "איפה אתה?"
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "איפה אתה?" / EN "Where are you?" — `reply.emerg.where-you` — ✅ accepted
-  2. HE "מה קרה?" / EN "What's wrong?" — `reply.emerg.whats-wrong` — ❌ wrong
-  3. HE "אתה פצוע?" / EN "Are you hurt?" — `reply.emerg.are-you-hurt` — ❌ wrong
-- Tests: reply.emerg.where-you
-- Explanation shown after answering: generic: “Where are you?” means “איפה אתה?”.
-
-### M27-Q04 — expected-reply (step 7, reply 4 of 4)
-
-- Prompt displayed: "What did they just say?" / "מה הוא אמר עכשיו?" (4/4)
-- Audio played: EN "Stay there." · FR "Restez là." · ES "Quédese ahí."
-- Meaning of the audio (HE): "תישאר שם."
-- Buttons show: MEANING in the app language (Hebrew or English UI) — not the target-language text
-- Choices:
-  1. HE "תישאר שם." / EN "Stay there." — `reply.emerg.stay-there` — ✅ accepted
-  2. HE "מה קרה?" / EN "What's wrong?" — `reply.emerg.whats-wrong` — ❌ wrong
-  3. HE "אתה פצוע?" / EN "Are you hurt?" — `reply.emerg.are-you-hurt` — ❌ wrong
-- Tests: reply.emerg.stay-there
-- Explanation shown after answering: generic: “Stay there.” means “תישאר שם.”.
+No expected-replies drill in this mission.
 
 ## Quizzes
 
@@ -25670,35 +25626,57 @@ No meaning quiz in this mission.
 
 ## Active practice — Quick Reply · Visual Match · Swap It · Mini Map
 
-### M27-Q05 — quick-reply (step 9, round 1 of 4)
+### M27-Q01 — quick-reply (step 3, round 1 of 1)
 
-- Prompt displayed: "The dispatcher asks — what do you answer?" / "המוקד שואל — מה עונים?"
-- Audio played: EN "What's wrong?" · FR "Qu’est-ce qui se passe ?" · ES "¿Qué ocurre?"
-- Meaning of the audio (HE): "מה קרה?"
+- Prompt displayed: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → ? / 🤕 Who is hurt → ? / 🚑 Service → ? / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ 🚨 The dispatcher answers. What do you say?" / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → ? / 🤕 מי נפצע → ? / 🚑 שירות → ? / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ 🚨 המוקד עונה. מה אתה אומר?"
+- Audio played: EN "Emergency services — what's wrong?" · FR "Services d’urgence — qu’est-ce qui se passe ?" · ES "Emergencias — ¿qué ocurre?"
+- Meaning of the audio (HE): "שירותי חירום — מה קרה?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "I need help." · FR "J’ai besoin d’aide." · ES "Necesito ayuda." · (HE gloss "אני צריך עזרה.") — `phrase.emerg.need-help` — ✅ accepted
-  2. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong
-  3. EN "Okay, I'll stay here." · FR "D’accord, je reste ici." · ES "De acuerdo, me quedo aquí." · (HE gloss "בסדר, אני נשאר כאן.") — `phrase.emerg.stay-here` — ❌ wrong
+  2. EN "I'm here on holiday." · FR "Je suis en vacances." · ES "Estoy de vacaciones." · (HE gloss "אני כאן בחופשה.") — `phrase.border.on-holiday` — ❌ wrong
 - Tests: phrase.emerg.need-help
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M27-Q06 — quick-reply (step 9, round 2 of 4)
+### M27-Q02 — visual-match (step 4, round 1 of 1)
 
-- Prompt displayed: "The dispatcher asks — what do you answer?" / "המוקד שואל — מה עונים?"
+- Prompt displayed: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → ? / 🚑 Service → ? / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ 🙋 Who are they asking about? Listen — and tap." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → ? / 🚑 שירות → ? / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ 🙋 על מי שואלים? שמע — והקש."
+- Audio played: EN "Are you hurt?" · FR "Vous êtes blessé ?" · ES "¿Está herido?"
+- Meaning of the audio (HE): "אתה פצוע?"
+- Buttons show: a 3×3 board of 2 tiles (same in every language); positions shuffled once per step; the sentence and its translation appear only AFTER the tap
+- Choices:
+  1. "🙋 “About YOU — are you hurt” / “עליך — האם אתה פצוע”" — no sentence id — ✅ accepted
+  2. "👤 “About SOMEONE ELSE — are they hurt” / “על מישהו אחר — האם הוא פצוע”" — no sentence id — ❌ wrong
+- Tests: (no sentence id — not recorded)
+- Explanation shown after answering: after the tap: the spoken line and its translation
+
+### M27-Q03 — quick-reply (step 5, round 1 of 1)
+
+- Prompt displayed: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → ? / 🚑 Service → ? / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ 🤕 What do you answer?" / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → ? / 🚑 שירות → ? / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ 🤕 מה אתה עונה?"
 - Audio played: EN "Are you hurt?" · FR "Vous êtes blessé ?" · ES "¿Está herido?"
 - Meaning of the audio (HE): "אתה פצוע?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "No, but someone is hurt." · FR "Non, mais quelqu’un est blessé." · ES "No, pero hay alguien herido." · (HE gloss "מישהו נפצע.") — `phrase.emerg.someone-hurt` — ✅ accepted
-  2. EN "Okay, I'll stay here." · FR "D’accord, je reste ici." · ES "De acuerdo, me quedo aquí." · (HE gloss "בסדר, אני נשאר כאן.") — `phrase.emerg.stay-here` — ❌ wrong
-  3. EN "Where is the hospital?" · FR "Où est l’hôpital ?" · ES "¿Dónde está el hospital?" · (HE gloss "איפה בית החולים?") — `phrase.emerg.where-hospital` — ❌ wrong
+  2. EN "I need help." · FR "J’ai besoin d’aide." · ES "Necesito ayuda." · (HE gloss "אני צריך עזרה.") — `phrase.emerg.need-help` — ❌ wrong
 - Tests: phrase.emerg.someone-hurt
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M27-Q07 — quick-reply (step 9, round 3 of 4)
+### M27-Q04 — quick-reply (step 7, round 1 of 1)
 
-- Prompt displayed: "The dispatcher asks — what do you answer?" / "המוקד שואל — מה עונים?"
+- Prompt displayed: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → ? / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ 🚑 What do you ask for?" / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → ? / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ 🚑 מה אתה מבקש?"
+- Audio played: EN "Do you need an ambulance or the police?" · FR "Vous avez besoin d’une ambulance ou de la police ?" · ES "¿Necesita una ambulancia o a la policía?"
+- Meaning of the audio (HE): "אתה צריך אמבולנס או משטרה?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "Please call an ambulance." · FR "Appelez une ambulance, s’il vous plaît." · ES "Llame a una ambulancia, por favor." · (HE gloss "תזמינו אמבולנס, בבקשה.") — `phrase.emerg.call-ambulance` — ✅ accepted
+  2. EN "Call the police!" · FR "Appelez la police !" · ES "¡Llame a la policía!" · (HE gloss "תקראו למשטרה!") — `phrase.emerg.call-police` — ❌ wrong
+- Tests: phrase.emerg.call-ambulance
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M27-Q05 — quick-reply (step 9, round 1 of 1)
+
+- Prompt displayed: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → AMBULANCE / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ 📍 What do you answer?" / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → אמבולנס / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ 📍 מה אתה עונה?"
 - Audio played: EN "Where are you?" · FR "Où êtes-vous ?" · ES "¿Dónde está?"
 - Meaning of the audio (HE): "איפה אתה?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
@@ -25709,70 +25687,46 @@ No meaning quiz in this mission.
 - Tests: phrase.emerg.im-at-station
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M27-Q08 — quick-reply (step 9, round 4 of 4)
+### M27-Q06 — visual-match (step 11, round 1 of 1)
 
-- Prompt displayed: "The dispatcher asks — what do you answer?" / "המוקד שואל — מה עונים?"
-- Audio played: EN "Stay there." · FR "Restez là." · ES "Quédese ahí."
-- Meaning of the audio (HE): "תישאר שם."
-- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Prompt displayed: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → AMBULANCE / 📍 Location → TRAIN STATION ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ ⏳ What does the dispatcher tell you to do? Listen — and tap." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → אמבולנס / 📍 מיקום → תחנת הרכבת ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ ⏳ מה המוקד אומר לך לעשות? שמע — והקש."
+- Audio played: EN "Good. Stay there, and stay with the person." · FR "Très bien. Restez là, et restez avec la personne." · ES "Muy bien. Quédese ahí, y quédese con la persona."
+- Meaning of the audio (HE): "טוב. תישאר שם, ותישאר עם האדם."
+- Buttons show: a 3×3 board of 3 tiles (same in every language); positions shuffled once per step; the sentence and its translation appear only AFTER the tap
 - Choices:
-  1. EN "Okay, I'll stay here." · FR "D’accord, je reste ici." · ES "De acuerdo, me quedo aquí." · (HE gloss "בסדר, אני נשאר כאן.") — `phrase.emerg.stay-here` — ✅ accepted
-  2. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong
-  3. EN "Call the police!" · FR "Appelez la police !" · ES "¡Llame a la policía!" · (HE gloss "תקראו למשטרה!") — `phrase.emerg.call-police` — ❌ wrong
-- Tests: phrase.emerg.stay-here
-- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+  1. "📍 “Stay where you are — with the person” / “להישאר במקום — עם האדם”" — no sentence id — ✅ accepted
+  2. "🚶 “Leave — go somewhere else” / “ללכת — למקום אחר”" — no sentence id — ❌ wrong
+  3. "📞 “Hang up — and call again later” / “לנתק — ולהתקשר שוב אחר כך”" — no sentence id — ❌ wrong
+- Tests: (no sentence id — not recorded)
+- Explanation shown after answering: after the tap: the spoken line and its translation
 
-### M27-Q09 — quick-reply (step 10, round 1 of 2)
-
-- Prompt displayed: "Which service do you ask for?" / "איזה שירות מבקשים?" — situation shown: "Someone is injured." / "מישהו נפצע."
-- Audio played: EN "(nothing is played — a situation is shown)" · FR "(nothing is played — a situation is shown)" · ES "(nothing is played — a situation is shown)"
-- Meaning of the audio (HE): —
-- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
-- Choices:
-  1. EN "Please call an ambulance." · FR "Appelez une ambulance, s’il vous plaît." · ES "Llame a una ambulancia, por favor." · (HE gloss "תזמינו אמבולנס, בבקשה.") — `phrase.emerg.call-ambulance` — ✅ accepted
-  2. EN "Call the police!" · FR "Appelez la police !" · ES "¡Llame a la policía!" · (HE gloss "תקראו למשטרה!") — `phrase.emerg.call-police` — ❌ wrong
-- Tests: phrase.emerg.call-ambulance
-- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
-
-### M27-Q10 — quick-reply (step 10, round 2 of 2)
-
-- Prompt displayed: "Which service do you ask for?" / "איזה שירות מבקשים?" — situation shown: "Someone is in danger, or there has been a crime." / "מישהו בסכנה, או שקרה פשע."
-- Audio played: EN "(nothing is played — a situation is shown)" · FR "(nothing is played — a situation is shown)" · ES "(nothing is played — a situation is shown)"
-- Meaning of the audio (HE): —
-- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
-- Choices:
-  1. EN "Call the police!" · FR "Appelez la police !" · ES "¡Llame a la policía!" · (HE gloss "תקראו למשטרה!") — `phrase.emerg.call-police` — ✅ accepted
-  2. EN "Please call an ambulance." · FR "Appelez une ambulance, s’il vous plaît." · ES "Llame a una ambulancia, por favor." · (HE gloss "תזמינו אמבולנס, בבקשה.") — `phrase.emerg.call-ambulance` — ❌ wrong
-- Tests: phrase.emerg.call-police
-- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
-
-### M27-Q17 — quick-reply (step 14, round 1 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
+### M27-Q12 — quick-reply (step 14, round 1 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio played: EN "Emergency services — what's wrong?" · FR "Services d’urgence — qu’est-ce qui se passe ?" · ES "Emergencias — ¿qué ocurre?"
-- Meaning of the audio (HE): "שירותי חירום — מה קרה?"
+- Audio played: EN "What's wrong?" · FR "Qu’est-ce qui se passe ?" · ES "¿Qué ocurre?"
+- Meaning of the audio (HE): "מה קרה?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "I need help." · FR "J’ai besoin d’aide." · ES "Necesito ayuda." · (HE gloss "אני צריך עזרה.") — `phrase.emerg.need-help` — ✅ accepted
-  2. EN "Okay, I'll stay here." · FR "D’accord, je reste ici." · ES "De acuerdo, me quedo aquí." · (HE gloss "בסדר, אני נשאר כאן.") — `phrase.emerg.stay-here` — ❌ wrong
-  3. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong
+  2. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong
+  3. EN "I'm here on holiday." · FR "Je suis en vacances." · ES "Estoy de vacaciones." · (HE gloss "אני כאן בחופשה.") — `phrase.border.on-holiday` — ❌ wrong
 - Tests: phrase.emerg.need-help
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M27-Q18 — quick-reply (step 14, round 2 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
+### M27-Q13 — quick-reply (step 14, round 2 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio played: EN "Okay, stay calm. Are you hurt?" · FR "D’accord, restez calme. Vous êtes blessé ?" · ES "De acuerdo, mantenga la calma. ¿Está herido?"
-- Meaning of the audio (HE): "טוב, תישאר רגוע. אתה פצוע?"
+- Audio played: EN "Are you hurt?" · FR "Vous êtes blessé ?" · ES "¿Está herido?"
+- Meaning of the audio (HE): "אתה פצוע?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "No, but someone is hurt." · FR "Non, mais quelqu’un est blessé." · ES "No, pero hay alguien herido." · (HE gloss "מישהו נפצע.") — `phrase.emerg.someone-hurt` — ✅ accepted
-  2. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong
-  3. EN "Okay, I'll stay here." · FR "D’accord, je reste ici." · ES "De acuerdo, me quedo aquí." · (HE gloss "בסדר, אני נשאר כאן.") — `phrase.emerg.stay-here` — ❌ wrong
+  2. EN "I need help." · FR "J’ai besoin d’aide." · ES "Necesito ayuda." · (HE gloss "אני צריך עזרה.") — `phrase.emerg.need-help` — ❌ wrong
+  3. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong
 - Tests: phrase.emerg.someone-hurt
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M27-Q19 — quick-reply (step 14, round 3 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
+### M27-Q14 — quick-reply (step 14, round 3 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio played: EN "Do you need an ambulance or the police?" · FR "Vous avez besoin d’une ambulance ou de la police ?" · ES "¿Necesita una ambulancia o a la policía?"
@@ -25781,35 +25735,87 @@ No meaning quiz in this mission.
 - Choices:
   1. EN "Please call an ambulance." · FR "Appelez une ambulance, s’il vous plaît." · ES "Llame a una ambulancia, por favor." · (HE gloss "תזמינו אמבולנס, בבקשה.") — `phrase.emerg.call-ambulance` — ✅ accepted
   2. EN "Call the police!" · FR "Appelez la police !" · ES "¡Llame a la policía!" · (HE gloss "תקראו למשטרה!") — `phrase.emerg.call-police` — ❌ wrong
-  3. EN "Where is the hospital?" · FR "Où est l’hôpital ?" · ES "¿Dónde está el hospital?" · (HE gloss "איפה בית החולים?") — `phrase.emerg.where-hospital` — ❌ wrong
+  3. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong
 - Tests: phrase.emerg.call-ambulance
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M27-Q20 — quick-reply (step 14, round 4 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
+### M27-Q15 — quick-reply (step 14, round 4 of 4 · SPEED CHALLENGE (spoken at rate 1.12))
 
 - Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio played: EN "An ambulance is on the way. Where are you?" · FR "Une ambulance arrive. Où êtes-vous ?" · ES "Una ambulancia va en camino. ¿Dónde está?"
-- Meaning of the audio (HE): "אמבולנס בדרך. איפה אתה?"
+- Audio played: EN "Where are you?" · FR "Où êtes-vous ?" · ES "¿Dónde está?"
+- Meaning of the audio (HE): "איפה אתה?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
   1. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ✅ accepted
   2. EN "I need help." · FR "J’ai besoin d’aide." · ES "Necesito ayuda." · (HE gloss "אני צריך עזרה.") — `phrase.emerg.need-help` — ❌ wrong
-  3. EN "Someone is hurt." · FR "Quelqu’un est blessé." · ES "Hay alguien herido." · (HE gloss "מישהו נפצע.") — `phrase.emerg.someone-hurt` — ❌ wrong
+  3. EN "Please call an ambulance." · FR "Appelez une ambulance, s’il vous plaît." · ES "Llame a una ambulancia, por favor." · (HE gloss "תזמינו אמבולנס, בבקשה.") — `phrase.emerg.call-ambulance` — ❌ wrong
 - Tests: phrase.emerg.im-at-station
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
 
-### M27-Q21 — quick-reply (step 14, round 5 of 5 · SPEED CHALLENGE (spoken at rate 1.12))
+### M27-Q16 — quick-reply (step 16, round 1 of 4)
 
-- Prompt displayed: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio played: EN "Good. Stay there, and stay with the person." · FR "Très bien. Restez là, et restez avec la personne." · ES "Muy bien. Quédese ahí, y quédese con la persona."
-- Meaning of the audio (HE): "טוב. תישאר שם, ותישאר עם האדם."
+- Prompt displayed: "🚨 ANOTHER EMERGENCY — another place, another dispatcher: follow it and answer." / "🚨 חירום אחר — מקום אחר, מוקד אחר: עקוב ותענה."
+- Audio played: EN "Emergency services — how can I help you?" · FR "Services d’urgence — comment puis-je vous aider ?" · ES "Emergencias — ¿en qué puedo ayudarle?"
+- Meaning of the audio (HE): "שירותי חירום — איך אפשר לעזור?"
 - Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
 - Choices:
-  1. EN "Okay, I'll stay here." · FR "D’accord, je reste ici." · ES "De acuerdo, me quedo aquí." · (HE gloss "בסדר, אני נשאר כאן.") — `phrase.emerg.stay-here` — ✅ accepted
-  2. EN "Please call a doctor." · FR "Appelez un médecin, s’il vous plaît." · ES "Llame a un médico, por favor." · (HE gloss "תקראו לרופא, בבקשה.") — `phrase.emerg.call-doctor` — ❌ wrong
-  3. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong
-- Tests: phrase.emerg.stay-here
+  1. EN "I need help." · FR "J’ai besoin d’aide." · ES "Necesito ayuda." · (HE gloss "אני צריך עזרה.") — `phrase.emerg.need-help` — ✅ accepted
+  2. EN "I'm at the beach." · FR "Je suis à la plage." · ES "Estoy en la playa." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong
+  3. EN "Okay, I'll stay here." · FR "D’accord, je reste ici." · ES "De acuerdo, me quedo aquí." · (HE gloss "בסדר, אני נשאר כאן.") — `phrase.emerg.stay-here` — ❌ wrong
+- Tests: phrase.emerg.need-help
 - Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M27-Q17 — quick-reply (step 16, round 2 of 4)
+
+- Prompt displayed: "🚨 ANOTHER EMERGENCY — another place, another dispatcher: follow it and answer." / "🚨 חירום אחר — מקום אחר, מוקד אחר: עקוב ותענה."
+- Audio played: EN "Okay. What's wrong?" · FR "D’accord. Qu’est-ce qui se passe ?" · ES "De acuerdo. ¿Qué ocurre?"
+- Meaning of the audio (HE): "בסדר. מה קרה?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "Someone is hurt." · FR "Quelqu’un est blessé." · ES "Hay alguien herido." · (HE gloss "מישהו נפצע.") — `phrase.emerg.someone-hurt` — ✅ accepted
+  2. EN "I'm at the beach." · FR "Je suis à la plage." · ES "Estoy en la playa." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong
+  3. EN "Okay, I'll stay here." · FR "D’accord, je reste ici." · ES "De acuerdo, me quedo aquí." · (HE gloss "בסדר, אני נשאר כאן.") — `phrase.emerg.stay-here` — ❌ wrong
+- Tests: phrase.emerg.someone-hurt
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M27-Q18 — quick-reply (step 16, round 3 of 4)
+
+- Prompt displayed: "🚨 ANOTHER EMERGENCY — another place, another dispatcher: follow it and answer." / "🚨 חירום אחר — מקום אחר, מוקד אחר: עקוב ותענה."
+- Audio played: EN "Do you need the police or an ambulance?" · FR "Vous avez besoin de la police ou d’une ambulance ?" · ES "¿Necesita a la policía o una ambulancia?"
+- Meaning of the audio (HE): "אתה צריך משטרה או אמבולנס?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "Please call an ambulance." · FR "Appelez une ambulance, s’il vous plaît." · ES "Llame a una ambulancia, por favor." · (HE gloss "תזמינו אמבולנס, בבקשה.") — `phrase.emerg.call-ambulance` — ✅ accepted
+  2. EN "Call the police!" · FR "Appelez la police !" · ES "¡Llame a la policía!" · (HE gloss "תקראו למשטרה!") — `phrase.emerg.call-police` — ❌ wrong
+  3. EN "I'm at the beach." · FR "Je suis à la plage." · ES "Estoy en la playa." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong
+- Tests: phrase.emerg.call-ambulance
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M27-Q19 — quick-reply (step 16, round 4 of 4)
+
+- Prompt displayed: "🚨 ANOTHER EMERGENCY — another place, another dispatcher: follow it and answer." / "🚨 חירום אחר — מקום אחר, מוקד אחר: עקוב ותענה."
+- Audio played: EN "And where are you?" · FR "Et où êtes-vous ?" · ES "¿Y dónde está?"
+- Meaning of the audio (HE): "ואיפה אתה?"
+- Buttons show: TARGET-LANGUAGE learner responses only (no translation on the buttons); order shuffled
+- Choices:
+  1. EN "I'm at the beach." · FR "Je suis à la plage." · ES "Estoy en la playa." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ✅ accepted
+  2. EN "I need help." · FR "J’ai besoin d’aide." · ES "Necesito ayuda." · (HE gloss "אני צריך עזרה.") — `phrase.emerg.need-help` — ❌ wrong
+  3. EN "Please call an ambulance." · FR "Appelez une ambulance, s’il vous plaît." · ES "Llame a una ambulancia, por favor." · (HE gloss "תזמינו אמבולנס, בבקשה.") — `phrase.emerg.call-ambulance` — ❌ wrong
+- Tests: phrase.emerg.im-at-station
+- Explanation shown after answering: tip of the accepted sentence, or the generic “X means Y” line
+
+### M27-Q20 — visual-match (step 17, round 1 of 1)
+
+- Prompt displayed: "⏳ The instruction — in other words. Listen, and tap what it means." / "⏳ ההוראה — במילים אחרות. שמע, והקש על מה שהיא אומרת."
+- Audio played: EN "Please stay there with the person." · FR "Restez là avec la personne, s’il vous plaît." · ES "Por favor, quédese ahí con la persona."
+- Meaning of the audio (HE): "בבקשה תישאר שם עם האדם."
+- Buttons show: a 3×3 board of 3 tiles (same in every language); positions shuffled once per step; the sentence and its translation appear only AFTER the tap
+- Choices:
+  1. "☎️ “Call again later — hang up now” / “להתקשר שוב אחר כך — לנתק עכשיו”" — no sentence id — ❌ wrong
+  2. "👥 “With the person — stay where you are” / “עם האדם — להישאר במקום”" — no sentence id — ✅ accepted
+  3. "🏃 “Somewhere else — leave” / “למקום אחר — ללכת”" — no sentence id — ❌ wrong
+- Tests: (no sentence id — not recorded)
+- Explanation shown after answering: after the tap: the spoken line and its translation
 
 ## Dialogue — full tree
 
@@ -25826,6 +25832,16 @@ No meaning quiz in this mission.
     - FR: J’ai besoin d’aide.
     - ES: Necesito ayuda.
     - HE: אני צריך עזרה.
+  - choice 2 — ❌ WRONG → m2 — `phrase.border.on-holiday`
+    - EN: I'm here on holiday.
+    - FR: Je suis en vacances.
+    - ES: Estoy de vacaciones.
+    - HE: אני כאן בחופשה.
+- **m2** · NPC · slow (TTS rate 0.75) · off the happy path → c2
+  - EN: Emergency services — what's wrong?
+  - FR: Services d’urgence — qu’est-ce qui se passe ?
+  - ES: Emergencias — ¿qué ocurre?
+  - HE: שירותי חירום — מה קרה?
 - **n3** · NPC · normal (TTS rate 0.95) → c4
   - EN: Okay, stay calm. Are you hurt?
   - FR: D’accord, restez calme. Vous êtes blessé ?
@@ -25837,6 +25853,16 @@ No meaning quiz in this mission.
     - FR: Non, mais quelqu’un est blessé.
     - ES: No, pero hay alguien herido.
     - HE: לא, אבל מישהו נפצע.
+  - choice 2 — ❌ WRONG → m4 — `phrase.emerg.stay-here`
+    - EN: Okay, I'll stay here.
+    - FR: D’accord, je reste ici.
+    - ES: De acuerdo, me quedo aquí.
+    - HE: בסדר, אני נשאר כאן.
+- **m4** · NPC · slow (TTS rate 0.75) · off the happy path → c4
+  - EN: Okay, stay calm. Are you hurt?
+  - FR: D’accord, restez calme. Vous êtes blessé ?
+  - ES: De acuerdo, mantenga la calma. ¿Está herido?
+  - HE: טוב, תישאר רגוע. אתה פצוע?
 - **n5** · NPC · normal (TTS rate 0.95) → c6
   - EN: Do you need an ambulance or the police?
   - FR: Vous avez besoin d’une ambulance ou de la police ?
@@ -25848,12 +25874,17 @@ No meaning quiz in this mission.
     - FR: Appelez une ambulance, s’il vous plaît.
     - ES: Llame a una ambulancia, por favor.
     - HE: תזמינו אמבולנס, בבקשה.
-  - choice 2 — ✅ accepted → n7 — `phrase.emerg.call-doctor`
-    - EN: Please call a doctor.
-    - FR: Appelez un médecin, s’il vous plaît.
-    - ES: Llame a un médico, por favor.
-    - HE: תקראו לרופא, בבקשה.
-- **n7** · NPC · fast (TTS rate 1.08) → c8
+  - choice 2 — ❌ WRONG → m6 — `phrase.emerg.call-police`
+    - EN: Call the police!
+    - FR: Appelez la police !
+    - ES: ¡Llame a la policía!
+    - HE: תקראו למשטרה!
+- **m6** · NPC · slow (TTS rate 0.75) · off the happy path → c6
+  - EN: Do you need an ambulance or the police?
+  - FR: Vous avez besoin d’une ambulance ou de la police ?
+  - ES: ¿Necesita una ambulancia o a la policía?
+  - HE: אתה צריך אמבולנס או משטרה?
+- **n7** · NPC · normal (TTS rate 0.95) → c8
   - EN: An ambulance is on the way. Where are you?
   - FR: Une ambulance arrive. Où êtes-vous ?
   - ES: Una ambulancia va en camino. ¿Dónde está?
@@ -25864,22 +25895,16 @@ No meaning quiz in this mission.
     - FR: Je suis à la gare.
     - ES: Estoy en la estación de tren.
     - HE: אני בתחנת הרכבת.
-  - choice 2 — 🛟 accepted — conversation-help tool → r8 — `phrase.recovery.slowly`
-    - EN: Please speak slowly.
-    - FR: Parlez lentement, s’il vous plaît.
-    - ES: Más despacio, por favor.
-    - HE: דבר לאט, בבקשה.
-- **r8** · NPC · slow (TTS rate 0.75) · off the happy path → c8b
-  - EN: Where — are — you?
-  - FR: Où — êtes — vous ?
-  - ES: ¿Dónde — está — usted?
-  - HE: איפה — אתה — נמצא?
-- **c8b** · LEARNER choice screen · off the happy path
-  - choice 1 — ✅ accepted → n9 — `phrase.emerg.im-at-station`
-    - EN: I'm at the train station.
-    - FR: Je suis à la gare.
-    - ES: Estoy en la estación de tren.
-    - HE: אני בתחנת הרכבת.
+  - choice 2 — ❌ WRONG → m8 — `phrase.emerg.call-ambulance`
+    - EN: Please call an ambulance.
+    - FR: Appelez une ambulance, s’il vous plaît.
+    - ES: Llame a una ambulancia, por favor.
+    - HE: תזמינו אמבולנס, בבקשה.
+- **m8** · NPC · slow (TTS rate 0.75) · off the happy path → c8
+  - EN: An ambulance is on the way. Where are you?
+  - FR: Une ambulance arrive. Où êtes-vous ?
+  - ES: Una ambulancia va en camino. ¿Dónde está?
+  - HE: אמבולנס בדרך. איפה אתה?
 - **n9** · NPC · normal (TTS rate 0.95) → c10
   - EN: Good. Stay there, and stay with the person.
   - FR: Très bien. Restez là, et restez avec la personne.
@@ -25891,6 +25916,16 @@ No meaning quiz in this mission.
     - FR: D’accord, je reste ici.
     - ES: De acuerdo, me quedo aquí.
     - HE: בסדר, אני נשאר כאן.
+  - choice 2 — ❌ WRONG → m10 — `phrase.emerg.im-at-station`
+    - EN: I'm at the train station.
+    - FR: Je suis à la gare.
+    - ES: Estoy en la estación de tren.
+    - HE: אני בתחנת הרכבת.
+- **m10** · NPC · slow (TTS rate 0.75) · off the happy path → c10
+  - EN: Good. Stay there, and stay with the person.
+  - FR: Très bien. Restez là, et restez avec la personne.
+  - ES: Muy bien. Quédese ahí, y quédese con la persona.
+  - HE: טוב. תישאר שם, ותישאר עם האדם.
 - **n11** · NPC · normal (TTS rate 0.95) · END of scene
   - EN: Help is on the way. You're doing everything right.
   - FR: Les secours arrivent. Vous faites tout ce qu’il faut.
@@ -25926,7 +25961,7 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 
 ## Learner choice screens
 
-### M27-Q11 — dialogue-choice (step 11, scene "emergency" · node c2)
+### M27-Q07 — dialogue-choice (step 13, scene "emergency" · node c2)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Emergency services — what's wrong?" · FR "Services d’urgence — qu’est-ce qui se passe ?" · ES "Emergencias — ¿qué ocurre?"
@@ -25934,10 +25969,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "I need help." · FR "J’ai besoin d’aide." · ES "Necesito ayuda." · (HE gloss "אני צריך עזרה.") — `phrase.emerg.need-help` — ✅ accepted → n3
-- Tests: phrase.emerg.need-help
+  2. EN "I'm here on holiday." · FR "Je suis en vacances." · ES "Estoy de vacaciones." · (HE gloss "אני כאן בחופשה.") — `phrase.border.on-holiday` — ❌ wrong → m2
+- Tests: phrase.emerg.need-help, phrase.border.on-holiday
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M27-Q12 — dialogue-choice (step 11, scene "emergency" · node c4)
+### M27-Q08 — dialogue-choice (step 13, scene "emergency" · node c4)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Okay, stay calm. Are you hurt?" · FR "D’accord, restez calme. Vous êtes blessé ?" · ES "De acuerdo, mantenga la calma. ¿Está herido?"
@@ -25945,10 +25981,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "No, but someone is hurt." · FR "Non, mais quelqu’un est blessé." · ES "No, pero hay alguien herido." · (HE gloss "לא, אבל מישהו נפצע.") — `phrase.emerg.someone-hurt` — ✅ accepted → n5
-- Tests: phrase.emerg.someone-hurt
+  2. EN "Okay, I'll stay here." · FR "D’accord, je reste ici." · ES "De acuerdo, me quedo aquí." · (HE gloss "בסדר, אני נשאר כאן.") — `phrase.emerg.stay-here` — ❌ wrong → m4
+- Tests: phrase.emerg.someone-hurt, phrase.emerg.stay-here
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M27-Q13 — dialogue-choice (step 11, scene "emergency" · node c6)
+### M27-Q09 — dialogue-choice (step 13, scene "emergency" · node c6)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Do you need an ambulance or the police?" · FR "Vous avez besoin d’une ambulance ou de la police ?" · ES "¿Necesita una ambulancia o a la policía?"
@@ -25956,11 +25993,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "Please call an ambulance." · FR "Appelez une ambulance, s’il vous plaît." · ES "Llame a una ambulancia, por favor." · (HE gloss "תזמינו אמבולנס, בבקשה.") — `phrase.emerg.call-ambulance` — ✅ accepted → n7
-  2. EN "Please call a doctor." · FR "Appelez un médecin, s’il vous plaît." · ES "Llame a un médico, por favor." · (HE gloss "תקראו לרופא, בבקשה.") — `phrase.emerg.call-doctor` — ✅ accepted → n7
-- Tests: phrase.emerg.call-ambulance, phrase.emerg.call-doctor
+  2. EN "Call the police!" · FR "Appelez la police !" · ES "¡Llame a la policía!" · (HE gloss "תקראו למשטרה!") — `phrase.emerg.call-police` — ❌ wrong → m6
+- Tests: phrase.emerg.call-ambulance, phrase.emerg.call-police
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M27-Q14 — dialogue-choice (step 11, scene "emergency" · node c8)
+### M27-Q10 — dialogue-choice (step 13, scene "emergency" · node c8)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "An ambulance is on the way. Where are you?" · FR "Une ambulance arrive. Où êtes-vous ?" · ES "Una ambulancia va en camino. ¿Dónde está?"
@@ -25968,22 +26005,11 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ✅ accepted → n9
-  2. EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · (HE gloss "דבר לאט, בבקשה.") — `phrase.recovery.slowly` — ✅ accepted → r8
-- Tests: phrase.emerg.im-at-station, phrase.recovery.slowly
+  2. EN "Please call an ambulance." · FR "Appelez une ambulance, s’il vous plaît." · ES "Llame a una ambulancia, por favor." · (HE gloss "תזמינו אמבולנס, בבקשה.") — `phrase.emerg.call-ambulance` — ❌ wrong → m8
+- Tests: phrase.emerg.im-at-station, phrase.emerg.call-ambulance
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
-### M27-Q15 — dialogue-choice (step 11, scene "emergency" · node c8b)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Where — are — you?" · FR "Où — êtes — vous ?" · ES "¿Dónde — está — usted?"
-- Meaning of the audio (HE): "איפה — אתה — נמצא?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ✅ accepted → n9
-- Tests: phrase.emerg.im-at-station
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M27-Q16 — dialogue-choice (step 11, scene "emergency" · node c10)
+### M27-Q11 — dialogue-choice (step 13, scene "emergency" · node c10)
 
 - Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio played: EN "Good. Stay there, and stay with the person." · FR "Très bien. Restez là, et restez avec la personne." · ES "Muy bien. Quédese ahí, y quédese con la persona."
@@ -25991,32 +26017,50 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 - Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
 - Choices:
   1. EN "Okay, I'll stay here." · FR "D’accord, je reste ici." · ES "De acuerdo, me quedo aquí." · (HE gloss "בסדר, אני נשאר כאן.") — `phrase.emerg.stay-here` — ✅ accepted → n11
-- Tests: phrase.emerg.stay-here
+  2. EN "I'm at the train station." · FR "Je suis à la gare." · ES "Estoy en la estación de tren." · (HE gloss "אני בתחנת הרכבת.") — `phrase.emerg.im-at-station` — ❌ wrong → m10
+- Tests: phrase.emerg.stay-here, phrase.emerg.im-at-station
 - Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
 
 ## Recovery tools in this mission
 
-Toolkit phrases bundled into this mission's sentence list: `phrase.recovery.slowly` "Please speak slowly.".
+No toolkit phrase is bundled into this mission.
 
-Where a conversation-help tool can be selected, and what happens:
+No conversation-help tool is selectable in this mission's dialogues.
 
-- Scene `emergency`, c8 — `phrase.recovery.slowly` "Please speak slowly." ("דבר לאט, בבקשה.") — after NPC "An ambulance is on the way. Where are you?" → r8: NPC "Where — are — you?" (slow) → r8 → c8b → rejoins the happy path at n9. Counts as success (recorded as "pass"); no feedback card — the dialogue simply continues.
 
 ## Wrong answer branches
 
-None — no choice in this mission is marked wrong.
+5 reachable wrong-answer branch(es):
 
+- Scene `emergency`, c2 — after NPC "Emergency services — what's wrong?"
+  - Wrong choice: "I'm here on holiday." ("אני כאן בחופשה.") — `phrase.border.on-holiday`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("I need help."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m2): "Emergency services — what's wrong?" — HE "שירותי חירום — מה קרה?"
+  - Then: m2 → rejoins the happy path at c2. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `emergency`, c4 — after NPC "Okay, stay calm. Are you hurt?"
+  - Wrong choice: "Okay, I'll stay here." ("בסדר, אני נשאר כאן.") — `phrase.emerg.stay-here`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("No, but someone is hurt."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m4): "Okay, stay calm. Are you hurt?" — HE "טוב, תישאר רגוע. אתה פצוע?"
+  - Then: m4 → rejoins the happy path at c4. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `emergency`, c6 — after NPC "Do you need an ambulance or the police?"
+  - Wrong choice: "Call the police!" ("תקראו למשטרה!") — `phrase.emerg.call-police`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Please call an ambulance."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m6): "Do you need an ambulance or the police?" — HE "אתה צריך אמבולנס או משטרה?"
+  - Then: m6 → rejoins the happy path at c6. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `emergency`, c8 — after NPC "An ambulance is on the way. Where are you?"
+  - Wrong choice: "Please call an ambulance." ("תזמינו אמבולנס, בבקשה.") — `phrase.emerg.call-ambulance`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("I'm at the train station."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m8): "An ambulance is on the way. Where are you?" — HE "אמבולנס בדרך. איפה אתה?"
+  - Then: m8 → rejoins the happy path at c8. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
+- Scene `emergency`, c10 — after NPC "Good. Stay there, and stay with the person."
+  - Wrong choice: "I'm at the train station." ("אני בתחנת הרכבת.") — `phrase.emerg.im-at-station`
+  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Okay, I'll stay here."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
+  - NPC response (m10): "Good. Stay there, and stay with the person." — HE "טוב. תישאר שם, ותישאר עם האדם."
+  - Then: m10 → rejoins the happy path at c10. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
 
 ## Sentence review
 
-Step 13. 6 sentences, in this fixed order. Each is played automatically (TTS), shown with its translation and tip; buttons: 🔊 "Hear again" / "לשמוע שוב" and Next. No speaking prompt, no grading, no scoring; nothing is recorded.
-
-1. `phrase.emerg.need-help` — I need help. — אני צריך עזרה.
-2. `phrase.emerg.someone-hurt` — Someone is hurt. — מישהו נפצע.
-3. `phrase.emerg.call-ambulance` — Please call an ambulance. — תזמינו אמבולנס, בבקשה.
-4. `phrase.emerg.call-police` — Call the police! — תקראו למשטרה!
-5. `phrase.emerg.im-at-station` — I'm at the train station. — אני בתחנת הרכבת.
-6. `phrase.emerg.stay-here` — Okay, I'll stay here. — בסדר, אני נשאר כאן.
+No sentence-review step in this mission.
 
 ## Cold open / ambush
 
@@ -26026,49 +26070,43 @@ No cold open in this mission.
 
 The runtime has NO slot-substitution mechanism: no sentence is generated with a different word. "Variants" exist only as (a) alternative accepted lines on one choice screen and (b) extra sentences taught beside the dialogue. Templates are mentioned only in tips.
 
-Alternative accepted lines:
+No choice screen offers two accepted non-toolkit lines.
 
-- Scene `emergency`, c6: "Please call an ambulance." OR "Please call a doctor." — all accepted, same continuation unless the routes above differ.
 
-Learner sentences taught beside the dialogue (not a line in any scene):
+Every learner sentence of this mission is a line in a scene.
 
-- `phrase.emerg.call-police` — Call the police!
-- `phrase.emerg.where-hospital` — Where is the hospital?
 
 ## Receipts (proof cards)
 
-- Step 8: "You recognize the dispatcher’s questions: what’s wrong, are you hurt, where are you." / "אתה מזהה את שאלות המוקד: מה קרה, אתה פצוע, איפה אתה."
-- Step 12: "A complete emergency call: help, what happened, where you are, and that you are staying put." / "שיחת חירום שלמה: עזרה, מה קרה, איפה אתה, ואתה נשאר במקום."
-- Step 15: "A whole call at normal speed: help, what happened, which service, where you are, and that you are staying. These lines come out without thinking." / "שיחה שלמה בקצב רגיל: עזרה, מה קרה, איזה שירות, איפה אתה, ואתה נשאר. המשפטים האלה יוצאים לך בלי לחשוב."
+- Step 12: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → AMBULANCE / 📍 Location → TRAIN STATION ‖ 🎧 What the dispatcher said: ⏳ Next → STAY HERE ¦ ✅ The board is complete. Now the whole call — once." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → אמבולנס / 📍 מיקום → תחנת הרכבת ‖ 🎧 מה המוקד אמר: ⏳ הלאה → נשארים כאן ¦ ✅ הלוח מלא. עכשיו כל השיחה — פעם אחת."
+- Step 18: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → AMBULANCE / 📍 Location → TRAIN STATION ‖ 🎧 What the dispatcher said: ⏳ Next → STAY HERE ¦ ✅ CALL COMPLETE — you asked for help, said someone is hurt, asked for an ambulance, said where you are, and understood that you stay. In another emergency too." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → אמבולנס / 📍 מיקום → תחנת הרכבת ‖ 🎧 מה המוקד אמר: ⏳ הלאה → נשארים כאן ¦ ✅ השיחה הושלמה — ביקשת עזרה, אמרת שמישהו נפצע, ביקשת אמבולנס, אמרת איפה אתה, והבנת שנשארים במקום. וגם בחירום אחר."
 
 ## Audit Metadata — DO NOT FIX YET
 
-- Learner-production sentences: 8
-- Receptive (expected-reply) sentences: 6
-- Toolkit phrases bundled: 1
-- Key-sentence steps: 5
-- Expected-reply/listening items: 4
+- Learner-production sentences: 7
+- Receptive (expected-reply) sentences: 5
+- Toolkit phrases bundled: 0
+- Key-sentence steps: 0
+- Expected-reply/listening items: 0
 - Questions/quizzes (meaning quiz): 0
-- Active-practice questions (quick reply / visual match / swap it / mini map / match pairs / sentence builder): 11
-- Active retrieval opportunities (quick-reply rounds + swap rounds + match pairs + sentence-builder rounds + dialogue screens with a real choice): 13
-- One-button dialogue screens: 4
+- Active-practice questions (quick reply / visual match / swap it / mini map / match pairs / sentence builder): 15
+- Active retrieval opportunities (quick-reply rounds + swap rounds + match pairs + sentence-builder rounds + dialogue screens with a real choice): 17
+- One-button dialogue screens: 0
 - Learner sentences never actively retrieved: 0
-- Dialogue learner choices (screens): 6
-- Wrong-answer branches: 0
+- Dialogue learner choices (screens): 5
+- Wrong-answer branches: 5
 - Cold-open prompts: 0
-- Recovery opportunities: 1
-- Vocabulary pre-items: 0
-- Swap variants (extra accepted lines): 1
-- Sentences in review: 6
-- Total interactive questions: 21 (answer choices: 51)
-- Approximate total learner interactions: 32 (questions + key sentences + review cards + word-intro screen)
+- Recovery opportunities: 0
+- Vocabulary pre-items: 9
+- Swap variants (extra accepted lines): 0
+- Sentences in review: 0
+- Total interactive questions: 20 (answer choices: 51)
+- Approximate total learner interactions: 21 (questions + key sentences + review cards + word-intro screen)
 
-### AUTO-FLAG — requires human review (4)
+### AUTO-FLAG — requires human review (2)
 
-- AUTO-FLAG — NPC question never trained for comprehension (no expected-reply sentence matches it): scene "emergency" n5 — “Do you need an ambulance or the police?”
-- AUTO-FLAG — Practice item wording not in this mission's dialogue: `reply.emerg.stay-calm` “Stay calm, help is coming.” (drilled as an expected reply / distractor, but no NPC line here says it).
-- AUTO-FLAG — 6 of 6 choice screens have NO wrong option (every button is accepted): emergency/c2, emergency/c4, emergency/c6, emergency/c8, emergency/c8b, emergency/c10.
-- AUTO-FLAG — 4 choice screens offer exactly ONE button (no decision): emergency/c2, emergency/c4, emergency/c8b, emergency/c10.
+- AUTO-FLAG — M27-Q01: answer choice “I'm here on holiday.” (`phrase.border.on-holiday`) was first taught in Mission 06, not here.
+- AUTO-FLAG — M27-Q12: answer choice “I'm here on holiday.” (`phrase.border.on-holiday`) was first taught in Mission 06, not here.
 
 ---
 
@@ -26369,7 +26407,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - Exercised here as: dialogue choice ns-diner/c4 (accepted)
 
 ## Expected replies / listening items
@@ -27306,7 +27344,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - Exercised here as: dialogue choice dr-pay/c4 (accepted)
 
 ## Expected replies / listening items
@@ -28491,7 +28529,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 27, 28, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 28, 29, 30
 - Exercised here as: dialogue choice fin-taxi/c6 (accepted); dialogue choice fin-evening/c2 (accepted)
 
 ### Sentence: `phrase.recovery.repeat`
@@ -29648,7 +29686,7 @@ Every learner sentence of this mission is a line in a scene.
 | 24 CHECKPOINT: City & Conversation | 24 (24 / 0 / 0) | 0 | 0 | 0 | 0 | 0 | 16 | 0 | 0 | no | 0 | 0 | 20 |
 | 25 Lost / Stolen / Police | 16 (7 / 7 / 2) | 0 | 0 | 0 | 18 | 8 | 0 | 1 | 0 | 11 words | 0 | 26 | 0 |
 | 26 Pharmacy & Health | 10 (4 / 5 / 1) | 0 | 0 | 0 | 15 | 5 | 0 | 0 | 0 | 7 words | 0 | 20 | 0 |
-| 27 Emergency | 15 (8 / 6 / 1) | 4 | 4 | 0 | 11 | 6 | 4 | 1 | 0 | no | 1 | 21 | 4 |
+| 27 Emergency | 12 (7 / 5 / 0) | 0 | 0 | 0 | 15 | 5 | 0 | 0 | 0 | 9 words | 0 | 20 | 2 |
 | 28 No Subtitles | 22 (20 / 0 / 2) | 0 | 0 | 0 | 0 | 12 | 0 | 2 | 0 | no | 0 | 12 | 9 |
 | 29 Dress Rehearsal: Full Evening | 20 (18 / 0 / 2) | 0 | 0 | 0 | 0 | 13 | 0 | 2 | 0 | no | 0 | 13 | 11 |
 | 30 A Complete Day Abroad Alone | 38 (35 / 0 / 3) | 0 | 0 | 0 | 0 | 22 | 1 | 3 | 0 | no | 0 | 22 | 20 |
@@ -29692,7 +29730,7 @@ Every learner-production sentence id of the Core, in order of first appearance. 
 | `phrase.dir.is-it-far` | Is it far? | 05 | — | 0 | 2 / 0 | 5 | 0 | 0 | no | no |  |
 | `phrase.dir.show-me-map` | Can you show me on the map? | 05 | — | 0 | 1 / 0 | 6 | 0 | 0 | no | no |  |
 | `phrase.border.passport-here` | Here is my passport. | 06 | — | 0 | 2 / 1 | 6 | 0 | 0 | no | no |  |
-| `phrase.border.on-holiday` | I'm here on holiday. | 06 | 10 | 0 | 3 / 0 | 8 | 0 | 0 | yes | no |  |
+| `phrase.border.on-holiday` | I'm here on holiday. | 06 | 10, 27 | 0 | 3 / 1 | 10 | 0 | 0 | yes | no |  |
 | `phrase.border.two-weeks` | For two weeks. | 06 | 10, 29, 30 | 0 | 4 / 1 | 8 | 0 | 0 | yes | no |  |
 | `phrase.border.staying-hotel` | At a hotel in the city centre. | 06 | 10, 30 | 0 | 3 / 1 | 8 | 0 | 0 | yes | no |  |
 | `phrase.border.nothing-declare` | Nothing to declare. | 06 | 10 | 0 | 3 / 0 | 7 | 0 | 0 | yes | no |  |
@@ -29808,16 +29846,14 @@ Every learner-production sentence id of the Core, in order of first appearance. 
 | `phrase.pharm.how-often` | How often do I take it? | 26 | — | 0 | 1 / 1 | 10 | 0 | 0 | no | no |  |
 | `phrase.pharm.allergic-penicillin` | I'm allergic to penicillin. | 26 | — | 0 | 1 / 2 | 8 | 0 | 0 | no | no |  |
 | `phrase.pharm.something-for` | Do you have something for a cold? | 26 | — | 0 | 1 / 0 | 3 | 0 | 0 | no | no |  |
-| `phrase.emerg.need-help` | I need help. | 27 | — | 1 | 1 / 0 | 4 | 0 | 1 | no | no |  |
-| `phrase.emerg.someone-hurt` | Someone is hurt. | 27 | — | 1 | 1 / 0 | 3 | 0 | 1 | no | no |  |
-| `phrase.emerg.call-ambulance` | Please call an ambulance. | 27 | — | 1 | 1 / 0 | 4 | 0 | 1 | no | no |  |
-| `phrase.emerg.call-doctor` | Please call a doctor. | 27 | — | 0 | 1 / 0 | 1 | 0 | 0 | no | no |  |
-| `phrase.emerg.im-at-station` | I'm at the train station. | 27 | — | 1 | 2 / 0 | 7 | 0 | 1 | no | no |  |
-| `phrase.emerg.stay-here` | Okay, I'll stay here. | 27 | — | 0 | 1 / 0 | 6 | 0 | 1 | no | no |  |
-| `phrase.emerg.call-police` | Call the police! | 27 | — | 1 | 0 / 0 | 4 | 0 | 1 | no | no |  |
-| `phrase.emerg.where-hospital` | Where is the hospital? | 27 | — | 0 | 0 / 0 | 2 | 0 | 0 | no | no |  |
+| `phrase.emerg.need-help` | I need help. | 27 | — | 0 | 1 / 0 | 8 | 0 | 0 | no | no |  |
+| `phrase.emerg.someone-hurt` | Someone is hurt. | 27 | — | 0 | 1 / 0 | 3 | 0 | 0 | no | no |  |
+| `phrase.emerg.stay-here` | Okay, I'll stay here. | 27 | — | 0 | 1 / 1 | 2 | 0 | 0 | no | no |  |
+| `phrase.emerg.call-ambulance` | Please call an ambulance. | 27 | — | 0 | 1 / 1 | 6 | 0 | 0 | no | no |  |
+| `phrase.emerg.call-police` | Call the police! | 27 | — | 0 | 0 / 1 | 3 | 0 | 0 | no | no |  |
+| `phrase.emerg.im-at-station` | I'm at the train station. | 27 | — | 0 | 1 / 1 | 9 | 0 | 0 | no | no |  |
 
-Learner-production sentence ids: 155. With 0 active retrieval opportunities: 2.
+Learner-production sentence ids: 153. With 0 active retrieval opportunities: 2.
 
 # NPC Comprehension Coverage
 
@@ -29999,12 +30035,11 @@ Every expected-reply sentence id. "Quick response" does not exist as an exercise
 | `reply.pharm.may-help` | Good to know. This may help. | 26 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.pharm.instructions` | Twice a day, after meals. Please follow the instructions. | 26 | — | no | 0 / 0 | 0 / 0 | no | yes |
 | `reply.pharm.anything-else` | Is there anything else you need? | 26 | — | no | 0 / 0 | 0 / 0 | no | yes |
-| `reply.emerg.whats-wrong` | What's wrong? | 27 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.emerg.stay-calm` | Stay calm, help is coming. | 27 | — | no | 0 / 0 | 0 / 0 | no | **no** |
-| `reply.emerg.where-you` | Where are you? | 27 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.emerg.are-you-hurt` | Are you hurt? | 27 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
-| `reply.emerg.on-the-way` | An ambulance is on the way. | 27 | — | no | 0 / 0 | 0 / 0 | no | yes |
-| `reply.emerg.stay-there` | Stay there. | 27 | — | yes (1) | 0 / 0 | 0 / 0 | no | yes |
+| `reply.emerg.services` | Emergency services — what's wrong? | 27 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.emerg.whats-wrong` | What's wrong? | 27 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.emerg.are-you-hurt` | Are you hurt? | 27 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.emerg.ambulance-or-police` | Do you need an ambulance or the police? | 27 | — | no | 0 / 0 | 0 / 0 | no | yes |
+| `reply.emerg.where-you` | Where are you? | 27 | — | no | 0 / 0 | 0 / 0 | no | yes |
 
 ## NPC questions the learner must understand that are never explicitly trained
 
@@ -30046,7 +30081,6 @@ Happy-path NPC lines containing a question, for which the mission has no expecte
 | 24 | cold-hostel / n5 | So, where are you going next? |
 | 24 | cold-hostel / n7 | Wow! How long will you be there? |
 | 24 | cold-hostel / n11 | Me? I'm going home. Are you coming? |
-| 27 | emergency / n5 | Do you need an ambulance or the police? |
 | 28 | ns-transit / n1 | Hello! Where to? |
 | 28 | ns-transit / n3 | Single or return? |
 | 28 | ns-transit / n5 | That's three euros. Cash or card? |
@@ -30086,7 +30120,7 @@ Happy-path NPC lines containing a question, for which the mission has no expecte
 | 30 | fin-evening / n1 | Good evening! Is everything okay with your room? And breakfast tomorrow — is seven okay for you? |
 | 30 | fin-evening / n3 | Perfect. And how was your day? |
 
-Total: 73.
+Total: 72.
 
 # Complete Existing Question Bank
 
@@ -37255,62 +37289,40 @@ No questions.
 
 ## Mission 27 — Emergency
 
-**M27-Q01** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (1/4)
-- Audio: What's wrong? — (מה קרה?)
-- A: מה קרה? / What's wrong? ✅
-- B: אתה פצוע? / Are you hurt?
-- C: איפה אתה? / Where are you?
-- Correct: What's wrong?
-- Tests: reply.emerg.whats-wrong
-
-**M27-Q02** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (2/4)
-- Audio: Are you hurt? — (אתה פצוע?)
-- A: אתה פצוע? / Are you hurt? ✅
-- B: מה קרה? / What's wrong?
-- C: איפה אתה? / Where are you?
-- Correct: Are you hurt?
-- Tests: reply.emerg.are-you-hurt
-
-**M27-Q03** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (3/4)
-- Audio: Where are you? — (איפה אתה?)
-- A: איפה אתה? / Where are you? ✅
-- B: מה קרה? / What's wrong?
-- C: אתה פצוע? / Are you hurt?
-- Correct: Where are you?
-- Tests: reply.emerg.where-you
-
-**M27-Q04** — expected-reply
-- Prompt: "What did they just say?" / "מה הוא אמר עכשיו?" (4/4)
-- Audio: Stay there. — (תישאר שם.)
-- A: תישאר שם. / Stay there. ✅
-- B: מה קרה? / What's wrong?
-- C: אתה פצוע? / Are you hurt?
-- Correct: Stay there.
-- Tests: reply.emerg.stay-there
-
-**M27-Q05** — quick-reply
-- Prompt: "The dispatcher asks — what do you answer?" / "המוקד שואל — מה עונים?"
-- Audio: What's wrong? — (מה קרה?)
+**M27-Q01** — quick-reply
+- Prompt: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → ? / 🤕 Who is hurt → ? / 🚑 Service → ? / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ 🚨 The dispatcher answers. What do you say?" / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → ? / 🤕 מי נפצע → ? / 🚑 שירות → ? / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ 🚨 המוקד עונה. מה אתה אומר?"
+- Audio: Emergency services — what's wrong? — (שירותי חירום — מה קרה?)
 - A: I need help. ✅
-- B: I'm at the train station.
-- C: Okay, I'll stay here.
+- B: I'm here on holiday.
 - Correct: I need help.
 - Tests: phrase.emerg.need-help
 
-**M27-Q06** — quick-reply
-- Prompt: "The dispatcher asks — what do you answer?" / "המוקד שואל — מה עונים?"
+**M27-Q02** — visual-match
+- Prompt: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → ? / 🚑 Service → ? / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ 🙋 Who are they asking about? Listen — and tap." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → ? / 🚑 שירות → ? / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ 🙋 על מי שואלים? שמע — והקש."
+- Audio: Are you hurt? — (אתה פצוע?)
+- A: 🙋 “About YOU — are you hurt” / “עליך — האם אתה פצוע” ✅
+- B: 👤 “About SOMEONE ELSE — are they hurt” / “על מישהו אחר — האם הוא פצוע”
+- Correct: 🙋 “About YOU — are you hurt” / “עליך — האם אתה פצוע”
+- Tests: (no sentence id — not recorded)
+
+**M27-Q03** — quick-reply
+- Prompt: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → ? / 🚑 Service → ? / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ 🤕 What do you answer?" / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → ? / 🚑 שירות → ? / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ 🤕 מה אתה עונה?"
 - Audio: Are you hurt? — (אתה פצוע?)
 - A: No, but someone is hurt. ✅
-- B: Okay, I'll stay here.
-- C: Where is the hospital?
+- B: I need help.
 - Correct: No, but someone is hurt.
 - Tests: phrase.emerg.someone-hurt
 
-**M27-Q07** — quick-reply
-- Prompt: "The dispatcher asks — what do you answer?" / "המוקד שואל — מה עונים?"
+**M27-Q04** — quick-reply
+- Prompt: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → ? / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ 🚑 What do you ask for?" / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → ? / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ 🚑 מה אתה מבקש?"
+- Audio: Do you need an ambulance or the police? — (אתה צריך אמבולנס או משטרה?)
+- A: Please call an ambulance. ✅
+- B: Call the police!
+- Correct: Please call an ambulance.
+- Tests: phrase.emerg.call-ambulance
+
+**M27-Q05** — quick-reply
+- Prompt: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → AMBULANCE / 📍 Location → ? ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ 📍 What do you answer?" / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → אמבולנס / 📍 מיקום → ? ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ 📍 מה אתה עונה?"
 - Audio: Where are you? — (איפה אתה?)
 - A: I'm at the train station. ✅
 - B: I need help.
@@ -37318,119 +37330,135 @@ No questions.
 - Correct: I'm at the train station.
 - Tests: phrase.emerg.im-at-station
 
-**M27-Q08** — quick-reply
-- Prompt: "The dispatcher asks — what do you answer?" / "המוקד שואל — מה עונים?"
-- Audio: Stay there. — (תישאר שם.)
-- A: Okay, I'll stay here. ✅
-- B: I'm at the train station.
-- C: Call the police!
-- Correct: Okay, I'll stay here.
-- Tests: phrase.emerg.stay-here
+**M27-Q06** — visual-match
+- Prompt: "🚨 EMERGENCY CALL ¦ 🙋 What you said: 🆘 Need → HELP / 🤕 Who is hurt → SOMEONE ELSE / 🚑 Service → AMBULANCE / 📍 Location → TRAIN STATION ‖ 🎧 What the dispatcher said: ⏳ Next → ? ¦ ⏳ What does the dispatcher tell you to do? Listen — and tap." / "🚨 שיחת חירום ¦ 🙋 מה אמרת: 🆘 צריך → עזרה / 🤕 מי נפצע → מישהו אחר / 🚑 שירות → אמבולנס / 📍 מיקום → תחנת הרכבת ‖ 🎧 מה המוקד אמר: ⏳ הלאה → ? ¦ ⏳ מה המוקד אומר לך לעשות? שמע — והקש."
+- Audio: Good. Stay there, and stay with the person. — (טוב. תישאר שם, ותישאר עם האדם.)
+- A: 📍 “Stay where you are — with the person” / “להישאר במקום — עם האדם” ✅
+- B: 🚶 “Leave — go somewhere else” / “ללכת — למקום אחר”
+- C: 📞 “Hang up — and call again later” / “לנתק — ולהתקשר שוב אחר כך”
+- Correct: 📍 “Stay where you are — with the person” / “להישאר במקום — עם האדם”
+- Tests: (no sentence id — not recorded)
 
-**M27-Q09** — quick-reply
-- Prompt: "Which service do you ask for?" / "איזה שירות מבקשים?" — situation shown: "Someone is injured." / "מישהו נפצע."
-- Audio: (nothing is played — a situation is shown) — ()
+**M27-Q07** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: Emergency services — what's wrong? — (שירותי חירום — מה קרה?)
+- A: I need help. ✅
+- B: I'm here on holiday.
+- Correct: I need help.
+- Tests: phrase.emerg.need-help, phrase.border.on-holiday
+
+**M27-Q08** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: Okay, stay calm. Are you hurt? — (טוב, תישאר רגוע. אתה פצוע?)
+- A: No, but someone is hurt. ✅
+- B: Okay, I'll stay here.
+- Correct: No, but someone is hurt.
+- Tests: phrase.emerg.someone-hurt, phrase.emerg.stay-here
+
+**M27-Q09** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: Do you need an ambulance or the police? — (אתה צריך אמבולנס או משטרה?)
 - A: Please call an ambulance. ✅
 - B: Call the police!
 - Correct: Please call an ambulance.
-- Tests: phrase.emerg.call-ambulance
+- Tests: phrase.emerg.call-ambulance, phrase.emerg.call-police
 
-**M27-Q10** — quick-reply
-- Prompt: "Which service do you ask for?" / "איזה שירות מבקשים?" — situation shown: "Someone is in danger, or there has been a crime." / "מישהו בסכנה, או שקרה פשע."
-- Audio: (nothing is played — a situation is shown) — ()
-- A: Call the police! ✅
+**M27-Q10** — dialogue-choice
+- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
+- Audio: An ambulance is on the way. Where are you? — (אמבולנס בדרך. איפה אתה?)
+- A: I'm at the train station. ✅
 - B: Please call an ambulance.
-- Correct: Call the police!
-- Tests: phrase.emerg.call-police
+- Correct: I'm at the train station.
+- Tests: phrase.emerg.im-at-station, phrase.emerg.call-ambulance
 
 **M27-Q11** — dialogue-choice
 - Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Emergency services — what's wrong? — (שירותי חירום — מה קרה?)
-- A: I need help. ✅
-- Correct: I need help.
-- Tests: phrase.emerg.need-help
-
-**M27-Q12** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Okay, stay calm. Are you hurt? — (טוב, תישאר רגוע. אתה פצוע?)
-- A: No, but someone is hurt. ✅
-- Correct: No, but someone is hurt.
-- Tests: phrase.emerg.someone-hurt
-
-**M27-Q13** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Do you need an ambulance or the police? — (אתה צריך אמבולנס או משטרה?)
-- A: Please call an ambulance. ✅
-- B: Please call a doctor. ✅
-- Correct: Please call an ambulance. | Please call a doctor.
-- Tests: phrase.emerg.call-ambulance, phrase.emerg.call-doctor
-
-**M27-Q14** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: An ambulance is on the way. Where are you? — (אמבולנס בדרך. איפה אתה?)
-- A: I'm at the train station. ✅
-- B: Please speak slowly. ✅
-- Correct: I'm at the train station. | Please speak slowly.
-- Tests: phrase.emerg.im-at-station, phrase.recovery.slowly
-
-**M27-Q15** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Where — are — you? — (איפה — אתה — נמצא?)
-- A: I'm at the train station. ✅
-- Correct: I'm at the train station.
-- Tests: phrase.emerg.im-at-station
-
-**M27-Q16** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
 - Audio: Good. Stay there, and stay with the person. — (טוב. תישאר שם, ותישאר עם האדם.)
 - A: Okay, I'll stay here. ✅
+- B: I'm at the train station.
 - Correct: Okay, I'll stay here.
-- Tests: phrase.emerg.stay-here
+- Tests: phrase.emerg.stay-here, phrase.emerg.im-at-station
 
-**M27-Q17** — quick-reply
+**M27-Q12** — quick-reply
 - Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio: Emergency services — what's wrong? — (שירותי חירום — מה קרה?)
+- Audio: What's wrong? — (מה קרה?)
 - A: I need help. ✅
-- B: Okay, I'll stay here.
-- C: I'm at the train station.
+- B: I'm at the train station.
+- C: I'm here on holiday.
 - Correct: I need help.
 - Tests: phrase.emerg.need-help
 
-**M27-Q18** — quick-reply
+**M27-Q13** — quick-reply
 - Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio: Okay, stay calm. Are you hurt? — (טוב, תישאר רגוע. אתה פצוע?)
+- Audio: Are you hurt? — (אתה פצוע?)
 - A: No, but someone is hurt. ✅
-- B: I'm at the train station.
-- C: Okay, I'll stay here.
+- B: I need help.
+- C: I'm at the train station.
 - Correct: No, but someone is hurt.
 - Tests: phrase.emerg.someone-hurt
 
-**M27-Q19** — quick-reply
+**M27-Q14** — quick-reply
 - Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
 - Audio: Do you need an ambulance or the police? — (אתה צריך אמבולנס או משטרה?)
 - A: Please call an ambulance. ✅
 - B: Call the police!
-- C: Where is the hospital?
+- C: I'm at the train station.
 - Correct: Please call an ambulance.
 - Tests: phrase.emerg.call-ambulance
 
-**M27-Q20** — quick-reply
+**M27-Q15** — quick-reply
 - Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio: An ambulance is on the way. Where are you? — (אמבולנס בדרך. איפה אתה?)
+- Audio: Where are you? — (איפה אתה?)
 - A: I'm at the train station. ✅
 - B: I need help.
-- C: Someone is hurt.
+- C: Please call an ambulance.
 - Correct: I'm at the train station.
 - Tests: phrase.emerg.im-at-station
 
-**M27-Q21** — quick-reply
-- Prompt: ⚡ "A fast one is coming. Listen for the answer." / "מגיע משפט מהיר. תקשיב לתשובה."
-- Audio: Good. Stay there, and stay with the person. — (טוב. תישאר שם, ותישאר עם האדם.)
-- A: Okay, I'll stay here. ✅
-- B: Please call a doctor.
-- C: I'm at the train station.
-- Correct: Okay, I'll stay here.
-- Tests: phrase.emerg.stay-here
+**M27-Q16** — quick-reply
+- Prompt: "🚨 ANOTHER EMERGENCY — another place, another dispatcher: follow it and answer." / "🚨 חירום אחר — מקום אחר, מוקד אחר: עקוב ותענה."
+- Audio: Emergency services — how can I help you? — (שירותי חירום — איך אפשר לעזור?)
+- A: I need help. ✅
+- B: I'm at the beach.
+- C: Okay, I'll stay here.
+- Correct: I need help.
+- Tests: phrase.emerg.need-help
+
+**M27-Q17** — quick-reply
+- Prompt: "🚨 ANOTHER EMERGENCY — another place, another dispatcher: follow it and answer." / "🚨 חירום אחר — מקום אחר, מוקד אחר: עקוב ותענה."
+- Audio: Okay. What's wrong? — (בסדר. מה קרה?)
+- A: Someone is hurt. ✅
+- B: I'm at the beach.
+- C: Okay, I'll stay here.
+- Correct: Someone is hurt.
+- Tests: phrase.emerg.someone-hurt
+
+**M27-Q18** — quick-reply
+- Prompt: "🚨 ANOTHER EMERGENCY — another place, another dispatcher: follow it and answer." / "🚨 חירום אחר — מקום אחר, מוקד אחר: עקוב ותענה."
+- Audio: Do you need the police or an ambulance? — (אתה צריך משטרה או אמבולנס?)
+- A: Please call an ambulance. ✅
+- B: Call the police!
+- C: I'm at the beach.
+- Correct: Please call an ambulance.
+- Tests: phrase.emerg.call-ambulance
+
+**M27-Q19** — quick-reply
+- Prompt: "🚨 ANOTHER EMERGENCY — another place, another dispatcher: follow it and answer." / "🚨 חירום אחר — מקום אחר, מוקד אחר: עקוב ותענה."
+- Audio: And where are you? — (ואיפה אתה?)
+- A: I'm at the beach. ✅
+- B: I need help.
+- C: Please call an ambulance.
+- Correct: I'm at the beach.
+- Tests: phrase.emerg.im-at-station
+
+**M27-Q20** — visual-match
+- Prompt: "⏳ The instruction — in other words. Listen, and tap what it means." / "⏳ ההוראה — במילים אחרות. שמע, והקש על מה שהיא אומרת."
+- Audio: Please stay there with the person. — (בבקשה תישאר שם עם האדם.)
+- A: ☎️ “Call again later — hang up now” / “להתקשר שוב אחר כך — לנתק עכשיו”
+- B: 👥 “With the person — stay where you are” / “עם האדם — להישאר במקום” ✅
+- C: 🏃 “Somewhere else — leave” / “למקום אחר — ללכת”
+- Correct: 👥 “With the person — stay where you are” / “עם האדם — להישאר במקום”
+- Tests: (no sentence id — not recorded)
 
 ## Mission 28 — No Subtitles
 
@@ -37823,17 +37851,17 @@ No questions.
 # Totals
 
 - Missions exported: 30
-- Learner-production sentence ids: 155
-- Expected-reply (receptive) sentence ids: 178
-- Sentence listings across missions (with reuse): 499
-- Expected-reply questions: 39
+- Learner-production sentence ids: 153
+- Expected-reply (receptive) sentence ids: 177
+- Sentence listings across missions (with reuse): 496
+- Expected-reply questions: 35
 - Meaning quizzes: 7
-- Active-practice questions: 618
-- Dialogue choice screens: 206
+- Active-practice questions: 622
+- Dialogue choice screens: 205
 - Cold opens: 1
-- Total interactive questions: 871
+- Total interactive questions: 870
 - Total answer choices: 2436
-- Wrong-answer branches: 142
-- Recovery opportunities: 28
+- Wrong-answer branches: 147
+- Recovery opportunities: 27
 - Learner sentences with 0 active retrieval opportunities: 2
-- Auto-flags: 187
+- Auto-flags: 185

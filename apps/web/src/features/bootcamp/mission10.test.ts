@@ -132,8 +132,8 @@ describe('structure', () => {
   it('5. Missions 01–09 are byte-for-byte unchanged', () => {
     expect(raw(0, 9)).toEqual({ en: 'cdce44aa', fr: '280ec919', es: '535188cc' });
   });
-  it('6. Missions 27–30 (Mission 26 has its own pass since: mission26.test.ts) (Missions 16–25 have their own passes since: mission16.test.ts … mission25.test.ts) are byte-for-byte unchanged (Missions 11–15 have their own passes since)', () => {
-    expect(raw(26)).toEqual({ en: '54f286a1', es: '56fc09bb', fr: 'c5cd0adf' }); // Mission 26 left out: its own pass since (mission26.test.ts). // Missions 20–25 left out: their own passes since (mission20.test.ts … mission25.test.ts). // Mission 24 left out: its own correction since (the "should" card — practiceCity.test.ts) // Missions 17–30 (Missions 11–15 have their own passes since: mission11.test.ts … mission15.test.ts)
+  it('6. Missions 28–30 (Missions 26–27 have their own passes since: mission26.test.ts, mission27.test.ts) (Missions 16–25 have their own passes since: mission16.test.ts … mission25.test.ts) are byte-for-byte unchanged (Missions 11–15 have their own passes since)', () => {
+    expect(raw(27)).toEqual({ en: '20dac8de', es: 'ab8f2259', fr: 'df3746f5' }); // Mission 27 left out: its own pass since (mission27.test.ts). // Mission 26 left out: its own pass since (mission26.test.ts). // Missions 20–25 left out: their own passes since (mission20.test.ts … mission25.test.ts). // Mission 24 left out: its own correction since (the "should" card — practiceCity.test.ts) // Missions 17–30 (Missions 11–15 have their own passes since: mission11.test.ts … mission15.test.ts)
   });
   it('7. no Step 0 — and no vocabulary block of any kind', () => {
     for (const lang of LANGS) {

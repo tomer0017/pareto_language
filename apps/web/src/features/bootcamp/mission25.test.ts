@@ -175,8 +175,8 @@ describe('the conversations are locked, and Mission 25 is in its place (1–8)',
   it('64. Missions 01–24 are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree)', () => {
     expect(raw(0, 24)).toEqual({ en: 'c63f83c9', es: '25f63bf2', fr: '7bcebfdf' });
   });
-  it('65. Missions 27–30 (Mission 26 has its own pass since: mission26.test.ts) are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree) — none of them reuses a Mission 25 sentence', () => {
-    expect(raw(26)).toEqual({ en: '54f286a1', es: '56fc09bb', fr: 'c5cd0adf' }); // Mission 26 left out: its own pass since (mission26.test.ts).
+  it('65. Missions 28–30 (Missions 26–27 have their own passes since: mission26.test.ts, mission27.test.ts) are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree) — none of them reuses a Mission 25 sentence', () => {
+    expect(raw(27)).toEqual({ en: '20dac8de', es: 'ab8f2259', fr: 'df3746f5' }); // Mission 27 left out: its own pass since (mission27.test.ts). // Mission 26 left out: its own pass since (mission26.test.ts).
     for (const lang of LANGS) for (let n = 26; n <= 30; n++) expect(JSON.stringify(day(lang, n)), `${lang} M${n}`).not.toMatch(/phrase\.lost\.|reply\.lost\./);
   });
   it('53. EN / ES / FR parity: the same journey, step for step, each in its own words', () => {

@@ -1640,27 +1640,20 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 **Video:** `videos/{language}/{language}_27.mp4` — played automatically when the file exists
 
 ### Core phrases (you say)
-- **I need help.** · אני צריך עזרה. — _שלוש מילים. קודם כל אומרים את זה._
+- **I need help.** · אני צריך עזרה.
+- **I'm here on holiday.** · אני כאן בחופשה. — _התשובה ל-"מטרת הביקור?". ידידותית ובטוחה._
 - **Someone is hurt.** · מישהו נפצע.
-- **Please call an ambulance.** · תזמינו אמבולנס, בבקשה.
-- **Please call a doctor.** · תקראו לרופא, בבקשה.
-- **I'm at the train station.** · אני בתחנת הרכבת. — _I’m at ___ — המקום הוא המידע הכי חשוב._
 - **Okay, I'll stay here.** · בסדר, אני נשאר כאן.
+- **Please call an ambulance.** · תזמינו אמבולנס, בבקשה.
 - **Call the police!** · תקראו למשטרה!
-- **Where is the hospital?** · איפה בית החולים?
+- **I'm at the train station.** · אני בתחנת הרכבת.
 
 ### Expected replies (you hear)
+- **Emergency services — what's wrong?** · שירותי חירום — מה קרה?
 - **What's wrong?** · מה קרה?
-- **Stay calm, help is coming.** · תישאר רגוע, עזרה בדרך.
-- **Where are you?** · איפה אתה?
 - **Are you hurt?** · אתה פצוע?
-- **An ambulance is on the way.** · אמבולנס בדרך.
-- **Stay there.** · תישאר שם.
-
-_Reply-training drill:_ “What's wrong?” · “Are you hurt?” · “Where are you?” · “Stay there.”
-
-### Recovery tools reused
-`Please speak slowly.`
+- **Do you need an ambulance or the police?** · אתה צריך אמבולנס או משטרה?
+- **Where are you?** · איפה אתה?
 
 ### Dialogue: `emergency` — happy path
 - **🧑 Them:** “Emergency services — what's wrong?” · שירותי חירום — מה קרה?
@@ -1674,6 +1667,13 @@ _Reply-training drill:_ “What's wrong?” · “Are you hurt?” · “Where a
 - **🧑 Them:** “Good. Stay there, and stay with the person.” · טוב. תישאר שם, ותישאר עם האדם.
 - **🫵 You:** “Okay, I'll stay here.” · בסדר, אני נשאר כאן.
 - **🧑 Them:** “Help is on the way. You're doing everything right.” · העזרה בדרך. אתה עושה הכל נכון.
+
+#### Wrong / recovery branches
+- ⚠︎ less useful: 🫵 “I'm here on holiday.” → 🧑 “Emergency services — what's wrong?” · שירותי חירום — מה קרה?
+- ⚠︎ less useful: 🫵 “Okay, I'll stay here.” → 🧑 “Okay, stay calm. Are you hurt?” · טוב, תישאר רגוע. אתה פצוע?
+- ⚠︎ less useful: 🫵 “Call the police!” → 🧑 “Do you need an ambulance or the police?” · אתה צריך אמבולנס או משטרה?
+- ⚠︎ less useful: 🫵 “Please call an ambulance.” → 🧑 “An ambulance is on the way. Where are you?” · אמבולנס בדרך. איפה אתה?
+- ⚠︎ less useful: 🫵 “I'm at the train station.” → 🧑 “Good. Stay there, and stay with the person.” · טוב. תישאר שם, ותישאר עם האדם.
 
 ### Review status
 - 🤖 AI-drafted (English + Hebrew) — **pending human / native-Hebrew review**

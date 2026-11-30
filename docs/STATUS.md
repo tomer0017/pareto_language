@@ -2578,3 +2578,66 @@ in Chrome (+1 hub start). **Video.** Standard resolver (`{lang}_26.mp4`); the un
 `fr_26.mp4` stay untracked and are excluded from the release build, so production has no Mission 26 video and the step
 is skipped. **Scope.** Missions 01–25 and 27–30 byte-identical (computed on the pre-pass tree and on this one); earlier
 tests' "later missions unchanged" pins now start at 27; practiceMastery.test.ts hands Mission 26 to mission26.test.ts.
+
+## Mission 27 — Emergency: one short SOS call — 2026-11-30
+
+**What.** Rebuilt as ONE short call with a 🚨 EMERGENCY CALL board: 🆘 ASK FOR HELP → 🙋 who are they asking about? →
+🚑 GET AN AMBULANCE → 📍 GIVE YOUR LOCATION → ⏳ WHAT TO DO NOW → the board, complete → the locked call (once,
+supported) → ⚡ NO HELP (4) → 🚨 ANOTHER EMERGENCY (5) → ✅ CALL COMPLETE. The spec keeps its file (`core/emergency.ts`,
+now step-authored); journey `practiceEmergency.ts` (`m27Steps`); coverage `mission27Coverage.ts`; tests
+`mission27.test.ts` (78); manifest `docs/MISSION27_ASSET_MANIFEST.md` (artwork pending — Astra pass). The canonical
+dialogue was already exact in EN / ES / FR / HE — no normalisation.
+
+**Production (4, said whole, never explained).** I need help. · No, but someone is hurt. (the reusable tool: "Someone
+is hurt.") · Please call an ambulance. · I'm at the train station. **Secondary.** "Okay, I'll stay here." — not safe as
+is (EN "stay" in this sense, ES "quedo", FR "je reste" are new), so ONE card on the instruction's screen and said once in
+the call; never drilled, never in No Help.
+
+**Prior audit (learnedBefore(lang, 27), EN / ES / FR).** Verified prior: need · help (Can you help me? · How can I help
+you?) · someone · please · the police (Mission 25) · Where are you? (EN / ES as a chunk, FR word by word) · FR "la gare"
+and "arrive". "I need help." — every word prior, the LINE never: one whole-line card. New (on cards): emergency
+services / what's wrong, hurt / herido / blessé, ambulance, call / llame, EN "train", person / persona / personne, the
+"do not leave" sense of stay. Final location: "the beach" is verified prior in all three languages; "the hotel" is not
+(FR "l'hôtel" never taught with its article); "the airport" would also pass.
+
+**Senses (WORD_SENSES, minimal — each form really used in two meanings).** EN `stay#visit` (Enjoy your stay!) ·
+`stay#lodge` (Where did you stay?) ≠ `stay#remain` (stay there · stay with · I'll stay here); ES `quédese#keep` (Quédese
+con el cambio) ≠ `quédese#stay`; FR `restez#how-long` (Vous restez combien de temps ?) ≠ `restez#remain`; FR
+`reste#the-rest` (le reste) ≠ `reste#stay` (je reste); FR `appelez#name` (Comment vous appelez-vous ?) ≠
+`appelez#summon` (Appelez une ambulance). No sense for "hurt" (no prior use, no ambiguity), EN "call" or "help" (one
+meaning) — "Please call an ambulance." is taught as the whole chunk.
+
+**Comprehension, not production.** Two meaning taps: "Are you hurt?" — 🙋 about YOU ≠ 👤 about someone else; ⏳ "Good.
+Stay there, and stay with the person." — 📍 stay, with the person ≠ 🚶 leave ≠ 📞 hang up and call later (app-language
+captions, no target word, no first aid). "Do you need an ambulance or the police?" — a real choice: "Call the police!" is
+the wrong option ("the police" prior, "call" on the ambulance card).
+
+**Context only (never on a card, never tested, not prior after).** "Okay, stay calm." · "An ambulance is on the way." ·
+"Help is on the way. You're doing everything right." (two French lines become word-recombinable — "Une ambulance
+arrive.", "D'accord, restez calme." — but never a learned chunk).
+
+**EMERGENCY CALL.** Five rows, all "?" at the start, forward only, drawn from plain serialisable state (`need ·
+injuredPerson · service · location · nextAction`): HELP, SOMEONE ELSE, AMBULANCE and TRAIN STATION after the learner says
+them; STAY HERE after the dispatcher's instruction is understood → ✅ CALL COMPLETE.
+
+**No Help (exactly 4).** What's wrong? · Are you hurt? · Do you need an ambulance or the police? · Where are you? → the
+four production lines. **Final — ANOTHER EMERGENCY (5).** "Emergency services — how can I help you?" · "Okay. What's
+wrong?" (→ the reusable "Someone is hurt.") · "Do you need the police or an ambulance?" (the other order) · "And where are
+you?" (→ "I'm at the beach.") · the instruction in other words ("Please stay there with the person.") — all verified
+prior or this mission's own words; no new emergency word.
+
+**Wrong options.** Only lines taught on a card first, the other service, or a verified-prior line ("I'm here on
+holiday." — Mission 06 — the one wrong answer before any other line is taught). "I need help." and "Someone is hurt."
+are never wrong side by side, nor where either is natural ("what's wrong?", "how can I help you?").
+
+**Archived.** "Please call a doctor.", "Where is the hospital?", "Stay calm, help is coming.", "An ambulance is on the
+way.", "Stay there." (retired.ts — one call, no doctor or hospital; the fragments are context or the dispatcher's whole
+line). **Removed.** The key sentences, the reply drill, the service-choice situations, the review deck, the full-call
+speed chain and the "slowly" help tool (a miss is asked again slowly; "slowly" still recurs in 11 missions).
+
+**Budget.** 15 interactions (6 teaching / comprehension · 4 No Help · 5 final); 47 taps by the model, 47
+measured in Chrome (+1 hub start), 49 with one miss. **Video.** Standard resolver (`{lang}_27.mp4`): none
+exists, so the step is skipped; the unrelated local `en_26.mp4` / `es_26.mp4` / `fr_26.mp4` stay untracked and excluded
+from the release build. **Scope.** Missions 01–26 and 28–30 byte-identical (computed on the pre-pass tree and on this
+one); earlier tests' "later missions unchanged" pins now start at 28; practiceMastery.test.ts hands Mission 27 to
+mission27.test.ts.

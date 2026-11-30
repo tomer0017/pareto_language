@@ -151,8 +151,8 @@ describe('the conversation is locked, and Mission 13 is in its place', () => {
   });
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]));
   it('5. Missions 01–12 are byte-for-byte unchanged by this pass', () => { expect(raw(0, 12)).toEqual({ en: '3653c2a7', es: '1fb40bdf', fr: 'a82d32df' }); });
-  it('6. Missions 27–30 (Mission 26 has its own pass since: mission26.test.ts) (Missions 16–25 have their own passes since: mission16.test.ts … mission25.test.ts) are byte-for-byte unchanged by this pass — Missions 14 and 15 have their own passes since (mission14.test.ts, mission15.test.ts); the Everyday checkpoint still reuses the same sentences', () => {
-    expect(raw(26)).toEqual({ en: '54f286a1', es: '56fc09bb', fr: 'c5cd0adf' }); // Mission 26 left out: its own pass since (mission26.test.ts). // Missions 20–25 left out: their own passes since (mission20.test.ts … mission25.test.ts). // Mission 24 left out: its own correction since (the "should" card — practiceCity.test.ts)
+  it('6. Missions 28–30 (Missions 26–27 have their own passes since: mission26.test.ts, mission27.test.ts) (Missions 16–25 have their own passes since: mission16.test.ts … mission25.test.ts) are byte-for-byte unchanged by this pass — Missions 14 and 15 have their own passes since (mission14.test.ts, mission15.test.ts); the Everyday checkpoint still reuses the same sentences', () => {
+    expect(raw(27)).toEqual({ en: '20dac8de', es: 'ab8f2259', fr: 'df3746f5' }); // Mission 27 left out: its own pass since (mission27.test.ts). // Mission 26 left out: its own pass since (mission26.test.ts). // Missions 20–25 left out: their own passes since (mission20.test.ts … mission25.test.ts). // Mission 24 left out: its own correction since (the "should" card — practiceCity.test.ts)
     for (const lang of LANGS) for (const id of ['phrase.home.going-home', 'phrase.home.where-family']) expect(day(lang).items.map((i) => strip(i.id)), `${lang} ${id}`).toContain(id);
   });
   it('7. EN / ES / FR parity: the same journey, step for step, each in its own words', () => {

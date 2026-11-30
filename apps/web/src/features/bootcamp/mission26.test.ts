@@ -187,8 +187,8 @@ describe('the dialogue is locked, and Mission 26 is in its place (1–8, 71–72
   it('71. Missions 01–25 are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree)', () => {
     expect(raw(0, 25)).toEqual({ en: '442b6e57', es: 'cc7410e8', fr: '784e14a6' });
   });
-  it('72. Missions 27–30 are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree) — none of them uses a Mission 26 sentence', () => {
-    expect(raw(26)).toEqual({ en: '54f286a1', es: '56fc09bb', fr: 'c5cd0adf' });
+  it('72. Missions 28–30 are byte-for-byte unchanged by this pass (Mission 27 has its own pass since: mission27.test.ts) — none of Missions 27–30 uses a Mission 26 sentence', () => {
+    expect(raw(27)).toEqual({ en: '20dac8de', es: 'ab8f2259', fr: 'df3746f5' }); // Mission 27 left out: its own pass since (mission27.test.ts).
     for (const lang of LANGS) for (let n = 27; n <= 30; n++) expect(JSON.stringify(day(lang, n)), `${lang} M${n}`).not.toMatch(/phrase\.pharm\.|reply\.pharm\./);
   });
   it('77. no language is simplified by changing the meaning: every Spanish and French line carries the English line as its gloss, and the same Hebrew', () => {
@@ -327,10 +327,10 @@ describe('PRIOR LEARNING — verified per language, not assumed (learnedBefore(l
     // the matter sense is used by no other mission
     for (let n = 1; n <= 30; n++) if (n !== 26) expect(JSON.stringify(day('en', n)), `M${n}`).not.toMatch(/\bmatter\b/i);
   });
-  it('52. senses registered minimally: EN take / cold / matter, FR prends and ES pasa — nothing else added; one small `unless` guard for the French chunk inside the longer one', () => {
-    expect(Object.keys(WORD_SENSES.en!)).toEqual(['miss', 'free', 'report', 'take', 'cold', 'matter']);
-    expect(Object.keys(WORD_SENSES.fr!)).toEqual(['cuisine', 'manquer', 'prends']);
-    expect(Object.keys(WORD_SENSES.es!)).toEqual(['cuenta', 'pasa']); // ES "pasa": "No pasa nada" / "¡Hola! Pasa." ≠ "¿Qué le pasa?" (test 17)
+  it('52. senses registered minimally: EN take / cold / matter, FR prends and ES pasa — nothing else added by this pass (the entries after them are Mission 27\'s: mission27.test.ts); one small `unless` guard for the French chunk inside the longer one', () => {
+    expect(Object.keys(WORD_SENSES.en!).slice(0, 6)).toEqual(['miss', 'free', 'report', 'take', 'cold', 'matter']);
+    expect(Object.keys(WORD_SENSES.fr!).slice(0, 3)).toEqual(['cuisine', 'manquer', 'prends']);
+    expect(Object.keys(WORD_SENSES.es!).slice(0, 2)).toEqual(['cuenta', 'pasa']); // ES "pasa": "No pasa nada" / "¡Hola! Pasa." ≠ "¿Qué le pasa?" (test 17)
     expect(WORD_SENSES.fr!.prends![0]!.unless).toEqual(['tous les combien']);
     for (const lang of LANGS) for (const forms of Object.values(WORD_SENSES[lang] ?? {})) for (const s of forms) if (s.unless) expect(lang).toBe('fr');
   });
