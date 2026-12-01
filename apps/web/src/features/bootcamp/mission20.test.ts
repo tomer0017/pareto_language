@@ -161,7 +161,7 @@ describe('the conversation is locked, and Mission 20 is in its place', () => {
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Past & Recent Events');
   });
   /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
-  const M30 = { en: '823e6779', es: '42f20625', fr: '94bac6be' }; // Missions 26–29 have their own passes since (mission26.test.ts … mission29.test.ts)
+  const M30 = { en: 'dd8ed81f', es: 'adb168be', fr: 'df8fe67c' }; // Missions 26–29 have their own passes since (mission26.test.ts … mission29.test.ts) // Mission 30 re-pinned after its own pass (mission30.test.ts).
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]));
   it('40. Missions 01–19 are byte-for-byte unchanged by this pass', () => { expect(raw(0, 19)).toEqual({ en: '0d9746e5', es: '81799872', fr: '6a27eb52' }); });
   it('Mission 30 (Missions 26–29 have their own passes since: mission26.test.ts … mission29.test.ts) are byte-for-byte unchanged (Missions 21–25 have their own passes since: mission21.test.ts … mission25.test.ts) — and Mission 24: the four sentences later missions reuse keep their id and wording (all four languages)', () => {

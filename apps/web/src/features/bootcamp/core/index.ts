@@ -1,6 +1,7 @@
 import { buildMission, type MissionLang, type MissionSpec } from '../author.js';
 import type { BootcampDayContent } from '../types.js';
-import { ARRIVAL_DAY, CITY_CONVERSATION, COMPLETE_DAY, EVERYDAY_DAY } from './checkpoints.js';
+import { ARRIVAL_DAY, CITY_CONVERSATION, EVERYDAY_DAY } from './checkpoints.js';
+import { COMPLETE_DAY } from './completeDay.js';
 import { DRESS_REHEARSAL } from './dressRehearsal.js';
 import { NO_SUBTITLES } from './noSubtitlesDay.js';
 import { EMERGENCY } from './emergency.js';

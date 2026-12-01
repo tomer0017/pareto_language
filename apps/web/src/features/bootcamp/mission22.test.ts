@@ -189,7 +189,7 @@ describe('the conversations are locked, and Mission 22 is in its place', () => {
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Fixing Problems');
   });
   /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
-  const M30 = { en: '823e6779', es: '42f20625', fr: '94bac6be' }; // Missions 26–29 have their own passes since (mission26.test.ts … mission29.test.ts)
+  const M30 = { en: 'dd8ed81f', es: 'adb168be', fr: 'df8fe67c' }; // Missions 26–29 have their own passes since (mission26.test.ts … mission29.test.ts) // Mission 30 re-pinned after its own pass (mission30.test.ts).
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]));
   it('54. Missions 01–20 are byte-for-byte unchanged by this pass (Mission 21 has its own pass: mission21.test.ts)', () => { expect(raw(0, 20)).toEqual({ en: 'b7b5ea7a', es: '8deff1ad', fr: '227325ca' }); });
   it('55. Mission 30 (Missions 26–29 have their own passes since: mission26.test.ts … mission29.test.ts) are byte-for-byte unchanged (Missions 23–25 have their own passes since: mission23.test.ts … mission25.test.ts) — the learner sentences the checkpoints reuse keep their id and wording (all four languages)', () => {

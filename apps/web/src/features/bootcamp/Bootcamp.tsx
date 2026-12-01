@@ -22,7 +22,9 @@ import { NoSubtitlesStep } from './NoSubtitlesStep.js';
 import { CustomizeStep, MatchPairsStep, MiniMapStep, QuickReplyStep, SentenceBuilderStep, SwapStep, VisualMatchStep } from './PracticeSteps.js';
 import { isHelpToolId } from './practiceEngines.js';
 import { missionsFor, useBootcampStore } from './bootcampStore.js';
-import type { BootcampItem, BootcampStep, BootcampDialogue, BootcampVideo, DialogueChoice } from './types.js';
+import type { BootcampItem, BootcampStep, BootcampDialogue, BootcampVideo, DialogueChoice, Finale } from './types.js';
+import { isFirstCompletion, journeyTally } from './finale.js';
+import { FinaleView } from './FinaleView.js';
 import { dialogueTranscript } from './transcript.js';
 import { dialogueTr } from './i18n.js';
 import { runNpcBeat } from './dialogueBeat.js';
@@ -255,7 +257,7 @@ function MissionPlayer() {
 
   if (showReader && convo) return <DialogueReader dialogue={convo} onClose={() => setShowReader(false)} onFinish={() => { setShowReader(false); bc.toHub(); }} />;
   if (showVideo && video) return <VideoOverlay video={video} onClose={() => setShowVideo(false)} />;
-  if (!step || step.kind === 'summary') return <VictoryScreen />;
+  if (!step || step.kind === 'summary') return step?.kind === 'summary' && step.finale ? <FinaleScreen finale={step.finale} /> : <VictoryScreen />;
   const progress = Math.round((bc.index / day.steps.length) * 100);
   const replay = practiceReplay({ hasVideo: Boolean(video), hasConversation: Boolean(convo), stepKind: step.kind, index: bc.index });
   const phases = missionPhases(day);
@@ -1125,6 +1127,47 @@ function VictoryScreen() {
         ) : null}
       </div>
     </div>
+  );
+}
+
+/**
+ * ✅ YOU'RE READY — the end of the Core 30 journey (Mission 30's summary step, in place of the victory screen). A tiny
+ * beat, then one moment: the headline, one line, the day's five moments and how many missions are complete. No score,
+ * percentage, XP or next challenge — and never a claim of fluency. Completion is recorded on mount with the same
+ * progress model as every mission (so it survives a reload); the celebration — one confetti burst and the chime — plays
+ * only the FIRST time the mission is completed. A replay ends on the same screen, calmly.
+ */
+function FinaleScreen({ finale }: { finale: Finale }) {
+  const bc = useBootcampStore();
+  const learningLang = useAppStore((s) => s.learningLang);
+  const navigate = useAppStore((s) => s.navigate);
+  const day = bc.currentDay();
+  const [first] = useState(() => day !== null && isFirstCompletion(bc.completedDays, day.day));
+  const recorded = useRef(false);
+  useEffect(() => {
+    if (!recorded.current) {
+      recorded.current = true;
+      bc.completeDay();
+      if (first) {
+        success();
+        completeChime();
+      }
+    }
+    return () => cancelSpeech();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  if (!day) return null;
+  const missions = missionsFor(learningLang);
+  return (
+    <FinaleView
+      finale={finale}
+      tally={journeyTally(bc.completedDays, (m) => m.day in missions)}
+      celebrate={first}
+      confetti={<Confetti />}
+      onBack={() => { cancelSpeech(); bc.toHub(); }}
+      onHome={() => { tap(); cancelSpeech(); bc.exit(); navigate('home'); }}
+      onReplay={() => { tap(); cancelSpeech(); bc.restartDay(); }}
+    />
   );
 }
 

@@ -25,7 +25,7 @@ const LANG_NAME: Record<Lang, string> = { en: 'EN', fr: 'FR', es: 'ES' };
 /** Where each mission's runtime content is written. Spec missions are authored once for all languages. */
 export const SPEC_SOURCE: Record<number, string> = {
   9: 'core/arrivalDay.ts (ARRIVAL_DAY)', 17: 'core/everydayDay.ts (EVERYDAY_DAY)', 23: 'core/checkpoints.ts (CITY_CONVERSATION)',
-  27: 'core/noSubtitlesDay.ts (NO_SUBTITLES)', 28: 'core/dressRehearsal.ts (DRESS_REHEARSAL)', 29: 'core/checkpoints.ts (COMPLETE_DAY)',
+  27: 'core/noSubtitlesDay.ts (NO_SUBTITLES)', 28: 'core/dressRehearsal.ts (DRESS_REHEARSAL)', 29: 'core/completeDay.ts (COMPLETE_DAY)',
   22: 'core/smallTalk.ts', 24: 'core/fixingProblems.ts', 25: 'core/pharmacy.ts', 26: 'core/emergency.ts',
   30: 'core/everydayCore.ts', 31: 'core/timePlans.ts', 32: 'core/homeFamily.ts', 33: 'core/hobbies.ts',
   34: 'core/pastEvents.ts', 35: 'core/futurePlans.ts', 36: 'core/opinions.ts', 37: 'core/lostStolen.ts',
@@ -468,7 +468,7 @@ const STEP_NAME: Record<BootcampStep['kind'], string> = {
   checkpoint: 'adaptive checkpoint (diagnostic → quick fix of only the misses → one-take → final repair)',
   cityCheckpoint: 'city checkpoint (city scan → quick fix of only the misses → 4-stop city run → city mix → final fix of only what is unresolved → city ready)',
   noSubtitles: 'no-subtitles performance (three heard scenes → quick mix → understood; a miss is said again slowly, a second opens a one-line rescue transcript)',
-  rehearsal: 'dress rehearsal (one continuous evening: four scenes, the line written but never translated → evening complete; a miss is said again slowly, a second shows that line\'s meaning)',
+  rehearsal: 'rehearsal (one continuous evening or day: its scenes, the line written but never translated → its own result, or the mission\'s finale; a miss is said again slowly, a second shows that line\'s meaning)',
 };
 
 interface MissionCounts {
@@ -531,9 +531,10 @@ function renderMission(plan: MissionPlan, index: number, use: Map<string, number
     if (s.kind === 'video') detail = ` — mode ${s.mode}`;
     if (s.kind === 'checkpoint') detail = ` — ${s.plan.turns.length} turns · ${s.plan.turns.flatMap((x) => (x.kind === 'say' ? [x.conceptId] : x.groups.map((g) => g.conceptId))).length} concepts · scenes ${s.plan.scenes.map((x) => x.id).join(' → ')}`;
     if (s.kind === 'cityCheckpoint') detail = ` — scan ${s.plan.scan.length} · run ${s.plan.run.length} turns (${s.plan.stops.map((x) => x.icon).join(' → ')}) · mix ${s.plan.mix.length} · repairs only on a miss`;
-    if (s.kind === 'rehearsal') detail = ` — ${s.plan.turns.length} decisions (${s.plan.scenes.map((x) => x.veil?.icon ?? x.icon).join(' → ')}) · subtitles ${s.plan.subtitles ? 'on' : 'off'} · no mix`;
+    if (s.kind === 'rehearsal') detail = ` — ${s.plan.turns.length} decisions (${s.plan.scenes.map((x) => x.veil?.icon ?? x.icon).join(' → ')}) · subtitles ${s.plan.subtitles ? 'on' : 'off'} · no mix${s.plan.handoff ? ` · ${s.plan.turns.filter((t) => t.aside).length} acknowledgements that play by themselves · ends into the finale` : ''}`;
     if (s.kind === 'noSubtitles') detail = ` — ${s.plan.turns.length} heard decisions (${s.plan.scenes.map((x) => x.icon).join(' → ')}) · quick mix ${s.plan.mix.length} · subtitles ${s.plan.subtitles ? 'on' : 'off'}`;
     if (s.kind === 'talk') detail = ` — ${q(s.title.en)}`;
+    if (s.kind === 'summary' && s.finale) detail = ` — the capstone finale: ${q(s.finale.title.en)} · ${s.finale.moments.length} moments · no score`;
     o.push(`${i + 1}. \`${s.kind}\` — ${STEP_NAME[s.kind]}${detail}`);
   });
   const kinds = (lang: Lang): string => content(lang, day).steps.map((s) => s.kind).join(',');

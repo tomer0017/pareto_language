@@ -10,6 +10,7 @@ import { BOOTCAMP_PLAN, EXTENDED_POOL, MERGED_MISSIONS, missionNumber } from './
 import { fromStored, toStored } from './progress.js';
 import { travelReadiness } from './readiness.js';
 import { MISSIONS_BY_LANG } from './registry.js';
+import { nsScreen, nsSpeech, proceed, respond, startNoSubtitles } from './noSubtitles.js';
 import { RETIRED_SENTENCES } from './retired.js';
 import { dialogueTranscript } from './transcript.js';
 import type { BootcampDayContent, BootcampDialogue } from './types.js';
@@ -128,16 +129,18 @@ describe('the conversation-help toolkit is global — not a mission, and never o
     for (const tool of HELP_TOOLS) {
       expect(used.get(`phrase.recovery.${tool}`) ?? 0, tool).toBeGreaterThanOrEqual(1);
     }
-    // "Can you say that again?" and "Please speak slowly." are met again and again, not once. Missions 28 (No Subtitles)
-    // and 29 (the Dress Rehearsal) no longer offer them as lines to pick: their own recovery ladder does both — an
-    // unlimited replay of the same line, and the same line said slowly after a miss (mission28.test.ts,
-    // mission29.test.ts) — so the lines recur in six missions, not eight.
-    expect(used.get('phrase.recovery.repeat')!).toBeGreaterThanOrEqual(6);
-    expect(used.get('phrase.recovery.slowly')!).toBeGreaterThanOrEqual(6);
+    // "Can you say that again?" and "Please speak slowly." are met again and again, not once. Missions 28 (No Subtitles),
+    // 29 (the Dress Rehearsal) and 30 (the complete day) no longer offer them as lines to pick: their own recovery ladder
+    // does both — an unlimited replay of the same line, and the same line said slowly after a miss (mission28.test.ts,
+    // mission29.test.ts, mission30.test.ts) — so the lines recur in five missions, not eight.
+    expect(used.get('phrase.recovery.repeat')!).toBeGreaterThanOrEqual(5);
+    expect(used.get('phrase.recovery.slowly')!).toBeGreaterThanOrEqual(5);
     const ns = MISSIONS_BY_LANG.en![BOOTCAMP_PLAN.find((m) => m.id === 'no-subtitles')!.day]!.steps.find((s) => s.kind === 'noSubtitles');
     expect(ns?.kind === 'noSubtitles' && ns.plan.subtitles).toBe(false);
     const dr = MISSIONS_BY_LANG.en![BOOTCAMP_PLAN.find((m) => m.id === 'dress-rehearsal')!.day]!.steps.find((s) => s.kind === 'rehearsal');
     expect(dr?.kind === 'rehearsal' && dr.plan.turns.length).toBe(13);
+    const cd = MISSIONS_BY_LANG.en![BOOTCAMP_PLAN.find((m) => m.id === 'complete-day-abroad')!.day]!.steps.find((s) => s.kind === 'rehearsal');
+    expect(cd?.kind === 'rehearsal' && [cd.plan.turns.length, cd.plan.handoff]).toEqual([19, true]);
   });
 
   it('asking for help is always a valid move — never marked wrong', () => {
@@ -416,17 +419,22 @@ describe('Curriculum V1.0 lock — the final audit decisions stay decided', () =
     expect(answerTo('no-subtitles', /Is this your first time here\?/)).toBe("Yes, it's my first time here.");
   });
 
-  it('Mission 30 still contains a successful recovery: slow down → simpler repeat → the same decision again', () => {
+  it('Mission 30 still contains a successful recovery: a miss → the same line again, slowly → the same decision again', () => {
+    // Since its own pass (mission30.test.ts) the day runs on the rehearsal engine: recovery is no longer a line to pick
+    // but the engine's ladder — on EVERY line, the dense evening one included.
     const day = MISSIONS_BY_LANG.en![dayOf('complete-day-abroad')]!;
-    const evening = day.dialogues['fin-evening']!;
-    const dense = evening.nodes.find((n) => n.id === evening.start)!;
-    const decision = evening.nodes.find((n) => n.id === dense.next)!;
-    const slowly = decision.choices!.find((c) => c.itemId === 'en.phrase.recovery.slowly')!;
-    expect(slowly.correct).toBe(true); // asking for it slowly is a right answer
-    const again = evening.nodes.find((n) => n.id === slowly.next)!;
-    expect(again.slow).toBe(true);
-    expect(again.en.length).toBeLessThan(dense.en.length); // the repeat is simpler
-    expect(again.next).toBe(decision.id); // …and the learner then answers
+    const step = day.steps.find((s) => s.kind === 'rehearsal');
+    if (step?.kind !== 'rehearsal') throw new Error('no rehearsal');
+    const plan = step.plan;
+    let s = startNoSubtitles();
+    while (nsScreen(plan, s).kind !== 'ask' || (nsScreen(plan, s) as { turn: { id: string } }).turn.id !== 'room') s = nsScreen(plan, s).kind === 'ask' ? respond(plan, s, plan.turns[s.cursor]!.correct) : proceed(plan, s);
+    const dense = plan.turns[s.cursor]!;
+    expect(dense.line.en).toMatch(/room\? And breakfast tomorrow/);
+    const missed = respond(plan, s, dense.options.find((o) => o.id !== dense.correct)!.id);
+    const again = nsScreen(plan, missed);
+    expect(again.kind === 'ask' && [again.turn.id, again.slow]).toEqual(['room', true]); // the same line, slowly
+    expect(nsSpeech(again)!.rate).toBeLessThan(nsSpeech(nsScreen(plan, s))!.rate);
+    expect(respond(plan, missed, dense.correct).beat).toBe('said'); // …and the learner then answers
     // The opinion comes after the duration is stated, and is answered as an opinion.
     const t = turns('complete-day-abroad');
     const stated = t.findIndex((x) => x.text === "I'll be there for two weeks.");

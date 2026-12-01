@@ -703,8 +703,8 @@ describe('ART, VIDEO and SCOPE (54, 75–80, 83)', () => {
   it('75. Missions 01–27 are byte-for-byte unchanged (the same value computed on the pre-pass tree)', () => {
     expect(raw(0, 27)).toEqual({ en: 'ccd57f87', es: '847036f8', fr: '07c08c44' });
   });
-  it('76. Mission 30 is byte-for-byte unchanged (the same value computed on the pre-pass tree; Mission 29 has its own pass since: mission29.test.ts)', () => {
-    expect(raw(29)).toEqual({ en: '823e6779', es: '42f20625', fr: '94bac6be' });
+  it('76. Mission 30 is byte-for-byte unchanged by this pass (Missions 29–30 have their own passes since: mission29.test.ts, mission30.test.ts — re-pinned after Mission 30\'s)', () => {
+    expect(raw(29)).toEqual({ en: 'dd8ed81f', es: 'adb168be', fr: 'df8fe67c' }); // Mission 30 re-pinned after its own pass (mission30.test.ts).
   });
   it('77. the unrelated {lang}_26.mp4 files are NOT in the repository (untracked, never committed), and no Mission 28 video is either', () => {
     const root = fileURLToPath(new URL('../../../../../', import.meta.url));

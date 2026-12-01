@@ -13,9 +13,11 @@ import { nsProgress, nsScreen, nsSpeech, proceed, replayOf, respond, startNoSubt
 import type { StepOf } from './practiceEngines.js';
 
 /**
- * A PERFORMANCE on screen — Mission 28 (No Subtitles, `subtitles: false`) and Mission 29 (the Dress Rehearsal,
+ * A PERFORMANCE on screen — Mission 28 (No Subtitles, `subtitles: false`), Mission 29 (the Dress Rehearsal,
  * `subtitles: true`: the line is written in the language being learned, never translated before the answer, and a
- * second miss shows that one line's meaning). What follows describes the No Subtitles mode.
+ * second miss shows that one line's meaning) and Mission 30 (the complete day: the same written mode, plus the
+ * acknowledgements that play by themselves — `aside` / `ack`, no tap — and a `handoff` straight into the mission's
+ * finale instead of a result screen). What follows describes the No Subtitles mode.
  *
  * Mission 28 — NO SUBTITLES on screen. Everything shown comes from `nsScreen` (pure) and every answer goes through
  * `respond` / `proceed`. The other person is a figure and a sound: the bubble is a replay button with a waveform and no
@@ -54,8 +56,8 @@ export function NoSubtitlesView({ plan, state, onChange, onAnswer, onDone }: {
     const line = nsSpeech(screen);
     if (!line) return;
     const said = speakL(line.text, line.rate); // never awaited by the screen: the answers are already there
-    if (screen.kind !== 'said') return;
-    // The learner's own line: once it has been said, the other person answers.
+    if (screen.kind !== 'said' && screen.kind !== 'aside' && screen.kind !== 'ack') return;
+    // The learner's own line (or a line of the story that plays by itself): once it has been said, the story goes on.
     let live = true;
     let moved = false;
     const go = (): void => { if (live && !moved) { moved = true; onChange(proceed(plan, state)); } };
@@ -66,11 +68,17 @@ export function NoSubtitlesView({ plan, state, onChange, onAnswer, onDone }: {
   }, [speechKey]);
 
   const replay = (): void => { const line = replayOf(screen); if (line) void speakL(line.text, line.rate); };
-  const next = (): void => { tap(); onChange(proceed(plan, state)); };
+  const next = (): void => {
+    tap();
+    const after = proceed(plan, state);
+    // A plan that hands off (Mission 30) has no result screen: its last scene ends straight into the mission's finale.
+    if (plan.handoff && after.phase === 'result') { onDone(); return; }
+    onChange(after);
+  };
 
   return (
     <div className="pcanvas ns-performance" data-engine={plan.id === 'no-subtitles' ? 'no-subtitles' : 'rehearsal'} data-subtitles={plan.subtitles ? 'on' : 'off'} data-phase={state.phase} data-beat={state.beat} data-misses={state.misses}
-      data-turn={screen.kind === 'ask' || screen.kind === 'said' ? screen.turn.id : undefined}>
+      data-turn={screen.kind === 'ask' || screen.kind === 'said' || screen.kind === 'aside' || screen.kind === 'ack' ? screen.turn.id : undefined}>
       <NsRoute plan={plan} state={state} />
       {(screen.kind === 'ask' || screen.kind === 'said') && (
         <>
@@ -106,6 +114,15 @@ export function NoSubtitlesView({ plan, state, onChange, onAnswer, onDone }: {
           )}
         </>
       )}
+      {/* The story goes on by itself: the other person's next line, then the learner's acknowledgement — written and
+          heard, never a choice and never a tap (Mission 30). */}
+      {(screen.kind === 'aside' || screen.kind === 'ack') && (
+        <>
+          <SceneArt art={screen.scene.art} />
+          <Speaker cast={screen.scene.cast} text={plan.subtitles ? screen.aside.line.en : undefined} />
+          {screen.kind === 'ack' && <YouLine><TargetText text={screen.aside.reply} /></YouLine>}
+        </>
+      )}
       {screen.kind === 'scene-end' && (
         <>
           <SceneArt art={screen.scene.art} />
@@ -114,7 +131,7 @@ export function NoSubtitlesView({ plan, state, onChange, onAnswer, onDone }: {
           <div className="action-zone"><button className="btn-primary" onClick={next}>{t('continue')}</button></div>
         </>
       )}
-      {screen.kind === 'result' && (
+      {screen.kind === 'result' && !plan.handoff && (
         <>
           <div className="checkpoint-complete ns-result pop-in">
             <h2>{L(plan.copy.resultTitle)}</h2>
@@ -139,7 +156,7 @@ export function NoSubtitlesView({ plan, state, onChange, onAnswer, onDone }: {
 function NsRoute({ plan, state }: { plan: NoSubtitlesPlan; state: NsState }) {
   const stages = nsProgress(plan, state);
   return (
-    <ol className="city-route ns-route" aria-label={t('journeySteps')} data-stages={stages.length}>
+    <ol className="city-route ns-route" aria-label={t('journeySteps')} data-stages={stages.length} data-finish={plan.handoff ? 'handoff' : undefined}>
       {stages.map((p) => (
         <li key={p.id} className={`is-${p.state}`} data-stop={p.id} aria-current={p.state === 'current' ? 'step' : undefined}>
           <span aria-hidden>{p.icon}</span>{p.label && <span className="city-route-label">{L(p.label)}</span>}{p.state === 'done' && p.id !== 'result' && <span className="city-tick"> ✓</span>}

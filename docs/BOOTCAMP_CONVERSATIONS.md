@@ -1826,7 +1826,7 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 
 > Phase 5 · 🎖️ Mastery · 🏁 CHECKPOINT
 
-**Objective:** Morning to night: what I need, a taxi, a meal that goes wrong, a chat with a traveler, and a moment I did not catch. · מבוקר עד לילה: מה שאני צריך, מונית, ארוחה שמשתבשת, שיחה עם מטייל, ורגע שלא הבנתי.
+**Objective:** Morning to night — a taxi, a meal, a chat with a traveler, and back to the hotel. On your own. · מבוקר עד לילה — מונית, ארוחה, שיחה עם מטייל, וחזרה למלון. לבד.
 
 **Confidence gain:** Independence — proven. · עצמאות — מוכחת.
 
@@ -1836,43 +1836,35 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 
 ### Core phrases (you say)
 - **Yes, I have my key.** · כן, יש לי את המפתח.
-- **I have a reservation.** · יש לי הזמנה. — _הפתיח לדלפק המלון. תבנית: I have a ___._
 - **Do you have a map?** · יש לך מפה? — _Do you have ___? — עובד בכל חנות, מלון ומסעדה._
-- **Yes, I know.** · כן, אני יודע.
 - **To this address, please.** · לכתובת הזאת, בבקשה. — _הפתיח למונית — תגיד את זה ותראה את הכתובת בטלפון._
-- **One ticket to the centre, please.** · כרטיס אחד למרכז, בבקשה. — _התבנית: One ticket to ___ — קונה כרטיס לכל יעד._
 - **For two weeks.** · לשבועיים. — _התבנית: For + משך זמן. For three days / For a week._
-- **At a hotel in the city centre.** · במלון במרכז העיר. — _התשובה ל-"איפה אתה מתאכסן?". שם המלון עדיף, אבל זה מספיק._
-- **How much to the centre?** · כמה עד המרכז? — _לשאול מחיר לפני שנוסעים — חוסך הפתעות._
 - **Stop here, please.** · עצור כאן, בבקשה. — _העיתוי חשוב — תגיד את זה קצת לפני היעד._
 - **A table for two, please.** · שולחן לשניים, בבקשה. — _הפתיח למסעדה. תבנית: a table for ___._
-- **The bill, please.** · החשבון, בבקשה.
-- **I'll have the chicken.** · אני אקח את העוף. — _תבנית ההזמנה: I’ll have the ___._
-- **That was delicious!** · זה היה טעים מאוד! — _מחמאה קטנה שקונה חיוך גדול._
+- **I'll have the chicken, without onions, please.** · אני אקח את העוף, בלי בצל, בבקשה.
 - **This isn't what I ordered.** · זה לא מה שהזמנתי. — _רגוע וברור. לא צריך להתנצל._
 - **No onions, please.** · בלי בצל, בבקשה. — _תבנית: No ___, please — לכל מה שאתה לא רוצה בצלחת._
-- **I ordered the pasta.** · הזמנתי את הפסטה.
 - **No problem, thank you.** · אין בעיה, תודה.
-- **I was charged twice.** · חייבו אותי פעמיים.
-- **A bottle of water, please.** · בקבוק מים, בבקשה.
+- **The bill, please.** · החשבון, בבקשה.
 - **I'm from Israel.** · אני מישראל. — _התבנית: I’m from ___ — התשובה ל-Where are you from._
-- **It's my first time here.** · זו הפעם הראשונה שלי כאן. — _פותח שיחה ומזמין המלצות._
 - **I went to the old town.** · הלכתי לעיר העתיקה. — _I went to ___ — התשובה ל"איפה היית?"_
-- **I'm going to Vietnam.** · אני נוסע לווייטנאם. — _I’m going to ___ — מדינה, עיר, או המקום הבא._
 - **Yes, it was great!** · כן, היה מעולה!
-- **I stayed in a hostel.** · ישנתי בהוסטל. — _I stayed in ___ — hostel, hotel, apartment._
+- **I'm going to Vietnam.** · אני נוסע לווייטנאם. — _I’m going to ___ — מדינה, עיר, או המקום הבא._
 - **I'll be there for two weeks.** · אני אהיה שם שבועיים.
-- **After that I'm going to Thailand.** · אחרי זה אני נוסע לתאילנד.
 - **I don't think so.** · לא נראה לי.
-- **I don't like it.** · זה לא מוצא חן בעיניי.
 - **Where are you going next?** · לאן אתה נוסע אחרי זה?
-- **Of course!** · ברור!
-- **Is breakfast included?** · ארוחת הבוקר כלולה?
 - **It was good.** · היה טוב.
+- **I have a reservation.** · יש לי הזמנה. — _הפתיח לדלפק המלון. תבנית: I have a ___._
+- **Yes, I know.** · כן, אני יודע.
+- **One ticket to the centre, please.** · כרטיס אחד למרכז, בבקשה. — _התבנית: One ticket to ___ — קונה כרטיס לכל יעד._
+- **At a hotel in the city centre.** · במלון במרכז העיר. — _התשובה ל-"איפה אתה מתאכסן?". שם המלון עדיף, אבל זה מספיק._
+- **That was delicious!** · זה היה טעים מאוד! — _מחמאה קטנה שקונה חיוך גדול._
+- **I stayed in a hostel.** · ישנתי בהוסטל. — _I stayed in ___ — hostel, hotel, apartment._
+- **After that I'm going to Thailand.** · אחרי זה אני נוסע לתאילנד.
 - **Tomorrow morning I'm going to the airport.** · מחר בבוקר אני נוסע לשדה התעופה.
 
 ### Recovery tools reused
-`Thank you!` · `Please speak slowly.` · `Can you repeat that?`
+`Thank you!`
 
 ### Dialogue: `fin-morning` — happy path
 - **🧑 Them:** “Good morning! Do you have your key?” · בוקר טוב! יש לך את המפתח?
@@ -1880,10 +1872,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🧑 Them:** “Good. Do you need anything?” · יופי. אתה צריך משהו?
 - **🫵 You:** “Do you have a map?” · יש לך מפה?
 - **🧑 Them:** “Here you go. Have a great day!” · בבקשה. שיהיה יום מעולה!
-
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “I have a reservation.” → 🧑 “Good morning! Do you have your key?” · בוקר טוב! יש לך את המפתח?
-- ⚠︎ less useful: 🫵 “Yes, I know.” → 🧑 “Good. Do you need anything?” · יופי. אתה צריך משהו?
 
 ### Dialogue: `fin-taxi` — happy path
 - **🧑 Them:** “Hello! Where to?” · שלום! לאן?
@@ -1895,12 +1883,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🧑 Them:** “…We are almost there. Is here okay?” · …כמעט הגענו. כאן זה בסדר?
 - **🫵 You:** “Stop here, please. Keep the change.” · עצור כאן, בבקשה. תשאיר את העודף.
 - **🧑 Them:** “Thank you very much! Enjoy your day!” · תודה רבה! שיהיה יום נעים!
-
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “One ticket to the centre, please.” → 🧑 “Hello! Where to?” · שלום! לאן?
-- ⚠︎ less useful: 🫵 “At a hotel in the city centre.” → 🧑 “How long are you here for?” · לכמה זמן אתה כאן?
-- ⚠︎ less useful: 🫵 “How much to the centre?” → 🧑 “It's about fifteen euros. There's a lot of traffic right now.” · זה בערך חמישה עשר יורו. יש הרבה פקקים עכשיו.
-- ⚠︎ less useful: 🫵 “To this address, please.” → 🧑 “…We are almost there. Is here okay?” · …כמעט הגענו. כאן זה בסדר?
 
 ### Dialogue: `fin-lunch` — happy path
 - **🧑 Them:** “Hello! Do you have a reservation?” · שלום! יש לכם הזמנה?
@@ -1916,14 +1898,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🧑 Them:** “Is everything okay?” · הכל בסדר?
 - **🫵 You:** “Yes, that was delicious! The bill, please.” · כן, היה טעים מאוד! החשבון, בבקשה.
 - **🧑 Them:** “So glad you enjoyed it. Here you are. Thank you!” · שמח שנהניתם. בבקשה. תודה!
-
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “The bill, please.” → 🧑 “Hello! Do you have a reservation?” · שלום! יש לכם הזמנה?
-- ⚠︎ less useful: 🫵 “That was delicious!” → 🧑 “Are you ready to order?” · מוכנים להזמין?
-- ⚠︎ less useful: 🫵 “That was delicious!” → 🧑 “Here's your chicken — with onions!” · הנה העוף שלך — עם בצל!
-- ⚠︎ less useful: 🫵 “I ordered the pasta.” → 🧑 “Oh no, I'm so sorry! What did you order?” · אוי לא, אני מצטער מאוד! מה הזמנת?
-- ⚠︎ less useful: 🫵 “I was charged twice.” → 🧑 “Of course — I'll bring the right one right away.” · כמובן — אביא את הנכון מיד.
-- ⚠︎ less useful: 🫵 “A bottle of water, please.” → 🧑 “Is everything okay?” · הכל בסדר?
 
 ### Dialogue: `fin-chat` — happy path
 - **🧑 Them:** “Hi! I'm from here. And you?” · היי! אני מכאן. ואתה?
@@ -1942,15 +1916,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🫵 You:** “And you? Where are you going next?” · ואתה? לאן אתה נוסע אחרי זה?
 - **🧑 Them:** “Me? I'm going home. Have a great trip!” · אני? אני חוזר הביתה. נסיעה טובה!
 
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “It's my first time here.” → 🧑 “Hi! I'm from here. And you?” · היי! אני מכאן. ואתה?
-- ⚠︎ less useful: 🫵 “I'm going to Vietnam.” → 🧑 “Nice! What did you do today?” · יפה! מה עשית היום?
-- ⚠︎ less useful: 🫵 “I stayed in a hostel.” → 🧑 “Did you like it?” · אהבת?
-- ⚠︎ less useful: 🫵 “I went to the old town.” → 🧑 “So, where are you going next?” · אז לאן אתה נוסע אחרי זה?
-- ⚠︎ less useful: 🫵 “After that I'm going to Thailand.” → 🧑 “Wow! How long will you be there?” · וואו! כמה זמן תהיה שם?
-- ⚠︎ less useful: 🫵 “I don't like it.” → 🧑 “Really? I think Vietnam is too far.” · באמת? אני חושב שווייטנאם רחוקה מדי.
-- ⚠︎ less useful: 🫵 “Of course!” → 🧑 “Ha! That's true.” · חה! זה נכון.
-
 ### Dialogue: `fin-evening` — happy path
 - **🧑 Them:** “Good evening! Is everything okay with your room? And breakfast tomorrow — is seven okay for you?” · ערב טוב! הכל בסדר עם החדר? וארוחת הבוקר מחר — שבע מתאים לך?
 - **🫵 You:** “Yes, thank you.” · כן, תודה.
@@ -1959,10 +1924,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🧑 Them:** “So glad! Good night.” · שמח לשמוע! לילה טוב.
 - **🫵 You:** “Thank you. Good night!” · תודה. לילה טוב!
 - **🧑 Them:** “See you tomorrow!” · נתראה מחר!
-
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “Is breakfast included?” → 🧑 “Good evening! Is everything okay with your room? And breakfast tomorrow — is seven okay for you?” · ערב טוב! הכל בסדר עם החדר? וארוחת הבוקר מחר — שבע מתאים לך?
-- ⚠︎ less useful: 🫵 “Tomorrow morning I'm going to the airport.” → 🧑 “Perfect. And how was your day?” · מצוין. ואיך היה היום שלך?
 
 ### Review status
 - 🤖 AI-drafted (English + Hebrew) — **pending human / native-Hebrew review**

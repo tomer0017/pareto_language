@@ -567,8 +567,8 @@ describe('SCOPE, VIDEO and MANIFEST (77–82)', () => {
   it('77. Missions 01–28 are byte-for-byte unchanged (the same value computed on the pre-pass tree)', () => {
     expect(raw(0, 28)).toEqual({ en: '684a514f', es: 'e04c1d57', fr: '4f6226dc' });
   });
-  it('78. Mission 30 is byte-for-byte unchanged (the same value computed on the pre-pass tree)', () => {
-    expect(raw(29)).toEqual({ en: '823e6779', es: '42f20625', fr: '94bac6be' });
+  it('78. Mission 30 is byte-for-byte unchanged by this pass (re-pinned after Mission 30\'s own pass since: mission30.test.ts)', () => {
+    expect(raw(29)).toEqual({ en: 'dd8ed81f', es: 'adb168be', fr: 'df8fe67c' }); // Mission 30 re-pinned after its own pass (mission30.test.ts).
   });
   it('79. video: the standard resolver ({lang}_29.mp4) decides — none released, so the step is skipped; never offered before or during the evening', () => {
     const none: VideoManifest = { en: [], es: [], fr: [] };

@@ -285,7 +285,7 @@ export const BOOTCAMP_PLAN: MissionPlan[] = [
     why: 'The athlete’s rehearsal before race day, one designed surprise included.',
     preparesNext: 'The finale format: a whole day, cold.' },
   { id: 'complete-day-abroad', day: 29, phase: 5, checkpoint: true, title: T('יום שלם לבד בחו״ל', 'A Complete Day Abroad Alone'),
-    objective: T('מבוקר עד לילה: מה שאני צריך, מונית, ארוחה שמשתבשת, שיחה עם מטייל, ורגע שלא הבנתי.', 'Morning to night: what I need, a taxi, a meal that goes wrong, a chat with a traveler, and a moment I did not catch.'),
+    objective: T('מבוקר עד לילה — מונית, ארוחה, שיחה עם מטייל, וחזרה למלון. לבד.', 'Morning to night — a taxi, a meal, a chat with a traveler, and back to the hotel. On your own.'),
     confidenceGain: T('עצמאות — מוכחת.', 'Independence — proven.'),
     situations: ['all'], targets: { concepts: 0, phrases: 0, dialogues: 5 },
     listeningSkill: 'everything, cold', speakingSkill: 'everything, cold',

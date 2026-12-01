@@ -2740,3 +2740,77 @@ never mid-mission; none exists, so the step is skipped. The local `_26.mp4` file
 mix ends on its result. **Scope.** Missions 01–28 and 30 byte-identical (pre-pass tree and this one); earlier tests' "later
 missions unchanged" pins now cover Mission 30; practiceMastery hands Mission 29 to mission29.test.ts; core30's help-tool
 recurrence is 6 missions (Missions 28–29 recover by their own ladder).
+
+## Mission 30 — A Complete Day Abroad Alone: the capstone — 2026-12-01
+
+**What.** Rebuilt as THE CAPSTONE of the Core 30: one complete day, then ✅ YOU'RE READY. 🎖️ one opening card ("A whole
+day, morning to night — on your own.") → 🌅 START THE DAY (2) → 🚕 GET AROUND (3) → 🍽️ EAT & FIX IT (5) → 🌆 A REAL
+CONVERSATION (7) → 🌙 END THE DAY (2) → ✅ YOU'RE READY. Nineteen decisions (ceiling 20); nothing taught (no Prime card,
+deck, grammar, builder), no No Help, no Quick Mix, no extra final — the day is the course's final test. One `rehearsal`
+step on the performance engine (the Mission 29 presentation, `subtitles: true`: the line is written in the language being
+learned, never translated before the answer). Content `core/completeDay.ts` (moved out of `core/checkpoints.ts`);
+coverage `mission30Coverage.ts`; tests `mission30.test.ts` (72, numbered 1–90); manifest `docs/MISSION30_ASSET_MANIFEST.md`.
+
+**Strict prior audit (learnedBefore(lang, 30), EN / ES / FR) — NO canonical change.** The day's transcript is identical to
+the pre-pass one in all three languages and the Hebrew support (the four-language dialogue document regenerated
+byte-identical). Every word of every line — "traffic / tráfico / circulation" included — was met with its meaning before.
+Every learner line is a sentence of Missions 01–29 learned whole or every part learned: the order is Mission 14's own
+"I'll have the chicken, without onions, please." (now under its own id, `phrase.rest.chicken-no-onions`, same wording);
+"Stop here, please. Keep the change." (two chunks); "The chicken. No onions, please." (EN: Mission 03's "Milk, no sugar."
+pattern + Mission 14's "onions"; ES / FR "Sin cebolla / Sans oignons" learned whole); "Yes, thank you." ("Yes" + "thank
+you"). **Duration:** "I'll be there for two weeks." / "Voy a estar allí dos semanas." / "Je vais rester deux semaines." is
+EXACTLY Mission 21's line (same id, same wording) — no newer ES / FR form. **Onions:** "chicken", "without onions" and ES /
+FR "no onions" are taught chunks; "with onions" is transfer (every word learned); nothing about onions is taught here.
+Every answer-driving line has a verified core (your key · anything · where to · how long · is here okay · a reservation ·
+ready to order · with onions · what did you order · everything okay · I'm from here, and you · what did you do today · did
+you like it · where next · how long there · too far · that's true · room & breakfast at seven · your day).
+
+**Decision compression.** "Okay, thank you.", "No problem, thank you." and "Thank you. Good night!" stay in the story but
+are NOT decisions: each plays by itself after the other person's line (engine beats `aside` → `ack`, no option, no button,
+no tap) and creates no prior. "There's a lot of traffic right now" is context only (the line before an acknowledgement).
+
+**The one problem is never announced.** The timeline is 🌅 → 🚕 → 🍽️ → 🌆 → 🌙 and nothing else (no ✅ stage, no number,
+no percentage; the meal stays a neutral 🍽️ before and after the dish — never ⚠️). No fact before its moment (map, fare,
+traffic, chicken, onions, old town, Vietnam, two weeks, breakfast at seven, bill) — checked on every screen of the clean
+and miss paths. Wrong options are lines the day already used, or verified-prior lines with no fact of the day; never a line
+that would also work. Changed from the old Mission 30 (presentation, not dialogue): "I don't like it." (Mission 23 keeps it
+untaught) → "Yes, it was great!"; "It's my first time here." (would fit "And you?") → "To this address, please.";
+"I'm going to Vietnam." at "What did you do today?" (leaked Vietnam) → "Tomorrow morning I'm going to the airport."
+(keeps the past/future contrast); "Is breakfast included?" (a traveller could ask it) → "For two weeks."; "Of course!"
+(could answer "That's true") → "I went to the old town."; "A bottle of water" (fits "Is everything okay?") → re-ordering
+lines; "To this address" at "Is here okay?" (could mean "no, to the address") → "For two weeks."; "The bill, please." at
+the restaurant door (the bill is still to come) → "Yes, I have my key."; "That was delicious!" before ordering → "No — a
+table for two, please."; "I ordered the pasta." (the same intent, Mission 29's fact) → "This isn't what I ordered.". Two
+options on 18 decisions, three on one.
+
+**Continuity and recovery.** One light Continue at each moment's end — no scene intro, no explanation; "Later…" is shown
+before "Is everything okay?", never spoken. A miss: the same line again, slowly; a second: that one line's meaning (app
+language), closed by the next line; from the third, wrong picks are taken off. The old three "ask for it slowly" decisions
+are gone as decisions — the engine's slow repeat covers every line. Nothing here becomes prior (words and concepts after
+Mission 30 = before it).
+
+**The finale.** The day hands off (`plan.handoff`) straight into the mission's summary step, which is the capstone screen
+`FinaleView` instead of the victory screen: ✅ YOU'RE READY · "You handled a complete day abroad on your own." · 🌅 Started
+the day · 🚕 Got around · 🍽️ Ordered and fixed a problem · 🌆 Had a real conversation · 🌙 Finished the day · "30 missions
+complete." — honest: shown only when the whole journey is complete (missions are never locked), else "N of 30 missions
+complete.". No score, XP, streak, percentage, level, timer or fluency claim. Actions: Back to READY (Home) · Replay the
+day. A tiny beat (a short staggered fade-in, reduced-motion aware), then ONE existing confetti burst + chime — only on the
+FIRST completion; a replay ends on the same screen, calmly. **Completion** uses the existing progress model
+(`completedDays` → `travelReadiness.allDone`): no flag of its own; survives a reload; a replay keeps it exactly once.
+
+**Budget.** 19 decisions; 25 clean taps (opening 1 · answers 19 · moment ends 5), measured in headless Chrome on the
+release bundle at 360 / 390 / 430 in EN / ES / FR (+1 hub start; 29 on the miss paths). **Layout fixes found by the
+click-through.** The timeline gets five equal columns when the day is the whole timeline (`data-finish="handoff"`; the
+grid had four + an auto ✅ column, which clipped 🌙 at 390). Shared performance view: a short written line no longer
+breaks word by word ("See you tomorrow!", "À demain !" — the bubble's 82% cap referred to a parent sized by the bubble
+itself; the column is capped instead) — Mission 29's short closings benefit too; no content changed. **Companion.** The
+app's existing companion evolution overlay can follow a learner's FIRST-ever completion (fresh progress → a growth
+threshold crossed): seen when Mission 30 is the first mission ever finished. After Missions 01–29 the capstone (+20 → 340
+points) crosses no threshold, so no second celebration appears over the finale (checked in the browser).
+**Video.** Standard resolver (`{lang}_30.mp4`), after the day, never before the pass; none exists, so the step is skipped.
+The local `_26.mp4` files stay untracked and out of the release. **Engine.** Non-decision `aside` / `ack` beats and a
+`handoff` plan option (no result screen, no ✅ stage); the summary step accepts a `finale`. **Scope.** Missions 01–29
+byte-identical (pre-pass tree and this one); the earlier tests' Mission 30 pins are re-pinned after this pass;
+practiceMastery hands Mission 30 to mission30.test.ts (its capability matrix now counts 19 decisions); core30's help-tool
+recurrence is 5 missions (Missions 28–30 recover by their own ladder); the plan card no longer says "a meal that goes
+wrong" or "a moment I did not catch".

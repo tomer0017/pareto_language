@@ -290,10 +290,16 @@ export type BootcampStep =
    *  slowly, a second one opens a rescue transcript of that one line. Nothing in it is teaching. */
   | { kind: 'noSubtitles'; plan: NoSubtitlesPlan }
   /** Mission 29's DRESS REHEARSAL — one continuous evening on the same performance engine (`noSubtitles.ts`), with the
-   *  line WRITTEN (`plan.subtitles: true`, never translated before the answer): four scenes → evening complete. */
+   *  line WRITTEN (`plan.subtitles: true`, never translated before the answer): four scenes → evening complete. Mission 30
+   *  plays its complete day on it too (five scenes; `plan.handoff`: the day ends straight into the finale). */
   | { kind: 'rehearsal'; plan: NoSubtitlesPlan }
   | { kind: 'video'; mode: 'intro' | 'again' }   // plays the mission's video if one exists, else is skipped (intro = before, again = after)
-  | { kind: 'summary' };
+  /** The end of a mission: records its completion. With a `finale` (Mission 30, the end of the Core 30 journey) it is
+   *  the capstone screen — ✅ YOU'RE READY — instead of the usual victory screen. */
+  | { kind: 'summary'; finale?: Finale };
+
+/** The capstone's result (Mission 30): a headline, one line and the day's moments — no score, no percentage. */
+export interface Finale { title: LocalizedText; body: LocalizedText; moments: { icon: string; label: LocalizedText }[] }
 
 export interface BootcampDayContent {
   day: number;

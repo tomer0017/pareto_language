@@ -138,7 +138,7 @@ describe('the conversation is locked, and Mission 17 is in its place', () => {
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Supermarket & Everyday Shopping');
   });
   /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
-  const M30 = { en: '823e6779', es: '42f20625', fr: '94bac6be' }; // Missions 26–29 have their own passes since (mission26.test.ts … mission29.test.ts)
+  const M30 = { en: 'dd8ed81f', es: 'adb168be', fr: 'df8fe67c' }; // Missions 26–29 have their own passes since (mission26.test.ts … mission29.test.ts) // Mission 30 re-pinned after its own pass (mission30.test.ts).
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(beforeMission16Artwork(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!))))]));
   it('Missions 01–16 are unchanged by this pass (normalizing only the later Mission 16 artwork)', () => { expect(raw(0, 16)).toEqual({ en: '56e5cb39', es: 'f204ca09', fr: 'aab4fee6' }); });
   it('Mission 30 (Missions 26–29 have their own passes since: mission26.test.ts … mission29.test.ts) are unchanged by this pass (normalizing only the later Mission 16 artwork) (Missions 18–25 have their own passes since: mission18.test.ts … mission25.test.ts) — and the Everyday checkpoint reuses the three tools, same wording', () => {

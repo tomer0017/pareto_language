@@ -146,7 +146,7 @@ describe('the conversation is locked, and Mission 19 is in its place', () => {
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Public Transport');
   });
   /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
-  const M30 = { en: '823e6779', es: '42f20625', fr: '94bac6be' }; // Missions 26–29 have their own passes since (mission26.test.ts … mission29.test.ts)
+  const M30 = { en: 'dd8ed81f', es: 'adb168be', fr: 'df8fe67c' }; // Missions 26–29 have their own passes since (mission26.test.ts … mission29.test.ts) // Mission 30 re-pinned after its own pass (mission30.test.ts).
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(beforeMission17Artwork(beforeMission16Artwork(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))))]));
   it('Missions 01–18 are unchanged by this pass (normalizing only the later Mission 16 artwork) (the Mission 18 checkpoint included)', () => { expect(raw(0, 18)).toEqual({ en: '31ca8ea9', es: 'a73b81d5', fr: 'd029bf2e' }); });
   it('Mission 30 (Missions 26–29 have their own passes since: mission26.test.ts … mission29.test.ts) are unchanged by this pass (normalizing only the later Mission 16 artwork; Missions 20–24 have their own passes since: mission20.test.ts … mission24.test.ts) — and the City checkpoint (Mission 24) reuses the four tools, same id and wording; the legacy "wrong way" line is no longer in it', () => {

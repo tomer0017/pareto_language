@@ -168,7 +168,7 @@ describe('the conversation is locked, and Mission 23 is in its place (1–5)', (
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Opinions, Feelings & Reactions');
   });
   /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
-  const M30 = { en: '823e6779', es: '42f20625', fr: '94bac6be' }; // Missions 26–29 have their own passes since (mission26.test.ts … mission29.test.ts)
+  const M30 = { en: 'dd8ed81f', es: 'adb168be', fr: 'df8fe67c' }; // Missions 26–29 have their own passes since (mission26.test.ts … mission29.test.ts) // Mission 30 re-pinned after its own pass (mission30.test.ts).
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]));
   // Re-pinned after the Mission 21 / 22 artwork commits (8277d92, bf14e7b) that followed this pass; the Mission 24 pass leaves it as it is.
   it('51. Missions 01–22 are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree)', () => { expect(raw(0, 22)).toEqual({ en: 'a49c24ae', es: '673fb48d', fr: '6ceb469a' }); });

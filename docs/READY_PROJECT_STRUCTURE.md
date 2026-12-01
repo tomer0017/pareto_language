@@ -782,3 +782,17 @@ canonical change: Keep the change (Mission 07) and the receipt question (Mission
 three languages; new words only in context ("how many people", ES "ciudad", "patience"). The third stage stays a neutral
 🍽️ until the steak is served, then ⚠️; wrong options never tell what is still to come. 19 clean taps measured.
 `core/dressRehearsal.ts`, `mission29Coverage.ts`, `mission29.test.ts`.
+
+## Mission 30 — A Complete Day Abroad Alone: the capstone (2026-12-01)
+
+🎖️ one card → 🌅 START THE DAY (2) → 🚕 GET AROUND (3) → 🍽️ EAT & FIX IT (5) → 🌆 A REAL CONVERSATION (7) → 🌙 END THE DAY
+(2) → ✅ YOU'RE READY. The end of the Core 30 journey: 19 decisions, nothing taught, no No Help, no Quick Mix, no extra
+final. One `rehearsal` step (written line, never translated before the answer; a miss repeats it slowly, a second shows
+that line's meaning). Three acknowledgements ("Okay, thank you.", "No problem, thank you.", "Thank you. Good night!") play
+by themselves — engine beats `aside` / `ack`, never a decision or a tap. The strict audit (learnedBefore(lang, 30)) needed
+NO canonical change: every word of the day was met before; the duration answer is Mission 21's own line in every
+language; "with onions" is transfer, nothing about onions is taught. The onion problem is never announced (the timeline
+is 🌅 → 🚕 → 🍽️ → 🌆 → 🌙, never ⚠️, never a number). The day hands off (`plan.handoff`) to the summary step's `finale`
+(`FinaleView`): ✅ YOU'RE READY, one line, the five moments, "30 missions complete." (only when the whole journey is), Back
+to READY · Replay the day; one confetti burst on the first completion only; completion from the existing progress model.
+25 clean taps measured. `core/completeDay.ts`, `finale.ts`, `FinaleView.tsx`, `mission30Coverage.ts`, `mission30.test.ts`.
