@@ -190,8 +190,8 @@ describe('the dialogue is locked, and Mission 27 is in its place (1–7, 66–67
   it('66. Missions 01–26 are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree)', () => {
     expect(raw(0, 26)).toEqual({ en: '5b10432c', es: '7f490920', fr: '784dd378' });
   });
-  it('67. Missions 28–30 are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree) — none of them uses a Mission 27 sentence', () => {
-    expect(raw(27)).toEqual({ en: '20dac8de', es: 'ab8f2259', fr: 'df3746f5' });
+  it('67. Missions 29–30 are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree; Mission 28 has its own pass since: mission28.test.ts) — none of Missions 28–30 uses a Mission 27 sentence', () => {
+    expect(raw(28)).toEqual({ en: '145d6e11', es: '6304dcb9', fr: '01f7f8a4' });
     for (const lang of LANGS) for (let n = 28; n <= 30; n++) expect(JSON.stringify(day(lang, n)), `${lang} M${n}`).not.toMatch(/phrase\.emerg\.|reply\.emerg\./);
   });
 });

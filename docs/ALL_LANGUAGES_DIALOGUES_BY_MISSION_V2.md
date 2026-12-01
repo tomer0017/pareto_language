@@ -2080,7 +2080,7 @@ _Scene 3_
 **You:** This place is beautiful.
 **NPC:** It really is. Is this your first time here?
 **You:** Yes, it's my first time here.
-**NPC:** Welcome! You should try the old town.
+**NPC:** Welcome! The old town is beautiful.
 **You:** Can you recommend a place?
 **NPC:** Of course — try 'Mama Rosa', in the old town. It's very good.
 **You:** Thank you! It was nice talking to you.
@@ -2114,7 +2114,7 @@ _Scene 3_
 **You:** Cet endroit est magnifique.
 **NPC:** C’est vrai. C’est votre première fois ici ?
 **You:** Oui, c’est ma première fois ici.
-**NPC:** Bienvenue ! Vous devriez essayer la vieille ville.
+**NPC:** Bienvenue ! La vieille ville est magnifique.
 **You:** Vous pouvez recommander un endroit ?
 **NPC:** Bien sûr — essayez « Mama Rosa », dans la vieille ville. C’est très bon.
 **You:** Merci ! C’était sympa de discuter avec vous.
@@ -2148,7 +2148,7 @@ _Scene 3_
 **You:** Este lugar es precioso.
 **NPC:** Es verdad. ¿Es su primera vez aquí?
 **You:** Sí, es mi primera vez aquí.
-**NPC:** ¡Bienvenido! Debería visitar el casco antiguo.
+**NPC:** ¡Bienvenido! El casco antiguo es precioso.
 **You:** ¿Me puede recomendar un sitio?
 **NPC:** Claro — pruebe «Mama Rosa», en el casco antiguo. Es muy bueno.
 **You:** ¡Gracias! Ha sido un placer hablar con usted.
@@ -2182,7 +2182,7 @@ _Scene 3_
 **You:** המקום הזה יפהפה.
 **NPC:** באמת. זו הפעם הראשונה שלך כאן?
 **You:** כן, זו הפעם הראשונה שלי כאן.
-**NPC:** ברוך הבא! כדאי לך לנסות את העיר העתיקה.
+**NPC:** ברוך הבא! העיר העתיקה יפהפייה.
 **You:** אתה יכול להמליץ על מקום?
 **NPC:** בטח — תנסה את 'מאמא רוזה', בעיר העתיקה. מאוד טוב שם.
 **You:** תודה! היה נעים לדבר איתך.

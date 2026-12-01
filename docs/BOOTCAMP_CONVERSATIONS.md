@@ -1695,30 +1695,21 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 
 ### Core phrases (you say)
 - **One ticket to the centre, please.** · כרטיס אחד למרכז, בבקשה. — _התבנית: One ticket to ___ — קונה כרטיס לכל יעד._
-- **To this address, please.** · לכתובת הזאת, בבקשה. — _הפתיח למונית — תגיד את זה ותראה את הכתובת בטלפון._
 - **Single, please.** · הלוך, בבקשה.
-- **In cash.** · במזומן.
 - **By card, please.** · בכרטיס, בבקשה.
 - **Does this stop at the museum?** · זה עוצר במוזיאון? — _התבנית: Does this stop at ___? — מוודאת שאתה יורד נכון._
-- **Which platform?** · איזה רציף? — _שתי מילים שמונעות עלייה לרכבת הלא נכונה._
 - **A table for two, please.** · שולחן לשניים, בבקשה. — _הפתיח למסעדה. תבנית: a table for ___._
-- **I'll have the pasta, please.** · אני אקח את הפסטה, בבקשה. — _התבנית הגדולה של המסעדה: I’ll have the ___ — מזמינים כל דבר בתפריט._
 - **A bottle of water, please.** · בקבוק מים, בבקשה.
+- **I'll have the pasta, please.** · אני אקח את הפסטה, בבקשה. — _התבנית הגדולה של המסעדה: I’ll have the ___ — מזמינים כל דבר בתפריט._
 - **The bill, please.** · החשבון, בבקשה.
-- **That was delicious!** · זה היה טעים מאוד! — _מחמאה קטנה שקונה חיוך גדול._
-- **No onions, please.** · בלי בצל, בבקשה. — _תבנית: No ___, please — לכל מה שאתה לא רוצה בצלחת._
 - **This place is beautiful.** · המקום הזה יפהפה. — _מחמאה למקום פותחת כל שיחה._
-- **I'm from Israel.** · אני מישראל. — _התבנית: I’m from ___ — התשובה ל-Where are you from._
 - **It's my first time here.** · זו הפעם הראשונה שלי כאן. — _פותח שיחה ומזמין המלצות._
-- **I like it a lot.** · אני מאוד אוהב.
 - **Can you recommend a place?** · אתה יכול להמליץ על מקום? — _מקומיים יודעים הכי טוב. תשאל._
 - **It was nice talking to you.** · היה נעים לדבר איתך.
-- **How about you?** · ואתה? — _להחזיר את השאלה — וכבר יש שיחה._
+- **Which platform?** · איזה רציף? — _שתי מילים שמונעות עלייה לרכבת הלא נכונה._
+- **That was delicious!** · זה היה טעים מאוד! — _מחמאה קטנה שקונה חיוך גדול._
 
-### Recovery tools reused
-`Can you repeat that?` · `Please speak slowly.`
-
-### Dialogue: `ns-transit` — happy path
+### Dialogue: `ns-station` — happy path
 - **🧑 Them:** “Hello! Where to?” · שלום! לאן?
 - **🫵 You:** “One ticket to the centre, please.” · כרטיס אחד למרכז, בבקשה.
 - **🧑 Them:** “Single or return?” · הלוך או הלוך-חזור?
@@ -1729,13 +1720,7 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🫵 You:** “Does this stop at the museum?” · זה עוצר במוזיאון?
 - **🧑 Them:** “Yes — it's three stops. I'll tell you when.” · כן — זה שלוש תחנות. אני אגיד לך מתי.
 
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “To this address, please.” → 🧑 “Hello! Where to?” · שלום! לאן?
-- ⚠︎ less useful: 🫵 “In cash.” → 🧑 “Single or return?” · הלוך או הלוך-חזור?
-- ⚠︎ less useful: 🫵 “Single, please.” → 🧑 “That's three euros. Cash or card?” · זה שלושה יורו. מזומן או כרטיס?
-- ⚠︎ less useful: 🫵 “Which platform?” → 🧑 “Platform two. It leaves every ten minutes.” · רציף שתיים. יוצא כל עשר דקות.
-
-### Dialogue: `ns-diner` — happy path
+### Dialogue: `ns-restaurant` — happy path
 - **🧑 Them:** “Good evening! A table for how many people?” · ערב טוב! שולחן לכמה אנשים?
 - **🫵 You:** “A table for two, please.” · שולחן לשניים, בבקשה.
 - **🧑 Them:** “Perfect, follow me. Here are your menus. Anything to drink?” · מצוין, בואו אחריי. הנה התפריטים. משהו לשתות?
@@ -1746,28 +1731,16 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🫵 You:** “Yes, that was delicious! The bill, please.” · כן, היה טעים מאוד! החשבון, בבקשה.
 - **🧑 Them:** “So glad you enjoyed it. Here you are — have a lovely evening!” · שמח שנהניתם. בבקשה — ערב נעים!
 
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “I'll have the pasta, please.” → 🧑 “Good evening! A table for how many people?” · ערב טוב! שולחן לכמה אנשים?
-- ⚠︎ less useful: 🫵 “The bill, please.” → 🧑 “Perfect, follow me. Here are your menus. Anything to drink?” · מצוין, בואו אחריי. הנה התפריטים. משהו לשתות?
-- ⚠︎ less useful: 🫵 “That was delicious!” → 🧑 “Are you ready to order?” · מוכנים להזמין?
-- ⚠︎ less useful: 🫵 “No onions, please.” → 🧑 “Is everything okay?” · הכל בסדר?
-
-### Dialogue: `ns-local` — happy path
+### Dialogue: `ns-conversation` — happy path
 - **🧑 Them:** “Hi! Beautiful view, isn't it?” · היי! נוף יפה, נכון?
 - **🫵 You:** “This place is beautiful.” · המקום הזה יפהפה.
 - **🧑 Them:** “It really is. Is this your first time here?” · באמת. זו הפעם הראשונה שלך כאן?
 - **🫵 You:** “Yes, it's my first time here.” · כן, זו הפעם הראשונה שלי כאן.
-- **🧑 Them:** “Welcome! You should try the old town.” · ברוך הבא! כדאי לך לנסות את העיר העתיקה.
+- **🧑 Them:** “Welcome! The old town is beautiful.” · ברוך הבא! העיר העתיקה יפהפייה.
 - **🫵 You:** “Can you recommend a place?” · אתה יכול להמליץ על מקום?
 - **🧑 Them:** “Of course — try 'Mama Rosa', in the old town. It's very good.” · בטח — תנסה את 'מאמא רוזה', בעיר העתיקה. מאוד טוב שם.
 - **🫵 You:** “Thank you! It was nice talking to you.” · תודה! היה נעים לדבר איתך.
 - **🧑 Them:** “You too! Enjoy the rest of your trip!” · גם אתה! תיהנה מהמשך הטיול!
-
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “I'm from Israel.” → 🧑 “Hi! Beautiful view, isn't it?” · היי! נוף יפה, נכון?
-- ⚠︎ less useful: 🫵 “I like it a lot.” → 🧑 “It really is. Is this your first time here?” · באמת. זו הפעם הראשונה שלך כאן?
-- ⚠︎ less useful: 🫵 “It was nice talking to you.” → 🧑 “Welcome! You should try the old town.” · ברוך הבא! כדאי לך לנסות את העיר העתיקה.
-- ⚠︎ less useful: 🫵 “How about you?” → 🧑 “Of course — try 'Mama Rosa', in the old town. It's very good.” · בטח — תנסה את 'מאמא רוזה', בעיר העתיקה. מאוד טוב שם.
 
 ### Review status
 - 🤖 AI-drafted (English + Hebrew) — **pending human / native-Hebrew review**

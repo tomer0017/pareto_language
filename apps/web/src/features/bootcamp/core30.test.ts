@@ -128,9 +128,13 @@ describe('the conversation-help toolkit is global — not a mission, and never o
     for (const tool of HELP_TOOLS) {
       expect(used.get(`phrase.recovery.${tool}`) ?? 0, tool).toBeGreaterThanOrEqual(1);
     }
-    // "Can you say that again?" and "Please speak slowly." are met again and again, not once.
-    expect(used.get('phrase.recovery.repeat')!).toBeGreaterThanOrEqual(8);
-    expect(used.get('phrase.recovery.slowly')!).toBeGreaterThanOrEqual(8);
+    // "Can you say that again?" and "Please speak slowly." are met again and again, not once. Mission 28 (No Subtitles)
+    // no longer offers them as lines to pick: its own recovery ladder does both — an unlimited replay of the same line,
+    // and the same line said slowly after a miss (mission28.test.ts) — so the lines recur in seven missions, not eight.
+    expect(used.get('phrase.recovery.repeat')!).toBeGreaterThanOrEqual(7);
+    expect(used.get('phrase.recovery.slowly')!).toBeGreaterThanOrEqual(7);
+    const ns = MISSIONS_BY_LANG.en![BOOTCAMP_PLAN.find((m) => m.id === 'no-subtitles')!.day]!.steps.find((s) => s.kind === 'noSubtitles');
+    expect(ns?.kind === 'noSubtitles' && ns.plan.subtitles).toBe(false);
   });
 
   it('asking for help is always a valid move — never marked wrong', () => {

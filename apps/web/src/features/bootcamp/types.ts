@@ -1,6 +1,7 @@
 import type { LocalizedText } from '@ready/content-schema';
 import type { CheckpointPlan } from './checkpoint.js';
 import type { CityPlan } from './cityCheckpoint.js';
+import type { NoSubtitlesPlan } from './noSubtitles.js';
 
 /**
  * Mission content model (Sprint 7 — Deep Moment System).
@@ -61,9 +62,6 @@ export interface BootcampDialogue {
   coaching?: boolean;
   /** A checkpoint scene: the other speaker's line is NOT translated before the learner answers. */
   cold?: boolean;
-  /** No Subtitles: the other speaker's line is not WRITTEN either before the learner answers — it is
-   *  only heard (a bubble that replays it). Always together with `cold`. */
-  audioOnly?: boolean;
 }
 
 /**
@@ -287,6 +285,10 @@ export type BootcampStep =
   /** Mission 24's CITY checkpoint (`cityCheckpoint.ts`): scan → quick fix of only the misses → the four
    *  scenes once → a transfer mix → a final fix of only what is unresolved → city ready, as one step. */
   | { kind: 'cityCheckpoint'; plan: CityPlan }
+  /** Mission 28's NO SUBTITLES performance (`noSubtitles.ts`): three heard scenes → a quick mix → a confidence
+   *  result, as one step. The other person is heard, never written (`plan.subtitles: false`); a miss is said again
+   *  slowly, a second one opens a rescue transcript of that one line. Nothing in it is teaching. */
+  | { kind: 'noSubtitles'; plan: NoSubtitlesPlan }
   | { kind: 'video'; mode: 'intro' | 'again' }   // plays the mission's video if one exists, else is skipped (intro = before, again = after)
   | { kind: 'summary' };
 

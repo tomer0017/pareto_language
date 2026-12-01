@@ -40,7 +40,7 @@ export const MISSION_INTRO: Record<string, LocalizedText> = {
   'lost-stolen-police': T('משהו נעלם. נסביר מה קרה.', 'Something is missing. We explain what happened.'),
   'pharmacy-health': T('מה כואב, ומה צריך.', 'What hurts, and what we need.'),
   'emergency': T('קצר וחשוב: איך מבקשים עזרה.', 'Short and important: how to ask for help.'),
-  'no-subtitles': T('אין מילה חדשה. רק מהר יותר.', 'Not one new word. Just faster.'),
+  'no-subtitles': T('מקשיבים — ועונים.', 'Listen and respond.'),
   'dress-rehearsal': T('ערב שלם, בטייק אחד.', 'A whole evening, in one take.'),
   'complete-day-abroad': T('זה היום. יום שלם, לבד.', 'This is the day. A whole day, alone.'),
 };

@@ -9,15 +9,16 @@ import { buildComprehensionContext, buildRespondContext } from '../../shared/ui/
 import { feedbackWrong } from '../../shared/ui/feedbackCue.js';
 import { success, tap } from '../../shared/ui/haptics.js';
 import { BOOTCAMP_PLAN, missionNumber, nextMission } from './plan.js';
-import { afterWatching, isAdaptiveCheckpoint, missionIcon, practiceReplay, missionJourney, missionPhases, phaseOfIndex, primaryDialogue, type JourneyStepId, type JourneyStepState } from './missionFlow.js';
+import { afterWatching, hidesConversation, isNoSubtitles, missionIcon, practiceReplay, missionJourney, missionPhases, phaseOfIndex, primaryDialogue, type JourneyStepId, type JourneyStepState } from './missionFlow.js';
 import { Learn } from './Learn.js';
 import { CompanionCoach, CompanionIntro, CompanionReaction } from '../companion/Companion.js';
 import { GAME_MOOD, coachFor } from '../companion/companionCoach.js';
 import { completeChime } from '../../shared/audio/sfx.js';
 import { missionVideo } from '../videos/missionVideo.js';
-import { NpcLine, NpcSpeech, YouLine, useNpc } from './ConvoScene.js';
+import { NpcLine, YouLine, useNpc } from './ConvoScene.js';
 import { CheckpointStep } from './CheckpointStep.js';
 import { CityCheckpointStep } from './CityCheckpointStep.js';
+import { NoSubtitlesStep } from './NoSubtitlesStep.js';
 import { CustomizeStep, MatchPairsStep, MiniMapStep, QuickReplyStep, SentenceBuilderStep, SwapStep, VisualMatchStep } from './PracticeSteps.js';
 import { isHelpToolId } from './practiceEngines.js';
 import { missionsFor, useBootcampStore } from './bootcampStore.js';
@@ -88,8 +89,10 @@ function MissionHub() {
   const day = bc.currentDay();
   if (!day) return null;
   const done = bc.completedDays.includes(day.day);
-  const convo = isAdaptiveCheckpoint(day) && !done ? null : primaryDialogue(day);
-  const video = missionVideo(useAppStore.getState().learningLang, day.day);
+  // The conversation is the answer sheet of a checkpoint and of No Subtitles: it is not offered before the pass — and
+  // for No Subtitles neither is its video.
+  const convo = hidesConversation(day) && !done ? null : primaryDialogue(day);
+  const video = isNoSubtitles(day) && !done ? undefined : missionVideo(useAppStore.getState().learningLang, day.day);
   const phases = missionPhases(day);
   const saved = done ? 0 : (bc.stepIndex[String(day.day)] ?? 0);
   const journey = missionJourney({ phases, canWatch: Boolean(video) || Boolean(convo), done, saved, watched });
@@ -231,8 +234,9 @@ function MissionPlayer() {
   if (!day) return null;
   const step = day.steps[bc.index];
   const itemsById = new Map(day.items.map((i) => [i.id, i]));
-  const convo = isAdaptiveCheckpoint(day) ? null : primaryDialogue(day);
-  const video = missionVideo(useAppStore.getState().learningLang, day.day);
+  const convo = hidesConversation(day) ? null : primaryDialogue(day);
+  // No Subtitles shows its video only as its own step, after the performance — never as a mid-mission replay.
+  const video = isNoSubtitles(day) && step?.kind !== 'video' ? undefined : missionVideo(useAppStore.getState().learningLang, day.day);
 
   const pop = (): void => {
     success();
@@ -318,6 +322,7 @@ function MissionPlayer() {
         {step.kind === 'sentenceBuilder' && <SentenceBuilderStep step={step} itemsById={itemsById} onDone={() => { pop(); advance(); }} />}
         {step.kind === 'checkpoint' && <CheckpointStep step={step} onDone={() => { pop(); advance(); }} />}
         {step.kind === 'cityCheckpoint' && <CityCheckpointStep step={step} onDone={() => { pop(); advance(); }} />}
+        {step.kind === 'noSubtitles' && <NoSubtitlesStep step={step} onDone={() => { pop(); advance(); }} />}
         {step.kind === 'receipt' && <ReceiptStep text={step.text} image={step.image} onNext={advance} />}
       </div>
     </div>
@@ -817,12 +822,9 @@ function DialogueStep({ dialogue, onDone }: { dialogue: BootcampDialogue; onDone
           <div className="fade-in" key={displayNpc.id}>
             {/* A scene transition ("Later…") is shown in the app language and never spoken. */}
             {displayNpc.cue && <p className="faint small convo-cue" dir="auto">{L(displayNpc.cue)}</p>}
-            {/* A cold (checkpoint) scene gives no translation before the learner answers; an
-                audio-only scene (No Subtitles) does not write the line either — it is only heard. */}
+            {/* A cold (checkpoint) scene gives no translation before the learner answers. */}
             <NpcLine npc={npc} gloss={dialogue.cold ? undefined : dialogueTr(displayNpc)}>
-              <NpcSpeech audioOnly={dialogue.audioOnly === true} onPlay={() => void speakL(displayNpc.en, displayNpc.fast ? 1.08 : displayNpc.slow ? 0.75 : 0.95)}>
-                {dialogue.cold ? displayNpc.en : <TappableText text={displayNpc.en} />}
-              </NpcSpeech>
+              {dialogue.cold ? displayNpc.en : <TappableText text={displayNpc.en} />}
             </NpcLine>
           </div>
         )}

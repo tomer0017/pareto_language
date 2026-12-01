@@ -1002,3 +1002,16 @@ EMERGENCY CALL board reveals each fact only once said. New senses: EN stay (visi
 stay); FR restez, reste, appelez. No first aid, no emergency number. Now a step-authored spec (`core/emergency.ts` +
 `practiceEmergency.ts`). 15 interactions, 47 taps by the model (measured: 47 clean, 49 with one miss). `practiceEmergency.ts`,
 `core/emergency.ts`, `mission27Coverage.ts`, `mission27.test.ts`.
+
+## Mission 28 — No Subtitles: a performance, heard not read (2026-12-01)
+
+🎧 one card → 🚉 GET AROUND (4) → 🍽️ EAT OUT (4) → 🌇 TALK TO SOMEONE (4) → 🎧 QUICK MIX (4) → ✅ YOU UNDERSTOOD REAL
+CONVERSATIONS. A performance, not a lesson: zero new production, no Prime card, no grammar, no deck, no separate No Help.
+A new step kind, `noSubtitles` (`noSubtitles.ts` engine, `NoSubtitlesStep.tsx`, content `core/noSubtitlesDay.ts`):
+`subtitles: false` — the other person is heard, never written or translated; replay is unlimited; a first miss says the
+same line slowly; a second opens a one-line rescue transcript that the next line closes. Every answer is a sentence of
+Missions 01–27; every answer-driving line has a verified-prior core (learnedBefore(lang, 28)); "how many people" is the
+one new wrapper. ONE canonical change: "You should try the old town." (should / debería / devriez never taught) → "Welcome!
+The old town is beautiful." Nothing in it becomes prior. 16 interactions, 21 clean taps measured (24 with the miss path).
+The dialogue `audioOnly` flag is retired. `noSubtitles.ts`, `NoSubtitlesStep.tsx`, `core/noSubtitlesDay.ts`,
+`mission28Coverage.ts`, `mission28.test.ts`.

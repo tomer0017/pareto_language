@@ -168,12 +168,12 @@ describe('the conversation is locked, and Mission 23 is in its place (1–5)', (
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Opinions, Feelings & Reactions');
   });
   /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
-  const M28_30 = { en: '20dac8de', es: 'ab8f2259', fr: 'df3746f5' }; // Missions 26–27 have their own passes since (mission26.test.ts, mission27.test.ts)
+  const M29_30 = { en: '145d6e11', es: '6304dcb9', fr: '01f7f8a4' }; // Missions 26–28 have their own passes since (mission26.test.ts … mission28.test.ts)
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]));
   // Re-pinned after the Mission 21 / 22 artwork commits (8277d92, bf14e7b) that followed this pass; the Mission 24 pass leaves it as it is.
   it('51. Missions 01–22 are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree)', () => { expect(raw(0, 22)).toEqual({ en: 'a49c24ae', es: '673fb48d', fr: '6ceb469a' }); });
-  it('52. Missions 28–30 (Missions 26–27 have their own passes since: mission26.test.ts, mission27.test.ts) are byte-for-byte unchanged (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the learner sentences the checkpoints reuse keep their id and wording (all four languages)', () => {
-    expect(raw(27)).toEqual(M28_30);
+  it('52. Missions 29–30 (Missions 26–28 have their own passes since: mission26.test.ts … mission28.test.ts) are byte-for-byte unchanged (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the learner sentences the checkpoints reuse keep their id and wording (all four languages)', () => {
+    expect(raw(28)).toEqual(M29_30);
     let reused = 0;
     for (const lang of LANGS) for (let n = 24; n <= 30; n++) for (const id of [...LEARNER, 'phrase.opin.of-course', 'phrase.opin.dont-like-it']) {
       const later = day(lang, n).items.find((i) => strip(i.id) === id);

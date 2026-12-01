@@ -2641,3 +2641,59 @@ exists, so the step is skipped; the unrelated local `en_26.mp4` / `es_26.mp4` / 
 from the release build. **Scope.** Missions 01–26 and 28–30 byte-identical (computed on the pre-pass tree and on this
 one); earlier tests' "later missions unchanged" pins now start at 28; practiceMastery.test.ts hands Mission 27 to
 mission27.test.ts.
+
+## Mission 28 — No Subtitles: a performance, heard not read — 2026-12-01
+
+**What.** Rebuilt as a PERFORMANCE mission, not a lesson: 🎧 one opening card ("Listen. Understand. Respond.") → 🚉
+GET AROUND (4) → 🍽️ EAT OUT (4) → 🌇 TALK TO SOMEONE (4) → 🎧 QUICK MIX (4) → ✅ YOU UNDERSTOOD REAL CONVERSATIONS. Zero
+new production, zero Prime cards, zero grammar / builder / deck, and no separate No Help — the conversations ARE the No
+Help. One new step kind, `noSubtitles` (engine `noSubtitles.ts` — pure, plain-JSON state; screen `NoSubtitlesStep.tsx`;
+content `core/noSubtitlesDay.ts`, moved out of `core/checkpoints.ts`); coverage `mission28Coverage.ts`; tests
+`mission28.test.ts` (63); manifest `docs/MISSION28_ASSET_MANIFEST.md` (artwork pending — Astra pass).
+
+**The mode (`subtitles: false`).** On the clean path the other person is a figure and a sound: the bubble is a replay
+button with a waveform and no words — no transcript, no Hebrew, no English gloss, no companion paraphrase (the companion
+says only "Listen and respond."), no accessible name that repeats the line. The line plays as its screen appears; the
+three answers (target language) are already there; answering speaks the learner's line, which cancels the line playing.
+
+**Recovery ladder (per line, derived from that line's misses — it cannot outlive it).** Replay: unlimited, same line,
+no state. 1st miss: the same line again, slowly (🐢) — still no text. 2nd miss: a one-line rescue transcript of THAT line
+(target language, no translation); the next line closes it, a scene change closes it, nothing turns subtitles on. From
+the 3rd miss each wrong pick is taken off, so a line always ends.
+
+**Strict prior audit (learnedBefore(lang, 28), EN / ES / FR).** Every learner answer is a sentence of Missions 01–27
+(same id); "I'll have the pasta, please." is never taught as one line but is transfer — "I'll have" (Mission 14) + "the
+pasta" (Mission 22). Every answer-driving line has a verified-prior core (Where to · Single or return · Cash or card ·
+Platform two · a table for · Anything to drink · ready to order · Is everything okay · Beautiful view · your first time
+here · the old town · try 'Mama Rosa'). The one new wrapper: "how many people" (EN many / people, ES cuántas / personas,
+FR personnes) around the verified "a table for" — the answer never depends on it; it is not learned afterwards.
+"Perfect, follow me. Here are your menus." and the closings are verified prior anyway.
+
+**ONE canonical change (should / debería / devriez — never taught in any language).** "Welcome! You should try the old
+town." / "¡Bienvenido! Debería visitar el casco antiguo." / "Bienvenue ! Vous devriez essayer la vieille ville." →
+"Welcome! The old town is beautiful." / "¡Bienvenido! El casco antiguo es precioso." / "Bienvenue ! La vieille ville est
+magnifique." (HE "ברוך הבא! העיר העתיקה יפהפייה.") — every word verified prior; it still leads to "Can you recommend a
+place?" and to Mama Rosa, in the old town. Every other line is the brief's, exactly.
+
+**Quick Mix (4, rewordings of verified words only).** 🚉 "That's ten euros. Card or cash?" → By card, please. · 🍽️ "And
+to drink?" → A bottle of water, please. · 🌇 "Hi! First time here?" → Yes, it's my first time here. · 🍽️ "Is everything
+okay with the pasta?" → Yes, that was delicious! The bill, please. No new food, drink, place or payment word.
+
+**Wrong options.** Every line has three options with three different intents (`NsIntent`): exactly one does what was
+asked; the other two are verified-prior lines from other moments ("Which platform?" after "Platform two" is the listening
+check). Lines that would also fit are never offered as wrong ("The bill, please." / "That was delicious!" alone after "Is
+everything okay?", "A bottle of water" after "ready to order?").
+
+**Nothing becomes prior.** No teaching encounter, no coverage concept registered: what is learned after Mission 28 equals
+what was learned before it (words and concepts, in every language). "Later…" is app-language copy on the "Is everything
+okay?" turn — shown, never spoken.
+
+**Budget.** 16 interactions (12 + 4); 21 clean taps (opening 1 · answers 16 · scene ends 3 · result 1; replay not
+counted), measured in Chrome (+1 hub start); 24 on the miss path (3 deliberate misses). Progress 🚉 → 🍽️ → 🌇 → 🎧 → ✅,
+never a number; the result names transport, restaurant and conversation understood — no score. **Video.** Standard
+resolver (`{lang}_28.mp4`), offered only after the performance (never in the hub before the pass, never mid-mission):
+none exists, so the step is skipped. The local `en_26.mp4` / `es_26.mp4` / `fr_26.mp4` stay untracked and out of the
+release. **Engine.** The old dialogue `audioOnly` flag (and `NpcSpeech`) are gone — no other mission ever used them;
+every other conversation renders exactly as before. **Scope.** Missions 01–27 and 29–30 byte-identical (computed on the
+pre-pass tree and on this one); earlier tests' "later missions unchanged" pins now cover 29–30; practiceMastery.test.ts
+hands Mission 28 to mission28.test.ts; core30's help-tool recurrence is 7 missions (Mission 28 recovers by its own ladder).

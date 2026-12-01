@@ -38,11 +38,10 @@ import { FIXING_PROBLEMS } from './fixingProblems.js';
 import { FUTURE_PLANS } from './futurePlans.js';
 import { OPINIONS } from './opinions.js';
 import { PAST_EVENTS } from './pastEvents.js';
-import { SMALL_TALK } from './smallTalk.js';
 
 /**
  * The integration missions of the Core 30 — Arrival Day (10), Everyday Day (18), City &
- * Conversation (24), No Subtitles (28), the Dress Rehearsal (29) and the finale, A Complete Day
+ * Conversation (24), the Dress Rehearsal (29) and the finale, A Complete Day
  * Abroad Alone (30). They are retrieval tests, not lessons: EVERY
  * learner line here is a sentence an earlier mission already taught (same id, same wording), in a
  * new combination and at a more natural pace. Only the NPC lines are new.
@@ -63,98 +62,7 @@ export { EVERYDAY_DAY } from './everydayDay.js';
 /** City & Conversation (Mission 24) is an adaptive city checkpoint of its own: see `cityDay.ts`. */
 export { CITY_CONVERSATION } from './cityDay.js';
 
-/**
- * No Subtitles — Mission 28. Nothing is taught, and nothing the other speaker says is WRITTEN before
- * the learner answers: every scene is `audio` (heard only — no transcript, no translation; a bubble
- * replays the line). The learner's own possible answers are still written, in the target language.
- *   - Zero new language: every word, in every language, was met in Missions 01–27 (a test enforces it).
- *   - Twelve real decisions across a station, a restaurant and a chat with a local — the line that
- *     fits against a real line from another moment.
- *   - Natural speed throughout. Asking to hear it again is offered on the two densest lines only.
- * After the answer the feedback card shows what was said, with its translation.
- */
-export const NO_SUBTITLES: MissionSpec = {
-  day: 27,
-  title: ['בלי כתוביות', 'No Subtitles'],
-  icon: '🎧',
-  numbered: true,
-  intro: [
-    ['אין כאן מילה חדשה. הקושי הוא שאתה רק שומע.', 'There is not one new word here. The difficulty is that you only hear it.'],
-    ['מה שאומרים לך לא כתוב על המסך — לא בשפה שאתה לומד ולא בתרגום. מקשיבים, ועונים.', 'What people say to you is not written on the screen — not in the language you are learning, and not in translation. You listen, and you answer.'],
-    ['שלוש סצנות קצרות בקצב רגיל: תחנה, מסעדה, שיחה. אפשר תמיד לשמוע שוב.', 'Three short scenes at normal speed: a station, a restaurant, a chat. You can always hear a line again.'],
-  ],
-  cta: ['להוריד את הכתוביות', 'Take the subtitles off'],
-  scenes: [
-    {
-      id: 'ns-transit',
-      audio: true,
-      receipt: ['תחנה, רק באוזניים: יעד, סוג כרטיס, תשלום ורציף.', 'A station, by ear alone: destination, ticket type, payment and platform.'],
-      lines: [
-        npc('Hello! Where to?', 'Bonjour ! Où allez-vous ?', '¡Hola! ¿A dónde va?', 'שלום! לאן?', 'fast'),
-        you(known('phrase.trans.one-ticket'), { wrong: [known('phrase.taxi.to-address')] }),
-        npc('Single or return?', 'Aller simple ou aller-retour ?', '¿Solo ida o ida y vuelta?', 'הלוך או הלוך-חזור?', 'fast'),
-        you(known('phrase.trans.single'), { wrong: [known('phrase.money.in-cash')] }),
-        npc("That's three euros. Cash or card?", 'Ça fait trois euros. Espèces ou carte ?', 'Son tres euros. ¿Efectivo o tarjeta?', 'זה שלושה יורו. מזומן או כרטיס?', 'fast'),
-        you(known('phrase.money.by-card'), { wrong: [known('phrase.trans.single')] }),
-        npc('Platform two. It leaves every ten minutes.', 'Quai numéro deux. Ça part toutes les dix minutes.', 'Andén número dos. Sale cada diez minutos.', 'רציף שתיים. יוצא כל עשר דקות.', 'fast'),
-        // The platform was just given: asking for it again shows the line was not caught.
-        you(known('phrase.trans.does-stop'), {
-          wrong: [known('phrase.trans.which-platform')],
-          rec: { tool: 'repeat', npc: ['Platform — two. Every — ten — minutes.', 'Quai — numéro deux. Toutes — les dix — minutes.', 'Andén — número dos. Cada — diez — minutos.', 'רציף — שתיים. כל — עשר — דקות.'] },
-        }),
-        npc("Yes — it's three stops. I'll tell you when.", 'Oui — c’est à trois arrêts. Je vous dirai quand.', 'Sí — son tres paradas. Le aviso cuándo.', 'כן — זה שלוש תחנות. אני אגיד לך מתי.', 'fast'),
-      ],
-    },
-    {
-      id: 'ns-diner',
-      audio: true,
-      receipt: ['מסעדה, רק באוזניים: שולחן, שתייה, הזמנה וחשבון.', 'A restaurant, by ear alone: table, drink, order and bill.'],
-      lines: [
-        npc('Good evening! A table for how many people?', 'Bonsoir ! Une table pour combien de personnes ?', '¡Buenas noches! ¿Una mesa para cuántas personas?', 'ערב טוב! שולחן לכמה אנשים?', 'fast'),
-        you(known('phrase.rest.table-two'), { wrong: [known('phrase.rest.ill-have')] }),
-        npc('Perfect, follow me. Here are your menus. Anything to drink?', 'Parfait, suivez-moi. Voici vos menus. Quelque chose à boire ?', 'Perfecto, sígame. Aquí tienen las cartas. ¿Algo de beber?', 'מצוין, בואו אחריי. הנה התפריטים. משהו לשתות?', 'fast'),
-        you(known('phrase.rest.water'), {
-          wrong: [known('phrase.rest.the-bill')],
-          rec: { tool: 'slowly', npc: ['Anything — to drink?', 'Quelque chose — à boire ?', '¿Algo — de beber?', 'משהו — לשתות?'] },
-        }),
-        npc('Are you ready to order?', 'Vous êtes prêts à commander ?', '¿Están listos para pedir?', 'מוכנים להזמין?', 'fast'),
-        you(known('phrase.rest.ill-have'), { wrong: [known('phrase.rest.delicious')] }),
-        // The jump in time is a scene transition, not something the waiter says: it is shown (in the
-        // app language) and never spoken, so it is not part of what the learner has to catch by ear.
-        { ...npc('Is everything okay?', 'Tout va bien ?', '¿Va todo bien?', 'הכל בסדר?', 'fast'), cue: ['מאוחר יותר…', 'Later…'] },
-        you(known('phrase.rest.the-bill'), {
-          say: ['Yes, that was delicious! The bill, please.', 'Oui, c’était délicieux ! L’addition, s’il vous plaît.', '¡Sí, estaba delicioso! La cuenta, por favor.', 'כן, היה טעים מאוד! החשבון, בבקשה.'],
-          wrong: [known('phrase.rest.no-onions')],
-        }),
-        npc('So glad you enjoyed it. Here you are — have a lovely evening!', 'Ravi que ça vous ait plu. Voici — passez une bonne soirée !', 'Me alegro de que les gustara. Aquí tienen — ¡que pasen buena noche!', 'שמח שנהניתם. בבקשה — ערב נעים!', 'fast'),
-      ],
-    },
-    {
-      id: 'ns-local',
-      audio: true,
-      receipt: ['שיחה עם מקומי, רק באוזניים: מחמאה, פעם ראשונה, המלצה ופרידה.', 'A chat with a local, by ear alone: a compliment, first time here, a recommendation and goodbye.'],
-      lines: [
-        npc("Hi! Beautiful view, isn't it?", 'Bonjour ! Belle vue, n’est-ce pas ?', '¡Hola! Bonita vista, ¿verdad?', 'היי! נוף יפה, נכון?', 'fast'),
-        you(itemOf(SMALL_TALK, 'phrase.talk.beautiful-place'), { wrong: [known('phrase.social.from-israel')] }),
-        npc('It really is. Is this your first time here?', 'C’est vrai. C’est votre première fois ici ?', 'Es verdad. ¿Es su primera vez aquí?', 'באמת. זו הפעם הראשונה שלך כאן?', 'fast'),
-        you(known('phrase.social.first-time'), {
-          say: ["Yes, it's my first time here.", 'Oui, c’est ma première fois ici.', 'Sí, es mi primera vez aquí.', 'כן, זו הפעם הראשונה שלי כאן.'],
-          wrong: [itemOf(SMALL_TALK, 'phrase.talk.i-like-it')],
-        }),
-        npc('Welcome! You should try the old town.', 'Bienvenue ! Vous devriez essayer la vieille ville.', '¡Bienvenido! Debería visitar el casco antiguo.', 'ברוך הבא! כדאי לך לנסות את העיר העתיקה.', 'fast'),
-        you(itemOf(SMALL_TALK, 'phrase.talk.recommend-place'), { wrong: [itemOf(SMALL_TALK, 'phrase.talk.nice-talking')] }),
-        npc("Of course — try 'Mama Rosa', in the old town. It's very good.", 'Bien sûr — essayez « Mama Rosa », dans la vieille ville. C’est très bon.', 'Claro — pruebe «Mama Rosa», en el casco antiguo. Es muy bueno.', "בטח — תנסה את 'מאמא רוזה', בעיר העתיקה. מאוד טוב שם.", 'fast'),
-        you(itemOf(SMALL_TALK, 'phrase.talk.nice-talking'), {
-          say: ['Thank you! It was nice talking to you.', 'Merci ! C’était sympa de discuter avec vous.', '¡Gracias! Ha sido un placer hablar con usted.', 'תודה! היה נעים לדבר איתך.'],
-          wrong: [itemOf(SMALL_TALK, 'phrase.talk.how-about-you')],
-        }),
-        npc('You too! Enjoy the rest of your trip!', 'Vous aussi ! Profitez bien du reste de votre voyage !', '¡Igualmente! ¡Que disfrute del resto del viaje!', 'גם אתה! תיהנה מהמשך הטיול!', 'fast'),
-      ],
-    },
-  ],
-  hear: [],
-  closing: ['שלוש סצנות בלי כתוביות ובלי תרגום — שמעת, הבנת וענית. וכשזה היה צפוף מדי, ביקשת לשמוע שוב.', 'Three scenes with no subtitles and no translation — you heard, understood and answered. And when a line was too dense, you asked to hear it again.'],
-};
+/** No Subtitles (Mission 28) is a performance mission of its own: see `noSubtitlesDay.ts`. */
 
 /**
  * Dress Rehearsal — Mission 29. One continuous evening: taxi → restaurant → the wrong dish →

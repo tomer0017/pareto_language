@@ -146,11 +146,11 @@ describe('the conversation is locked, and Mission 19 is in its place', () => {
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Public Transport');
   });
   /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
-  const M28_30 = { en: '20dac8de', es: 'ab8f2259', fr: 'df3746f5' }; // Missions 26–27 have their own passes since (mission26.test.ts, mission27.test.ts)
+  const M29_30 = { en: '145d6e11', es: '6304dcb9', fr: '01f7f8a4' }; // Missions 26–28 have their own passes since (mission26.test.ts … mission28.test.ts)
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(beforeMission17Artwork(beforeMission16Artwork(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))))]));
   it('Missions 01–18 are unchanged by this pass (normalizing only the later Mission 16 artwork) (the Mission 18 checkpoint included)', () => { expect(raw(0, 18)).toEqual({ en: '31ca8ea9', es: 'a73b81d5', fr: 'd029bf2e' }); });
-  it('Missions 28–30 (Missions 26–27 have their own passes since: mission26.test.ts, mission27.test.ts) are unchanged by this pass (normalizing only the later Mission 16 artwork; Missions 20–24 have their own passes since: mission20.test.ts … mission24.test.ts) — and the City checkpoint (Mission 24) reuses the four tools, same id and wording; the legacy "wrong way" line is no longer in it', () => {
-    expect(raw(27)).toEqual(M28_30);
+  it('Missions 29–30 (Missions 26–28 have their own passes since: mission26.test.ts … mission28.test.ts) are unchanged by this pass (normalizing only the later Mission 16 artwork; Missions 20–24 have their own passes since: mission20.test.ts … mission24.test.ts) — and the City checkpoint (Mission 24) reuses the four tools, same id and wording; the legacy "wrong way" line is no longer in it', () => {
+    expect(raw(28)).toEqual(M29_30);
     for (const lang of LANGS) for (const id of TOOLS) {
       const later = day(lang, 24).items.find((i) => strip(i.id) === id);
       expect(later?.text, `${lang} ${id}`).toBe(text(day(lang), `${lang}.${id}`));

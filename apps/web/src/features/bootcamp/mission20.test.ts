@@ -161,11 +161,11 @@ describe('the conversation is locked, and Mission 20 is in its place', () => {
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Past & Recent Events');
   });
   /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
-  const M28_30 = { en: '20dac8de', es: 'ab8f2259', fr: 'df3746f5' }; // Missions 26–27 have their own passes since (mission26.test.ts, mission27.test.ts)
+  const M29_30 = { en: '145d6e11', es: '6304dcb9', fr: '01f7f8a4' }; // Missions 26–28 have their own passes since (mission26.test.ts … mission28.test.ts)
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!)))]));
   it('40. Missions 01–19 are byte-for-byte unchanged by this pass', () => { expect(raw(0, 19)).toEqual({ en: '0d9746e5', es: '81799872', fr: '6a27eb52' }); });
-  it('Missions 28–30 (Missions 26–27 have their own passes since: mission26.test.ts, mission27.test.ts) are byte-for-byte unchanged (Missions 21–25 have their own passes since: mission21.test.ts … mission25.test.ts) — and Mission 24: the four sentences later missions reuse keep their id and wording (all four languages)', () => {
-    expect(raw(27)).toEqual(M28_30);
+  it('Missions 29–30 (Missions 26–28 have their own passes since: mission26.test.ts … mission28.test.ts) are byte-for-byte unchanged (Missions 21–25 have their own passes since: mission21.test.ts … mission25.test.ts) — and Mission 24: the four sentences later missions reuse keep their id and wording (all four languages)', () => {
+    expect(raw(28)).toEqual(M29_30);
     for (const lang of LANGS) for (const [n, id] of [[24, 'phrase.past.i-went'], [24, 'phrase.past.it-was-great'], [24, 'phrase.past.i-stayed'], [24, 'phrase.past.it-was-good'], [30, 'phrase.past.it-was-good']] as const) {
       const later = day(lang, n).items.find((i) => strip(i.id) === id)!;
       const here = day(lang).items.find((i) => strip(i.id) === id)!;

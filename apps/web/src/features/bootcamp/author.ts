@@ -81,9 +81,6 @@ export interface SceneSpec {
   id: string;
   /** No translation of the other speaker's lines before the learner answers. */
   cold?: boolean;
-  /** No Subtitles: the other speaker's lines are heard, never written, before the learner answers
-   *  (and not translated either — an audio scene is always cold). */
-  audio?: boolean;
   lines: SpecLine[];
   receipt: Copy;
   /** Checkpoints only: a cold ambush right after this scene. */
@@ -363,7 +360,7 @@ function buildDialogue(scene: SceneSpec, lang: MissionLang): BootcampDialogue {
     nodes.push({ id: repeat, who: 'npc', slow: true, next: again, ...spoken(line.rec.npc, lang) });
     nodes.push({ id: again, who: 'you', en: '', he: '', choices: direct });
   });
-  return { id: scene.id, start: ids[0]!, ...(scene.cold || scene.audio ? { cold: true } : {}), ...(scene.audio ? { audioOnly: true } : {}), nodes };
+  return { id: scene.id, start: ids[0]!, ...(scene.cold ? { cold: true } : {}), nodes };
 }
 
 /** A line the app speaks, with its glosses. */

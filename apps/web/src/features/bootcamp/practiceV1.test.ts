@@ -32,12 +32,13 @@ describe('scope: only the missions a practice pass was meant for changed', () =>
     expect(V1.map((m) => `${m.id}:${m.day}`)).toEqual(['introduce-myself:1', 'numbers-money:2', 'coffee-shop:3', 'everyday-core:30', 'directions:5']);
   });
 
-  it('the three missions that teach nothing (28–30) use no practice engine and no cold open — only conversations', () => {
-    for (const lang of LANGS) for (const m of BOOTCAMP_PLAN.slice(27)) {
+  it('the missions that teach nothing (28–30) use no practice engine and no cold open — 29–30 only conversations; 28 only its one No Subtitles performance (its own pass: mission28.test.ts)', () => {
+    for (const lang of LANGS) for (const m of BOOTCAMP_PLAN.slice(28)) {
       for (const s of MISSIONS_BY_LANG[lang]![m.day]!.steps) {
         expect(['talk', 'dialogue', 'receipt', 'summary'], `${lang} ${m.id}`).toContain(s.kind);
       }
     }
+    for (const lang of LANGS) expect(MISSIONS_BY_LANG[lang]![BOOTCAMP_PLAN[27]!.day]!.steps.map((s) => s.kind), lang).toEqual(['talk', 'noSubtitles', 'video', 'summary']);
   });
 });
 
