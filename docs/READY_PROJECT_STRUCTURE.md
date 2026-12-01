@@ -771,3 +771,14 @@ one new wrapper. ONE canonical change: "You should try the old town." (should / 
 The old town is beautiful." Nothing in it becomes prior. 16 interactions, 21 clean taps measured (24 with the miss path).
 The dialogue `audioOnly` flag is retired. `noSubtitles.ts`, `NoSubtitlesStep.tsx`, `core/noSubtitlesDay.ts`,
 `mission28Coverage.ts`, `mission28.test.ts`.
+
+## Mission 29 — Dress Rehearsal: one continuous evening (2026-12-01)
+
+🌙 one card → 🚕 RIDE (3) → 🍴 DINNER (4) → the meal (3) → 👛 PAY (3) → ✅ EVENING COMPLETE. A rehearsal, not a lesson: 13
+decisions, nothing taught, no No Help, no Quick Mix, no second final. One `rehearsal` step on the performance engine
+(`noSubtitles.ts`, `subtitles: true`): the line is written in the language being learned, never translated before the
+answer; a miss repeats it slowly, a second shows that line's meaning. The strict audit (learnedBefore(lang, 29)) needed NO
+canonical change: Keep the change (Mission 07) and the receipt question (Mission 03, FR "ticket") are verified prior in all
+three languages; new words only in context ("how many people", ES "ciudad", "patience"). The third stage stays a neutral
+🍽️ until the steak is served, then ⚠️; wrong options never tell what is still to come. 19 clean taps measured.
+`core/dressRehearsal.ts`, `mission29Coverage.ts`, `mission29.test.ts`.

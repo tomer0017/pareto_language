@@ -21,7 +21,8 @@ import type { SpokenLine } from './types.js';
  * data (`NoSubtitlesPlan`); this module only moves the state and says what is on screen and what is heard.
  */
 
-export type NsSceneId = 'station' | 'restaurant' | 'conversation';
+/** A scene of a performance: Mission 28's station · restaurant · conversation, Mission 29's ride · dinner · meal · pay. */
+export type NsSceneId = string;
 export type NsPhase = 'scenes' | 'mix' | 'result';
 export type NsBeat = 'ask' | 'said' | 'scene-end';
 
@@ -29,7 +30,9 @@ export type NsBeat = 'ask' | 'said' | 'scene-end';
 export type NsIntent =
   | 'destination' | 'ticket-type' | 'payment' | 'route' | 'platform'
   | 'table' | 'drink' | 'order' | 'praise' | 'finish' | 'bill'
-  | 'compliment' | 'first-time' | 'recommendation' | 'goodbye';
+  | 'compliment' | 'first-time' | 'recommendation' | 'goodbye'
+  // Mission 29 — the evening
+  | 'address' | 'stop' | 'done' | 'complaint' | 'what-ordered' | 'accept' | 'price' | 'yes' | 'origin';
 
 /** A line the learner may say (in the language being learned). */
 export interface NsOption { id: string; itemId: string; text: string; intent: NsIntent }
@@ -61,6 +64,9 @@ export interface NsScene {
   label: LocalizedText;
   /** The result row: "Transport understood". */
   understood: LocalizedText;
+  /** Shown in the progress strip INSTEAD of icon / label while the scene is still ahead — so a stage never announces
+   *  what is about to happen (Mission 29: a neutral 🍽️ meal until the wrong dish is served, then ⚠️). */
+  veil?: { icon: string; label: LocalizedText };
   art: NsArt;
   /** Whose figure speaks (an `npcFor` mission id; absent = a person). */
   cast?: string;
@@ -68,17 +74,23 @@ export interface NsScene {
   closing: SpokenLine;
 }
 
+/**
+ * A PERFORMANCE plan — the scenes, their decisions, an optional mix, the result. Two modes, explicit:
+ *   subtitles: false — No Subtitles (Mission 28): the other person is heard, never written; the rescue is the line.
+ *   subtitles: true  — the Dress Rehearsal (Mission 29): the line is written in the language being learned, never
+ *                      translated before the answer; the rescue (a second miss) is that one line's meaning.
+ */
 export interface NoSubtitlesPlan {
-  id: 'no-subtitles';
-  /** The mode, explicitly: no transcript and no translation of the other person on the clean path. */
-  subtitles: false;
+  id: 'no-subtitles' | 'full-evening';
+  /** The mode, explicitly: whether the other person's line is written (never translated) on the clean path. */
+  subtitles: boolean;
   scenes: NsScene[];
   /** The twelve scene decisions, in order (four per scene). */
   turns: NsTurn[];
-  /** The four Quick Mix rounds. */
+  /** The Quick Mix rounds (none in a rehearsal — its last scene is the final). */
   mix: NsTurn[];
-  mixArt: NsArt;
-  copy: Record<'mix' | 'mixStage' | 'slow' | 'rescue' | 'resultTitle' | 'resultBody', LocalizedText>;
+  mixArt?: NsArt;
+  copy: { mix?: LocalizedText; mixStage?: LocalizedText; slow: LocalizedText; rescue: LocalizedText; resultTitle: LocalizedText; resultBody: LocalizedText };
 }
 
 export interface NsAttempt { phase: 'scenes' | 'mix'; turn: string; correct: boolean; try: number }
@@ -145,7 +157,9 @@ export function proceed(plan: NoSubtitlesPlan, s: NsState): NsState {
     return next && next.scene === turn.scene ? fresh(s, { cursor: s.cursor + 1 }) : { ...s, beat: 'scene-end', misses: 0, struck: [] };
   }
   if (s.beat === 'scene-end') {
-    return s.cursor + 1 < plan.turns.length ? fresh(s, { cursor: s.cursor + 1 }) : fresh(s, { phase: 'mix', cursor: 0 });
+    if (s.cursor + 1 < plan.turns.length) return fresh(s, { cursor: s.cursor + 1 });
+    // The last scene ends: on to the Quick Mix — or, with none (a rehearsal: its last scene is the final), the result.
+    return fresh(s, { phase: plan.mix.length ? 'mix' : 'result', cursor: 0 });
   }
   return s;
 }
@@ -191,15 +205,19 @@ export function replayOf(screen: NsScreen): { text: string; rate: number } | nul
   return null;
 }
 
-/** 🚉 → 🍝 → 🌇 → 🎧 → ✅ — non-numeric: each stage is done, current or next. */
+/** 🚉 → 🍽️ → 🌇 → 🎧 → ✅ — non-numeric: each stage is done, current or next, with what it shows (a veiled scene shows
+ *  its veil until it is reached). A plan with no mix has no mix stage. */
 export type NsStage = NsSceneId | 'mix' | 'result';
-export function nsProgress(plan: NoSubtitlesPlan, s: NsState): { id: NsStage; state: 'done' | 'current' | 'next' }[] {
-  const stages: NsStage[] = [...plan.scenes.map((x) => x.id), 'mix', 'result'];
+export function nsProgress(plan: NoSubtitlesPlan, s: NsState): { id: NsStage; state: 'done' | 'current' | 'next'; icon: string; label?: LocalizedText }[] {
+  const stages: NsStage[] = [...plan.scenes.map((x) => x.id), ...(plan.mix.length ? ['mix'] : []), 'result'];
   const now: NsStage = s.phase === 'result' ? 'result' : s.phase === 'mix' ? 'mix' : currentTurn(plan, s)!.scene;
   const at = stages.indexOf(now);
   return stages.map((id, i) => {
     // A scene whose closing line is on screen is already complete.
     const done = i < at || (i === at && s.beat === 'scene-end') || (id === 'result' && s.phase === 'result');
-    return { id, state: done ? 'done' : i === at ? 'current' : 'next' };
+    const state = done ? 'done' : i === at ? 'current' : 'next';
+    const sc = plan.scenes.find((x) => x.id === id);
+    const look = sc ? (state === 'next' && sc.veil ? sc.veil : { icon: sc.icon, label: sc.label }) : id === 'mix' ? { icon: '🎧', label: plan.copy.mixStage } : { icon: '✅' };
+    return { id, state, icon: look.icon, ...(look.label ? { label: look.label } : {}) };
   });
 }

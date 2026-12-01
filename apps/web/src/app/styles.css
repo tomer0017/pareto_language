@@ -1901,6 +1901,8 @@ div.jstep { box-shadow: none; border-color: var(--line); }
 img.ns-scene-art { width: min(100%, 320px); height: auto; border-radius: var(--r-md); }
 .ns-speaker { align-items: center; }
 .ns-voice { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+.ns-voice { min-width: 0; }
+.ns-line { margin: 0 0 4px; font-size: 1.08rem; font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
 .audio-bubble.is-still { opacity: .55; pointer-events: none; }
 .ns-rescue { width: 100%; padding: 10px 12px; border-inline-start: 3px solid var(--warn, #c1a56a); border-radius: 10px; background: var(--warn-soft); text-align: start; }
 .ns-rescue-label { display: block; font-size: .78rem; font-weight: 800; color: var(--ink-dim); }

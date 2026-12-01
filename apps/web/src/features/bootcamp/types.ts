@@ -289,6 +289,9 @@ export type BootcampStep =
    *  result, as one step. The other person is heard, never written (`plan.subtitles: false`); a miss is said again
    *  slowly, a second one opens a rescue transcript of that one line. Nothing in it is teaching. */
   | { kind: 'noSubtitles'; plan: NoSubtitlesPlan }
+  /** Mission 29's DRESS REHEARSAL — one continuous evening on the same performance engine (`noSubtitles.ts`), with the
+   *  line WRITTEN (`plan.subtitles: true`, never translated before the answer): four scenes → evening complete. */
+  | { kind: 'rehearsal'; plan: NoSubtitlesPlan }
   | { kind: 'video'; mode: 'intro' | 'again' }   // plays the mission's video if one exists, else is skipped (intro = before, again = after)
   | { kind: 'summary' };
 

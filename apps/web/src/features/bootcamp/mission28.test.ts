@@ -9,7 +9,7 @@ import { coachFor } from '../companion/companionCoach.js';
 import { cinematicTranscript } from './exportDialogue.js';
 import { hasChunk, plain, type CoverageLang } from './mission01Coverage.js';
 import { M28_CONCEPTS, type M28Class } from './mission28Coverage.js';
-import { hidesConversation, isAdaptiveCheckpoint, isNoSubtitles, missionPhases, practiceReplay } from './missionFlow.js';
+import { hidesConversation, isAdaptiveCheckpoint, isNoSubtitles, isPerformance, missionPhases, practiceReplay } from './missionFlow.js';
 import { BOOTCAMP_PLAN, missionNumber } from './plan.js';
 import { MISSION_CONCEPTS, learnedBefore, missionContent, missionWalk, senseWords, teachingEncounters } from './priorLearning.js';
 import { MISSIONS_BY_LANG } from './registry.js';
@@ -667,7 +667,7 @@ describe('ART, VIDEO and SCOPE (54, 75–80, 83)', () => {
     const ANSWER_DATA = ['🍝', '💶', '💵', '💳', '🪙', '💧', '🚰', '🧾', '🏛️', '🏰', '2️⃣', '3️⃣', '🔟', '🕙', '⏱️', '🍷', '🥤', '🍽️🍝'];
     for (const lang of LANGS) {
       const p = planOf(lang);
-      for (const a of [...p.scenes.map((s) => s.art), p.mixArt]) { expect(ANSWER_DATA, lang).not.toContain(a.emoji); expect(a.image, lang).toBeUndefined(); }
+      for (const a of [...p.scenes.map((s) => s.art), p.mixArt!]) { expect(ANSWER_DATA, lang).not.toContain(a.emoji); expect(a.image, lang).toBeUndefined(); }
       expect(p.scenes.map((s) => s.icon)).not.toContain('🍝');
     }
     expect(manifest()).toContain('Art supplies CONTEXT, never ANSWER DATA.');
@@ -694,15 +694,17 @@ describe('ART, VIDEO and SCOPE (54, 75–80, 83)', () => {
       for (let i = 0; i < d.steps.length; i++) expect(practiceReplay({ hasVideo: false, hasConversation: false, stepKind: d.steps[i]!.kind, index: i }), lang).toBeNull();
     }
     const player = readFileSync(fileURLToPath(new URL('./Bootcamp.tsx', import.meta.url)), 'utf8');
-    expect(player).toContain('const video = isNoSubtitles(day) && !done ? undefined : missionVideo(');
-    expect(player).toContain("const video = isNoSubtitles(day) && step?.kind !== 'video' ? undefined : missionVideo(");
+    // (The gate covers every performance since the Mission 29 pass — `isPerformance`: No Subtitles and the Dress Rehearsal.)
+    expect(isPerformance(day('en'))).toBe(true);
+    expect(player).toContain('const video = isPerformance(day) && !done ? undefined : missionVideo(');
+    expect(player).toContain("const video = isPerformance(day) && step?.kind !== 'video' ? undefined : missionVideo(");
     expect(player).toContain('const convo = hidesConversation(day) && !done ? null : primaryDialogue(day);');
   });
   it('75. Missions 01–27 are byte-for-byte unchanged (the same value computed on the pre-pass tree)', () => {
     expect(raw(0, 27)).toEqual({ en: 'ccd57f87', es: '847036f8', fr: '07c08c44' });
   });
-  it('76. Missions 29–30 are byte-for-byte unchanged (the same value computed on the pre-pass tree)', () => {
-    expect(raw(28)).toEqual({ en: '145d6e11', es: '6304dcb9', fr: '01f7f8a4' });
+  it('76. Mission 30 is byte-for-byte unchanged (the same value computed on the pre-pass tree; Mission 29 has its own pass since: mission29.test.ts)', () => {
+    expect(raw(29)).toEqual({ en: '823e6779', es: '42f20625', fr: '94bac6be' });
   });
   it('77. the unrelated {lang}_26.mp4 files are NOT in the repository (untracked, never committed), and no Mission 28 video is either', () => {
     const root = fileURLToPath(new URL('../../../../../', import.meta.url));

@@ -32,8 +32,8 @@ describe('missionPhases — where learning ends and practice begins', () => {
           expect(p.practiceStart, at).toBe(p.learnStart); // no separate Learn entry
         }
         // Every mission still reaches a dialogue during practice (an adaptive checkpoint — and Mission 28's No Subtitles
-        // performance — runs its scenes inside its own step).
-        expect(day.steps.slice(p.practiceStart).some((s) => s.kind === 'dialogue' || s.kind === 'checkpoint' || s.kind === 'cityCheckpoint' || s.kind === 'noSubtitles'), at).toBe(true);
+        // and Mission 29's Dress Rehearsal performances — runs its scenes inside its own step).
+        expect(day.steps.slice(p.practiceStart).some((s) => s.kind === 'dialogue' || s.kind === 'checkpoint' || s.kind === 'cityCheckpoint' || s.kind === 'noSubtitles' || s.kind === 'rehearsal'), at).toBe(true);
       }
     });
   }

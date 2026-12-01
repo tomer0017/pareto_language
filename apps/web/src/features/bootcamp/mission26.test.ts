@@ -187,8 +187,8 @@ describe('the dialogue is locked, and Mission 26 is in its place (1–8, 71–72
   it('71. Missions 01–25 are byte-for-byte unchanged by this pass (the same value computed on the pre-pass tree)', () => {
     expect(raw(0, 25)).toEqual({ en: '442b6e57', es: 'cc7410e8', fr: '784e14a6' });
   });
-  it('72. Missions 29–30 are byte-for-byte unchanged by this pass (Missions 27–28 have their own passes since: mission27.test.ts, mission28.test.ts) — none of Missions 27–30 uses a Mission 26 sentence', () => {
-    expect(raw(28)).toEqual({ en: '145d6e11', es: '6304dcb9', fr: '01f7f8a4' }); // Mission 28 left out: its own pass since (mission28.test.ts). // Mission 27 left out: its own pass since (mission27.test.ts).
+  it('72. Mission 30 is byte-for-byte unchanged by this pass (Missions 27–29 have their own passes since: mission27.test.ts … mission29.test.ts) — none of Missions 27–30 uses a Mission 26 sentence', () => {
+    expect(raw(29)).toEqual({ en: '823e6779', es: '42f20625', fr: '94bac6be' }); // Mission 29 left out: its own pass since (mission29.test.ts). // Mission 28 left out: its own pass since (mission28.test.ts). // Mission 27 left out: its own pass since (mission27.test.ts).
     for (const lang of LANGS) for (let n = 27; n <= 30; n++) expect(JSON.stringify(day(lang, n)), `${lang} M${n}`).not.toMatch(/phrase\.pharm\.|reply\.pharm\./);
   });
   it('77. no language is simplified by changing the meaning: every Spanish and French line carries the English line as its gloss, and the same Hebrew', () => {

@@ -2697,3 +2697,46 @@ release. **Engine.** The old dialogue `audioOnly` flag (and `NpcSpeech`) are gon
 every other conversation renders exactly as before. **Scope.** Missions 01–27 and 29–30 byte-identical (computed on the
 pre-pass tree and on this one); earlier tests' "later missions unchanged" pins now cover 29–30; practiceMastery.test.ts
 hands Mission 28 to mission28.test.ts; core30's help-tool recurrence is 7 missions (Mission 28 recovers by its own ladder).
+
+## Mission 29 — Dress Rehearsal: one continuous evening — 2026-12-01
+
+**What.** Rebuilt as ONE continuous evening, not four lessons: 🌙 one opening card ("Handle the evening on your own.") →
+🚕 RIDE (3) → 🍴 DINNER (4) → the meal (3) → 👛 PAY (3) → ✅ EVENING COMPLETE. Thirteen decisions; nothing taught before
+the learner acts (no card, deck, grammar or builder), no separate No Help, no Quick Mix, no second final — the payment is
+the final. One `rehearsal` step on the performance engine of Mission 28 (`noSubtitles.ts`) with `subtitles: true`: the
+other person's line is WRITTEN in the language being learned and never translated before the answer (not audio-only —
+Mission 29 is not Mission 28). Content `core/dressRehearsal.ts` (moved out of `core/checkpoints.ts`); coverage
+`mission29Coverage.ts`; tests `mission29.test.ts` (65); manifest `docs/MISSION29_ASSET_MANIFEST.md` (Astra pass).
+
+**Strict prior audit (learnedBefore(lang, 29), EN / ES / FR) — NO canonical change needed.** Every learner line is a
+sentence of Missions 01–28 learned whole, or every part of it learned: "Stop here, please. Keep the change." (two chunks),
+"I'll have the pasta, please." ("I'll have" + "the pasta"), "No problem, thank you." ("No problem" + "thank you").
+**Keep the change** — a covered Mission 07 chunk in all three languages, used as is. **The receipt** — "Would you like
+the receipt?" / "¿Quiere el recibo?" / "Vous voulez le ticket ?" is a covered Mission 03 chunk in all three (FR "ticket"
+is taught as the receipt; a transport ticket is "billet"): kept, not taught. Every answer-driving line has a verified
+core (Where to · First time · Is here okay · a table for · ready to order · Anything to drink · Anything else · one steak ·
+What did you order · I'll bring the right one · Is everything okay · Cash or card · the receipt). New words appear only in
+context the answer never depends on: "how many people" (all three), ES "ciudad" ("su primera vez" decides — the known
+Spanish gap stays a wrapper, not taught), "patience / paciencia" (a moment's last line).
+
+**The one surprise is never announced.** The progress strip is 🚕 → 🍴 → 🍽️ → 👛: the third stage is a neutral 🍽️ "Meal"
+until the steak is served, then ⚠️ "Problem". No picture shows the dish; the opening card names no scene and no problem.
+No fact comes before its moment — wrong options are lines the evening already used, or verified-prior lines carrying no
+evening fact ("I'm from Israel.", "Yes, please.", "That was delicious!", "How much is it?") — never "A table for two"
+in the taxi or "By card" before the bill. Lines that would also work are never offered as wrong ("I ordered the pasta."
+when the steak arrives, "A bottle of water" after "Anything else?", "That's all, thanks." for the receipt); two options
+where a third would be fake.
+
+**Continuity and recovery.** Each moment ends on its own last line with one light Continue — no scene intro, no
+explanation; "Later…" is shown on the payment's first turn, never spoken. A miss: the same line again, slowly; a second
+miss: that one line's meaning (app language), closed by the next line; from the third, wrong picks are taken off. The
+evening adds nothing to what Mission 30 may assume (words and concepts identical before and after). **Result.** ✅ EVENING
+COMPLETE — the ride, dinner, a problem (sorted), payment ✓; no score.
+
+**Budget.** 13 decisions; 19 clean taps (opening 1 · answers 13 · moment ends 4 · result 1), measured in Chrome (+1 hub
+start). **Video.** Standard resolver (`{lang}_29.mp4`), offered only after the evening — never in the hub before the pass,
+never mid-mission; none exists, so the step is skipped. The local `_26.mp4` files stay untracked and out of the release.
+**Engine.** The performance engine gained an explicit written mode, optional mix, stage veils, and a fix: a plan with no
+mix ends on its result. **Scope.** Missions 01–28 and 30 byte-identical (pre-pass tree and this one); earlier tests' "later
+missions unchanged" pins now cover Mission 30; practiceMastery hands Mission 29 to mission29.test.ts; core30's help-tool
+recurrence is 6 missions (Missions 28–29 recover by their own ladder).

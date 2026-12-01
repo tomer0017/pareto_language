@@ -9,7 +9,7 @@ import { buildComprehensionContext, buildRespondContext } from '../../shared/ui/
 import { feedbackWrong } from '../../shared/ui/feedbackCue.js';
 import { success, tap } from '../../shared/ui/haptics.js';
 import { BOOTCAMP_PLAN, missionNumber, nextMission } from './plan.js';
-import { afterWatching, hidesConversation, isNoSubtitles, missionIcon, practiceReplay, missionJourney, missionPhases, phaseOfIndex, primaryDialogue, type JourneyStepId, type JourneyStepState } from './missionFlow.js';
+import { afterWatching, hidesConversation, isPerformance, missionIcon, practiceReplay, missionJourney, missionPhases, phaseOfIndex, primaryDialogue, type JourneyStepId, type JourneyStepState } from './missionFlow.js';
 import { Learn } from './Learn.js';
 import { CompanionCoach, CompanionIntro, CompanionReaction } from '../companion/Companion.js';
 import { GAME_MOOD, coachFor } from '../companion/companionCoach.js';
@@ -89,10 +89,10 @@ function MissionHub() {
   const day = bc.currentDay();
   if (!day) return null;
   const done = bc.completedDays.includes(day.day);
-  // The conversation is the answer sheet of a checkpoint and of No Subtitles: it is not offered before the pass — and
-  // for No Subtitles neither is its video.
+  // The conversation is the answer sheet of a checkpoint and of a performance (No Subtitles, the Dress Rehearsal): it is
+  // not offered before the pass — and for a performance neither is its video.
   const convo = hidesConversation(day) && !done ? null : primaryDialogue(day);
-  const video = isNoSubtitles(day) && !done ? undefined : missionVideo(useAppStore.getState().learningLang, day.day);
+  const video = isPerformance(day) && !done ? undefined : missionVideo(useAppStore.getState().learningLang, day.day);
   const phases = missionPhases(day);
   const saved = done ? 0 : (bc.stepIndex[String(day.day)] ?? 0);
   const journey = missionJourney({ phases, canWatch: Boolean(video) || Boolean(convo), done, saved, watched });
@@ -235,8 +235,8 @@ function MissionPlayer() {
   const step = day.steps[bc.index];
   const itemsById = new Map(day.items.map((i) => [i.id, i]));
   const convo = hidesConversation(day) ? null : primaryDialogue(day);
-  // No Subtitles shows its video only as its own step, after the performance — never as a mid-mission replay.
-  const video = isNoSubtitles(day) && step?.kind !== 'video' ? undefined : missionVideo(useAppStore.getState().learningLang, day.day);
+  // A performance (No Subtitles, the Dress Rehearsal) shows its video only as its own step, after it — never mid-mission.
+  const video = isPerformance(day) && step?.kind !== 'video' ? undefined : missionVideo(useAppStore.getState().learningLang, day.day);
 
   const pop = (): void => {
     success();
@@ -323,6 +323,7 @@ function MissionPlayer() {
         {step.kind === 'checkpoint' && <CheckpointStep step={step} onDone={() => { pop(); advance(); }} />}
         {step.kind === 'cityCheckpoint' && <CityCheckpointStep step={step} onDone={() => { pop(); advance(); }} />}
         {step.kind === 'noSubtitles' && <NoSubtitlesStep step={step} onDone={() => { pop(); advance(); }} />}
+        {step.kind === 'rehearsal' && <NoSubtitlesStep step={step} onDone={() => { pop(); advance(); }} />}
         {step.kind === 'receipt' && <ReceiptStep text={step.text} image={step.image} onNext={advance} />}
       </div>
     </div>

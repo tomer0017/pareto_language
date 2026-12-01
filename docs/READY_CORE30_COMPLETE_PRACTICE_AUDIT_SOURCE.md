@@ -59,8 +59,8 @@ Not present in the runtime (so not exported): free sentence construction, typing
 Not a mission. Eight phrases shared by all missions; a mission bundles the ones it uses. Selecting one in a dialogue is always accepted.
 
 - `phrase.recovery.dont-understand` — EN "Sorry, I don't understand." · FR "Désolé, je ne comprends pas." · ES "Perdón, no entiendo." · HE "סליחה, אני לא מבין." — help tool — bundled in missions: 14
-- `phrase.recovery.repeat` — EN "Can you repeat that?" · FR "Vous pouvez répéter ?" · ES "¿Puede repetir, por favor?" · HE "אפשר לחזור על זה?" — help tool — bundled in missions: 01, 03, 05, 06, 08, 14, 29, 30
-- `phrase.recovery.slowly` — EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · HE "דבר לאט, בבקשה." — help tool — bundled in missions: 01, 02, 03, 04, 06, 07, 09, 14, 29, 30
+- `phrase.recovery.repeat` — EN "Can you repeat that?" · FR "Vous pouvez répéter ?" · ES "¿Puede repetir, por favor?" · HE "אפשר לחזור על זה?" — help tool — bundled in missions: 01, 03, 05, 06, 08, 14, 30
+- `phrase.recovery.slowly` — EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · HE "דבר לאט, בבקשה." — help tool — bundled in missions: 01, 02, 03, 04, 06, 07, 09, 14, 30
 - `phrase.recovery.show-me` — EN "Can you show me?" · FR "Vous pouvez me montrer ?" · ES "¿Me lo puede mostrar?" · HE "אתה יכול להראות לי?" — help tool — bundled in missions: 04, 07
 - `phrase.recovery.one-moment` — EN "One moment, please." · FR "Un instant, s’il vous plaît." · ES "Un momento, por favor." · HE "רגע אחד, בבקשה." — help tool — bundled in missions: 02, 03, 06, 08, 14
 - `phrase.recovery.what-mean` — EN "What does that mean?" · FR "Qu’est-ce que ça veut dire ?" · ES "¿Qué significa eso?" · HE "מה זה אומר?" — help tool — bundled in missions: 25
@@ -190,7 +190,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Soy de Israel.
 - Role: learner production
 - Tip / pattern note: "Template: I’m from ___ — the answer to “Where are you from”." / "התבנית: I’m from ___ — התשובה ל-Where are you from."
-- Used in missions: 01, 11, 30
+- Used in missions: 01, 11, 29, 30
 - Exercised here as: key sentence (step 5); match-pairs answer tile (step 10, pair 2); sentence-builder target (step 13, round 2); quick-reply response (step 14, round 1, wrong option); quick-reply response (step 14, round 2, accepted); quick-reply response (step 14, round 3, wrong option); sentence review (step 17); quick-reply response (step 18, round 1, wrong option); quick-reply response (step 18, round 2, accepted); quick-reply response (step 18, round 3, wrong option); dialogue choice meeting-host/c2 (accepted); dialogue choice meeting-host/c2b (accepted)
 
 ### Sentence: `phrase.social.first-time`
@@ -300,7 +300,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 30
 - Exercised here as: sentence review (step 17); cold-open correct option (step 20); dialogue choice meeting-host/c1 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -311,7 +311,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 30
 - Exercised here as: dialogue choice meeting-host/c3 (accepted)
 
 ## Expected replies / listening items
@@ -1271,7 +1271,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 30
 - Exercised here as: sentence review (step 17); dialogue choice market-stall/c2 (accepted)
 
 ### Sentence: `phrase.recovery.one-moment`
@@ -2525,7 +2525,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 30
 - Exercised here as: sentence review (step 20); dialogue choice breakfast-order/c2 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -2536,7 +2536,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 30
 - Exercised here as: dialogue choice breakfast-order/c6 (accepted)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -3956,7 +3956,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 30
 - Exercised here as: dialogue choice coffee-with-a-friend/c4 (accepted)
 
 ## Expected replies / listening items
@@ -5122,7 +5122,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 30
 - Exercised here as: dialogue choice lost-in-town/c1 (accepted)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -5998,7 +5998,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Dos semanas.
 - Role: learner production
 - Tip / pattern note: "Template: For + duration. For three days / For a week." / "התבנית: For + משך זמן. For three days / For a week."
-- Used in missions: 06, 10, 29, 30
+- Used in missions: 06, 10, 30
 - Exercised here as: visual-match audio (step 12, round 2); match-pairs answer tile (step 22, pair 2); quick-reply response (step 24, round 1, wrong option); quick-reply response (step 24, round 2, wrong option); quick-reply response (step 24, round 3, accepted); quick-reply response (step 24, round 4, wrong option); quick-reply response (step 28, round 3, accepted); quick-reply response (step 28, round 4, wrong option); quick-reply response (step 28, round 5, wrong option); dialogue choice border-control/c3 (accepted); dialogue choice border-control/c3b (accepted)
 
 ### Sentence: `phrase.border.staying-hotel`
@@ -6086,7 +6086,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 30
 - Exercised here as: dialogue choice border-control/c2 (accepted)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -6097,7 +6097,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 30
 - Exercised here as: dialogue choice border-control/c4 (accepted)
 
 ### Sentence: `phrase.recovery.one-moment`
@@ -7207,7 +7207,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Quédese con el cambio.
 - Role: learner production
 - Tip / pattern note: none
-- Used in missions: 07, 29
+- Used in missions: 07
 - Exercised here as: visual-match audio (step 24, round 1); quick-reply response (step 28, round 1, wrong option); quick-reply response (step 29, round 1, wrong option); quick-reply response (step 30, round 2, accepted); quick-reply response (step 34, round 1, wrong option); quick-reply response (step 34, round 3, wrong option); quick-reply response (step 38, round 1, wrong option); quick-reply response (step 41, round 1, accepted)
 
 ### Sentence: `phrase.taxi.speak-slowly`
@@ -7339,7 +7339,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 30
 - Exercised here as: dialogue choice taxi-ride/c3 (accepted)
 
 ### Sentence: `phrase.recovery.show-me`
@@ -8417,7 +8417,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 30
 - Exercised here as: dialogue choice hotel-checkin/c1 (accepted)
 
 ### Sentence: `phrase.recovery.one-moment`
@@ -9387,7 +9387,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 30
 - Exercised here as: dialogue choice clothing-shop/c2 (accepted)
 
 ## Expected replies / listening items
@@ -10172,7 +10172,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Dos semanas.
 - Role: learner production
 - Tip / pattern note: "Template: For + duration. For three days / For a week." / "התבנית: For + משך זמן. For three days / For a week."
-- Used in missions: 06, 10, 29, 30
+- Used in missions: 06, 10, 30
 - Exercised here as: dialogue choice cold-border/c6 (accepted)
 
 ### Sentence: `phrase.border.staying-hotel`
@@ -10718,7 +10718,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Soy de Israel.
 - Role: learner production
 - Tip / pattern note: "Template: I’m from ___ — the answer to “Where are you from”." / "התבנית: I’m from ___ — התשובה ל-Where are you from."
-- Used in missions: 01, 11, 30
+- Used in missions: 01, 11, 29, 30
 - Exercised here as: quick-reply response (step 3, round 1, wrong option); quick-reply response (step 5, round 1, wrong option); quick-reply response (step 28, round 1, wrong option); quick-reply response (step 28, round 4, wrong option); quick-reply response (step 33, round 1, wrong option); dialogue choice small-talk/c2 (WRONG option)
 
 ### Sentence: `phrase.talk.how-about-you`
@@ -14288,7 +14288,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 30
 - Exercised here as: nothing (listed only)
 
 ### Sentence: `phrase.recovery.slowly`
@@ -14299,7 +14299,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 30
 - Exercised here as: nothing (listed only)
 
 ### Sentence: `phrase.recovery.thank-you`
@@ -21273,7 +21273,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Lo puede arreglar?
 - Role: learner production
 - Tip / pattern note: none
-- Used in missions: 22, 24, 29
+- Used in missions: 22, 24
 - Exercised here as: quick-reply response (step 7, round 2, accepted); quick-reply response (step 14, round 4, accepted); quick-reply response (step 16, round 4, accepted); dialogue choice room-problem/c6 (accepted); dialogue choice room-problem/c10 (WRONG option)
 
 ### Sentence: `phrase.hotelreq.room-noisy`
@@ -23283,7 +23283,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Lo puede arreglar?
 - Role: learner production
 - Tip / pattern note: none
-- Used in missions: 22, 24, 29
+- Used in missions: 22, 24
 - Exercised here as: nothing (listed only)
 
 ### Sentence: `phrase.past.i-stayed`
@@ -26636,9 +26636,9 @@ Learner sentences taught beside the dialogue (not a line in any scene):
 - Registry key/day: 28
 - Checkpoint: no
 - Phase: 5 — Mastery / שליטה 🎖️
-- Source runtime file(s): `apps/web/src/features/bootcamp/core/checkpoints.ts (DRESS_REHEARSAL)` — one multilingual spec, built per language by `apps/web/src/features/bootcamp/author.ts`
+- Source runtime file(s): `apps/web/src/features/bootcamp/core/dressRehearsal.ts (DRESS_REHEARSAL)` — one multilingual spec, built per language by `apps/web/src/features/bootcamp/author.ts`
 - Video: found by convention, never written into mission content — EN `videos/en/en_29.mp4` · FR `videos/fr/fr_29.mp4` · ES `videos/es/es_29.mp4`. Played only where that file exists (inventory: `docs/CORE30_FINAL_VIDEO_ACTION_MAP.md`).
-- Video steps inside the Practice flow: no
+- Video steps inside the Practice flow: yes (see flow)
 
 ## Learning goal / intro screen
 
@@ -26658,25 +26658,17 @@ Mission card (plan metadata, shown on Home / Path / mission overview):
 
 Intro screen (first Practice step; identical in the English, French and Spanish missions unless flagged):
 
-- Icon: 🎬
+- Icon: 🌙
 - Title: "Mission 29: Dress Rehearsal: Full Evening" / "משימה 29: חזרה גנרלית: ערב שלם"
-- Text 1: "No new material, and no translation. One evening in a row: taxi, restaurant, one thing that goes wrong, payment." / "אין חומר חדש, ואין תרגום. ערב שלם ברצף: מונית, מסעדה, תקלה אחת, תשלום."
-- Text 2: "This is the athlete’s rehearsal before race day. At every turn you choose the line that fits — not every line does." / "זו החזרה של הספורטאי לפני יום התחרות. בכל רגע בוחרים את המשפט שמתאים — לא כל משפט מתאים."
-- Button: "Action — begin" / "אקשן — מתחילים"
+- Text 1: "Handle the evening on your own." / "עוברים את הערב — לבד."
+- Button: "Start" / "מתחילים"
 
 ## Current Practice flow
 
 1. `talk` — intro screen — "Mission 29: Dress Rehearsal: Full Evening"
-2. `dialogue` — dialogue (choose your line) — scene `dr-taxi`
-3. `receipt` — receipt (proof card) — "Taxi: destination, a little chat and the stop. The evening is underway." / "מונית: יעד, שיחה קצרה ועצירה. הערב יצא לדרך."
-4. `dialogue` — dialogue (choose your line) — scene `dr-order`
-5. `receipt` — receipt (proof card) — "Table, order and a drink — with no preparation." / "שולחן, הזמנה ושתייה — בלי הכנה."
-6. `dialogue` — dialogue (choose your line) — scene `dr-problem`
-7. `receipt` — receipt (proof card) — "The one surprise of the evening: the wrong dish — and you said so, politely, until it was sorted." / "ההפתעה היחידה של הערב: מנה שגויה — ואמרת את זה, בנימוס, עד שזה סודר."
-8. `dialogue` — dialogue (choose your line) — scene `dr-pay`
-9. `receipt` — receipt (proof card) — "The bill and the payment — even when it was said fast." / "חשבון ותשלום — גם כשזה נאמר מהר."
-10. `receipt` — receipt (proof card) — "A full evening in one take — taxi, order, a wrong dish put right, and payment. At every turn you chose the line that fits." / "ערב שלם בטייק אחד — מונית, הזמנה, מנה שגויה שתוקנה, ותשלום. בכל רגע בחרת את המשפט שמתאים."
-11. `summary` — victory screen
+2. `rehearsal` — dress rehearsal (one continuous evening: four scenes, the line written but never translated → evening complete; a miss is said again slowly, a second shows that line's meaning) — 13 decisions (🚕 → 🍴 → 🍽️ → 👛) · subtitles on · no mix
+3. `video` — video — mode again
+4. `summary` — victory screen
 
 Step sequence identical in EN / FR / ES: yes.
 
@@ -26697,18 +26689,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: "The taxi opener — say it and show the address on your phone." / "הפתיח למונית — תגיד את זה ותראה את הכתובת בטלפון."
 - Used in missions: 07, 10, 29, 30
-- Exercised here as: dialogue choice dr-taxi/c2 (accepted); dialogue choice dr-taxi/c6 (WRONG option)
-
-### Sentence: `phrase.rest.table-two`
-
-- EN: A table for two, please.
-- HE: שולחן לשניים, בבקשה.
-- FR: Une table pour deux, s’il vous plaît.
-- ES: Una mesa para dos, por favor.
-- Role: learner production
-- Tip / pattern note: "The restaurant opener. Template: a table for ___." / "הפתיח למסעדה. תבנית: a table for ___."
-- Used in missions: 14, 18, 28, 29, 30
-- Exercised here as: dialogue choice dr-taxi/c2 (WRONG option); dialogue choice dr-order/c2 (accepted); dialogue choice dr-order/c8 (WRONG option)
+- Exercised here as: dialogue choice dr-taxi/c2 (accepted)
 
 ### Sentence: `phrase.social.first-time`
 
@@ -26721,17 +26702,6 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Used in missions: 01, 11, 28, 29, 30
 - Exercised here as: dialogue choice dr-taxi/c4 (accepted)
 
-### Sentence: `phrase.taxi.keep-change`
-
-- EN: Keep the change.
-- HE: תשאיר את העודף.
-- FR: Gardez la monnaie.
-- ES: Quédese con el cambio.
-- Role: learner production
-- Tip / pattern note: none
-- Used in missions: 07, 29
-- Exercised here as: dialogue choice dr-taxi/c4 (WRONG option); dialogue choice dr-pay/c6 (WRONG option)
-
 ### Sentence: `phrase.taxi.stop-here`
 
 - EN: Stop here, please.
@@ -26743,16 +26713,16 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Used in missions: 07, 10, 29, 30
 - Exercised here as: dialogue choice dr-taxi/c6 (accepted)
 
-### Sentence: `phrase.border.two-weeks`
+### Sentence: `phrase.rest.table-two`
 
-- EN: For two weeks.
-- HE: לשבועיים.
-- FR: Pour deux semaines.
-- ES: Dos semanas.
+- EN: A table for two, please.
+- HE: שולחן לשניים, בבקשה.
+- FR: Une table pour deux, s’il vous plaît.
+- ES: Una mesa para dos, por favor.
 - Role: learner production
-- Tip / pattern note: "Template: For + duration. For three days / For a week." / "התבנית: For + משך זמן. For three days / For a week."
-- Used in missions: 06, 10, 29, 30
-- Exercised here as: dialogue choice dr-order/c2 (WRONG option)
+- Tip / pattern note: "The restaurant opener. Template: a table for ___." / "הפתיח למסעדה. תבנית: a table for ___."
+- Used in missions: 14, 18, 28, 29, 30
+- Exercised here as: dialogue choice dr-order/c2 (accepted)
 
 ### Sentence: `phrase.rest.ill-have`
 
@@ -26763,18 +26733,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: "The restaurant’s big template: I’ll have the ___ — order anything on the menu." / "התבנית הגדולה של המסעדה: I’ll have the ___ — מזמינים כל דבר בתפריט."
 - Used in missions: 14, 28, 29
-- Exercised here as: dialogue choice dr-order/c4 (accepted); dialogue choice dr-problem/c4 (WRONG option)
-
-### Sentence: `phrase.rest.delicious`
-
-- EN: That was delicious!
-- HE: זה היה טעים מאוד!
-- FR: C’était délicieux !
-- ES: ¡Estaba delicioso!
-- Role: learner production
-- Tip / pattern note: "A small compliment that buys a big smile." / "מחמאה קטנה שקונה חיוך גדול."
-- Used in missions: 14, 28, 29, 30
-- Exercised here as: dialogue choice dr-order/c4 (WRONG option); dialogue choice dr-problem/c2 (WRONG option)
+- Exercised here as: dialogue choice dr-order/c4 (accepted)
 
 ### Sentence: `phrase.rest.water`
 
@@ -26785,18 +26744,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Role: learner production
 - Tip / pattern note: none
 - Used in missions: 14, 18, 28, 29, 30
-- Exercised here as: dialogue choice dr-order/c6 (accepted); dialogue choice dr-pay/c2 (WRONG option)
-
-### Sentence: `phrase.rest.the-bill`
-
-- EN: The bill, please.
-- HE: החשבון, בבקשה.
-- FR: L’addition, s’il vous plaît.
-- ES: La cuenta, por favor.
-- Role: learner production
-- Tip / pattern note: none
-- Used in missions: 14, 18, 28, 29, 30
-- Exercised here as: dialogue choice dr-order/c6 (WRONG option); dialogue choice dr-pay/c2 (accepted)
+- Exercised here as: dialogue choice dr-order/c6 (accepted)
 
 ### Sentence: `phrase.coffee.thats-all`
 
@@ -26842,16 +26790,16 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Used in missions: 22, 24, 29, 30
 - Exercised here as: dialogue choice dr-problem/c6 (accepted)
 
-### Sentence: `phrase.fix.can-you-fix`
+### Sentence: `phrase.rest.the-bill`
 
-- EN: Can you fix it?
-- HE: אפשר לתקן את זה?
-- FR: Vous pouvez arranger ça ?
-- ES: ¿Lo puede arreglar?
+- EN: The bill, please.
+- HE: החשבון, בבקשה.
+- FR: L’addition, s’il vous plaît.
+- ES: La cuenta, por favor.
 - Role: learner production
 - Tip / pattern note: none
-- Used in missions: 22, 24, 29
-- Exercised here as: dialogue choice dr-problem/c6 (WRONG option)
+- Used in missions: 14, 18, 28, 29, 30
+- Exercised here as: dialogue choice dr-pay/c2 (accepted)
 
 ### Sentence: `phrase.money.by-card`
 
@@ -26864,17 +26812,6 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Used in missions: 02, 18, 28, 29
 - Exercised here as: dialogue choice dr-pay/c4 (accepted)
 
-### Sentence: `phrase.money.how-much`
-
-- EN: How much is it?
-- HE: כמה זה עולה?
-- FR: C’est combien ?
-- ES: ¿Cuánto es?
-- Role: learner production
-- Tip / pattern note: "The question that opens every transaction. Learn it cold." / "השאלה שפותחת כל עסקה. תלמד אותה עד הסוף."
-- Used in missions: 02, 29
-- Exercised here as: dialogue choice dr-pay/c4 (WRONG option)
-
 ### Sentence: `phrase.coffee.yes-please`
 
 - EN: Yes, please.
@@ -26886,27 +26823,38 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - Used in missions: 03, 29
 - Exercised here as: dialogue choice dr-pay/c6 (accepted)
 
-### Sentence: `phrase.recovery.repeat`
+### Sentence: `phrase.rest.delicious`
 
-- EN: Can you repeat that?
-- HE: אפשר לחזור על זה?
-- FR: Vous pouvez répéter ?
-- ES: ¿Puede repetir, por favor?
-- Role: conversation-help tool (global Recovery Toolkit)
-- Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 29, 30
-- Exercised here as: dialogue choice dr-problem/c2 (accepted)
+- EN: That was delicious!
+- HE: זה היה טעים מאוד!
+- FR: C’était délicieux !
+- ES: ¡Estaba delicioso!
+- Role: learner production
+- Tip / pattern note: "A small compliment that buys a big smile." / "מחמאה קטנה שקונה חיוך גדול."
+- Used in missions: 14, 28, 29, 30
+- Exercised here as: nothing (listed only)
 
-### Sentence: `phrase.recovery.slowly`
+### Sentence: `phrase.money.how-much`
 
-- EN: Please speak slowly.
-- HE: דבר לאט, בבקשה.
-- FR: Parlez lentement, s’il vous plaît.
-- ES: Más despacio, por favor.
-- Role: conversation-help tool (global Recovery Toolkit)
-- Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 29, 30
-- Exercised here as: dialogue choice dr-pay/c4 (accepted)
+- EN: How much is it?
+- HE: כמה זה עולה?
+- FR: C’est combien ?
+- ES: ¿Cuánto es?
+- Role: learner production
+- Tip / pattern note: "The question that opens every transaction. Learn it cold." / "השאלה שפותחת כל עסקה. תלמד אותה עד הסוף."
+- Used in missions: 02, 29
+- Exercised here as: nothing (listed only)
+
+### Sentence: `phrase.social.from-israel`
+
+- EN: I'm from Israel.
+- HE: אני מישראל.
+- FR: Je viens d’Israël.
+- ES: Soy de Israel.
+- Role: learner production
+- Tip / pattern note: "Template: I’m from ___ — the answer to “Where are you from”." / "התבנית: I’m from ___ — התשובה ל-Where are you from."
+- Used in missions: 01, 11, 29, 30
+- Exercised here as: nothing (listed only)
 
 ## Expected replies / listening items
 
@@ -26935,16 +26883,6 @@ None in this mission.
     - FR: À cette adresse, s’il vous plaît.
     - ES: A esta dirección, por favor.
     - HE: לכתובת הזאת, בבקשה.
-  - choice 2 — ❌ WRONG → m2 — `phrase.rest.table-two`
-    - EN: A table for two, please.
-    - FR: Une table pour deux, s’il vous plaît.
-    - ES: Una mesa para dos, por favor.
-    - HE: שולחן לשניים, בבקשה.
-- **m2** · NPC · slow (TTS rate 0.75) · off the happy path → c2
-  - EN: Good evening! Where to?
-  - FR: Bonsoir ! Où allez-vous ?
-  - ES: ¡Buenas noches! ¿A dónde va?
-  - HE: ערב טוב! לאן?
 - **n3** · NPC · normal (TTS rate 0.95) → c4
   - EN: No problem. First time in the city?
   - FR: Pas de problème. C’est votre première fois dans la ville ?
@@ -26956,16 +26894,6 @@ None in this mission.
     - FR: Oui, c’est ma première fois ici.
     - ES: Sí, es mi primera vez aquí.
     - HE: כן, זו הפעם הראשונה שלי כאן.
-  - choice 2 — ❌ WRONG → m4 — `phrase.taxi.keep-change`
-    - EN: Keep the change.
-    - FR: Gardez la monnaie.
-    - ES: Quédese con el cambio.
-    - HE: תשאיר את העודף.
-- **m4** · NPC · slow (TTS rate 0.75) · off the happy path → c4
-  - EN: No problem. First time in the city?
-  - FR: Pas de problème. C’est votre première fois dans la ville ?
-  - ES: Sin problema. ¿Es su primera vez en la ciudad?
-  - HE: אין בעיה. פעם ראשונה בעיר?
 - **n5** · NPC · normal (TTS rate 0.95) → c6
   - EN: …We are almost there. Is here okay?
   - FR: …On est presque arrivés. Ici, ça va ?
@@ -26977,16 +26905,6 @@ None in this mission.
     - FR: Arrêtez-vous ici, s’il vous plaît. Gardez la monnaie.
     - ES: Pare aquí, por favor. Quédese con el cambio.
     - HE: עצור כאן, בבקשה. תשאיר את העודף.
-  - choice 2 — ❌ WRONG → m6 — `phrase.taxi.to-address`
-    - EN: To this address, please.
-    - FR: À cette adresse, s’il vous plaît.
-    - ES: A esta dirección, por favor.
-    - HE: לכתובת הזאת, בבקשה.
-- **m6** · NPC · slow (TTS rate 0.75) · off the happy path → c6
-  - EN: …We are almost there. Is here okay?
-  - FR: …On est presque arrivés. Ici, ça va ?
-  - ES: …Ya casi llegamos. ¿Aquí está bien?
-  - HE: …כמעט הגענו. כאן זה בסדר?
 - **n7** · NPC · normal (TTS rate 0.95) · END of scene
   - EN: Thank you very much! Have a lovely evening!
   - FR: Merci beaucoup ! Passez une bonne soirée !
@@ -27023,16 +26941,6 @@ None in this mission.
     - FR: Une table pour deux, s’il vous plaît.
     - ES: Una mesa para dos, por favor.
     - HE: שולחן לשניים, בבקשה.
-  - choice 2 — ❌ WRONG → m2 — `phrase.border.two-weeks`
-    - EN: For two weeks.
-    - FR: Pour deux semaines.
-    - ES: Dos semanas.
-    - HE: לשבועיים.
-- **m2** · NPC · slow (TTS rate 0.75) · off the happy path → c2
-  - EN: Welcome! A table for how many people?
-  - FR: Bienvenue ! Une table pour combien de personnes ?
-  - ES: ¡Bienvenido! ¿Una mesa para cuántas personas?
-  - HE: ברוך הבא! שולחן לכמה אנשים?
 - **n3** · NPC · normal (TTS rate 0.95) → c4
   - EN: Perfect, follow me. Are you ready to order?
   - FR: Parfait, suivez-moi. Vous êtes prêts à commander ?
@@ -27044,16 +26952,6 @@ None in this mission.
     - FR: Je vais prendre les pâtes, s’il vous plaît.
     - ES: Voy a tomar la pasta, por favor.
     - HE: אני אקח את הפסטה, בבקשה.
-  - choice 2 — ❌ WRONG → m4 — `phrase.rest.delicious`
-    - EN: That was delicious!
-    - FR: C’était délicieux !
-    - ES: ¡Estaba delicioso!
-    - HE: זה היה טעים מאוד!
-- **m4** · NPC · slow (TTS rate 0.75) · off the happy path → c4
-  - EN: Perfect, follow me. Are you ready to order?
-  - FR: Parfait, suivez-moi. Vous êtes prêts à commander ?
-  - ES: Perfecto, sígame. ¿Están listos para pedir?
-  - HE: מצוין, בואו אחריי. מוכנים להזמין?
 - **n5** · NPC · normal (TTS rate 0.95) → c6
   - EN: Of course. Anything to drink?
   - FR: Bien sûr. Quelque chose à boire ?
@@ -27065,16 +26963,6 @@ None in this mission.
     - FR: Une bouteille d’eau, s’il vous plaît.
     - ES: Una botella de agua, por favor.
     - HE: בקבוק מים, בבקשה.
-  - choice 2 — ❌ WRONG → m6 — `phrase.rest.the-bill`
-    - EN: The bill, please.
-    - FR: L’addition, s’il vous plaît.
-    - ES: La cuenta, por favor.
-    - HE: החשבון, בבקשה.
-- **m6** · NPC · slow (TTS rate 0.75) · off the happy path → c6
-  - EN: Of course. Anything to drink?
-  - FR: Bien sûr. Quelque chose à boire ?
-  - ES: Claro. ¿Algo de beber?
-  - HE: כמובן. משהו לשתות?
 - **n7** · NPC · normal (TTS rate 0.95) → c8
   - EN: Anything else?
   - FR: Autre chose ?
@@ -27086,16 +26974,6 @@ None in this mission.
     - FR: C’est tout, merci.
     - ES: Eso es todo, gracias.
     - HE: זה הכל, תודה.
-  - choice 2 — ❌ WRONG → m8 — `phrase.rest.table-two`
-    - EN: A table for two, please.
-    - FR: Une table pour deux, s’il vous plaît.
-    - ES: Una mesa para dos, por favor.
-    - HE: שולחן לשניים, בבקשה.
-- **m8** · NPC · slow (TTS rate 0.75) · off the happy path → c8
-  - EN: Anything else?
-  - FR: Autre chose ?
-  - ES: ¿Algo más?
-  - HE: עוד משהו?
 - **n9** · NPC · normal (TTS rate 0.95) · END of scene
   - EN: Coming right up!
   - FR: Ça arrive tout de suite !
@@ -27136,26 +27014,6 @@ None in this mission.
     - FR: Ce n’est pas ce que j’ai commandé.
     - ES: Esto no es lo que pedí.
     - HE: זה לא מה שהזמנתי.
-  - choice 2 — ❌ WRONG → m2 — `phrase.rest.delicious`
-    - EN: That was delicious!
-    - FR: C’était délicieux !
-    - ES: ¡Estaba delicioso!
-    - HE: זה היה טעים מאוד!
-  - choice 3 — 🛟 accepted — conversation-help tool → r2 — `phrase.recovery.repeat`
-    - EN: Can you repeat that?
-    - FR: Vous pouvez répéter ?
-    - ES: ¿Puede repetir, por favor?
-    - HE: אפשר לחזור על זה?
-- **m2** · NPC · slow (TTS rate 0.75) · off the happy path → c2
-  - EN: Here's your meal — one steak!
-  - FR: Voici votre plat — un steak !
-  - ES: Aquí tiene su plato — ¡un filete!
-  - HE: הנה הארוחה שלך — סטייק אחד!
-- **r2** · NPC · slow (TTS rate 0.75) · off the happy path → c2
-  - EN: Your meal. One — steak.
-  - FR: Votre plat. Un — steak.
-  - ES: Su plato. Un — filete.
-  - HE: הארוחה שלך. סטייק — אחד.
 - **n3** · NPC · normal (TTS rate 0.95) → c4
   - EN: Oh no, I'm so sorry! What did you order?
   - FR: Oh non, je suis vraiment désolé ! Qu’avez-vous commandé ?
@@ -27167,16 +27025,6 @@ None in this mission.
     - FR: J’ai commandé les pâtes.
     - ES: Pedí la pasta.
     - HE: הזמנתי את הפסטה.
-  - choice 2 — ❌ WRONG → m4 — `phrase.rest.ill-have`
-    - EN: I'll have the pasta, please.
-    - FR: Je vais prendre les pâtes, s’il vous plaît.
-    - ES: Voy a tomar la pasta, por favor.
-    - HE: אני אקח את הפסטה, בבקשה.
-- **m4** · NPC · slow (TTS rate 0.75) · off the happy path → c4
-  - EN: Oh no, I'm so sorry! What did you order?
-  - FR: Oh non, je suis vraiment désolé ! Qu’avez-vous commandé ?
-  - ES: ¡Ay, lo siento muchísimo! ¿Qué pidió?
-  - HE: אוי לא, אני מצטער מאוד! מה הזמנת?
 - **n5** · NPC · normal (TTS rate 0.95) → c6
   - EN: Of course — I'll bring the right one right away.
   - FR: Bien sûr — je vous apporte le bon tout de suite.
@@ -27188,16 +27036,6 @@ None in this mission.
     - FR: Pas de problème, merci.
     - ES: No pasa nada, gracias.
     - HE: אין בעיה, תודה.
-  - choice 2 — ❌ WRONG → m6 — `phrase.fix.can-you-fix`
-    - EN: Can you fix it?
-    - FR: Vous pouvez arranger ça ?
-    - ES: ¿Lo puede arreglar?
-    - HE: אפשר לתקן את זה?
-- **m6** · NPC · slow (TTS rate 0.75) · off the happy path → c6
-  - EN: Of course — I'll bring the right one right away.
-  - FR: Bien sûr — je vous apporte le bon tout de suite.
-  - ES: Claro — le traigo el correcto enseguida.
-  - HE: כמובן — אביא את הנכון מיד.
 - **n7** · NPC · normal (TTS rate 0.95) · END of scene
   - EN: Thank you for your patience. Here's your pasta.
   - FR: Merci de votre patience. Voici vos pâtes.
@@ -27234,17 +27072,7 @@ None in this mission.
     - FR: Oui, c’était délicieux ! L’addition, s’il vous plaît.
     - ES: ¡Sí, estaba delicioso! La cuenta, por favor.
     - HE: כן, היה טעים מאוד! החשבון, בבקשה.
-  - choice 2 — ❌ WRONG → m2 — `phrase.rest.water`
-    - EN: A bottle of water, please.
-    - FR: Une bouteille d’eau, s’il vous plaît.
-    - ES: Una botella de agua, por favor.
-    - HE: בקבוק מים, בבקשה.
-- **m2** · NPC · slow (TTS rate 0.75) · off the happy path → c2
-  - EN: Is everything okay?
-  - FR: Tout va bien ?
-  - ES: ¿Va todo bien?
-  - HE: הכל בסדר?
-- **n3** · NPC · fast (TTS rate 1.08) → c4
+- **n3** · NPC · normal (TTS rate 0.95) → c4
   - EN: Here's your bill. That's twenty euros. Cash or card?
   - FR: Voici l’addition. Ça fait vingt euros. Espèces ou carte ?
   - ES: Aquí tiene la cuenta. Son veinte euros. ¿Efectivo o tarjeta?
@@ -27255,26 +27083,6 @@ None in this mission.
     - FR: Par carte, s’il vous plaît.
     - ES: Con tarjeta, por favor.
     - HE: בכרטיס, בבקשה.
-  - choice 2 — ❌ WRONG → m4 — `phrase.money.how-much`
-    - EN: How much is it?
-    - FR: C’est combien ?
-    - ES: ¿Cuánto es?
-    - HE: כמה זה עולה?
-  - choice 3 — 🛟 accepted — conversation-help tool → r4 — `phrase.recovery.slowly`
-    - EN: Please speak slowly.
-    - FR: Parlez lentement, s’il vous plaît.
-    - ES: Más despacio, por favor.
-    - HE: דבר לאט, בבקשה.
-- **m4** · NPC · slow (TTS rate 0.75) · off the happy path → c4
-  - EN: Here's your bill. That's twenty euros. Cash or card?
-  - FR: Voici l’addition. Ça fait vingt euros. Espèces ou carte ?
-  - ES: Aquí tiene la cuenta. Son veinte euros. ¿Efectivo o tarjeta?
-  - HE: הנה החשבון. זה עשרים יורו. מזומן או כרטיס?
-- **r4** · NPC · slow (TTS rate 0.75) · off the happy path → c4
-  - EN: Twenty euros. Cash — or card?
-  - FR: Vingt euros. Espèces — ou carte ?
-  - ES: Veinte euros. ¿Efectivo — o tarjeta?
-  - HE: עשרים יורו. מזומן — או כרטיס?
 - **n5** · NPC · normal (TTS rate 0.95) → c6
   - EN: Insert your card here… all done. Would you like the receipt?
   - FR: Insérez votre carte ici… c’est bon. Vous voulez le ticket ?
@@ -27286,16 +27094,6 @@ None in this mission.
     - FR: Oui, s’il vous plaît.
     - ES: Sí, por favor.
     - HE: כן, בבקשה.
-  - choice 2 — ❌ WRONG → m6 — `phrase.taxi.keep-change`
-    - EN: Keep the change.
-    - FR: Gardez la monnaie.
-    - ES: Quédese con el cambio.
-    - HE: תשאיר את העודף.
-- **m6** · NPC · slow (TTS rate 0.75) · off the happy path → c6
-  - EN: Insert your card here… all done. Would you like the receipt?
-  - FR: Insérez votre carte ici… c’est bon. Vous voulez le ticket ?
-  - ES: Inserte su tarjeta aquí… listo. ¿Quiere el recibo?
-  - HE: הכנס את הכרטיס כאן… הכל מוכן. רוצה קבלה?
 - **n7** · NPC · normal (TTS rate 0.95) · END of scene
   - EN: Here you go. Have a lovely evening!
   - FR: Voilà. Passez une bonne soirée !
@@ -27323,242 +27121,19 @@ Happy-path rule: at each choice screen the first accepted line that is not a too
 
 ## Learner choice screens
 
-### M29-Q01 — dialogue-choice (step 2, scene "dr-taxi" · node c2)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Good evening! Where to?" · FR "Bonsoir ! Où allez-vous ?" · ES "¡Buenas noches! ¿A dónde va?"
-- Meaning of the audio (HE): "ערב טוב! לאן?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "To this address, please." · FR "À cette adresse, s’il vous plaît." · ES "A esta dirección, por favor." · (HE gloss "לכתובת הזאת, בבקשה.") — `phrase.taxi.to-address` — ✅ accepted → n3
-  2. EN "A table for two, please." · FR "Une table pour deux, s’il vous plaît." · ES "Una mesa para dos, por favor." · (HE gloss "שולחן לשניים, בבקשה.") — `phrase.rest.table-two` — ❌ wrong → m2
-- Tests: phrase.taxi.to-address, phrase.rest.table-two
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q02 — dialogue-choice (step 2, scene "dr-taxi" · node c4)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "No problem. First time in the city?" · FR "Pas de problème. C’est votre première fois dans la ville ?" · ES "Sin problema. ¿Es su primera vez en la ciudad?"
-- Meaning of the audio (HE): "אין בעיה. פעם ראשונה בעיר?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "Yes, it's my first time here." · FR "Oui, c’est ma première fois ici." · ES "Sí, es mi primera vez aquí." · (HE gloss "כן, זו הפעם הראשונה שלי כאן.") — `phrase.social.first-time` — ✅ accepted → n5
-  2. EN "Keep the change." · FR "Gardez la monnaie." · ES "Quédese con el cambio." · (HE gloss "תשאיר את העודף.") — `phrase.taxi.keep-change` — ❌ wrong → m4
-- Tests: phrase.social.first-time, phrase.taxi.keep-change
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q03 — dialogue-choice (step 2, scene "dr-taxi" · node c6)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "…We are almost there. Is here okay?" · FR "…On est presque arrivés. Ici, ça va ?" · ES "…Ya casi llegamos. ¿Aquí está bien?"
-- Meaning of the audio (HE): "…כמעט הגענו. כאן זה בסדר?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "Stop here, please. Keep the change." · FR "Arrêtez-vous ici, s’il vous plaît. Gardez la monnaie." · ES "Pare aquí, por favor. Quédese con el cambio." · (HE gloss "עצור כאן, בבקשה. תשאיר את העודף.") — `phrase.taxi.stop-here` — ✅ accepted → n7
-  2. EN "To this address, please." · FR "À cette adresse, s’il vous plaît." · ES "A esta dirección, por favor." · (HE gloss "לכתובת הזאת, בבקשה.") — `phrase.taxi.to-address` — ❌ wrong → m6
-- Tests: phrase.taxi.stop-here, phrase.taxi.to-address
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q04 — dialogue-choice (step 4, scene "dr-order" · node c2)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Welcome! A table for how many people?" · FR "Bienvenue ! Une table pour combien de personnes ?" · ES "¡Bienvenido! ¿Una mesa para cuántas personas?"
-- Meaning of the audio (HE): "ברוך הבא! שולחן לכמה אנשים?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "A table for two, please." · FR "Une table pour deux, s’il vous plaît." · ES "Una mesa para dos, por favor." · (HE gloss "שולחן לשניים, בבקשה.") — `phrase.rest.table-two` — ✅ accepted → n3
-  2. EN "For two weeks." · FR "Pour deux semaines." · ES "Dos semanas." · (HE gloss "לשבועיים.") — `phrase.border.two-weeks` — ❌ wrong → m2
-- Tests: phrase.rest.table-two, phrase.border.two-weeks
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q05 — dialogue-choice (step 4, scene "dr-order" · node c4)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Perfect, follow me. Are you ready to order?" · FR "Parfait, suivez-moi. Vous êtes prêts à commander ?" · ES "Perfecto, sígame. ¿Están listos para pedir?"
-- Meaning of the audio (HE): "מצוין, בואו אחריי. מוכנים להזמין?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "I'll have the pasta, please." · FR "Je vais prendre les pâtes, s’il vous plaît." · ES "Voy a tomar la pasta, por favor." · (HE gloss "אני אקח את הפסטה, בבקשה.") — `phrase.rest.ill-have` — ✅ accepted → n5
-  2. EN "That was delicious!" · FR "C’était délicieux !" · ES "¡Estaba delicioso!" · (HE gloss "זה היה טעים מאוד!") — `phrase.rest.delicious` — ❌ wrong → m4
-- Tests: phrase.rest.ill-have, phrase.rest.delicious
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q06 — dialogue-choice (step 4, scene "dr-order" · node c6)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Of course. Anything to drink?" · FR "Bien sûr. Quelque chose à boire ?" · ES "Claro. ¿Algo de beber?"
-- Meaning of the audio (HE): "כמובן. משהו לשתות?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "A bottle of water, please." · FR "Une bouteille d’eau, s’il vous plaît." · ES "Una botella de agua, por favor." · (HE gloss "בקבוק מים, בבקשה.") — `phrase.rest.water` — ✅ accepted → n7
-  2. EN "The bill, please." · FR "L’addition, s’il vous plaît." · ES "La cuenta, por favor." · (HE gloss "החשבון, בבקשה.") — `phrase.rest.the-bill` — ❌ wrong → m6
-- Tests: phrase.rest.water, phrase.rest.the-bill
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q07 — dialogue-choice (step 4, scene "dr-order" · node c8)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Anything else?" · FR "Autre chose ?" · ES "¿Algo más?"
-- Meaning of the audio (HE): "עוד משהו?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "That's all, thanks." · FR "C’est tout, merci." · ES "Eso es todo, gracias." · (HE gloss "זה הכל, תודה.") — `phrase.coffee.thats-all` — ✅ accepted → n9
-  2. EN "A table for two, please." · FR "Une table pour deux, s’il vous plaît." · ES "Una mesa para dos, por favor." · (HE gloss "שולחן לשניים, בבקשה.") — `phrase.rest.table-two` — ❌ wrong → m8
-- Tests: phrase.coffee.thats-all, phrase.rest.table-two
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q08 — dialogue-choice (step 6, scene "dr-problem" · node c2)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Here's your meal — one steak!" · FR "Voici votre plat — un steak !" · ES "Aquí tiene su plato — ¡un filete!"
-- Meaning of the audio (HE): "הנה הארוחה שלך — סטייק אחד!"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "This isn't what I ordered." · FR "Ce n’est pas ce que j’ai commandé." · ES "Esto no es lo que pedí." · (HE gloss "זה לא מה שהזמנתי.") — `phrase.fix.not-ordered` — ✅ accepted → n3
-  2. EN "That was delicious!" · FR "C’était délicieux !" · ES "¡Estaba delicioso!" · (HE gloss "זה היה טעים מאוד!") — `phrase.rest.delicious` — ❌ wrong → m2
-  3. EN "Can you repeat that?" · FR "Vous pouvez répéter ?" · ES "¿Puede repetir, por favor?" · (HE gloss "אפשר לחזור על זה?") — `phrase.recovery.repeat` — ✅ accepted → r2
-- Tests: phrase.fix.not-ordered, phrase.rest.delicious, phrase.recovery.repeat
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q09 — dialogue-choice (step 6, scene "dr-problem" · node c4)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Oh no, I'm so sorry! What did you order?" · FR "Oh non, je suis vraiment désolé ! Qu’avez-vous commandé ?" · ES "¡Ay, lo siento muchísimo! ¿Qué pidió?"
-- Meaning of the audio (HE): "אוי לא, אני מצטער מאוד! מה הזמנת?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "I ordered the pasta." · FR "J’ai commandé les pâtes." · ES "Pedí la pasta." · (HE gloss "הזמנתי את הפסטה.") — `phrase.fix.i-ordered` — ✅ accepted → n5
-  2. EN "I'll have the pasta, please." · FR "Je vais prendre les pâtes, s’il vous plaît." · ES "Voy a tomar la pasta, por favor." · (HE gloss "אני אקח את הפסטה, בבקשה.") — `phrase.rest.ill-have` — ❌ wrong → m4
-- Tests: phrase.fix.i-ordered, phrase.rest.ill-have
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q10 — dialogue-choice (step 6, scene "dr-problem" · node c6)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Of course — I'll bring the right one right away." · FR "Bien sûr — je vous apporte le bon tout de suite." · ES "Claro — le traigo el correcto enseguida."
-- Meaning of the audio (HE): "כמובן — אביא את הנכון מיד."
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "No problem, thank you." · FR "Pas de problème, merci." · ES "No pasa nada, gracias." · (HE gloss "אין בעיה, תודה.") — `phrase.fix.no-problem-thanks` — ✅ accepted → n7
-  2. EN "Can you fix it?" · FR "Vous pouvez arranger ça ?" · ES "¿Lo puede arreglar?" · (HE gloss "אפשר לתקן את זה?") — `phrase.fix.can-you-fix` — ❌ wrong → m6
-- Tests: phrase.fix.no-problem-thanks, phrase.fix.can-you-fix
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q11 — dialogue-choice (step 8, scene "dr-pay" · node c2)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Is everything okay?" · FR "Tout va bien ?" · ES "¿Va todo bien?"
-- Meaning of the audio (HE): "הכל בסדר?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "Yes, that was delicious! The bill, please." · FR "Oui, c’était délicieux ! L’addition, s’il vous plaît." · ES "¡Sí, estaba delicioso! La cuenta, por favor." · (HE gloss "כן, היה טעים מאוד! החשבון, בבקשה.") — `phrase.rest.the-bill` — ✅ accepted → n3
-  2. EN "A bottle of water, please." · FR "Une bouteille d’eau, s’il vous plaît." · ES "Una botella de agua, por favor." · (HE gloss "בקבוק מים, בבקשה.") — `phrase.rest.water` — ❌ wrong → m2
-- Tests: phrase.rest.the-bill, phrase.rest.water
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q12 — dialogue-choice (step 8, scene "dr-pay" · node c4)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Here's your bill. That's twenty euros. Cash or card?" · FR "Voici l’addition. Ça fait vingt euros. Espèces ou carte ?" · ES "Aquí tiene la cuenta. Son veinte euros. ¿Efectivo o tarjeta?"
-- Meaning of the audio (HE): "הנה החשבון. זה עשרים יורו. מזומן או כרטיס?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "By card, please." · FR "Par carte, s’il vous plaît." · ES "Con tarjeta, por favor." · (HE gloss "בכרטיס, בבקשה.") — `phrase.money.by-card` — ✅ accepted → n5
-  2. EN "How much is it?" · FR "C’est combien ?" · ES "¿Cuánto es?" · (HE gloss "כמה זה עולה?") — `phrase.money.how-much` — ❌ wrong → m4
-  3. EN "Please speak slowly." · FR "Parlez lentement, s’il vous plaît." · ES "Más despacio, por favor." · (HE gloss "דבר לאט, בבקשה.") — `phrase.recovery.slowly` — ✅ accepted → r4
-- Tests: phrase.money.by-card, phrase.money.how-much, phrase.recovery.slowly
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
-
-### M29-Q13 — dialogue-choice (step 8, scene "dr-pay" · node c6)
-
-- Prompt displayed: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio played: EN "Insert your card here… all done. Would you like the receipt?" · FR "Insérez votre carte ici… c’est bon. Vous voulez le ticket ?" · ES "Inserte su tarjeta aquí… listo. ¿Quiere el recibo?"
-- Meaning of the audio (HE): "הכנס את הכרטיס כאן… הכל מוכן. רוצה קבלה?"
-- Buttons show: TARGET-LANGUAGE text only (no translation on the buttons); order is fixed as authored — NOT shuffled
-- Choices:
-  1. EN "Yes, please." · FR "Oui, s’il vous plaît." · ES "Sí, por favor." · (HE gloss "כן, בבקשה.") — `phrase.coffee.yes-please` — ✅ accepted → n7
-  2. EN "Keep the change." · FR "Gardez la monnaie." · ES "Quédese con el cambio." · (HE gloss "תשאיר את העודף.") — `phrase.taxi.keep-change` — ❌ wrong → m6
-- Tests: phrase.coffee.yes-please, phrase.taxi.keep-change
-- Explanation shown after answering: none per choice; a wrong pick shows the generic line (see "Wrong answer branches")
+None.
 
 ## Recovery tools in this mission
 
-Toolkit phrases bundled into this mission's sentence list: `phrase.recovery.repeat` "Can you repeat that?" · `phrase.recovery.slowly` "Please speak slowly.".
+No toolkit phrase is bundled into this mission.
 
-Where a conversation-help tool can be selected, and what happens:
+No conversation-help tool is selectable in this mission's dialogues.
 
-- Scene `dr-problem`, c2 — `phrase.recovery.repeat` "Can you repeat that?" ("אפשר לחזור על זה?") — after NPC "Here's your meal — one steak!" → r2: NPC "Your meal. One — steak." (slow) → r2 → rejoins the happy path at c2. Counts as success (recorded as "pass"); no feedback card — the dialogue simply continues.
-- Scene `dr-pay`, c4 — `phrase.recovery.slowly` "Please speak slowly." ("דבר לאט, בבקשה.") — after NPC "Here's your bill. That's twenty euros. Cash or card?" → r4: NPC "Twenty euros. Cash — or card?" (slow) → r4 → rejoins the happy path at c4. Counts as success (recorded as "pass"); no feedback card — the dialogue simply continues.
 
 ## Wrong answer branches
 
-13 reachable wrong-answer branch(es):
+None — no choice in this mission is marked wrong.
 
-- Scene `dr-taxi`, c2 — after NPC "Good evening! Where to?"
-  - Wrong choice: "A table for two, please." ("שולחן לשניים, בבקשה.") — `phrase.rest.table-two`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("To this address, please."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m2): "Good evening! Where to?" — HE "ערב טוב! לאן?"
-  - Then: m2 → rejoins the happy path at c2. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-taxi`, c4 — after NPC "No problem. First time in the city?"
-  - Wrong choice: "Keep the change." ("תשאיר את העודף.") — `phrase.taxi.keep-change`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Yes, it's my first time here."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m4): "No problem. First time in the city?" — HE "אין בעיה. פעם ראשונה בעיר?"
-  - Then: m4 → rejoins the happy path at c4. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-taxi`, c6 — after NPC "…We are almost there. Is here okay?"
-  - Wrong choice: "To this address, please." ("לכתובת הזאת, בבקשה.") — `phrase.taxi.to-address`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Stop here, please. Keep the change."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m6): "…We are almost there. Is here okay?" — HE "…כמעט הגענו. כאן זה בסדר?"
-  - Then: m6 → rejoins the happy path at c6. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-order`, c2 — after NPC "Welcome! A table for how many people?"
-  - Wrong choice: "For two weeks." ("לשבועיים.") — `phrase.border.two-weeks`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("A table for two, please."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m2): "Welcome! A table for how many people?" — HE "ברוך הבא! שולחן לכמה אנשים?"
-  - Then: m2 → rejoins the happy path at c2. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-order`, c4 — after NPC "Perfect, follow me. Are you ready to order?"
-  - Wrong choice: "That was delicious!" ("זה היה טעים מאוד!") — `phrase.rest.delicious`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("I'll have the pasta, please."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m4): "Perfect, follow me. Are you ready to order?" — HE "מצוין, בואו אחריי. מוכנים להזמין?"
-  - Then: m4 → rejoins the happy path at c4. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-order`, c6 — after NPC "Of course. Anything to drink?"
-  - Wrong choice: "The bill, please." ("החשבון, בבקשה.") — `phrase.rest.the-bill`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("A bottle of water, please."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m6): "Of course. Anything to drink?" — HE "כמובן. משהו לשתות?"
-  - Then: m6 → rejoins the happy path at c6. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-order`, c8 — after NPC "Anything else?"
-  - Wrong choice: "A table for two, please." ("שולחן לשניים, בבקשה.") — `phrase.rest.table-two`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("That's all, thanks."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m8): "Anything else?" — HE "עוד משהו?"
-  - Then: m8 → rejoins the happy path at c8. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-problem`, c2 — after NPC "Here's your meal — one steak!"
-  - Wrong choice: "That was delicious!" ("זה היה טעים מאוד!") — `phrase.rest.delicious`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("This isn't what I ordered."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m2): "Here's your meal — one steak!" — HE "הנה הארוחה שלך — סטייק אחד!"
-  - Then: m2 → rejoins the happy path at c2. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-problem`, c4 — after NPC "Oh no, I'm so sorry! What did you order?"
-  - Wrong choice: "I'll have the pasta, please." ("אני אקח את הפסטה, בבקשה.") — `phrase.rest.ill-have`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("I ordered the pasta."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m4): "Oh no, I'm so sorry! What did you order?" — HE "אוי לא, אני מצטער מאוד! מה הזמנת?"
-  - Then: m4 → rejoins the happy path at c4. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-problem`, c6 — after NPC "Of course — I'll bring the right one right away."
-  - Wrong choice: "Can you fix it?" ("אפשר לתקן את זה?") — `phrase.fix.can-you-fix`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("No problem, thank you."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m6): "Of course — I'll bring the right one right away." — HE "כמובן — אביא את הנכון מיד."
-  - Then: m6 → rejoins the happy path at c6. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-pay`, c2 — after NPC "Is everything okay?"
-  - Wrong choice: "A bottle of water, please." ("בקבוק מים, בבקשה.") — `phrase.rest.water`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Yes, that was delicious! The bill, please."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m2): "Is everything okay?" — HE "הכל בסדר?"
-  - Then: m2 → rejoins the happy path at c2. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-pay`, c4 — after NPC "Here's your bill. That's twenty euros. Cash or card?"
-  - Wrong choice: "How much is it?" ("כמה זה עולה?") — `phrase.money.how-much`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("By card, please."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m4): "Here's your bill. That's twenty euros. Cash or card?" — HE "הנה החשבון. זה עשרים יורו. מזומן או כרטיס?"
-  - Then: m4 → rejoins the happy path at c4. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
-- Scene `dr-pay`, c6 — after NPC "Insert your card here… all done. Would you like the receipt?"
-  - Wrong choice: "Keep the change." ("תשאיר את העודף.") — `phrase.taxi.keep-change`
-  - Feedback card: ❌ header, what you heard, your answer, what you should answer ("Yes, please."), "Why": "That's not what they asked — watch how they respond." / "זה לא מה ששאלו — שים לב איך הם מגיבים.". Buttons: Try again (returns to this screen) · Continue (plays the branch).
-  - NPC response (m6): "Insert your card here… all done. Would you like the receipt?" — HE "הכנס את הכרטיס כאן… הכל מוכן. רוצה קבלה?"
-  - Then: m6 → rejoins the happy path at c6. The line "Nice recovery — the conversation continues." / "התאוששות יפה — השיחה ממשיכה." is shown on the following choice screens.
 
 ## Sentence review
 
@@ -27575,40 +27150,38 @@ The runtime has NO slot-substitution mechanism: no sentence is generated with a 
 No choice screen offers two accepted non-toolkit lines.
 
 
-Every learner sentence of this mission is a line in a scene.
+Learner sentences taught beside the dialogue (not a line in any scene):
 
+- `phrase.rest.delicious` — That was delicious!
+- `phrase.money.how-much` — How much is it?
+- `phrase.social.from-israel` — I'm from Israel.
 
 ## Receipts (proof cards)
 
-- Step 3: "Taxi: destination, a little chat and the stop. The evening is underway." / "מונית: יעד, שיחה קצרה ועצירה. הערב יצא לדרך."
-- Step 5: "Table, order and a drink — with no preparation." / "שולחן, הזמנה ושתייה — בלי הכנה."
-- Step 7: "The one surprise of the evening: the wrong dish — and you said so, politely, until it was sorted." / "ההפתעה היחידה של הערב: מנה שגויה — ואמרת את זה, בנימוס, עד שזה סודר."
-- Step 9: "The bill and the payment — even when it was said fast." / "חשבון ותשלום — גם כשזה נאמר מהר."
-- Step 10: "A full evening in one take — taxi, order, a wrong dish put right, and payment. At every turn you chose the line that fits." / "ערב שלם בטייק אחד — מונית, הזמנה, מנה שגויה שתוקנה, ותשלום. בכל רגע בחרת את המשפט שמתאים."
 
 ## Audit Metadata — DO NOT FIX YET
 
-- Learner-production sentences: 18
+- Learner-production sentences: 16
 - Receptive (expected-reply) sentences: 0
-- Toolkit phrases bundled: 2
+- Toolkit phrases bundled: 0
 - Key-sentence steps: 0
 - Expected-reply/listening items: 0
 - Questions/quizzes (meaning quiz): 0
 - Active-practice questions (quick reply / visual match / swap it / mini map / match pairs / sentence builder): 0
-- Active retrieval opportunities (quick-reply rounds + swap rounds + match pairs + sentence-builder rounds + dialogue screens with a real choice): 13
-- One-button dialogue screens: 0
-- Learner sentences never actively retrieved: 0
-- Dialogue learner choices (screens): 13
-- Wrong-answer branches: 13
+- Active retrieval opportunities (quick-reply rounds + swap rounds + match pairs + sentence-builder rounds + dialogue screens with a real choice): 0
+- One-button dialogue screens: 13
+- Learner sentences never actively retrieved: 3
+- Dialogue learner choices (screens): 0
+- Wrong-answer branches: 0
 - Cold-open prompts: 0
-- Recovery opportunities: 2
+- Recovery opportunities: 0
 - Vocabulary pre-items: 0
 - Swap variants (extra accepted lines): 0
 - Sentences in review: 0
-- Total interactive questions: 13 (answer choices: 28)
-- Approximate total learner interactions: 13 (questions + key sentences + review cards + word-intro screen)
+- Total interactive questions: 0 (answer choices: 0)
+- Approximate total learner interactions: 0 (questions + key sentences + review cards + word-intro screen)
 
-### AUTO-FLAG — requires human review (11)
+### AUTO-FLAG — requires human review (16)
 
 - AUTO-FLAG — NPC question never trained for comprehension (no expected-reply sentence matches it): scene "dr-taxi" n1 — “Good evening! Where to?”
 - AUTO-FLAG — NPC question never trained for comprehension (no expected-reply sentence matches it): scene "dr-taxi" n3 — “No problem. First time in the city?”
@@ -27621,6 +27194,11 @@ Every learner sentence of this mission is a line in a scene.
 - AUTO-FLAG — NPC question never trained for comprehension (no expected-reply sentence matches it): scene "dr-pay" n1 — “Is everything okay?”
 - AUTO-FLAG — NPC question never trained for comprehension (no expected-reply sentence matches it): scene "dr-pay" n3 — “Here's your bill. That's twenty euros. Cash or card?”
 - AUTO-FLAG — NPC question never trained for comprehension (no expected-reply sentence matches it): scene "dr-pay" n5 — “Insert your card here… all done. Would you like the receipt?”
+- AUTO-FLAG — Learner sentence never actively retrieved in this mission (0 choice screens, 0 quick-reply / swap / match / builder rounds, 0 cold-open options): `phrase.rest.delicious` “That was delicious!” — appears in sentence review only (orphan in this mission).
+- AUTO-FLAG — Learner sentence never actively retrieved in this mission (0 choice screens, 0 quick-reply / swap / match / builder rounds, 0 cold-open options): `phrase.money.how-much` “How much is it?” — appears in sentence review only (orphan in this mission).
+- AUTO-FLAG — Learner sentence never actively retrieved in this mission (0 choice screens, 0 quick-reply / swap / match / builder rounds, 0 cold-open options): `phrase.social.from-israel` “I'm from Israel.” — appears in sentence review only (orphan in this mission).
+- AUTO-FLAG — 13 of 13 choice screens have NO wrong option (every button is accepted): dr-taxi/c2, dr-taxi/c4, dr-taxi/c6, dr-order/c2, dr-order/c4, dr-order/c6, dr-order/c8, dr-problem/c2, dr-problem/c4, dr-problem/c6, dr-pay/c2, dr-pay/c4, dr-pay/c6.
+- AUTO-FLAG — 13 choice screens offer exactly ONE button (no decision): dr-taxi/c2, dr-taxi/c4, dr-taxi/c6, dr-order/c2, dr-order/c4, dr-order/c6, dr-order/c8, dr-problem/c2, dr-problem/c4, dr-problem/c6, dr-pay/c2, dr-pay/c4, dr-pay/c6.
 
 ---
 
@@ -27760,7 +27338,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Dos semanas.
 - Role: learner production
 - Tip / pattern note: "Template: For + duration. For three days / For a week." / "התבנית: For + משך זמן. For three days / For a week."
-- Used in missions: 06, 10, 29, 30
+- Used in missions: 06, 10, 30
 - Exercised here as: dialogue choice fin-taxi/c4 (accepted)
 
 ### Sentence: `phrase.border.staying-hotel`
@@ -27914,7 +27492,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Soy de Israel.
 - Role: learner production
 - Tip / pattern note: "Template: I’m from ___ — the answer to “Where are you from”." / "התבנית: I’m from ___ — התשובה ל-Where are you from."
-- Used in missions: 01, 11, 30
+- Used in missions: 01, 11, 29, 30
 - Exercised here as: dialogue choice fin-chat/c2 (accepted)
 
 ### Sentence: `phrase.social.first-time`
@@ -28090,7 +27668,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: Más despacio, por favor.
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 29, 30
+- Used in missions: 01, 02, 03, 04, 06, 07, 09, 14, 30
 - Exercised here as: dialogue choice fin-taxi/c6 (accepted); dialogue choice fin-evening/c2 (accepted)
 
 ### Sentence: `phrase.recovery.repeat`
@@ -28101,7 +27679,7 @@ Audio for every sentence: asset-first, Web Speech TTS fallback (see "Audio / spe
 - ES: ¿Puede repetir, por favor?
 - Role: conversation-help tool (global Recovery Toolkit)
 - Tip / pattern note: none
-- Used in missions: 01, 03, 05, 06, 08, 14, 29, 30
+- Used in missions: 01, 03, 05, 06, 08, 14, 30
 - Exercised here as: dialogue choice fin-lunch/c6 (accepted)
 
 ## Expected replies / listening items
@@ -29249,7 +28827,7 @@ Every learner sentence of this mission is a line in a scene.
 | 26 Pharmacy & Health | 10 (4 / 5 / 1) | 0 | 0 | 0 | 15 | 5 | 0 | 0 | 0 | 7 words | 0 | 20 | 0 |
 | 27 Emergency | 12 (7 / 5 / 0) | 0 | 0 | 0 | 15 | 5 | 0 | 0 | 0 | 9 words | 0 | 20 | 2 |
 | 28 No Subtitles | 14 (14 / 0 / 0) | 0 | 0 | 0 | 0 | 0 | 12 | 0 | 0 | no | 0 | 0 | 13 |
-| 29 Dress Rehearsal: Full Evening | 20 (18 / 0 / 2) | 0 | 0 | 0 | 0 | 13 | 0 | 2 | 0 | no | 0 | 13 | 11 |
+| 29 Dress Rehearsal: Full Evening | 16 (16 / 0 / 0) | 0 | 0 | 0 | 0 | 0 | 13 | 0 | 0 | no | 0 | 0 | 16 |
 | 30 A Complete Day Abroad Alone | 38 (35 / 0 / 3) | 0 | 0 | 0 | 0 | 22 | 1 | 3 | 0 | no | 0 | 22 | 20 |
 
 "Listening questions" = expected-reply questions + meaning quizzes (both are hear-and-pick-the-meaning). "Meaning questions" = the meaning quizzes alone.
@@ -29262,9 +28840,9 @@ Every learner-production sentence id of the Core, in order of first appearance. 
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `phrase.social.my-name` | My name is Dan. | 01 | — | 1 | 2 / 0 | 7 | 0 | 1 | no | no |  |
 | `phrase.social.nice-to-meet` | Nice to meet you! | 01 | — | 1 | 0 / 1 | 3 | 1 | 1 | no | no |  |
-| `phrase.social.from-israel` | I'm from Israel. | 01 | 11, 30 | 1 | 3 / 1 | 13 | 0 | 1 | yes | no |  |
+| `phrase.social.from-israel` | I'm from Israel. | 01 | 11, 29, 30 | 1 | 3 / 1 | 13 | 0 | 1 | yes | no |  |
 | `phrase.social.first-time` | It's my first time here. | 01 | 11, 28, 29, 30 | 1 | 5 / 2 | 16 | 0 | 1 | yes | no |  |
-| `phrase.money.how-much` | How much is it? | 02 | 29 | 1 | 1 / 1 | 6 | 0 | 1 | no | no |  |
+| `phrase.money.how-much` | How much is it? | 02 | 29 | 1 | 1 / 0 | 6 | 0 | 1 | no | no |  |
 | `phrase.money.by-card` | By card, please. | 02 | 18, 28, 29 | 1 | 4 / 0 | 7 | 0 | 1 | yes | no |  |
 | `phrase.money.in-cash` | In cash. | 02 | — | 0 | 1 / 0 | 3 | 0 | 1 | no | no |  |
 | `phrase.money.one-box` | One box, please. | 02 | — | 1 | 2 / 0 | 7 | 0 | 1 | no | no |  |
@@ -29292,14 +28870,14 @@ Every learner-production sentence id of the Core, in order of first appearance. 
 | `phrase.dir.show-me-map` | Can you show me on the map? | 05 | — | 0 | 1 / 0 | 6 | 0 | 0 | no | no |  |
 | `phrase.border.passport-here` | Here is my passport. | 06 | — | 0 | 2 / 1 | 6 | 0 | 0 | no | no |  |
 | `phrase.border.on-holiday` | I'm here on holiday. | 06 | 10, 27 | 0 | 3 / 1 | 10 | 0 | 0 | yes | no |  |
-| `phrase.border.two-weeks` | For two weeks. | 06 | 10, 29, 30 | 0 | 4 / 1 | 8 | 0 | 0 | yes | no |  |
+| `phrase.border.two-weeks` | For two weeks. | 06 | 10, 30 | 0 | 4 / 0 | 8 | 0 | 0 | yes | no |  |
 | `phrase.border.staying-hotel` | At a hotel in the city centre. | 06 | 10, 30 | 0 | 3 / 1 | 8 | 0 | 0 | yes | no |  |
 | `phrase.border.nothing-declare` | Nothing to declare. | 06 | 10 | 0 | 3 / 0 | 7 | 0 | 0 | yes | no |  |
-| `phrase.taxi.to-address` | To this address, please. | 07 | 10, 29, 30 | 0 | 4 / 2 | 11 | 0 | 0 | yes | no |  |
+| `phrase.taxi.to-address` | To this address, please. | 07 | 10, 29, 30 | 0 | 4 / 1 | 11 | 0 | 0 | yes | no |  |
 | `phrase.taxi.to-airport` | To the airport, please. | 07 | — | 0 | 1 / 0 | 0 | 0 | 0 | no | no |  |
 | `phrase.taxi.how-much` | How much to the centre? | 07 | 30 | 0 | 1 / 1 | 11 | 0 | 0 | yes | no |  |
 | `phrase.taxi.stop-here` | Stop here, please. | 07 | 10, 29, 30 | 0 | 4 / 0 | 9 | 0 | 0 | yes | no |  |
-| `phrase.taxi.keep-change` | Keep the change. | 07 | 29 | 0 | 0 / 2 | 7 | 0 | 0 | no | no |  |
+| `phrase.taxi.keep-change` | Keep the change. | 07 | — | 0 | 0 / 0 | 7 | 0 | 0 | no | no |  |
 | `phrase.taxi.speak-slowly` | Sorry, please speak slowly. | 07 | — | 0 | 0 / 0 | 8 | 0 | 0 | no | no |  |
 | `phrase.taxi.okay-thanks` | Okay, thank you. | 07 | — | 0 | 0 / 0 | 6 | 0 | 0 | no | no |  |
 | `phrase.hotel.reservation` | I have a reservation. | 08 | 10, 30 | 0 | 3 / 1 | 0 | 0 | 0 | yes | no |  |
@@ -29335,13 +28913,13 @@ Every learner-production sentence id of the Core, in order of first appearance. 
 | `phrase.home.im-tired` | I'm tired. | 13 | — | 0 | 1 / 0 | 9 | 0 | 0 | no | no |  |
 | `phrase.home.going-home` | I'm going home. | 13 | 18 | 0 | 2 / 0 | 8 | 0 | 0 | yes | no |  |
 | `phrase.home.thanks-but-grandmothers` | Thanks, but I'm going to eat at my grandmother's. | 13 | — | 0 | 0 / 0 | 1 | 0 | 0 | no | no |  |
-| `phrase.rest.table-two` | A table for two, please. | 14 | 18, 28, 29, 30 | 0 | 6 / 3 | 13 | 0 | 0 | yes | no |  |
+| `phrase.rest.table-two` | A table for two, please. | 14 | 18, 28, 29, 30 | 0 | 6 / 1 | 13 | 0 | 0 | yes | no |  |
 | `phrase.rest.ill-have-chicken` | I'll have the chicken. | 14 | 18, 30 | 0 | 3 / 1 | 8 | 0 | 0 | yes | no |  |
-| `phrase.rest.water` | A bottle of water, please. | 14 | 18, 28, 29, 30 | 0 | 4 / 2 | 12 | 0 | 0 | yes | no |  |
+| `phrase.rest.water` | A bottle of water, please. | 14 | 18, 28, 29, 30 | 0 | 4 / 1 | 12 | 0 | 0 | yes | no |  |
 | `phrase.rest.no-onions` | No onions, please. | 14 | 30 | 0 | 1 / 0 | 0 | 0 | 0 | yes | no |  |
-| `phrase.rest.the-bill` | The bill, please. | 14 | 18, 28, 29, 30 | 0 | 5 / 4 | 10 | 0 | 0 | yes | no |  |
-| `phrase.rest.delicious` | That was delicious! | 14 | 28, 29, 30 | 0 | 0 / 4 | 0 | 0 | 0 | yes | no |  |
-| `phrase.rest.ill-have` | I'll have the pasta, please. | 14 | 28, 29 | 0 | 2 / 1 | 0 | 0 | 0 | no | no |  |
+| `phrase.rest.the-bill` | The bill, please. | 14 | 18, 28, 29, 30 | 0 | 5 / 3 | 10 | 0 | 0 | yes | no |  |
+| `phrase.rest.delicious` | That was delicious! | 14 | 28, 29, 30 | 0 | 0 / 2 | 0 | 0 | 0 | yes | no |  |
+| `phrase.rest.ill-have` | I'll have the pasta, please. | 14 | 28, 29 | 0 | 2 / 0 | 0 | 0 | 0 | no | no |  |
 | `phrase.rest.chicken-no-onions` | I'll have the chicken, without onions, please. | 14 | — | 0 | 0 / 0 | 1 | 0 | 0 | no | no |  |
 | `phrase.diet.allergic-nuts` | I'm allergic to nuts. | 15 | — | 0 | 1 / 1 | 11 | 0 | 0 | no | no |  |
 | `phrase.diet.without-onions` | Without onions, please. | 15 | — | 0 | 1 / 0 | 9 | 0 | 0 | no | no |  |
@@ -29384,7 +28962,7 @@ Every learner-production sentence id of the Core, in order of first appearance. 
 | `phrase.fix.charged-twice` | I was charged twice. | 22 | 24, 30 | 0 | 1 / 3 | 6 | 0 | 0 | yes | no |  |
 | `phrase.fix.theres-problem` | There's a problem with my room. | 22 | — | 0 | 1 / 0 | 0 | 0 | 0 | no | no |  |
 | `phrase.hotelreq.ac-not-working` | The air conditioning isn't working. | 22 | — | 0 | 1 / 1 | 4 | 0 | 0 | no | no |  |
-| `phrase.fix.can-you-fix` | Can you fix it? | 22 | 24, 29 | 0 | 1 / 2 | 3 | 0 | 0 | yes | no |  |
+| `phrase.fix.can-you-fix` | Can you fix it? | 22 | 24 | 0 | 1 / 1 | 3 | 0 | 0 | yes | no |  |
 | `phrase.hotelreq.room-noisy` | My room is very noisy. | 22 | — | 0 | 1 / 0 | 0 | 0 | 0 | no | no |  |
 | `phrase.fix.change-rooms` | Can I change rooms? | 22 | — | 0 | 1 / 0 | 4 | 0 | 0 | no | no |  |
 | `phrase.opin.i-think-expensive` | I think it's too expensive. | 23 | 24 | 0 | 2 / 2 | 8 | 0 | 0 | yes | no |  |
@@ -37027,111 +36605,7 @@ No questions.
 
 ## Mission 29 — Dress Rehearsal: Full Evening
 
-**M29-Q01** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Good evening! Where to? — (ערב טוב! לאן?)
-- A: To this address, please. ✅
-- B: A table for two, please.
-- Correct: To this address, please.
-- Tests: phrase.taxi.to-address, phrase.rest.table-two
-
-**M29-Q02** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: No problem. First time in the city? — (אין בעיה. פעם ראשונה בעיר?)
-- A: Yes, it's my first time here. ✅
-- B: Keep the change.
-- Correct: Yes, it's my first time here.
-- Tests: phrase.social.first-time, phrase.taxi.keep-change
-
-**M29-Q03** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: …We are almost there. Is here okay? — (…כמעט הגענו. כאן זה בסדר?)
-- A: Stop here, please. Keep the change. ✅
-- B: To this address, please.
-- Correct: Stop here, please. Keep the change.
-- Tests: phrase.taxi.stop-here, phrase.taxi.to-address
-
-**M29-Q04** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Welcome! A table for how many people? — (ברוך הבא! שולחן לכמה אנשים?)
-- A: A table for two, please. ✅
-- B: For two weeks.
-- Correct: A table for two, please.
-- Tests: phrase.rest.table-two, phrase.border.two-weeks
-
-**M29-Q05** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Perfect, follow me. Are you ready to order? — (מצוין, בואו אחריי. מוכנים להזמין?)
-- A: I'll have the pasta, please. ✅
-- B: That was delicious!
-- Correct: I'll have the pasta, please.
-- Tests: phrase.rest.ill-have, phrase.rest.delicious
-
-**M29-Q06** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Of course. Anything to drink? — (כמובן. משהו לשתות?)
-- A: A bottle of water, please. ✅
-- B: The bill, please.
-- Correct: A bottle of water, please.
-- Tests: phrase.rest.water, phrase.rest.the-bill
-
-**M29-Q07** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Anything else? — (עוד משהו?)
-- A: That's all, thanks. ✅
-- B: A table for two, please.
-- Correct: That's all, thanks.
-- Tests: phrase.coffee.thats-all, phrase.rest.table-two
-
-**M29-Q08** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Here's your meal — one steak! — (הנה הארוחה שלך — סטייק אחד!)
-- A: This isn't what I ordered. ✅
-- B: That was delicious!
-- C: Can you repeat that? ✅
-- Correct: This isn't what I ordered. | Can you repeat that?
-- Tests: phrase.fix.not-ordered, phrase.rest.delicious, phrase.recovery.repeat
-
-**M29-Q09** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Oh no, I'm so sorry! What did you order? — (אוי לא, אני מצטער מאוד! מה הזמנת?)
-- A: I ordered the pasta. ✅
-- B: I'll have the pasta, please.
-- Correct: I ordered the pasta.
-- Tests: phrase.fix.i-ordered, phrase.rest.ill-have
-
-**M29-Q10** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Of course — I'll bring the right one right away. — (כמובן — אביא את הנכון מיד.)
-- A: No problem, thank you. ✅
-- B: Can you fix it?
-- Correct: No problem, thank you.
-- Tests: phrase.fix.no-problem-thanks, phrase.fix.can-you-fix
-
-**M29-Q11** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Is everything okay? — (הכל בסדר?)
-- A: Yes, that was delicious! The bill, please. ✅
-- B: A bottle of water, please.
-- Correct: Yes, that was delicious! The bill, please.
-- Tests: phrase.rest.the-bill, phrase.rest.water
-
-**M29-Q12** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Here's your bill. That's twenty euros. Cash or card? — (הנה החשבון. זה עשרים יורו. מזומן או כרטיס?)
-- A: By card, please. ✅
-- B: How much is it?
-- C: Please speak slowly. ✅
-- Correct: By card, please. | Please speak slowly.
-- Tests: phrase.money.by-card, phrase.money.how-much, phrase.recovery.slowly
-
-**M29-Q13** — dialogue-choice
-- Prompt: "Your turn — pick your line" / "תורך — בחר את השורה שלך"
-- Audio: Insert your card here… all done. Would you like the receipt? — (הכנס את הכרטיס כאן… הכל מוכן. רוצה קבלה?)
-- A: Yes, please. ✅
-- B: Keep the change.
-- Correct: Yes, please.
-- Tests: phrase.coffee.yes-please, phrase.taxi.keep-change
+No questions.
 
 ## Mission 30 — A Complete Day Abroad Alone
 
@@ -37318,15 +36792,15 @@ No questions.
 - Missions exported: 30
 - Learner-production sentence ids: 153
 - Expected-reply (receptive) sentence ids: 177
-- Sentence listings across missions (with reuse): 488
+- Sentence listings across missions (with reuse): 484
 - Expected-reply questions: 35
 - Meaning quizzes: 7
 - Active-practice questions: 622
-- Dialogue choice screens: 193
+- Dialogue choice screens: 180
 - Cold opens: 1
-- Total interactive questions: 858
-- Total answer choices: 2410
-- Wrong-answer branches: 135
-- Recovery opportunities: 25
+- Total interactive questions: 845
+- Total answer choices: 2382
+- Wrong-answer branches: 122
+- Recovery opportunities: 23
 - Learner sentences with 0 active retrieval opportunities: 2
-- Auto-flags: 189
+- Auto-flags: 194

@@ -25,8 +25,8 @@ const M15_PASS_RETIRED = ['phrase.diet.is-spicy', 'reply.diet.let-me-check', 're
  */
 const LANGS = ['en', 'fr', 'es'] as const;
 type Lang = (typeof LANGS)[number];
-/** Missions 29–30, fingerprinted on the tree before the Mission 28 pass. */
-const M29_30 = { en: '145d6e11', fr: '01f7f8a4', es: '6304dcb9' };
+/** Mission 30, fingerprinted on the tree before the Mission 29 pass. */
+const M30 = { en: '823e6779', fr: '94bac6be', es: '42f20625' };
 const strip = (id: string | undefined): string => (id ?? '').replace(/^[a-z]{2}\./, '');
 const mission = (n: number, lang: Lang = 'en'): BootcampDayContent => MISSIONS_BY_LANG[lang]![BOOTCAMP_PLAN[n - 1]!.day]!;
 const stepsOf = <K extends BootcampStep['kind']>(day: BootcampDayContent, kind: K): Extract<BootcampStep, { kind: K }>[] =>
@@ -38,9 +38,10 @@ const reviewed = (day: BootcampDayContent): string[] => stepsOf(day, 'swipe').fl
 
 /* ── conversations: decisions, recovery, pace ────────────────────────────────────────────────── */
 
-/** The scenes a mission plays: its dialogue steps — or, for an adaptive checkpoint (Mission 10) and for Mission 28's No
- *  Subtitles performance, the scenes its one step runs. */
-const runsOwnScenes = (day: BootcampDayContent): boolean => day.steps.some((s) => s.kind === 'checkpoint' || s.kind === 'cityCheckpoint' || s.kind === 'noSubtitles');
+/** The scenes a mission plays: its dialogue steps — or, for an adaptive checkpoint (Mission 10) and for the performances
+ *  (Mission 28's No Subtitles, Mission 29's Dress Rehearsal), the scenes its one step runs. */
+const runsOwnScenes = (day: BootcampDayContent): boolean => day.steps.some((s) => s.kind === 'checkpoint' || s.kind === 'cityCheckpoint' || s.kind === 'noSubtitles' || s.kind === 'rehearsal');
+const runsPerformance = (day: BootcampDayContent): boolean => day.steps.some((s) => s.kind === 'noSubtitles' || s.kind === 'rehearsal');
 const scenes = (day: BootcampDayContent): BootcampDialogue[] => (runsOwnScenes(day) ? Object.values(day.dialogues) : stepsOf(day, 'dialogue').map((s) => day.dialogues[s.dialogueId]!));
 const screens = (d: BootcampDialogue): DialogueNodeB[] => d.nodes.filter((n) => n.who === 'you' && (n.choices?.length ?? 0) > 0);
 const isTool = (id: string | undefined): boolean => isHelpToolId(id);
@@ -49,10 +50,6 @@ const decisions = (day: BootcampDayContent): DialogueNodeB[] => scenes(day).flat
 const oneButton = (day: BootcampDayContent): DialogueNodeB[] => scenes(day).flatMap(screens).filter((n) => n.choices!.length === 1);
 const withRecovery = (day: BootcampDayContent): string[] => scenes(day).flatMap((d) => screens(d).filter((n) => n.choices!.some((c) => isTool(c.itemId))).map((n) => `${d.id}:${strip(n.choices!.find((c) => isTool(c.itemId))!.itemId)}`));
 const node = (d: BootcampDialogue, id: string): DialogueNodeB => d.nodes.find((n) => n.id === id)!;
-/** What the learner reads or hears from the other speaker BEFORE answering, with text on screen (Mission 28 writes none
- *  of it — its own test renders every screen: mission28.test.ts). */
-const writtenBeforeAnswer = (day: BootcampDayContent): number =>
-  stepsOf(day, 'dialogue').map((s) => day.dialogues[s.dialogueId]!).reduce((n, d) => n + d.nodes.filter((x) => x.who === 'npc' && !x.end).length, 0) + stepsOf(day, 'ambush').length;
 const translatedBeforeAnswer = (day: BootcampDayContent): number =>
   scenes(day).filter((d) => !d.cold).reduce((n, d) => n + d.nodes.filter((x) => x.who === 'npc' && !x.end).length, 0);
 
@@ -73,7 +70,7 @@ function lines(day: BootcampDayContent, opts: { skipFinals?: boolean } = {}): st
     if (s.kind === 'swap') for (const r of s.rounds) for (const o of r.options) out.push(fillFrame(r.frame, o.slot));
     if (s.kind === 'matchPairs') for (const p of s.pairs) if (p.answerText) out.push(p.answerText);
     if (s.kind === 'sentenceBuilder') for (const r of s.rounds) out.push(r.chunks.join(' '));
-    if (s.kind === 'noSubtitles') {
+    if (s.kind === 'noSubtitles' || s.kind === 'rehearsal') {
       for (const t of [...s.plan.turns, ...s.plan.mix]) out.push(t.line.en, ...t.options.map((o) => o.text));
       out.push(...s.plan.scenes.map((x) => x.closing.en));
     }
@@ -93,7 +90,8 @@ const vocabulary = (lang: Lang, upTo: number, skipFinalsOfLast = false): Set<str
  * Words a checkpoint asks before any earlier mission taught them — tracked, never faked: each is a
  * job for that mission's own pass (teach or review it before testing it). Mission 29's taxi asks
  * "¿Es su primera vez en la ciudad?"; "ciudad" used to come only from Mission 07's off-conversation
- * small talk, which Mission 07 no longer teaches.
+ * small talk, which Mission 07 no longer teaches. Mission 29's pass decided it (mission29.test.ts): it is NOT taught —
+ * "en la ciudad" is a declared contextual wrapper; the answer depends on "su primera vez", which is verified prior.
  */
 const NOT_YET_TAUGHT: Record<Lang, Partial<Record<number, string[]>>> = { en: {}, fr: {}, es: { 29: ['ciudad'] } };
 const unknownIn = (said: string[], known: Set<string>): string[] => [...new Set(said.flatMap(words).filter((w) => !known.has(w)))];
@@ -104,14 +102,14 @@ const allCopy = (day: BootcampDayContent): string => JSON.stringify(day);
 describe('scope: only Missions 25–30 changed', () => {
   const print = (f: (lang: Lang) => unknown): Record<Lang, string> => ({ en: fnv(JSON.stringify(f('en'))), fr: fnv(JSON.stringify(f('fr'))), es: fnv(JSON.stringify(f('es'))) });
 
-  it('Missions 08–28 are pinned by their own passes since (mission08.test.ts … mission28.test.ts; Mission 24 its "should" card — practiceCity.test.ts)', async () => {
+  it('Missions 08–29 are pinned by their own passes since (mission08.test.ts … mission29.test.ts; Mission 24 its "should" card — practiceCity.test.ts)', async () => {
     const { existsSync } = await import('node:fs');
     const { fileURLToPath } = await import('node:url');
-    for (const n of [...Array.from({ length: 16 }, (_, i) => i + 8), 25, 26, 27, 28]) expect(existsSync(fileURLToPath(new URL(`./mission${String(n).padStart(2, '0')}.test.ts`, import.meta.url))), `M${n}`).toBe(true);
+    for (const n of [...Array.from({ length: 16 }, (_, i) => i + 8), 25, 26, 27, 28, 29]) expect(existsSync(fileURLToPath(new URL(`./mission${String(n).padStart(2, '0')}.test.ts`, import.meta.url))), `M${n}`).toBe(true);
   });
-  // Missions 25–28 have their own passes since (mission25.test.ts … mission28.test.ts): their conversations are pinned word for word there.
-  it('Missions 29–30 are byte-for-byte unchanged (the same value computed on the pre-Mission-28-pass tree)', () => {
-    expect(print((l) => BOOTCAMP_PLAN.slice(28).map((m) => MISSIONS_BY_LANG[l]![m.day]!))).toEqual(M29_30);
+  // Missions 25–29 have their own passes since (mission25.test.ts … mission29.test.ts): their conversations are pinned word for word there.
+  it('Mission 30 is byte-for-byte unchanged (the same value computed on the pre-Mission-29-pass tree)', () => {
+    expect(print((l) => BOOTCAMP_PLAN.slice(29).map((m) => MISSIONS_BY_LANG[l]![m.day]!))).toEqual(M30);
   });
   it('mission order, ids and registry keys are unchanged', () => {
     expect(BOOTCAMP_PLAN.slice(24).map((m) => `${m.id}:${m.day}`)).toEqual(['lost-stolen-police:37', 'pharmacy-health:25', 'emergency:26', 'no-subtitles:27', 'dress-rehearsal:28', 'complete-day-abroad:29']);
@@ -122,10 +120,11 @@ describe('scope: only Missions 25–30 changed', () => {
     expect([25, 26, 27].map((n) => mission(n).steps[0]).map((s) => (s!.kind === 'talk' ? s!.title.en : ''))).toEqual(['Mission 25: Lost / Stolen / Police', 'Mission 26: Pharmacy & Health', 'Mission 27: Emergency']);
     expect([28, 29, 30].map((n) => mission(n).title.en)).toEqual(['No Subtitles', 'Dress Rehearsal: Full Evening', 'A Complete Day Abroad Alone']);
   });
-  it('no new game: only the existing step kinds are used (Mission 28\'s one No Subtitles step has its own pass since — mission28.test.ts)', () => {
+  it('no new game: only the existing step kinds are used (the one performance step of Missions 28 and 29 has its own pass since — mission28.test.ts, mission29.test.ts)', () => {
     const allowed = ['video', 'talk', 'prime', 'tool', 'replies', 'quiz', 'dialogue', 'swipe', 'ambush', 'receipt', 'summary', 'quickReply', 'visualMatch', 'swap', 'miniMap', 'matchPairs', 'sentenceBuilder'];
-    for (const lang of LANGS) for (const n of [25, 26, 27, 29, 30]) for (const s of mission(n, lang).steps) expect(allowed, `${lang} M${n}`).toContain(s.kind);
+    for (const lang of LANGS) for (const n of [25, 26, 27, 30]) for (const s of mission(n, lang).steps) expect(allowed, `${lang} M${n}`).toContain(s.kind);
     for (const lang of LANGS) expect(kinds(mission(28, lang)), lang).toEqual(['talk', 'noSubtitles', 'video', 'summary']);
+    for (const lang of LANGS) expect(kinds(mission(29, lang)), lang).toEqual(['talk', 'rehearsal', 'video', 'summary']);
   });
   it('archived sentences stay archived: the archive still holds the same seven (plus the Mission 03 pass\'s three), none of them back in a mission', () => {
     for (const lang of LANGS) {
@@ -168,7 +167,6 @@ describe('production freeze: a time or place jump is a cue — shown, never spok
       'M14 scene 1 n5b: [Later…] Is everything okay?',
       'M17 scene 1 n3: [At the checkout…] Hi! Is that everything?',
       "M22 scene 1 n5b: [Later…] Here's your bill.",
-      'M29 scene 4 n1: [Later…] Is everything okay?',
       'M30 scene 3 n11: [Later…] Is everything okay?',
     ]);
     // Mission 18 is an adaptive checkpoint since its own pass (mission18.test.ts): its two cues are on its turns.
@@ -177,6 +175,9 @@ describe('production freeze: a time or place jump is a cue — shown, never spok
     // Mission 28 plays its scenes in its own No Subtitles step since its pass (mission28.test.ts): its cue is on its turn.
     const m28 = stepsOf(mission(28), 'noSubtitles')[0]!.plan.turns.filter((t) => t.cue).map((t) => `M28 ${t.id}: [${t.cue!.en}] ${t.line.en}`);
     expect(m28).toEqual(['M28 okay: [Later…] Is everything okay?']);
+    // So does Mission 29 since its pass (mission29.test.ts): one cue, on the payment's first turn.
+    const m29 = stepsOf(mission(29), 'rehearsal')[0]!.plan.turns.filter((t) => t.cue).map((t) => `M29 ${t.id}: [${t.cue!.en}] ${t.line.en}`);
+    expect(m29).toEqual(['M29 okay: [Later…] Is everything okay?']);
     // Same places in French and Spanish, each with its own words; the cue itself is app-language copy.
     const where = (l: Lang): string[] => cues(l).map((c) => c.slice(0, c.indexOf(']') + 1));
     expect(where('fr')).toEqual(where('en'));
@@ -304,8 +305,8 @@ describe('all three languages get the same practice, each in its own words', () 
       }),
       Object.values(day.dialogues).map((d) => [d.id, d.cold ?? false, d.nodes.map((n) => [n.id, n.who, n.next, n.fast ?? false, n.slow ?? false, n.end ?? false, (n.choices ?? []).map((c) => [strip(c.itemId), c.correct, c.next])])]),
     ];
-    // (Mission 25's parity — its cards, boards and chip — is mission25.test.ts #53; Mission 26's — its cards, board and taps — mission26.test.ts #54; Mission 27's — mission27.test.ts #49; Mission 28's — mission28.test.ts #74.)
-    for (let n = 29; n <= 30; n++) for (const lang of ['fr', 'es'] as const) expect(shape(mission(n, lang)), `${lang} M${n}`).toEqual(shape(mission(n)));
+    // (Mission 25's parity — its cards, boards and chip — is mission25.test.ts #53; Mission 26's — its cards, board and taps — mission26.test.ts #54; Mission 27's — mission27.test.ts #49; Mission 28's — mission28.test.ts #74; Mission 29's — mission29.test.ts #75.)
+    for (let n = 30; n <= 30; n++) for (const lang of ['fr', 'es'] as const) expect(shape(mission(n, lang)), `${lang} M${n}`).toEqual(shape(mission(n)));
   });
   it('French and Spanish lines are not left in English', () => {
     for (let n = 25; n <= 30; n++) {
@@ -325,9 +326,10 @@ describe('scaffolding decreases across the phase', () => {
     for (const lang of LANGS) {
       // Missions 25, 26 and 27 teach with whole-line cards since their own passes (mission25.test.ts, mission26.test.ts, mission27.test.ts).
       for (const n of [25, 26, 27]) expect(stepsOf(mission(n, lang), 'prime').length, `${lang} M${n}`).toBeGreaterThan(0);
-      for (const n of [29, 30]) expect(new Set(mission(n, lang).steps.map((s) => s.kind)), `${lang} M${n}`).toEqual(new Set(['talk', 'dialogue', 'receipt', 'summary']));
-      // Mission 28 is one No Subtitles performance since its pass (mission28.test.ts): no card, no deck, no drill.
+      for (const n of [30]) expect(new Set(mission(n, lang).steps.map((s) => s.kind)), `${lang} M${n}`).toEqual(new Set(['talk', 'dialogue', 'receipt', 'summary']));
+      // Missions 28 and 29 are one performance each since their passes (mission28.test.ts, mission29.test.ts): no card, no deck, no drill.
       expect(new Set(mission(28, lang).steps.map((s) => s.kind)), `${lang} M28`).toEqual(new Set(['talk', 'noSubtitles', 'video', 'summary']));
+      expect(new Set(mission(29, lang).steps.map((s) => s.kind)), `${lang} M29`).toEqual(new Set(['talk', 'rehearsal', 'video', 'summary']));
     }
   });
   it('no mission of the phase has a meaning quiz, and the reviews are short (25–27) or gone (28–30)', () => {
@@ -346,8 +348,9 @@ describe('scaffolding decreases across the phase', () => {
       stepsOf(day, 'replies').reduce((k, s) => k + s.replyIds.length, 0) + stepsOf(day, 'quickReply').reduce((k, s) => k + s.rounds.length, 0)
       + stepsOf(day, 'swap').reduce((k, s) => k + s.rounds.length, 0) + stepsOf(day, 'matchPairs').reduce((k, s) => k + s.pairs.length, 0)
       + stepsOf(day, 'ambush').length
-      // Mission 28 plays its decisions in its one step (12 heard scene turns + 4 Quick Mix rounds); its scenes are the record.
-      + (stepsOf(day, 'noSubtitles').length ? stepsOf(day, 'noSubtitles').reduce((k, s) => k + s.plan.turns.length + s.plan.mix.length, 0) : scenes(day).flatMap(screens).length);
+      // Missions 28 and 29 play their decisions in their one step (28: 12 heard turns + 4 Quick Mix rounds; 29: the
+      // evening's 13); their scenes are the record.
+      + (runsPerformance(day) ? [...stepsOf(day, 'noSubtitles'), ...stepsOf(day, 'rehearsal')].reduce((k, s) => k + s.plan.turns.length + s.plan.mix.length, 0) : scenes(day).flatMap(screens).length);
     const totals = [25, 26, 27, 28, 29, 30].map((n) => count(mission(n)));
     expect(totals).toEqual([24, 17, 17, 16, 13, 22]); // Mission 25: 18 interactions + 8 conversation turns since its pass (mission25.test.ts); Missions 26 and 27: 12 quick-reply rounds + 5 conversation turns each since their passes (their 3 meaning taps are not counted here — mission26.test.ts, mission27.test.ts)
     for (const t of totals) expect(t).toBeLessThan(40);
@@ -363,11 +366,11 @@ describe('scaffolding decreases across the phase', () => {
         expect(unknownIn(finals, vocabulary(lang, n, true)), `${lang} M${n}`).toEqual([]);
       }
       // 28–30: zero new language capability. Everything was met BEFORE the mission — except the one
-      // known gap below, which Mission 29's own pass must teach or review before it tests it.
+      // known gap below, which Mission 29's pass keeps as context only (a wrapper the answer never depends on).
       for (const n of [28, 29, 30]) expect(unknownIn(lines(mission(n, lang)), vocabulary(lang, n - 1)), `${lang} M${n}`).toEqual(NOT_YET_TAUGHT[lang][n] ?? []);
     }
   });
-  it('the known gap is real and owned by Mission 29: "¿Es su primera vez en la ciudad?" — "ciudad" is learned nowhere before it (Mission 07 no longer pretends to teach it)', async () => {
+  it('the known gap is real and owned by Mission 29: "¿Es su primera vez en la ciudad?" — "ciudad" is learned nowhere before it (Mission 07 no longer pretends to teach it; Mission 29 keeps it as a wrapper, never what decides the answer)', async () => {
     const { learnedBefore } = await import('./priorLearning.js');
     const asked = { en: 'First time in the city?', fr: 'C’est votre première fois dans la ville ?', es: '¿Es su primera vez en la ciudad?' };
     for (const lang of LANGS) {
@@ -462,52 +465,20 @@ describe('Mission 28 — No Subtitles', () => {
 /* ── Mission 29 ──────────────────────────────────────────────────────────────────────────────── */
 
 describe('Mission 29 — Dress Rehearsal', () => {
-  const day = mission(29);
-  it('one continuous evening: taxi → restaurant → the problem → payment, and nothing else', () => {
-    expect(kinds(day)).toEqual(['talk', 'dialogue', 'receipt', 'dialogue', 'receipt', 'dialogue', 'receipt', 'dialogue', 'receipt', 'receipt', 'summary']);
-    expect(Object.keys(day.dialogues)).toEqual(['dr-taxi', 'dr-order', 'dr-problem', 'dr-pay']);
+  it('has its own pass since: one continuous evening — ride, dinner, the one surprise, payment — in one rehearsal step — mission29.test.ts (its audit, decisions, reveal and result)', async () => {
+    const { existsSync } = await import('node:fs');
+    expect(existsSync(fileURLToPath(new URL('./mission29.test.ts', import.meta.url)))).toBe(true);
+    expect(stepsOf(mission(29), 'rehearsal')).toHaveLength(1);
+    expect(stepsOf(mission(29), 'dialogue')).toHaveLength(0);
   });
-  it('no translation before the answer — but, unlike Mission 28, the line is written', () => {
-    for (const d of scenes(day)) expect(d.cold).toBe(true);
-    expect(translatedBeforeAnswer(day)).toBe(0);
-    expect(writtenBeforeAnswer(day)).toBeGreaterThan(0);
-  });
-  it('thirteen real decisions with a plausible wrong line from elsewhere in the evening', () => {
-    expect(scenes(day).map((d) => screens(d).length)).toEqual([3, 4, 3, 3]);
-    expect(decisions(day)).toHaveLength(13);
-    expect(oneButton(day)).toHaveLength(0);
-    const wrong = scenes(day).flatMap(screens).flatMap((n) => n.choices!.filter((c) => !c.correct).map((c) => strip(c.itemId)));
-    expect(wrong).toEqual([
-      'phrase.rest.table-two', 'phrase.taxi.keep-change', 'phrase.taxi.to-address',
-      'phrase.border.two-weeks', 'phrase.rest.delicious', 'phrase.rest.the-bill', 'phrase.rest.table-two',
-      'phrase.rest.delicious', 'phrase.rest.ill-have', 'phrase.fix.can-you-fix',
-      'phrase.rest.water', 'phrase.money.how-much', 'phrase.taxi.keep-change',
-    ]);
-  });
-  it('a Recovery budget of two — not on every screen — and using it changes what happens', () => {
-    expect(withRecovery(day)).toEqual(['dr-problem:phrase.recovery.repeat', 'dr-pay:phrase.recovery.slowly']);
-    for (const d of scenes(day)) for (const n of screens(d)) for (const c of n.choices!.filter((x) => isTool(x.itemId))) {
-      const again = node(d, c.next);
-      expect([again.who, again.slow, again.next]).toEqual(['npc', true, n.id]);
-      // Never the old behaviour: a help tool that leads to the same next line as the real answer.
-      expect(n.choices!.filter((x) => !isTool(x.itemId)).every((x) => x.next !== c.next)).toBe(true);
-    }
-  });
-  it('one disruption only — the wrong dish — and one faster moment — the bill', () => {
-    const problems = scenes(day).flatMap(screens).filter((n) => n.choices!.some((c) => c.correct && /phrase\.fix\.(not-ordered|theres-mistake|theres-problem|charged-twice)/.test(c.itemId ?? '')));
-    expect(problems).toHaveLength(1);
-    expect(day.items.map((i) => strip(i.id))).not.toContain('phrase.fix.charged-twice');
-    expect(JSON.stringify(day)).not.toMatch(/on the house|charged twice/i);
-    const fast = scenes(day).flatMap((d) => d.nodes.filter((n) => n.who === 'npc' && n.fast).map((n) => `${d.id}:${n.en}`));
-    expect(fast).toEqual(["dr-pay:Here's your bill. That's twenty euros. Cash or card?"]);
-  });
-  it('the tense trap: "What did you order?" is answered with what WAS ordered, not by ordering again', () => {
-    const q = screens(day.dialogues['dr-problem']!)[1]!;
-    expect(q.choices!.map((c) => [c.en, c.correct])).toEqual([['I ordered the pasta.', true], ["I'll have the pasta, please.", false]]);
+  it('no translation before the answer — but, unlike Mission 28, the line is written (the rehearsal is subtitled; its scenes stay cold)', () => {
+    for (const d of scenes(mission(29))) expect(d.cold).toBe(true);
+    expect(translatedBeforeAnswer(mission(29))).toBe(0);
+    for (const lang of LANGS) expect(stepsOf(mission(29, lang), 'rehearsal')[0]!.plan.subtitles, lang).toBe(true);
   });
   it('it is written once for the three languages (no hand-written copy can drift)', () => {
     const src = (f: string): string => readFileSync(fileURLToPath(new URL(f, import.meta.url)), 'utf8');
-    expect(src('./core/checkpoints.ts')).toContain('export const DRESS_REHEARSAL: MissionSpec');
+    expect(src('./core/dressRehearsal.ts')).toContain('export const DRESS_REHEARSAL: MissionSpec');
     expect(src('./registry.ts')).not.toContain('DAY28');
     expect(src('./fr/index.ts')).not.toContain('DAY28');
     expect(src('./es/index.ts')).not.toContain('DAY28');

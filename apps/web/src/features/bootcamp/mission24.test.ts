@@ -672,8 +672,8 @@ describe('state, parity, scope', () => {
   it('55. Missions 01–23 are byte-for-byte unchanged (the same value computed on the pre-pass tree)', () => {
     expect(raw(0, 23)).toEqual({ en: 'c29c5880', es: '783d282c', fr: 'a948fb97' });
   });
-  it('56. Missions 29–30 (Missions 26–28 have their own passes since: mission26.test.ts … mission28.test.ts) are byte-for-byte unchanged (the same value computed on the pre-pass tree; Mission 25 has its own pass since: mission25.test.ts)', () => {
-    expect(raw(28)).toEqual({ en: '145d6e11', es: '6304dcb9', fr: '01f7f8a4' }); // Mission 28 left out: its own pass since (mission28.test.ts). // Mission 27 left out: its own pass since (mission27.test.ts). // Mission 26 left out: its own pass since (mission26.test.ts).
+  it('56. Mission 30 (Missions 26–29 have their own passes since: mission26.test.ts … mission29.test.ts) are byte-for-byte unchanged (the same value computed on the pre-pass tree; Mission 25 has its own pass since: mission25.test.ts)', () => {
+    expect(raw(29)).toEqual({ en: '823e6779', es: '42f20625', fr: '94bac6be' }); // Mission 29 left out: its own pass since (mission29.test.ts). // Mission 28 left out: its own pass since (mission28.test.ts). // Mission 27 left out: its own pass since (mission27.test.ts). // Mission 26 left out: its own pass since (mission26.test.ts).
   });
   it('57. checkpointTransfer stays sense-aware: "It’s free." is not prepared by "free" (available)', () => {
     const base = prior('en');
@@ -862,9 +862,9 @@ describe('the "should" patch — the scan tests FREE = NO COST; Scene 2 carries 
     expect(checkpointTransfer(market, availableOnly).unknown).toContain('free#no-cost');
     expect(checkpointTransfer(market, base).how).not.toBe('unknown');
   });
-  it('P20–P21. Missions 01–23 and 29–30 (Missions 26–28 have their own passes since: mission26.test.ts … mission28.test.ts) are unchanged by the patch (Mission 25 has its own pass since: mission25.test.ts)', () => {
+  it('P20–P21. Missions 01–23 and 30 (Missions 26–29 have their own passes since: mission26.test.ts … mission29.test.ts) are unchanged by the patch (Mission 25 has its own pass since: mission25.test.ts)', () => {
     expect(raw(0, 23)).toEqual({ en: 'c29c5880', es: '783d282c', fr: 'a948fb97' });
-    expect(raw(28)).toEqual({ en: '145d6e11', es: '6304dcb9', fr: '01f7f8a4' }); // Mission 28 left out: its own pass since (mission28.test.ts). // Mission 27 left out: its own pass since (mission27.test.ts). // Mission 26 left out: its own pass since (mission26.test.ts).
+    expect(raw(29)).toEqual({ en: '823e6779', es: '42f20625', fr: '94bac6be' }); // Mission 29 left out: its own pass since (mission29.test.ts). // Mission 28 left out: its own pass since (mission28.test.ts). // Mission 27 left out: its own pass since (mission27.test.ts). // Mission 26 left out: its own pass since (mission26.test.ts).
   });
 });
 

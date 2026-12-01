@@ -1762,26 +1762,21 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 
 ### Core phrases (you say)
 - **To this address, please.** · לכתובת הזאת, בבקשה. — _הפתיח למונית — תגיד את זה ותראה את הכתובת בטלפון._
-- **A table for two, please.** · שולחן לשניים, בבקשה. — _הפתיח למסעדה. תבנית: a table for ___._
 - **It's my first time here.** · זו הפעם הראשונה שלי כאן. — _פותח שיחה ומזמין המלצות._
-- **Keep the change.** · תשאיר את העודף.
 - **Stop here, please.** · עצור כאן, בבקשה. — _העיתוי חשוב — תגיד את זה קצת לפני היעד._
-- **For two weeks.** · לשבועיים. — _התבנית: For + משך זמן. For three days / For a week._
+- **A table for two, please.** · שולחן לשניים, בבקשה. — _הפתיח למסעדה. תבנית: a table for ___._
 - **I'll have the pasta, please.** · אני אקח את הפסטה, בבקשה. — _התבנית הגדולה של המסעדה: I’ll have the ___ — מזמינים כל דבר בתפריט._
-- **That was delicious!** · זה היה טעים מאוד! — _מחמאה קטנה שקונה חיוך גדול._
 - **A bottle of water, please.** · בקבוק מים, בבקשה.
-- **The bill, please.** · החשבון, בבקשה.
 - **That's all, thanks.** · זה הכל, תודה. — _סוגר כל הזמנה בנימוס. עובד בכל מקום בעולם._
 - **This isn't what I ordered.** · זה לא מה שהזמנתי. — _רגוע וברור. לא צריך להתנצל._
 - **I ordered the pasta.** · הזמנתי את הפסטה.
 - **No problem, thank you.** · אין בעיה, תודה.
-- **Can you fix it?** · אפשר לתקן את זה?
+- **The bill, please.** · החשבון, בבקשה.
 - **By card, please.** · בכרטיס, בבקשה.
-- **How much is it?** · כמה זה עולה? — _השאלה שפותחת כל עסקה. תלמד אותה עד הסוף._
 - **Yes, please.** · כן, בבקשה.
-
-### Recovery tools reused
-`Can you repeat that?` · `Please speak slowly.`
+- **That was delicious!** · זה היה טעים מאוד! — _מחמאה קטנה שקונה חיוך גדול._
+- **How much is it?** · כמה זה עולה? — _השאלה שפותחת כל עסקה. תלמד אותה עד הסוף._
+- **I'm from Israel.** · אני מישראל. — _התבנית: I’m from ___ — התשובה ל-Where are you from._
 
 ### Dialogue: `dr-taxi` — happy path
 - **🧑 Them:** “Good evening! Where to?” · ערב טוב! לאן?
@@ -1791,11 +1786,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🧑 Them:** “…We are almost there. Is here okay?” · …כמעט הגענו. כאן זה בסדר?
 - **🫵 You:** “Stop here, please. Keep the change.” · עצור כאן, בבקשה. תשאיר את העודף.
 - **🧑 Them:** “Thank you very much! Have a lovely evening!” · תודה רבה! ערב נעים!
-
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “A table for two, please.” → 🧑 “Good evening! Where to?” · ערב טוב! לאן?
-- ⚠︎ less useful: 🫵 “Keep the change.” → 🧑 “No problem. First time in the city?” · אין בעיה. פעם ראשונה בעיר?
-- ⚠︎ less useful: 🫵 “To this address, please.” → 🧑 “…We are almost there. Is here okay?” · …כמעט הגענו. כאן זה בסדר?
 
 ### Dialogue: `dr-order` — happy path
 - **🧑 Them:** “Welcome! A table for how many people?” · ברוך הבא! שולחן לכמה אנשים?
@@ -1808,12 +1798,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🫵 You:** “That's all, thanks.” · זה הכל, תודה.
 - **🧑 Them:** “Coming right up!” · תכף מגיע!
 
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “For two weeks.” → 🧑 “Welcome! A table for how many people?” · ברוך הבא! שולחן לכמה אנשים?
-- ⚠︎ less useful: 🫵 “That was delicious!” → 🧑 “Perfect, follow me. Are you ready to order?” · מצוין, בואו אחריי. מוכנים להזמין?
-- ⚠︎ less useful: 🫵 “The bill, please.” → 🧑 “Of course. Anything to drink?” · כמובן. משהו לשתות?
-- ⚠︎ less useful: 🫵 “A table for two, please.” → 🧑 “Anything else?” · עוד משהו?
-
 ### Dialogue: `dr-problem` — happy path
 - **🧑 Them:** “Here's your meal — one steak!” · הנה הארוחה שלך — סטייק אחד!
 - **🫵 You:** “This isn't what I ordered.” · זה לא מה שהזמנתי.
@@ -1823,11 +1807,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🫵 You:** “No problem, thank you.” · אין בעיה, תודה.
 - **🧑 Them:** “Thank you for your patience. Here's your pasta.” · תודה על הסבלנות. הנה הפסטה שלך.
 
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “That was delicious!” → 🧑 “Here's your meal — one steak!” · הנה הארוחה שלך — סטייק אחד!
-- ⚠︎ less useful: 🫵 “I'll have the pasta, please.” → 🧑 “Oh no, I'm so sorry! What did you order?” · אוי לא, אני מצטער מאוד! מה הזמנת?
-- ⚠︎ less useful: 🫵 “Can you fix it?” → 🧑 “Of course — I'll bring the right one right away.” · כמובן — אביא את הנכון מיד.
-
 ### Dialogue: `dr-pay` — happy path
 - **🧑 Them:** “Is everything okay?” · הכל בסדר?
 - **🫵 You:** “Yes, that was delicious! The bill, please.” · כן, היה טעים מאוד! החשבון, בבקשה.
@@ -1836,11 +1815,6 @@ _Reply-training drill:_ “Hi there! Can I help you find anything?” · “Of c
 - **🧑 Them:** “Insert your card here… all done. Would you like the receipt?” · הכנס את הכרטיס כאן… הכל מוכן. רוצה קבלה?
 - **🫵 You:** “Yes, please.” · כן, בבקשה.
 - **🧑 Them:** “Here you go. Have a lovely evening!” · בבקשה. ערב נעים!
-
-#### Wrong / recovery branches
-- ⚠︎ less useful: 🫵 “A bottle of water, please.” → 🧑 “Is everything okay?” · הכל בסדר?
-- ⚠︎ less useful: 🫵 “How much is it?” → 🧑 “Here's your bill. That's twenty euros. Cash or card?” · הנה החשבון. זה עשרים יורו. מזומן או כרטיס?
-- ⚠︎ less useful: 🫵 “Keep the change.” → 🧑 “Insert your card here… all done. Would you like the receipt?” · הכנס את הכרטיס כאן… הכל מוכן. רוצה קבלה?
 
 ### Review status
 - 🤖 AI-drafted (English + Hebrew) — **pending human / native-Hebrew review**

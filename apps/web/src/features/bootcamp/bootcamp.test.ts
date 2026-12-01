@@ -241,10 +241,10 @@ describe('all built missions are structurally sound', () => {
     });
     it(`mission ${num} is dialogue-deep and ends with evidence + summary`, () => {
       const kinds = day.steps.map((s) => s.kind);
-      // An adaptive checkpoint (Missions 10 / 18; Mission 24's city checkpoint) — and Mission 28's No Subtitles
-      // performance — runs its scenes inside one step and proves it there (mission10.test.ts, mission24.test.ts,
+      // An adaptive checkpoint (Missions 10 / 18; Mission 24's city checkpoint) — and Mission 28's No Subtitles and
+      // Mission 29's Dress Rehearsal (mission29.test.ts) — runs its scenes inside one step and proves it there (mission10.test.ts, mission24.test.ts,
       // mission28.test.ts); its scenes are still the dialogues.
-      if (kinds.includes('checkpoint') || kinds.includes('cityCheckpoint') || kinds.includes('noSubtitles')) expect(Object.keys(day.dialogues).length).toBeGreaterThan(0);
+      if (kinds.includes('checkpoint') || kinds.includes('cityCheckpoint') || kinds.includes('noSubtitles') || kinds.includes('rehearsal')) expect(Object.keys(day.dialogues).length).toBeGreaterThan(0);
       else {
         expect(kinds).toContain('dialogue');
         expect(kinds.filter((k) => k === 'receipt').length).toBeGreaterThanOrEqual(2);
@@ -459,9 +459,9 @@ describe('video-first Bootcamp (intro/review video)', () => {
     expect(kinds.at(-1)).toBe('summary');
   });
 
-  it('only Missions 1–9, 11–17, 19–23 and 25–28 have video steps (skipped where no file exists); every mission can be read aloud whether or not it has a video', () => {
+  it('only Missions 1–9, 11–17, 19–23 and 25–29 have video steps (skipped where no file exists); every mission can be read aloud whether or not it has a video', () => {
     for (const set of [DAYS, DAYS_FR, DAYS_ES]) for (const day of Object.values(set)) {
-      expect(day.steps.some((s) => s.kind === 'video'), `day ${day.day}`).toBe((day.day >= 1 && day.day <= 3) || day.day === 5 || day.day === 6 || day.day === 7 || day.day === 8 || day.day === 10 || day.day === 22 || day.day === 30 || day.day === 31 || day.day === 32 || day.day === 4 || day.day === 13 || day.day === 33 || day.day === 16 || day.day === 18 || day.day === 34 || day.day === 35 || day.day === 24 || day.day === 36 || day.day === 37 || day.day === 25 || day.day === 26 || day.day === 27); // Mission 28's key is 27 (its own pass: mission28.test.ts; its video is offered only after the performance); // Mission 27's key is 26 (its own pass: mission27.test.ts); // Mission 26's key is 25 (its own pass: mission26.test.ts); // Mission 04's key is 30, Mission 05's is 5, Mission 06's is 10, Mission 07's is 6, Mission 08's is 7, Mission 09's is 8, Mission 11's is 22, Mission 12's is 31, Mission 13's is 32, Mission 14's is 4, Mission 15's is 13, Mission 16's is 33, Mission 17's is 16, Mission 19's is 18, Mission 20's is 34, Mission 21's is 35, Mission 22's is 24
+      expect(day.steps.some((s) => s.kind === 'video'), `day ${day.day}`).toBe((day.day >= 1 && day.day <= 3) || day.day === 5 || day.day === 6 || day.day === 7 || day.day === 8 || day.day === 10 || day.day === 22 || day.day === 30 || day.day === 31 || day.day === 32 || day.day === 4 || day.day === 13 || day.day === 33 || day.day === 16 || day.day === 18 || day.day === 34 || day.day === 35 || day.day === 24 || day.day === 36 || day.day === 37 || day.day === 25 || day.day === 26 || day.day === 27 || day.day === 28); // Mission 29's key is 28 (its own pass: mission29.test.ts; its video is offered only after the evening); // Mission 28's key is 27 (its own pass: mission28.test.ts; its video is offered only after the performance); // Mission 27's key is 26 (its own pass: mission27.test.ts); // Mission 26's key is 25 (its own pass: mission26.test.ts); // Mission 04's key is 30, Mission 05's is 5, Mission 06's is 10, Mission 07's is 6, Mission 08's is 7, Mission 09's is 8, Mission 11's is 22, Mission 12's is 31, Mission 13's is 32, Mission 14's is 4, Mission 15's is 13, Mission 16's is 33, Mission 17's is 16, Mission 19's is 18, Mission 20's is 34, Mission 21's is 35, Mission 22's is 24
       expect(Object.keys(day.dialogues).length).toBeGreaterThan(0); // the transcript reader still works
     }
   });

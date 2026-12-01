@@ -41,7 +41,7 @@ import { PAST_EVENTS } from './pastEvents.js';
 
 /**
  * The integration missions of the Core 30 — Arrival Day (10), Everyday Day (18), City &
- * Conversation (24), the Dress Rehearsal (29) and the finale, A Complete Day
+ * Conversation (24) and the finale, A Complete Day
  * Abroad Alone (30). They are retrieval tests, not lessons: EVERY
  * learner line here is a sentence an earlier mission already taught (same id, same wording), in a
  * new combination and at a more natural pace. Only the NPC lines are new.
@@ -64,106 +64,7 @@ export { CITY_CONVERSATION } from './cityDay.js';
 
 /** No Subtitles (Mission 28) is a performance mission of its own: see `noSubtitlesDay.ts`. */
 
-/**
- * Dress Rehearsal — Mission 29. One continuous evening: taxi → restaurant → the wrong dish →
- * payment. Nothing is taught, quizzed or reviewed, and nothing is translated before the learner
- * answers (`cold`).
- *   - Zero new language: every word was met in Missions 01–28 (a test enforces it).
- *   - Thirteen real decisions; the wrong option is a real line from another moment of the evening.
- *   - Exactly one disruption (the wrong dish) and one faster moment (the bill).
- *   - A Recovery budget of two: asking again is offered where a line is fast or unexpected, not on
- *     every screen — and it changes what happens (the line is said again, slowly).
- */
-export const DRESS_REHEARSAL: MissionSpec = {
-  day: 28,
-  title: ['חזרה גנרלית: ערב שלם', 'Dress Rehearsal: Full Evening'],
-  icon: '🎬',
-  numbered: true,
-  intro: [
-    ['אין חומר חדש, ואין תרגום. ערב שלם ברצף: מונית, מסעדה, תקלה אחת, תשלום.', 'No new material, and no translation. One evening in a row: taxi, restaurant, one thing that goes wrong, payment.'],
-    ['זו החזרה של הספורטאי לפני יום התחרות. בכל רגע בוחרים את המשפט שמתאים — לא כל משפט מתאים.', 'This is the athlete’s rehearsal before race day. At every turn you choose the line that fits — not every line does.'],
-  ],
-  cta: ['אקשן — מתחילים', 'Action — begin'],
-  scenes: [
-    {
-      id: 'dr-taxi',
-      cold: true,
-      receipt: ['מונית: יעד, שיחה קצרה ועצירה. הערב יצא לדרך.', 'Taxi: destination, a little chat and the stop. The evening is underway.'],
-      lines: [
-        npc('Good evening! Where to?', 'Bonsoir ! Où allez-vous ?', '¡Buenas noches! ¿A dónde va?', 'ערב טוב! לאן?'),
-        you(known('phrase.taxi.to-address'), { wrong: [known('phrase.rest.table-two')] }),
-        npc('No problem. First time in the city?', 'Pas de problème. C’est votre première fois dans la ville ?', 'Sin problema. ¿Es su primera vez en la ciudad?', 'אין בעיה. פעם ראשונה בעיר?'),
-        you(known('phrase.social.first-time'), {
-          say: ["Yes, it's my first time here.", 'Oui, c’est ma première fois ici.', 'Sí, es mi primera vez aquí.', 'כן, זו הפעם הראשונה שלי כאן.'],
-          wrong: [known('phrase.taxi.keep-change')],
-        }),
-        npc('…We are almost there. Is here okay?', '…On est presque arrivés. Ici, ça va ?', '…Ya casi llegamos. ¿Aquí está bien?', '…כמעט הגענו. כאן זה בסדר?'),
-        you(known('phrase.taxi.stop-here'), {
-          say: ['Stop here, please. Keep the change.', 'Arrêtez-vous ici, s’il vous plaît. Gardez la monnaie.', 'Pare aquí, por favor. Quédese con el cambio.', 'עצור כאן, בבקשה. תשאיר את העודף.'],
-          wrong: [known('phrase.taxi.to-address')],
-        }),
-        npc('Thank you very much! Have a lovely evening!', 'Merci beaucoup ! Passez une bonne soirée !', '¡Muchas gracias! ¡Buenas noches!', 'תודה רבה! ערב נעים!'),
-      ],
-    },
-    {
-      id: 'dr-order',
-      cold: true,
-      receipt: ['שולחן, הזמנה ושתייה — בלי הכנה.', 'Table, order and a drink — with no preparation.'],
-      lines: [
-        npc('Welcome! A table for how many people?', 'Bienvenue ! Une table pour combien de personnes ?', '¡Bienvenido! ¿Una mesa para cuántas personas?', 'ברוך הבא! שולחן לכמה אנשים?'),
-        you(known('phrase.rest.table-two'), { wrong: [known('phrase.border.two-weeks')] }),
-        npc('Perfect, follow me. Are you ready to order?', 'Parfait, suivez-moi. Vous êtes prêts à commander ?', 'Perfecto, sígame. ¿Están listos para pedir?', 'מצוין, בואו אחריי. מוכנים להזמין?'),
-        you(known('phrase.rest.ill-have'), { wrong: [known('phrase.rest.delicious')] }),
-        npc('Of course. Anything to drink?', 'Bien sûr. Quelque chose à boire ?', 'Claro. ¿Algo de beber?', 'כמובן. משהו לשתות?'),
-        you(known('phrase.rest.water'), { wrong: [known('phrase.rest.the-bill')] }),
-        npc('Anything else?', 'Autre chose ?', '¿Algo más?', 'עוד משהו?'),
-        you(known('phrase.coffee.thats-all'), { wrong: [known('phrase.rest.table-two')] }),
-        npc('Coming right up!', 'Ça arrive tout de suite !', '¡Enseguida se lo traigo!', 'תכף מגיע!'),
-      ],
-    },
-    {
-      id: 'dr-problem',
-      cold: true,
-      receipt: ['ההפתעה היחידה של הערב: מנה שגויה — ואמרת את זה, בנימוס, עד שזה סודר.', 'The one surprise of the evening: the wrong dish — and you said so, politely, until it was sorted.'],
-      lines: [
-        npc("Here's your meal — one steak!", 'Voici votre plat — un steak !', 'Aquí tiene su plato — ¡un filete!', 'הנה הארוחה שלך — סטייק אחד!'),
-        you(itemOf(FIXING_PROBLEMS, 'phrase.fix.not-ordered'), {
-          wrong: [known('phrase.rest.delicious')],
-          rec: { tool: 'repeat', npc: ['Your meal. One — steak.', 'Votre plat. Un — steak.', 'Su plato. Un — filete.', 'הארוחה שלך. סטייק — אחד.'] },
-        }),
-        npc("Oh no, I'm so sorry! What did you order?", 'Oh non, je suis vraiment désolé ! Qu’avez-vous commandé ?', '¡Ay, lo siento muchísimo! ¿Qué pidió?', 'אוי לא, אני מצטער מאוד! מה הזמנת?'),
-        // The same dish in the wrong tense: "I'll have…" orders it again instead of saying what was ordered.
-        you(itemOf(FIXING_PROBLEMS, 'phrase.fix.i-ordered'), { wrong: [known('phrase.rest.ill-have')] }),
-        npc("Of course — I'll bring the right one right away.", 'Bien sûr — je vous apporte le bon tout de suite.', 'Claro — le traigo el correcto enseguida.', 'כמובן — אביא את הנכון מיד.'),
-        you(itemOf(FIXING_PROBLEMS, 'phrase.fix.no-problem-thanks'), { wrong: [itemOf(FIXING_PROBLEMS, 'phrase.fix.can-you-fix')] }),
-        npc("Thank you for your patience. Here's your pasta.", 'Merci de votre patience. Voici vos pâtes.', 'Gracias por su paciencia. Aquí tiene su pasta.', 'תודה על הסבלנות. הנה הפסטה שלך.'),
-      ],
-    },
-    {
-      id: 'dr-pay',
-      cold: true,
-      receipt: ['חשבון ותשלום — גם כשזה נאמר מהר.', 'The bill and the payment — even when it was said fast.'],
-      lines: [
-        { ...npc('Is everything okay?', 'Tout va bien ?', '¿Va todo bien?', 'הכל בסדר?'), cue: ['מאוחר יותר…', 'Later…'] },
-        you(known('phrase.rest.the-bill'), {
-          say: ['Yes, that was delicious! The bill, please.', 'Oui, c’était délicieux ! L’addition, s’il vous plaît.', '¡Sí, estaba delicioso! La cuenta, por favor.', 'כן, היה טעים מאוד! החשבון, בבקשה.'],
-          wrong: [known('phrase.rest.water')],
-        }),
-        // The one faster moment of the evening.
-        npc("Here's your bill. That's twenty euros. Cash or card?", 'Voici l’addition. Ça fait vingt euros. Espèces ou carte ?', 'Aquí tiene la cuenta. Son veinte euros. ¿Efectivo o tarjeta?', 'הנה החשבון. זה עשרים יורו. מזומן או כרטיס?', 'fast'),
-        you(known('phrase.money.by-card'), {
-          wrong: [known('phrase.money.how-much')],
-          rec: { tool: 'slowly', npc: ['Twenty euros. Cash — or card?', 'Vingt euros. Espèces — ou carte ?', 'Veinte euros. ¿Efectivo — o tarjeta?', 'עשרים יורו. מזומן — או כרטיס?'] },
-        }),
-        npc('Insert your card here… all done. Would you like the receipt?', 'Insérez votre carte ici… c’est bon. Vous voulez le ticket ?', 'Inserte su tarjeta aquí… listo. ¿Quiere el recibo?', 'הכנס את הכרטיס כאן… הכל מוכן. רוצה קבלה?'),
-        you(known('phrase.coffee.yes-please'), { wrong: [known('phrase.taxi.keep-change')] }),
-        npc('Here you go. Have a lovely evening!', 'Voilà. Passez une bonne soirée !', 'Aquí tiene. ¡Buenas noches!', 'בבקשה. ערב נעים!'),
-      ],
-    },
-  ],
-  hear: [],
-  closing: ['ערב שלם בטייק אחד — מונית, הזמנה, מנה שגויה שתוקנה, ותשלום. בכל רגע בחרת את המשפט שמתאים.', 'A full evening in one take — taxi, order, a wrong dish put right, and payment. At every turn you chose the line that fits.'],
-};
+/** The Dress Rehearsal (Mission 29) is one continuous evening of its own: see `dressRehearsal.ts`. */
 
 /**
  * A Complete Day Abroad Alone — Mission 30, the final proof (not another checkpoint): one coherent

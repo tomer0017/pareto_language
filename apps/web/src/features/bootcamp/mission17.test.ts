@@ -138,11 +138,11 @@ describe('the conversation is locked, and Mission 17 is in its place', () => {
     for (const lang of LANGS) expect(day(lang).title.en).toBe('Supermarket & Everyday Shopping');
   });
   /** Missions 26–30 (Missions 24–25 have their own passes since: mission24.test.ts, mission25.test.ts) — the same value on the pre-pass tree. */
-  const M29_30 = { en: '145d6e11', es: '6304dcb9', fr: '01f7f8a4' }; // Missions 26–28 have their own passes since (mission26.test.ts … mission28.test.ts)
+  const M30 = { en: '823e6779', es: '42f20625', fr: '94bac6be' }; // Missions 26–29 have their own passes since (mission26.test.ts … mission29.test.ts)
   const raw = (a: number, b?: number) => Object.fromEntries(LANGS.map((l) => [l, fnv(JSON.stringify(beforeMission16Artwork(BOOTCAMP_PLAN.slice(a, b).map((m) => MISSIONS_BY_LANG[l]![m.day]!))))]));
   it('Missions 01–16 are unchanged by this pass (normalizing only the later Mission 16 artwork)', () => { expect(raw(0, 16)).toEqual({ en: '56e5cb39', es: 'f204ca09', fr: 'aab4fee6' }); });
-  it('Missions 29–30 (Missions 26–28 have their own passes since: mission26.test.ts … mission28.test.ts) are unchanged by this pass (normalizing only the later Mission 16 artwork) (Missions 18–25 have their own passes since: mission18.test.ts … mission25.test.ts) — and the Everyday checkpoint reuses the three tools, same wording', () => {
-    expect(raw(28)).toEqual(M29_30);
+  it('Mission 30 (Missions 26–29 have their own passes since: mission26.test.ts … mission29.test.ts) are unchanged by this pass (normalizing only the later Mission 16 artwork) (Missions 18–25 have their own passes since: mission18.test.ts … mission25.test.ts) — and the Everyday checkpoint reuses the three tools, same wording', () => {
+    expect(raw(29)).toEqual(M30);
     for (const lang of LANGS) for (const id of TOOLS) expect(text(day(lang, 18), `${lang}.${id}`), `${lang} ${id}`).toBe(text(day(lang), `${lang}.${id}`));
   });
   it('EN / ES / FR parity: the same journey, step for step, each in its own words', () => {

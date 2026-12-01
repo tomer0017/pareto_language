@@ -12,7 +12,7 @@ export type MissionPhase = 'learn' | 'practice';
 /** Steps that TEACH (the essentials + the replies the learner will hear). */
 const TEACHING: ReadonlySet<BootcampStep['kind']> = new Set(['prime', 'tool', 'replies']);
 /** Steps where the learner RESPONDS. The first one marks the start of practice. */
-const RESPONDING: ReadonlySet<BootcampStep['kind']> = new Set(['quiz', 'dialogue', 'swipe', 'ambush', 'quickReply', 'visualMatch', 'swap', 'customize', 'miniMap', 'matchPairs', 'sentenceBuilder', 'checkpoint', 'cityCheckpoint', 'noSubtitles']);
+const RESPONDING: ReadonlySet<BootcampStep['kind']> = new Set(['quiz', 'dialogue', 'swipe', 'ambush', 'quickReply', 'visualMatch', 'swap', 'customize', 'miniMap', 'matchPairs', 'sentenceBuilder', 'checkpoint', 'cityCheckpoint', 'noSubtitles', 'rehearsal']);
 
 export interface MissionPhases {
   /** First step of the learning flow (skips a leading in-flow video step — the overview's own
@@ -52,11 +52,16 @@ export function primaryDialogue(day: Pick<BootcampDayContent, 'steps' | 'dialogu
 export const isAdaptiveCheckpoint = (day: Pick<BootcampDayContent, 'steps'>): boolean => day.steps.some((s) => s.kind === 'checkpoint' || s.kind === 'cityCheckpoint');
 
 /** A mission whose conversation must not be offered (to read, listen to or watch) before it is passed: an adaptive
- *  checkpoint, and No Subtitles (Mission 28) — whose whole point is that the other person is heard, never read. */
-export const hidesConversation = (day: Pick<BootcampDayContent, 'steps'>): boolean => isAdaptiveCheckpoint(day) || isNoSubtitles(day);
+ *  checkpoint, No Subtitles (Mission 28) — whose whole point is that the other person is heard, never read — and the
+ *  Dress Rehearsal (Mission 29), whose evening holds one surprise. */
+export const hidesConversation = (day: Pick<BootcampDayContent, 'steps'>): boolean => isAdaptiveCheckpoint(day) || isPerformance(day);
 
-/** Mission 28 (No Subtitles): its video is not offered before it is passed, nor mid-mission — it would show the scenes. */
+/** Mission 28 (No Subtitles). */
 export const isNoSubtitles = (day: Pick<BootcampDayContent, 'steps'>): boolean => day.steps.some((s) => s.kind === 'noSubtitles');
+
+/** A performance — Mission 28 (No Subtitles) or Mission 29 (the Dress Rehearsal): its video is not offered before it is
+ *  passed, nor mid-mission — it would show the scenes (and, in the evening, the one surprise). */
+export const isPerformance = (day: Pick<BootcampDayContent, 'steps'>): boolean => day.steps.some((s) => s.kind === 'noSubtitles' || s.kind === 'rehearsal');
 
 /** The mission's own icon — the one its opening card already shows. Read from content, so a card
  *  never invents an image; missions without one get a neutral fallback. */
