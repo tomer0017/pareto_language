@@ -1,33 +1,36 @@
 # Mission 23 — Opinions, Feelings & Reactions: asset manifest
 
-**VISUAL PRODUCTION REQUIRED IN ASTRA PASS.** Astra was not available for this pass: no artwork was generated.
-Every picture slot below renders a semantic emoji placeholder today (`practiceOpinions.ts` — `M23_SLOTS`,
-`M23_PROPS`). When artwork lands, set the slot's `image` (a public path) and the cards switch to it in every language.
+**Status: READY.** One new image; two existing assets reused for the other three slots.
 
-## Rules for the artwork
+| Slot | Asset | Meaning / source |
+|---|---|---|
+| `boat-tour` | `images/mission23/boat-tour.jpg` | Small sightseeing boat at a city pier; new. No price, duration, clock or opinion. |
+| `walking-tour` | `images/mission21/hanoi.jpg` | Traveler exploring an old city on foot; reused unchanged. No free status, time, duration or decision. |
+| `friend-discussion` | `images/mission20/chat.jpg` | Two travelers having a neutral conversation; reused unchanged. |
+| `decision` | `images/mission20/chat.jpg` | The same neutral conversation supports uncertainty and the later decision without illustrating agreement prematurely. |
 
-- **The information gap is the game.** Most facts come from the friend, so no picture may show a fact before the
-  friend says it: not the price, not the boat tour's hour, not "free", not 06:00, not two hours, not the heat.
-- **No data in pictures.** €50 · FREE · 1 hour · 06:00 · 2 hours · NO / MAYBE / YES are deterministic UI, drawn by
-  the 🎟️ PICK A TOUR board. Never put a number, a price, a time, a duration or a reaction into generated artwork.
-- One picture per slot, the same in English, French and Spanish (no text in the image).
+`pick-a-tour` stays deterministic UI with its existing 🎟️ motif. The board continues to reveal option identities,
+price, duration, free status, start time and reactions at the existing steps. No generated infographic or success art.
+EN / ES / FR share the exact mapping through `M23_SLOTS`; every original card-to-slot mapping is unchanged.
+No dialogue, wording, answers, interactions, prior learning, No Help, Final or board logic was edited.
 
-## Slots (cards)
+## Reuse review
 
-| Slot | Placeholder | Used by | What the picture shows |
-| --- | --- | --- | --- |
-| `boat-tour` | 🚤 | the offer card, the reason card | a small tour boat at a pier: no price board, no clock |
-| `walking-tour` | 🚶 | the walking-tour, "free / six" and "come on" cards | a small group walking with a guide in an old street: no sun, no clock, no sign |
-| `friend-discussion` | 💬 | the opinion, the friend's disagreement, "I don't think so", "Why?", "That's strange", "Are you coming?" | two friends talking in front of tour leaflets: no readable text |
-| `decision` | ✅ | "Maybe. I'm not sure — I'm tired", "Okay, let's do it", "Great! See you at six!" | the two friends agreeing (a nod, a high five): no time, no tour data |
+Mission 21's city exploration image clearly communicates walking while keeping all tour facts in UI.
+Mission 05's walking artwork contains a five-minute label, so it was rejected. Mission 04's walking scene is
+less consistent with the current artwork. Mission 20's conversation has no itinerary or outcome information,
+and can serve both social slots. No suitable existing sightseeing-boat illustration was found.
+No separate tired-person, sunrise, clock or celebration image was created.
 
-## Props (result only — never a choice, never a card)
+## Delivery
 
-| Prop | Placeholder | Used by |
-| --- | --- | --- |
-| `pick-a-tour` | 🎟️ | the result screen (🎟️ PICK A TOUR) |
+The sole new JPEG is reduced to a maximum dimension of 384px. Reused files remain unchanged.
+Existing card styling uses `object-fit: contain`; no global or mission layout changes were made.
+Production verification: blocked by existing Pages 404 at the time of this pass; hosting settings were not changed.
 
-## Video
+## Focused verification
 
-The standard resolver plays `videos/{lang}/{lang}_23.mp4` when the file exists; today there is none in any language,
-so the video step is safely skipped. No video was created in this pass.
+Six focused asset, language-parity and reveal-order tests passed, as did typecheck, build and focused lint.
+A temporary local fixture using the unchanged Mission 23 renderer was visually inspected at 360 / 390 / 430px:
+boat, walking and social art remain contained without stretching or horizontal overflow; the board stays readable.
+The fixture is not part of the repository or production build. Full pedagogical QA remains manual.

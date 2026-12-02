@@ -564,7 +564,9 @@ describe('🎟️ PICK A TOUR — the information gap: a fact appears only once 
       ];
       for (const [card, fact] of FACTS) for (const s of d.steps.slice(0, primeAt(d, card))) expect(JSON.stringify(s), `${lang} ${card}`).not.toMatch(fact);
     }
-    for (const slot of [...Object.values(M23_SLOTS), ...Object.values(M23_PROPS)]) expect(slot.image).toBeUndefined();
+    expect(M23_PROPS['pick-a-tour'].image).toBeUndefined();
+    // The decision cards share neutral discussion art, never an early agreement or success scene.
+    expect(M23_SLOTS.decision.image).toBe(M23_SLOTS['friend-discussion'].image);
   });
   it('15. the walking tour reveals progressively: 👍 you like it → 💰 free + 🕕 06:00 → 🤔 maybe → ⏱️ 2 hours → ✅ let\'s do it', () => {
     for (const lang of LANGS) {
@@ -827,12 +829,17 @@ describe('visuals, the companion and video', () => {
       'quickReply', 'receipt', 'summary',
     ]);
   });
-  it('visual slots: artwork pending (Astra pass) — semantic emoji only; every fact and the decision stay deterministic UI', () => {
+  it('visual slots: production artwork exists; every fact and the decision stay deterministic UI', () => {
     expect(Object.keys(M23_SLOTS)).toEqual(['boat-tour', 'walking-tour', 'friend-discussion', 'decision']);
     expect(Object.keys(M23_PROPS)).toEqual(['pick-a-tour']);
-    for (const slot of [...Object.values(M23_SLOTS), ...Object.values(M23_PROPS)]) { expect(slot.emoji).toBeTruthy(); expect(slot.image).toBeUndefined(); }
+    for (const slot of Object.values(M23_SLOTS)) {
+      expect(slot.emoji).toBeTruthy();
+      expect(slot.image).toBeTruthy();
+      expect(existsSync(fileURLToPath(new URL(`../../../public/${slot.image}`, import.meta.url)))).toBe(true);
+    }
+    expect(M23_PROPS['pick-a-tour'].image).toBeUndefined();
     const manifest = readFileSync(fileURLToPath(new URL('../../../../../docs/MISSION23_ASSET_MANIFEST.md', import.meta.url)), 'utf8');
-    expect(manifest).toMatch(/VISUAL PRODUCTION REQUIRED IN ASTRA PASS/);
+    expect(manifest).toMatch(/Status: READY/);
     for (const key of [...Object.keys(M23_SLOTS), ...Object.keys(M23_PROPS)]) expect(manifest, key).toContain(`\`${key}\``);
   });
   it('every card picture comes from a slot, the same in every language', () => {

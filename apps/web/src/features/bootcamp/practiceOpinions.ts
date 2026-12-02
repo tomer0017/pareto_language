@@ -33,16 +33,15 @@ import type { BootcampStep, MatchTile } from './types.js';
  */
 
 /**
- * Artwork: pending (docs/MISSION23_ASSET_MANIFEST.md — VISUAL PRODUCTION REQUIRED IN ASTRA PASS). Semantic emoji
- * stand in. No picture may carry a fact before the friend says it (the price, the hour, free, 06:00, two hours, the
+ * Artwork: one boat scene and reused walking/social scenes (docs/MISSION23_ASSET_MANIFEST.md). No picture may carry a fact before the friend says it (the price, the hour, free, 06:00, two hours, the
  * heat), and no exact data (an amount, a time, a duration, a reaction) is ever artwork — the board draws it.
  */
 type M23Slot = 'boat-tour' | 'walking-tour' | 'friend-discussion' | 'decision';
 export const M23_SLOTS: Record<M23Slot, { emoji: string; image?: string }> = {
-  'boat-tour': { emoji: '🚤' },
-  'walking-tour': { emoji: '🚶' },
-  'friend-discussion': { emoji: '💬' },
-  decision: { emoji: '✅' },
+  'boat-tour': { emoji: '🚤', image: 'images/mission23/boat-tour.jpg' },
+  'walking-tour': { emoji: '🚶', image: 'images/mission21/hanoi.jpg' },
+  'friend-discussion': { emoji: '💬', image: 'images/mission20/chat.jpg' },
+  decision: { emoji: '✅', image: 'images/mission20/chat.jpg' },
 };
 /** Result picture only — never a choice, never a card. */
 export const M23_PROPS: Record<'pick-a-tour', { emoji: string; image?: string }> = {
