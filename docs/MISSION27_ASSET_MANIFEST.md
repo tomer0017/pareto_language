@@ -1,44 +1,38 @@
 # Mission 27 — Emergency: asset manifest
 
-**VISUAL PRODUCTION REQUIRED IN ASTRA PASS.** No artwork was generated in this pass (Claude pass: deterministic UI and
-emoji only). Every picture slot below renders a semantic emoji placeholder today (`practiceEmergency.ts` — `M27_SLOTS`,
-`M27_PROPS`). When artwork lands, set the slot's `image` (a public path) and the cards switch to it in every language.
+READY visual pass: **one new image**, one exact existing M19 asset reused. Existing M06 phone art was inspected but shows an airport; it would add an unsupported location. No extra injury, service, instruction or outcome art.
 
-Five slots and one prop — the minimum for one call. Do not add a picture per line.
-
-## Rules for the artwork
-
-- **No first aid.** No picture may show treatment, bandages, CPR, a recovery position, medicine, blood, a wound, an
-  injury type or anyone moving the injured person. The dispatcher says "stay there" and "stay with the person" — that is
-  all the pictures may say.
-- **No emergency number, no logo.** No 112 / 911 / 999 or any number on a phone screen, no real service livery or
-  badge, no readable text.
-- **The information gap.** No picture may show a fact before it is said. The dispatcher's questions ("what's wrong?",
-  "are you hurt?", "an ambulance or the police?") all use the `emergency-call` picture — never the injured person, never
-  the ambulance, never the place.
-- **Same class, same treatment.** The ambulance-or-police choice has no picture of either service; the ⏳ instruction
-  taps (stay · leave · call later) are deterministic UI (one emoji and one caption each), never artwork.
-- One picture per slot, the same in English, French and Spanish (no text in the image).
-
-## Slots (cards)
-
-| Slot | Placeholder | Used by | What the picture shows |
-| --- | --- | --- | --- |
-| `emergency-call` | 🚨 | "Emergency services — what's wrong?", "I need help.", "Are you hurt?", "Do you need an ambulance or the police?" | a traveller on the phone, calm and focused — the call itself: no injured person, no vehicle, no number on screen |
-| `someone-hurt` | 🤕 | "No, but someone is hurt." | the traveller, unhurt, crouching beside a person sitting on the ground — no wound, no blood, no treatment |
-| `ambulance` | 🚑 | "Please call an ambulance." | an ambulance arriving, seen from a distance — no readable markings, no number |
-| `train-station` | 🚉 | "I'm at the train station." | a train-station concourse or platform — no readable signs or station name |
-| `stay-with-person` | 🧍 | "Good. Stay there, and stay with the person.", "Okay, I'll stay here." | the traveller staying beside the person, phone in hand, waiting — nobody moved, nothing being done to the person |
-
-## Props (result only — never a choice, never a card)
-
-| Prop | Placeholder | Used by |
+| Slot / prop | Asset | Meaning / reveal boundary |
 | --- | --- | --- |
-| `emergency-card` | 📋 | the 🚨 EMERGENCY CALL result (✅ CALL COMPLETE) — the board itself stays deterministic UI |
+| `emergency-call` | `images/mission27/emergency-call.jpg` | Calm focused caller with visible phone and neutral backdrop. Used by dispatcher questions and asking for help; no person hurt, chosen service, location, instruction or outcome shown. |
+| `someone-hurt` | 🤕 existing UI | Semantic distinction remains deterministic; no injury scene. |
+| `ambulance` | 🚑 existing UI | Service choices remain language-led, no arrival artwork. |
+| `train-station` | `images/mission19/platform.jpg` | Exact M19 reuse only on “I'm at the train station” card, where location is introduced. No station scene on earlier cards or in Final's different location. |
+| `stay-with-person` | 🧍 existing UI | Instruction remains text/audio/UI; no demonstration scene. |
+| `emergency-card` | 📋 existing UI | Progressive EMERGENCY CALL board and CALL COMPLETE unchanged. |
 
-## Video
+## Information gap
 
-The standard resolver plays `videos/{lang}/{lang}_27.mp4` when the file is in the released build; none exists, so the
-video step is safely skipped. The files named `en_26.mp4`, `es_26.mp4` and `fr_26.mp4` in the local working tree belong
-to Mission 26, are untracked, and stay excluded from the release until explicitly approved. No video was created in
-this pass.
+No first aid, treatment, blood, wound, visible serious injury, emergency number, text, logo or service vehicle in the new image. Calm serious expression and neutral background communicate calling only. The station photo gives location context, not an outcome. No image-based answer choices were added.
+
+EN/ES/FR share the same mapping. No dialogue, wording, answers, interactions, emergency-call logic, No Help, Final, prior-learning or pedagogy changes. Existing semantic icons are retained wherever facts or instructions matter.
+
+## New image
+
+Saved: `apps/web/public/images/mission27/emergency-call.jpg`, 384 × 256 JPEG. Built-in image_gen generation, reduced for existing contain-fit cards. No copies or restyling of reused station art.
+
+## Generation prompt
+
+Final generation prompt: Use case: illustration-story. One landscape 3:2 premium READY travel-language illustration: an adult traveler with olive skin, dark wavy hair, light stubble, teal overshirt over cream shirt and tan backpack holding a clearly visible plain smartphone to his ear, calmly making an urgent call. Serious focused attentive expression, composed posture, not smiling and not panicked. Neutral softly blurred urban wall and greenery behind him, no identifiable location. Waist-up centered mobile-safe framing with the entire phone and hands visible. Clean modern realistic painted illustration, friendly natural proportions, soft neutral daylight, restrained everyday colors. Only meaning: a traveler calling for help. No other people, injured person, wound, blood, bandage, treatment, distress, visible serious injury, ambulance, police, emergency vehicles, siren, station, railway, airport, beach, clock, map, outcome or instructional gesture. No text, numbers, readable screen, logo or badge. No cinematic drama, hospital or medical imagery. One simple scene.
+
+## Verification
+
+Six focused M27 tests pass: assets, language parity, reveal boundaries, board state/progression and interaction budget. Typecheck, build and focused lint pass. Normalized source comparison confirms only visual mappings/comments changed.
+
+Native Chrome local production-component preview: opening call cards and unknown board fields visually checked at 360 / 390 / 430; no image crop, horizontal overflow or artwork overlap. Long cards retain existing vertical scrolling. Station/choice screenshots could not be completed because native capture returned a solid turquoise frame, including after reload. Full mobile verification is therefore partial; manual QA remains with the user.
+
+## Release
+
+production verification blocked by existing Pages 404
+
+No deployment or repository-settings changes. `en_26.mp4`, `es_26.mp4`, `fr_26.mp4` remain untouched, untracked and excluded from build, commit and deployment.

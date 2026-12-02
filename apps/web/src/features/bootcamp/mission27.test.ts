@@ -664,7 +664,8 @@ describe('🚨 EMERGENCY CALL — a fact appears only once it is said; the board
       for (let i = 0; i < primeAt(d, 'emerg.line.station'); i++) expect(leak(i), `${lang} step ${i}`).not.toMatch(/station|תחנ|🚉/i);
       for (let i = 0; i < primeAt(d, 'emerg.line.stay-there'); i++) expect(leak(i), `${lang} step ${i}`).not.toMatch(/STAY HERE|נשארים|📍 Stay|להישאר/);
       // a dispatcher's question never shows its answer's picture
-      for (const key of ['emerg.line.services', 'emerg.line.are-you-hurt', 'emerg.line.which-service']) expect(cardsOf(d).find((w) => w.key === key)!.emoji, `${lang} ${key}`).toBe(M27_SLOTS['emergency-call'].emoji);
+      for (const key of ['emerg.line.services', 'emerg.line.are-you-hurt', 'emerg.line.which-service']) expect(cardsOf(d).find((w) => w.key === key)!.image, `${lang} ${key}`).toBe(M27_SLOTS['emergency-call'].image);
+      expect(cardsOf(d).filter((w) => w.image === M27_SLOTS['train-station'].image).map((w) => w.key)).toEqual(['emerg.line.station']);
     }
   });
 });
@@ -967,13 +968,18 @@ describe('visuals, the companion, video and the release (68–71)', () => {
     ]);
     expect(stepsOf(day('en'), 'prime').map((p) => p.label?.en)).toEqual(['🆘 ASK FOR HELP', '🚑 GET AN AMBULANCE', '📍 GIVE YOUR LOCATION', '⏳ WHAT TO DO NOW']);
   });
-  it('70–71. visual slots: artwork pending (Astra pass) — five semantic emoji slots and one prop, each used; the manifest names every one', () => {
+  it('70–71. visual slots: READY assets resolve with language parity; sensitive meanings remain deterministic', () => {
     expect(Object.keys(M27_SLOTS)).toEqual(['emergency-call', 'someone-hurt', 'ambulance', 'train-station', 'stay-with-person']);
     expect(Object.keys(M27_PROPS)).toEqual(['emergency-card']);
     const looks = new Set(cardsOf(day('en')).map((w) => w.image ?? w.emoji));
-    for (const s of Object.values(M27_SLOTS)) { expect(s.emoji).toBeTruthy(); expect(s.image).toBeUndefined(); expect(looks).toContain(s.emoji); }
+    for (const s of Object.values(M27_SLOTS)) {
+      expect(s.emoji).toBeTruthy();
+      expect(looks).toContain(s.image ?? s.emoji);
+      if (s.image) expect(existsSync(fileURLToPath(new URL(`../../../public/${s.image}`, import.meta.url)))).toBe(true);
+    }
+    for (const s of [M27_SLOTS['someone-hurt'], M27_SLOTS.ambulance, M27_SLOTS['stay-with-person'], M27_PROPS['emergency-card']]) expect(s.image).toBeUndefined();
     const manifest = readFileSync(fileURLToPath(new URL('../../../../../docs/MISSION27_ASSET_MANIFEST.md', import.meta.url)), 'utf8');
-    expect(manifest).toMatch(/VISUAL PRODUCTION REQUIRED IN ASTRA PASS/);
+    expect(manifest).toMatch(/READY/);
     for (const key of [...Object.keys(M27_SLOTS), ...Object.keys(M27_PROPS)]) expect(manifest, key).toContain(`\`${key}\``);
     expect(manifest).toMatch(/no first aid/i);
     const pics = (lang: CoverageLang) => cardsOf(day(lang)).map((w) => [w.key, w.image ?? w.emoji]);

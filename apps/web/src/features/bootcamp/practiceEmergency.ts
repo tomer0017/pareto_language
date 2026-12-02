@@ -38,15 +38,14 @@ import type { BootcampStep, MatchTile } from './types.js';
  */
 
 /**
- * Artwork: pending (docs/MISSION27_ASSET_MANIFEST.md — VISUAL PRODUCTION REQUIRED IN ASTRA PASS). Semantic emoji stand
- * in. No picture may carry a fact before it is said: the dispatcher's questions show the call, never the answer.
+ * READY artwork: one neutral phone-call scene and reused station context; other meanings stay deterministic. No picture may carry a fact before it is said: the dispatcher's questions show the call, never the answer.
  */
 type M27Slot = 'emergency-call' | 'someone-hurt' | 'ambulance' | 'train-station' | 'stay-with-person';
 export const M27_SLOTS: Record<M27Slot, { emoji: string; image?: string }> = {
-  'emergency-call': { emoji: '🚨' },
+  'emergency-call': { emoji: '🚨', image: 'images/mission27/emergency-call.jpg' },
   'someone-hurt': { emoji: '🤕' },
   ambulance: { emoji: '🚑' },
-  'train-station': { emoji: '🚉' },
+  'train-station': { emoji: '🚉', image: 'images/mission19/platform.jpg' },
   'stay-with-person': { emoji: '🧍' },
 };
 /** Result picture only — never a choice, never a card. */
