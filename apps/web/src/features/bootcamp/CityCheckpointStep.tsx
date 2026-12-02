@@ -15,6 +15,7 @@ import {
 } from './cityCheckpoint.js';
 import type { SpokenLine } from './types.js';
 import type { StepOf } from './practiceEngines.js';
+import { citySceneImage } from './cityCheckpointVisuals.js';
 
 /**
  * Mission 24's city checkpoint on screen. Everything shown comes from `cityScreen` (pure); every answer
@@ -54,6 +55,7 @@ export function CityView({ plan, state, onChange, onAnswer, onDone }: {
   plan: CityPlan; state: CityState; onChange: (next: CityState) => void; onAnswer?: (itemId: string, ok: boolean) => void; onDone: () => void;
 }) {
   const screen = cityScreen(plan, state);
+  const sceneImage = citySceneImage(plan, screen);
   const speechKey = `${state.phase}.${state.cursor}.${state.beat}.${state.misses}`;
   useEffect(() => {
     const line = screenSpeech(screen);
@@ -73,6 +75,7 @@ export function CityView({ plan, state, onChange, onAnswer, onDone }: {
     <div className="pcanvas checkpoint city-checkpoint" data-engine="city-checkpoint" data-checkpoint={plan.id} data-phase={state.phase} data-beat={state.beat} data-misses={state.misses} data-task={screen.kind === 'meaning' || screen.kind === 'say' ? screen.task.id : undefined}>
       <CityRoute plan={plan} state={state} />
       {phaseLabel && <p className="city-phase" data-phase={state.phase}>{phaseLabel}</p>}
+      {sceneImage && <img className="city-scene-image" src={`${import.meta.env.BASE_URL}${sceneImage}`} alt="" draggable={false} />}
       {screen.kind === 'meaning' && (
         <>
           <Speaker cast={CAST[screen.task.skill]} line={screen.task.cue} slow={false} />

@@ -1882,6 +1882,7 @@ div.jstep { box-shadow: none; border-color: var(--line); }
 
 /* Mission 24 — the city checkpoint: one route strip, the learner's own facts, no score anywhere. */
 .city-checkpoint { gap: 12px; max-width: 680px; margin-inline: auto; width: 100%; }
+.city-checkpoint .city-scene-image { display: block; width: 160px; max-width: 100%; height: 90px; object-fit: contain; border-radius: 12px; align-self: center; }
 .city-route { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) auto; gap: 4px; width: 100%; margin: 0; padding: 0; list-style: none; font-size: .72rem; font-weight: 800; line-height: 1.25; }
 .city-route li { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; padding: 6px 2px; border-radius: 12px; background: var(--card-sunken); color: var(--ink-faint); text-align: center; overflow-wrap: anywhere; }
 .city-route li > span[aria-hidden] { font-size: 1.15rem; }

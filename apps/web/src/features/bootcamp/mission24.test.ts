@@ -1,3 +1,6 @@
+import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { CITY_STOP_IMAGES, citySceneImage } from './cityCheckpointVisuals.js';
 import { afterEach, describe, expect, it } from 'vitest';
 import { cinematicTranscript } from './exportDialogue.js';
 import { BOOTCAMP_PLAN } from './plan.js';
@@ -875,5 +878,45 @@ describe('the clean run, measured in the model', () => {
     expect(answered).toBe(28);
     expect(screens.filter((x) => x.kind === 'stop-end')).toHaveLength(4);
     expect(screens.at(-1)!.kind).toBe('ready');
+  });
+});
+
+
+describe('M24 visual assets', () => {
+  it('resolves all four slots using three existing neutral assets', () => {
+    expect(Object.keys(CITY_STOP_IMAGES)).toEqual(['transport', 'locals', 'problem', 'catch-up']);
+    expect(new Set(Object.values(CITY_STOP_IMAGES)).size).toBe(3);
+    for (const path of Object.values(CITY_STOP_IMAGES)) {
+      expect(existsSync(fileURLToPath(new URL(`../../../public/${path}`, import.meta.url)))).toBe(true);
+    }
+  });
+
+  it('has identical EN/ES/FR mapping, only on stop openings and closings', () => {
+    const mappings = LANGS.map((lang) => {
+      const plan = planOf(lang);
+      const { screens } = drive(plan);
+      const visible = screens.flatMap((screen) => {
+        const image = citySceneImage(plan, screen);
+        return image ? [image] : [];
+      });
+      expect(visible).toHaveLength(8);
+      expect(visible).toEqual(plan.stops.flatMap((stop) => [CITY_STOP_IMAGES[stop.id], CITY_STOP_IMAGES[stop.id]]));
+      return visible;
+    });
+    expect(mappings[1]).toEqual(mappings[0]);
+    expect(mappings[2]).toEqual(mappings[0]);
+  });
+
+  it('never adds artwork to scan, quick fix, mix, reveal, final repair or ready', () => {
+    for (const lang of LANGS) {
+      const plan = planOf(lang);
+      const misses = Object.fromEntries(allTasks(plan).map((task) => [task.id, 3]));
+      const { screens } = drive(plan, misses);
+      for (const screen of screens) {
+        if (screen.kind !== 'stop-end' && !(screen.kind === 'say' && screen.phase === 'run')) {
+          expect(citySceneImage(plan, screen)).toBeUndefined();
+        }
+      }
+    }
   });
 });

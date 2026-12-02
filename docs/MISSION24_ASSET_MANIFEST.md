@@ -1,26 +1,37 @@
 # Mission 24 — CHECKPOINT: City & Conversation: asset manifest
 
-**No artwork was generated in this pass, as the brief asked.** Mission 24 runs on deterministic UI: the 🗺️ city route
-(🚉 → 🧭 → 🍝 → 💬 → ✅), the people's figures (`npcCast.ts`: the station's staff, the waiter, a person) and emoji in the
-choices. Nothing on screen needs a picture to be understood. If a later visual pass adds artwork, these are the only slots.
+READY visual pass: **zero new images**, three existing files reused across four stop slots. No asset copies or restyling.
 
-## Rules for any artwork
-
-- **A checkpoint shows no answer.** No picture may show what a person is about to say: not the price, the platform, the
-  number of stops, the free old town, the wrong dish, the destination, the duration.
-- **No data in pictures.** Prices, times, platforms, durations and the six capability ticks are UI; never put a number,
-  a word or a tick into generated artwork.
-- One picture per stop, the same in English, French and Spanish (no text in the image).
-
-## Optional slots (one per stop — shown on the stop's first turn and its closing, never in the scan, the mix or a repair)
-
-| Slot | Placeholder | Stop | What the picture may show |
+| Slot | Stop | Existing asset | Context / leak review |
 | --- | --- | --- | --- |
-| `city-station` | 🚉 | Get around | a ticket counter in a station hall: no board, no clock, no platform number |
-| `city-local` | 🧭 | Talk to locals | a friendly local at a café table outdoors: no leaflet, no price |
-| `city-restaurant` | 🍝 | Fix a problem | a waiter at a table, a covered plate: the dish not visible |
-| `city-hostel` | 💬 | Catch up | two travellers talking in a hostel common room: no map, no flag |
+| `city-station` | `transport` | `images/mission19/desk.jpg` | Station clerk and traveller; no readable destination, fare, time, platform or route data |
+| `city-local` | `locals` | `images/mission20/chat.jpg` | Neutral conversation; no tour, price, recommendation or opinion encoded |
+| `city-restaurant` | `problem` | `images/mission22/restaurant-problem.jpg` | Waiter and travellers; no visible meal, error or solution |
+| `city-hostel` | `catch-up` | `images/mission20/chat.jpg` | Same social meaning, same image; conversation context rather than literal hostel interior; no past event, destination, plan or duration |
+
+M21 destination/travel and M23 tour artwork were considered but would disclose specifics rather than neutral checkpoint context. No tired, clock, sunrise, success or checkpoint-specific art is needed.
+
+## Presentation and deterministic UI
+
+`cityCheckpointVisuals.ts` maps the existing stop IDs, independently of language. Artwork appears only on each stop's first turn and its closing. Scan, Quick Fix, City Mix, reveal, Final Micro-Repair and City Ready retain deterministic UI only. Route, progress, facts, figures, options and all existing text remain unchanged.
+
+Images are decorative (`alt=""`), 160 × 90 px with `object-fit: contain`, in normal layout flow. They introduce no buttons, taps or overlays. Exact times, prices, destinations, opinions and solutions remain exclusively in the existing dialogue/UI. No checkpoint content, state transitions, adaptive behavior or interaction counts changed.
+
+## Verification
+
+- Asset paths resolve; eight image appearances on the clean path (four openings + four closings), identical for EN/ES/FR.
+- Focused M24 visual, parity, frozen structure and interaction/tap-count tests pass.
+- Typecheck, build and focused ESLint pass. Build uses a tracked-file copy excluding the untracked Mission 26 videos.
+- Local native Chrome quick check of production CityView at 360 / 390 / 430 px: full image visible, no horizontal overflow or overlap; choices and route remain readable. This is a temporary preview fixture, not full manual mission QA.
+- Frozen checkpoint engine and all language/content files are unchanged.
+- `en_26.mp4`, `es_26.mp4`, `fr_26.mp4` remain untracked and untouched; not built, committed or deployed.
+
+## Production
+
+production verification blocked by existing Pages 404
+
+No hosting or repository settings changed. No deployment attempted.
 
 ## Video
 
-None. No `en_24` / `es_24` / `fr_24` file exists; the checkpoint itself is the event, so no video step is in the flow.
+None added. Existing mission flow remains unchanged.
