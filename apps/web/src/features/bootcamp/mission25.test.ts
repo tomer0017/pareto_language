@@ -608,7 +608,7 @@ describe('📁 CASE FILE — a fact appears only once it is said; the case only 
       const leak = (i: number): string => JSON.stringify([boardText(d.steps[i]!), d.steps[i]!.kind === 'talk' ? d.steps[i] : null, d.steps[i]!.kind === 'visualMatch' ? (d.steps[i] as VM).tiles : null]);
       for (let i = 0; i < nearCard; i++) expect(leak(i), `${lang} step ${i}`).not.toMatch(/near|left|קרוב|משמאל|⬅️/i);
       for (let i = 0; i < primeAt(d, 'lost.line.bus'); i++) expect(leak(i), `${lang} step ${i}`).not.toMatch(/bus|this morning|אוטובוס|הבוקר|🚌/i);
-      // no picture carries a fact: the slots are semantic emoji (artwork pending) — a scene, never a place, a time or a side
+      // no picture carries a fact: the slots use neutral context or semantic emoji — a scene, never a place, a time or a side
       for (const s of Object.values(M25_SLOTS)) expect(s.emoji, lang).not.toMatch(/⬅️|➡️|🕗|🌅|🚌.*🌅/);
     }
   });
@@ -885,13 +885,32 @@ describe('visuals, the companion and video (66–68)', () => {
     ]);
     expect(stepsOf(day('en'), 'prime').map((p) => p.label?.en)).toEqual(['📱 PHONE GONE', '👮 FIND POLICE', '📝 FILE THE REPORT']);
   });
-  it('67. visual slots: artwork pending (Astra pass) — semantic emoji only; every fact stays deterministic UI; the manifest names every slot', () => {
+  it('67. visual slots: READY artwork resolves; sensitive facts stay deterministic; the manifest names every slot', () => {
     expect(Object.keys(M25_SLOTS)).toEqual(['phone-missing', 'lost-or-stolen', 'police-station', 'police-desk', 'bus-morning', 'report']);
     expect(Object.keys(M25_PROPS)).toEqual(['case-file']);
-    for (const slot of [...Object.values(M25_SLOTS), ...Object.values(M25_PROPS)]) { expect(slot.emoji).toBeTruthy(); expect(slot.image).toBeUndefined(); }
+    for (const slot of [...Object.values(M25_SLOTS), ...Object.values(M25_PROPS)]) {
+      expect(slot.emoji).toBeTruthy();
+      if (slot.image) expect(existsSync(fileURLToPath(new URL(`../../../public/${slot.image}`, import.meta.url)))).toBe(true);
+    }
+    expect(M25_SLOTS['lost-or-stolen'].image).toBeUndefined();
+    expect(M25_SLOTS.report.image).toBeUndefined();
+    expect(M25_PROPS['case-file'].image).toBeUndefined();
+    expect(M25_SLOTS['police-station'].image).toBe(M25_SLOTS['police-desk'].image);
     const manifest = readFileSync(fileURLToPath(new URL('../../../../../docs/MISSION25_ASSET_MANIFEST.md', import.meta.url)), 'utf8');
-    expect(manifest).toMatch(/VISUAL PRODUCTION REQUIRED IN ASTRA PASS/);
+    expect(manifest).toMatch(/READY/);
     for (const key of [...Object.keys(M25_SLOTS), ...Object.keys(M25_PROPS)]) expect(manifest, key).toContain(`\`${key}\``);
+  });
+  it('artwork reveals no transport or desk context on earlier cards', () => {
+    for (const lang of LANGS) {
+      const cards = cardsOf(day(lang));
+      const keysWith = (image: string | undefined) => cards.filter((w) => w.image === image).map((w) => strip(w.key));
+      expect(keysWith(M25_SLOTS['phone-missing'].image)).toEqual(['lost.line.cant-find']);
+      expect(keysWith(M25_SLOTS['bus-morning'].image)).toEqual(['lost.line.bus']);
+      expect(keysWith(M25_SLOTS['police-desk'].image)).toEqual([
+        'lost.line.go-police', 'lost.line.where-police', 'lost.line.near-left',
+        'lost.line.phone-stolen', 'lost.line.where-happen',
+      ]);
+    }
   });
   it('68. every card picture comes from a slot, the same in every language', () => {
     const looks = new Set(Object.values(M25_SLOTS).map((s) => s.image ?? s.emoji));

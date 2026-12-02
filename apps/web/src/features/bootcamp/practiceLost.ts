@@ -37,17 +37,17 @@ import type { BootcampStep, MatchTile } from './types.js';
  */
 
 /**
- * Artwork: pending (docs/MISSION25_ASSET_MANIFEST.md — VISUAL PRODUCTION REQUIRED IN ASTRA PASS). Semantic emoji
- * stand in. No picture may carry a fact before it is said (the police's place, the bus, the morning, the report, the
+ * READY artwork: one missing-phone scene, reused help-desk and transport context. Other slots stay deterministic.
+ * No picture may carry a fact before it is said (the police's place, the bus, the morning, the report, the
  * passport), and no exact data is ever artwork — the case file draws it.
  */
 type M25Slot = 'phone-missing' | 'lost-or-stolen' | 'police-station' | 'police-desk' | 'bus-morning' | 'report';
 export const M25_SLOTS: Record<M25Slot, { emoji: string; image?: string }> = {
-  'phone-missing': { emoji: '📱' },
+  'phone-missing': { emoji: '📱', image: 'images/mission25/phone-missing.jpg' },
   'lost-or-stolen': { emoji: '🔎' },
-  'police-station': { emoji: '🚓' },
-  'police-desk': { emoji: '👮' },
-  'bus-morning': { emoji: '🚌' },
+  'police-station': { emoji: '🚓', image: 'images/mission22/hotel-problem.jpg' },
+  'police-desk': { emoji: '👮', image: 'images/mission22/hotel-problem.jpg' },
+  'bus-morning': { emoji: '🚌', image: 'images/mission19/onboard.jpg' },
   report: { emoji: '📝' },
 };
 /** Result picture only — never a choice, never a card. */

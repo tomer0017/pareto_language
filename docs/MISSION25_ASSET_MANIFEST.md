@@ -1,37 +1,31 @@
 # Mission 25 — Lost / Stolen / Police: asset manifest
 
-**VISUAL PRODUCTION REQUIRED IN ASTRA PASS.** No artwork was generated in this pass (Claude pass: deterministic UI and
-emoji only). Every picture slot below renders a semantic emoji placeholder today (`practiceLost.ts` — `M25_SLOTS`,
-`M25_PROPS`). When artwork lands, set the slot's `image` (a public path) and the cards switch to it in every language.
+READY visual pass: **one new image**, two existing assets reused. No dialogue, answers, interactions, CASE FILE, No Help, Final or prior-learning changes.
 
-## Rules for the artwork
-
-- **The information gap is the game.** No picture may show a fact before it is said: not where the police station is
-  (near · on the left), not the bus, not the morning, not that a report is opened, not the passport.
-- **No data in pictures.** MISSING · MAYBE STOLEN · STOLEN · NEAR / LEFT · BUS · THIS MORNING · REPORT YES · PASSPORT YES
-  are deterministic UI, drawn by the 📁 CASE FILE board. Never put a direction arrow, a clock, a sky that tells the time
-  of day, a bus number or a form with text into generated artwork.
-- No thief in action: "lost or stolen?" is the learner's open question until they answer it.
-- One picture per slot, the same in English, French and Spanish (no text in the image).
-
-## Slots (cards)
-
-| Slot | Placeholder | Used by | What the picture shows |
-| --- | --- | --- | --- |
-| `phone-missing` | 📱 | "No. I can't find my phone." | a traveller patting an empty pocket in a street, worried: no phone in sight |
-| `lost-or-stolen` | 🔎 | "Did you lose it?", "I don't know. I think it was stolen." | the traveller and a kind passer-by, the traveller unsure (a shrug): no thief, no crowd scene |
-| `police-station` | 🚓 | "go to the police", "Where is the police station?", "It's near here, on the left." | a police station entrance from across a street: no arrow, no direction, no readable sign |
-| `police-desk` | 👮 | "My phone was stolen.", "Where did it happen?" | the traveller at a police front desk, an officer listening: no form text |
-| `bus-morning` | 🚌 | "On the bus this morning." | the inside of a city bus, a few passengers: no clock, no route number, no sunrise |
-| `report` | 📝 | "Do you want to report it?", "Yes, I want to report it." | the officer starting a report on a screen or a pad: no readable text |
-
-## Props (result only — never a choice, never a card)
-
-| Prop | Placeholder | Used by |
+| Slot / prop | Asset | Meaning and reveal boundary |
 | --- | --- | --- |
-| `case-file` | 📁 | the 📁 CASE FILE board and the result screen (✅ CASE STARTED) |
+| `phone-missing` | `images/mission25/phone-missing.jpg` | Traveller checking empty pocket and bag; no phone, thief, police, transport, passport or report. Missing does not imply stolen. |
+| `lost-or-stolen` | 🔎 deterministic UI | Existing distinction remains; no artwork biases the answer. |
+| `police-station` | `images/mission22/hotel-problem.jpg` | Reused calm help-desk context, only in FIND POLICE cards where police is introduced by text. No direction or location clue. |
+| `police-desk` | `images/mission22/hotel-problem.jpg` | Same help-desk meaning, same image; police identity stays in existing text/UI. No paperwork or passport. |
+| `bus-morning` | `images/mission19/onboard.jpg` | Existing public-transport interior, only on the “On the bus this morning” card. Originally train art; used as general onboard context, not a literal bus depiction. Exact vehicle and time remain text/UI. No clock, sunrise, route or destination. |
+| `report` | 📝 deterministic UI | No new paperwork illustration. |
+| `case-file` | 📁 deterministic UI | Board and CASE STARTED remain unchanged; no success art. |
 
-## Video
+All paths are shared by EN/ES/FR. No language-specific art, copied assets or restyling. M20 chat and M24's reused restaurant/station scenes add no useful clarity to this incident. No separate passport artwork.
 
-The standard resolver plays `videos/{lang}/{lang}_25.mp4` when the file exists; today there is none in any language,
-so the video step is safely skipped. No video was created in this pass.
+## New image
+
+Saved: `apps/web/public/images/mission25/phone-missing.jpg`, 384 × 256 JPEG. Generated using the built-in image_gen tool, then reduced for the existing card display. Full landscape retained with the existing contain treatment.
+
+Final prompt: Use case: illustration-story. Create one landscape 3:2 premium modern friendly travel illustration for READY language learning, matching polished realistic painted travel scenes. One young adult male traveler, olive skin, dark wavy hair, light stubble, teal overshirt over cream shirt, tan backpack. On a quiet neutral city sidewalk, he looks down with mild puzzled concern while checking an empty trouser pocket and his open bag for a missing phone. Clear natural hands, simple uncluttered scene, central mobile-safe composition readable at thumbnail size. Communicate only 'I cannot find my phone', not certain theft. No phone visible. No other people, thief, theft, police, uniforms, bus, transport, passport, documents, reports, signage, letters, digits, text, logos, arrows, clock, sunrise or dramatic crime. Soft neutral daylight without an identifiable time of day. Calm practical mood, sophisticated proportions, not cartoonish or stock-looking. One scene, no collage.
+
+## Verification
+
+Asset paths, EN/ES/FR parity, existing reveal-order/CASE FILE checks and interaction budget are checked by focused M25 tests. Only slot image properties and their documentation/tests changed. No renderer, board, content or logic changes.
+
+Eight focused tests pass, along with typecheck, production build and focused lint. Native Chrome local preview at 360 / 390 / 430 checked all three card groups: images remain uncropped, no horizontal overflow, CASE FILE remains readable, and controls are unobscured. Long card groups retain existing vertical scrolling. Full manual QA remains with the user.
+
+Production: production verification blocked by existing Pages 404
+
+No repository settings changed. Mission 26 videos are untouched and excluded from build/commit/deployment.
