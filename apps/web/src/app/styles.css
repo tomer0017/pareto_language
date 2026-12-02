@@ -1912,6 +1912,7 @@ div.jstep { box-shadow: none; border-color: var(--line); }
 .ns-performance { gap: 12px; max-width: 680px; margin-inline: auto; width: 100%; }
 .ns-scene-art { display: block; align-self: center; font-size: 2.6rem; line-height: 1; }
 img.ns-scene-art { width: min(100%, 320px); height: auto; border-radius: var(--r-md); }
+.ns-performance[data-engine="no-subtitles"] img.ns-scene-art { width: 160px; max-width: 100%; height: 90px; object-fit: contain; }
 .ns-speaker { align-items: center; }
 .ns-voice { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
 .ns-voice { min-width: 0; }

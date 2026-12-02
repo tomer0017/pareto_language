@@ -127,6 +127,12 @@ export const MIX: readonly TurnSpec[] = [
 ];
 
 /** The three scenes: what frames them (context only, never answer data) and the line each one ends on. */
+const SCENE_IMAGES: Partial<Record<NsSceneId, string>> = {
+  station: 'images/mission19/platform.jpg',
+  restaurant: 'images/mission15/waiter.jpg',
+  conversation: 'images/mission20/chat.jpg',
+};
+
 export const SCENES: readonly { id: NsSceneId; icon: string; label: Copy; understood: Copy; art: string; cast?: string; closing: NpcLine; receipt: Copy }[] = [
   { id: 'station', icon: '🚉', label: ['תחנה', 'Station'], understood: ['הבנת את התחנה', 'Transport understood'], art: '🚉', cast: 'public-transport', closing: LINE.threeStops, receipt: ['🚉 תחנה, רק באוזניים.', '🚉 A station, by ear alone.'] },
   { id: 'restaurant', icon: '🍽️', label: ['מסעדה', 'Restaurant'], understood: ['הבנת את המסעדה', 'Restaurant understood'], art: '🍽️', cast: 'restaurant-meal', closing: LINE.enjoyed, receipt: ['🍽️ מסעדה, רק באוזניים.', '🍽️ A restaurant, by ear alone.'] },
@@ -157,7 +163,7 @@ export function noSubtitlesPlan(lang: MissionLang): NoSubtitlesPlan {
     ...(t.line.cue ? { cue: T(t.line.cue) } : {}),
   });
   const scenes: NsScene[] = SCENES.map((s) => ({
-    id: s.id, icon: s.icon, label: T(s.label), understood: T(s.understood), art: { emoji: s.art }, ...(s.cast ? { cast: s.cast } : {}), closing: spokenLine(s.closing.t, lang),
+    id: s.id, icon: s.icon, label: T(s.label), understood: T(s.understood), art: { emoji: s.art, image: SCENE_IMAGES[s.id] }, ...(s.cast ? { cast: s.cast } : {}), closing: spokenLine(s.closing.t, lang),
   }));
   return {
     id: 'no-subtitles',

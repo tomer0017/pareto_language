@@ -667,14 +667,16 @@ describe('ART, VIDEO and SCOPE (54, 75–80, 83)', () => {
     const ANSWER_DATA = ['🍝', '💶', '💵', '💳', '🪙', '💧', '🚰', '🧾', '🏛️', '🏰', '2️⃣', '3️⃣', '🔟', '🕙', '⏱️', '🍷', '🥤', '🍽️🍝'];
     for (const lang of LANGS) {
       const p = planOf(lang);
-      for (const a of [...p.scenes.map((s) => s.art), p.mixArt!]) { expect(ANSWER_DATA, lang).not.toContain(a.emoji); expect(a.image, lang).toBeUndefined(); }
+      for (const a of [...p.scenes.map((s) => s.art), p.mixArt!]) { expect(ANSWER_DATA, lang).not.toContain(a.emoji); if (a.image) expect(existsSync(fileURLToPath(new URL(`../../../public/${a.image}`, import.meta.url)))).toBe(true); }
       expect(p.scenes.map((s) => s.icon)).not.toContain('🍝');
+      expect(p.scenes.map((s) => s.art.image)).toEqual(['images/mission19/platform.jpg', 'images/mission15/waiter.jpg', 'images/mission20/chat.jpg']);
+      expect(p.mixArt).toEqual({ emoji: '🎧' });
     }
     expect(manifest()).toContain('Art supplies CONTEXT, never ANSWER DATA.');
   });
-  it('79–80. the asset manifest exists, is marked for the Astra pass, and keeps the slots minimal: one per world + one prop', () => {
+  it('79–80. the asset manifest exists, is marked READY, and keeps the slots minimal: one per world + one prop', () => {
     const doc = manifest();
-    expect(doc).toContain('VISUAL PRODUCTION REQUIRED IN ASTRA PASS');
+    expect(doc).toContain('READY');
     const slots = [...doc.matchAll(/^\| `([a-z-]+)` \|/gm)].map((m) => m[1]);
     expect(slots).toEqual(['station', 'restaurant', 'viewpoint', 'no-subtitles-progress']);
     expect(SCENES.map((s) => s.art)).toEqual(['🚉', '🍽️', '🌇']);
