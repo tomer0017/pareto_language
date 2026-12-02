@@ -77,7 +77,7 @@ export function NoSubtitlesView({ plan, state, onChange, onAnswer, onDone }: {
   };
 
   return (
-    <div className="pcanvas ns-performance" data-engine={plan.id === 'no-subtitles' ? 'no-subtitles' : 'rehearsal'} data-subtitles={plan.subtitles ? 'on' : 'off'} data-phase={state.phase} data-beat={state.beat} data-misses={state.misses}
+    <div className="pcanvas ns-performance" data-engine={plan.id === 'no-subtitles' ? 'no-subtitles' : 'rehearsal'} data-plan={plan.id} data-subtitles={plan.subtitles ? 'on' : 'off'} data-phase={state.phase} data-beat={state.beat} data-misses={state.misses}
       data-turn={screen.kind === 'ask' || screen.kind === 'said' || screen.kind === 'aside' || screen.kind === 'ack' ? screen.turn.id : undefined}>
       <NsRoute plan={plan} state={state} />
       {(screen.kind === 'ask' || screen.kind === 'said') && (

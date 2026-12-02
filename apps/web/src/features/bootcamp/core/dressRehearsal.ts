@@ -123,6 +123,13 @@ export const TURNS: readonly TurnSpec[] = [
 ];
 
 /** The four moments: what frames them (context, never answer data) and the line each one ends on. */
+const SCENE_IMAGES: Record<string, string> = {
+  ride: 'images/mission29/taxi-evening.jpg',
+  dinner: 'images/mission15/waiter.jpg',
+  meal: 'images/mission22/wrong-meal.jpg',
+  pay: 'images/mission15/waiter.jpg',
+};
+
 export const SCENES: readonly { id: string; dialogue: string; icon: string; label: Copy; veil?: { icon: string; label: Copy }; understood: Copy; art: string; cast: string; closing: NpcLine; receipt: Copy }[] = [
   { id: 'ride', dialogue: 'dr-taxi', icon: '🚕', label: ['נסיעה', 'Ride'], understood: ['הנסיעה', 'The ride'], art: '🚕', cast: 'taxi', closing: LINE.lovelyEvening, receipt: ['🚕 הנסיעה.', '🚕 The ride.'] },
   { id: 'dinner', dialogue: 'dr-order', icon: '🍴', label: ['ארוחת ערב', 'Dinner'], understood: ['ארוחת הערב', 'Dinner'], art: '🍴', cast: 'restaurant-meal', closing: LINE.comingUp, receipt: ['🍴 ההזמנה.', '🍴 The order.'] },
@@ -156,7 +163,7 @@ export function dressRehearsalPlan(lang: MissionLang): NoSubtitlesPlan {
   });
   const scenes: NsScene[] = SCENES.map((s) => ({
     id: s.id, icon: s.icon, label: T(s.label), understood: T(s.understood), ...(s.veil ? { veil: { icon: s.veil.icon, label: T(s.veil.label) } } : {}),
-    art: { emoji: s.art }, cast: s.cast, closing: spokenLine(s.closing.t, lang),
+    art: { emoji: s.art, image: SCENE_IMAGES[s.id] }, cast: s.cast, closing: spokenLine(s.closing.t, lang),
   }));
   return {
     id: 'full-evening',

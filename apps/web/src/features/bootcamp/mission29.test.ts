@@ -387,10 +387,12 @@ describe('ON SCREEN — written, never translated; no fact before its moment (46
         if (before) {
           expect([third.icon, third.label?.en], `${lang} ${s.cursor} ${s.beat}`).toEqual(['🍽️', 'Meal']);
           expect(html, `${lang} ${s.cursor}`).not.toMatch(/⚠️|Problem|בעיה/);
+          expect(html).not.toContain('images/mission22/wrong-meal.jpg');
         }
       }
       expect(nsProgress(p, steak).find((x) => x.id === 'meal')).toMatchObject({ state: 'current', icon: '⚠️' });
       expect(draw(p, steak)).toContain('⚠️');
+      expect(draw(p, steak)).toContain('images/mission22/wrong-meal.jpg');
     }
   });
   it('64. the answers are on screen with the line — nothing waits for the audio', () => {
@@ -404,13 +406,15 @@ describe('ON SCREEN — written, never translated; no fact before its moment (46
       }
     }
   });
-  it('83. the pictures carry context, never data: one taxi, one restaurant — no dish, drink, amount, card, cash or receipt; the meal is never drawn as a problem', () => {
+  it('83. READY assets resolve: neutral ride/dinner/pay; wrong meal only at the served-steak scene', () => {
     const DATA = ['🍝', '🥩', '🍖', '💧', '🚰', '🧾', '💳', '💶', '💵', '🪙', '⚠️', '🍷', '🥤'];
     for (const lang of LANGS) for (const sc of planOf(lang).scenes) {
       expect(DATA, `${lang} ${sc.id}`).not.toContain(sc.art.emoji);
-      expect(sc.art.image, `${lang} ${sc.id}`).toBeUndefined();
+      expect(sc.art.image).toBeTruthy();
+      expect(existsSync(fileURLToPath(new URL(`../../../public/${sc.art.image}`, import.meta.url)))).toBe(true);
       if (sc.veil) expect(DATA).not.toContain(sc.veil.icon);
     }
+    for (const lang of LANGS) expect(planOf(lang).scenes.map((s) => s.art.image)).toEqual(['images/mission29/taxi-evening.jpg', 'images/mission15/waiter.jpg', 'images/mission22/wrong-meal.jpg', 'images/mission15/waiter.jpg']);
     expect(SCENES.map((s) => s.art)).toEqual(['🚕', '🍴', '🍴', '🍴']);
     expect(SCENES.map((s) => s.icon)).toEqual(['🚕', '🍴', '⚠️', '👛']);
   });
@@ -591,11 +595,11 @@ describe('SCOPE, VIDEO and MANIFEST (77–82)', () => {
     expect(tracked).not.toMatch(/_26\.mp4/);
     expect(tracked).not.toMatch(/_29\.mp4/);
   });
-  it('81–82. the asset manifest exists, is marked for the Astra pass, and keeps the slots minimal: taxi + restaurant, one prop', () => {
+  it('81–82. the asset manifest exists, is marked READY, and keeps the slots minimal: taxi + restaurant, one prop', () => {
     const doc = manifest();
-    expect(doc).toContain('VISUAL PRODUCTION REQUIRED IN ASTRA PASS');
+    expect(doc).toContain('READY');
     expect(doc).toContain('Visuals provide CONTEXT, never ANSWER DATA.');
-    expect([...doc.matchAll(/^\| `([a-z-]+)` \|/gm)].map((m) => m[1])).toEqual(['taxi-evening', 'restaurant-evening', 'evening-progress']);
+    expect([...doc.matchAll(/^\| `([a-z-]+)` \|/gm)].map((m) => m[1])).toEqual(['taxi-evening', 'restaurant-evening', 'wrong-meal', 'evening-progress']);
   });
   it('the line each moment ends on is the brief\'s closing line — heard and read, never answered', () => {
     expect(SCENES.map((s) => s.closing.t[0])).toEqual([LINE.lovelyEvening.t[0], LINE.comingUp.t[0], LINE.patience.t[0], LINE.hereYouGo.t[0]]);
