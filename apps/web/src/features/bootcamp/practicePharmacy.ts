@@ -37,12 +37,11 @@ import type { BootcampStep, MatchTile } from './types.js';
  */
 
 /**
- * Artwork: pending (docs/MISSION26_ASSET_MANIFEST.md — VISUAL PRODUCTION REQUIRED IN ASTRA PASS). Semantic emoji stand
- * in. No picture may carry a fact before it is said, and the dosage is never artwork — the Pharmacy Card draws it.
+ * READY artwork: one neutral pharmacy scene; symptoms, allergy, medicine and dosage stay deterministic. No picture may carry a fact before it is said, and the dosage is never artwork — the Pharmacy Card draws it.
  */
 type M26Slot = 'pharmacy' | 'headache' | 'allergy' | 'medicine' | 'cold';
 export const M26_SLOTS: Record<M26Slot, { emoji: string; image?: string }> = {
-  pharmacy: { emoji: '🧑‍⚕️' },
+  pharmacy: { emoji: '🧑‍⚕️', image: 'images/mission26/pharmacy.jpg' },
   headache: { emoji: '🤕' },
   allergy: { emoji: '⚠️' },
   medicine: { emoji: '💊' },

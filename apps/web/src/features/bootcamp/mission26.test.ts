@@ -612,7 +612,8 @@ describe('💊 PHARMACY CARD — a fact appears only once it is said; the card o
     }
   });
   it('37–38. the dosage is deterministic UI — text on the card and on the tiles — never artwork: no slot, tile or prop carries a picture of it', () => {
-    for (const s of [...Object.values(M26_SLOTS), ...Object.values(M26_PROPS)]) { expect(s.image).toBeUndefined(); expect(s.emoji).not.toMatch(/2×|1×|🕐|🍽️/u); } // the slots are scenes, never the dosage
+    for (const s of [...Object.values(M26_SLOTS), ...Object.values(M26_PROPS)]) { expect(s.emoji).not.toMatch(/2×|1×|🕐|🍽️/u); }
+    for (const s of [M26_SLOTS.headache, M26_SLOTS.allergy, M26_SLOTS.medicine, M26_SLOTS.cold, ...Object.values(M26_PROPS)]) expect(s.image).toBeUndefined(); // the slots are scenes, never the dosage
     for (const t of [...DOSE_TILES, ...FINAL_DOSE_TILES]) { expect(t.image).toBeUndefined(); expect(`${t.emoji} ${t.label}`).toMatch(/[12]×/); }
     expect(pharmacyCard(PHARMACY_STAGES.dosage)[1]).toContain('💊 How often → 2× a day / 🍽️ When → after meals');
     const manifest = readFileSync(fileURLToPath(new URL('../../../../../docs/MISSION26_ASSET_MANIFEST.md', import.meta.url)), 'utf8');
@@ -883,13 +884,20 @@ describe('visuals, the companion, video and the release (73–76)', () => {
     ]);
     expect(stepsOf(day('en'), 'prime').map((p) => p.label?.en)).toEqual(['🤕 WHAT’S WRONG?', '💊 HOW DO I TAKE IT?', '🤧 ONE MORE THING']);
   });
-  it('75–76. visual slots: artwork pending (Astra pass) — five semantic emoji slots and one prop, each used; the manifest names every one', () => {
+  it('75–76. visual slots: READY context artwork and deterministic semantic cues; all assets resolve with language parity', () => {
     expect(Object.keys(M26_SLOTS)).toEqual(['pharmacy', 'headache', 'allergy', 'medicine', 'cold']);
     expect(Object.keys(M26_PROPS)).toEqual(['pharmacy-card']);
     const looks = new Set(cardsOf(day('en')).map((w) => w.image ?? w.emoji));
-    for (const s of Object.values(M26_SLOTS)) { expect(s.emoji).toBeTruthy(); expect(s.image).toBeUndefined(); expect(looks).toContain(s.emoji); }
+    for (const s of Object.values(M26_SLOTS)) {
+      expect(s.emoji).toBeTruthy();
+      expect(looks).toContain(s.image ?? s.emoji);
+      if (s.image) expect(existsSync(fileURLToPath(new URL(`../../../public/${s.image}`, import.meta.url)))).toBe(true);
+    }
+    for (const lang of LANGS) {
+      expect(cardsOf(day(lang)).filter((w) => w.image).map((w) => [strip(w.key), w.image])).toEqual([['pharm.line.matter', 'images/mission26/pharmacy.jpg']]);
+    }
     const manifest = readFileSync(fileURLToPath(new URL('../../../../../docs/MISSION26_ASSET_MANIFEST.md', import.meta.url)), 'utf8');
-    expect(manifest).toMatch(/VISUAL PRODUCTION REQUIRED IN ASTRA PASS/);
+    expect(manifest).toMatch(/READY/);
     for (const key of [...Object.keys(M26_SLOTS), ...Object.keys(M26_PROPS)]) expect(manifest, key).toContain(`\`${key}\``);
     const pics = (lang: CoverageLang) => cardsOf(day(lang)).map((w) => [w.key, w.image ?? w.emoji]);
     expect(pics('es')).toEqual(pics('en'));
