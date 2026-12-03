@@ -1,67 +1,32 @@
 # Mission 30 — A Complete Day Abroad Alone: asset manifest
 
-**VISUAL PRODUCTION REQUIRED IN ASTRA PASS.** No artwork was generated in this pass (Claude pass: deterministic UI and
-emoji only). Every picture slot below renders a semantic emoji placeholder today (`core/completeDay.ts` —
-`SCENES[].art`). When artwork lands, set the slot's `image` (a public path) and the scene switches to it in every
-language.
+READY visual pass: **zero new images**, four existing assets across five moments. ONE day, not five unrelated asset packs. Visuals provide LOCATION and ATMOSPHERE, never ANSWER DATA.
 
-**Visuals provide LOCATION and ATMOSPHERE, never ANSWER DATA.** The day's facts are in the dialogue. A picture may say
-WHERE the learner is and WHEN in the day it is; it may never show what is about to be said or what is about to go
-wrong.
-
-**One day, not five asset packs.** Mission 30 should feel like a journey through ONE day: the same traveller, the same
-city, the light moving from morning to night — not five unrelated scenes. Reuse aggressively: the capstone needs almost
-no new art.
-
-## Reuse first
-
-| Moment | Reuse candidate | Notes |
+| Slot | Asset | Context / leak review |
 | --- | --- | --- |
-| 🌅 hotel, morning | Mission 08 (hotel check-in) | the same lobby, morning light |
-| 🚕 taxi, day | Mission 07 (taxi) / Mission 29 `taxi-evening` | the same back seat, daylight |
-| 🍽️ restaurant, day | Mission 14 (restaurant) / Mission 29 `restaurant-evening` | the same room, daylight — the dish is never drawn |
-| 🌆 conversation, late afternoon | Mission 20 / 21 / 23 (past, future, opinions) | two travellers talking somewhere in the city |
-| 🌙 hotel, night | Mission 08 (hotel check-in) | the morning lobby again, at night: the day comes full circle |
+| `hotel-day` | `images/mission08/how-can-help.jpg` | Same neutral reception at morning and night; no key, map, breakfast, clock or room-status signal. Existing timeline supplies time of day. |
+| `taxi-day` | `images/mission29/taxi-evening.jpg` | Reused rear-seat ride; warm interior and blurred exterior are acceptable as context at thumbnail size. No exact hour asserted by art; timeline carries daytime sequence. No address, fare, meter or explicit traffic jam. |
+| `restaurant-day` | `images/mission15/waiter.jpg` | Same normal restaurant art throughout, including onion problem; no chicken, onions, steak, pasta, water, bill or payment. |
+| `city-afternoon` | `images/mission20/chat.jpg` | Neutral travel conversation; no flag, named old town, Vietnam, duration or stated opinion. |
+| `day-timeline` | existing deterministic UI | 🌅 → 🚕 → 🍽️ → 🌆 → 🌙 unchanged; no extra scene cards. |
+| `ready-finale` | existing deterministic UI | YOU'RE READY, five recap moments, completion tally, buttons and existing first-completion confetti unchanged. No success illustration. |
 
-## Rules for the artwork
+## Reuse and continuity
 
-- **No answer data before it is said** — nothing readable, and nothing that shows:
-  - 🌅 hotel — no map on the desk (the learner asks for one), no breakfast time, no clock reading seven;
-  - 🚕 taxi — no meter or fare (fifteen euros is said, not shown), no traffic jam (the traffic is said, not shown), no
-    address, no landmark;
-  - 🍽️ restaurant — no dish (no chicken), **no onions**, no plate at all, no bill, no card, no cash;
-  - 🌆 conversation — no flag, no Vietnam, no map, no old town, no calendar or "two weeks";
-  - 🌙 hotel — no breakfast sign, no clock, no "7".
-- **The one problem is never drawn.** No picture shows a wrong dish, onions, a frown, a warning sign or a waiter
-  apologising — the onions exist only in the line "Here's your chicken — with onions!".
-- **No text in the image**, in any language — the same picture for English, French and Spanish.
-- The speaker's figure stays the existing cast glyph (`npcFor`): 🧑‍💼 the receptionist, 🧑‍✈️ the driver, 🧑‍🍳 the waiter,
-  🧑 the other traveller.
-- The timeline (🌅 → 🚕 → 🍽️ → 🌆 → 🌙 — no ⚠️, no numbers), the written line, the replay button, the options, the
-  one-line rescue and ✅ YOU'RE READY are deterministic UI — never artwork.
+Inspected Mission 08 hotel, Mission 07 placeholders / Mission 29 taxi, Mission 14 / M15 restaurant and M22 wrong-meal, and Mission 20 / 21 / 23 social assets. M22 wrong-meal visibly shows steak and is excluded: M30 is chicken with onions. Dialogue/UI alone carries WITH ONIONS versus NO ONIONS, at the existing reveal point. The restaurant image never changes to a wrong dish.
 
-## Slots (scene pictures)
+Same hotel at both ends closes the day. Shared teal-shirt traveller, warm restaurant and familiar social art maintain continuity. No new nighttime duplicate, recoloring or atmospheric overlay is needed; deterministic timeline marks the passage of time. All languages share identical mappings.
 
-Four slots for five moments — the morning and the night share the hotel (seen twice, the light changed).
+Scene pictures are capped at 160 × 90 px with contain-fit, scoped to `complete-day`. No cropped content or overlays. No dialogue, 19 decisions, answers, recovery, prior logic, finale logic, completion state or mission flow changed.
 
-| Slot | Placeholder | Used by | What the picture shows |
-| --- | --- | --- | --- |
-| `hotel-day` | 🏨 | 🌅 START THE DAY and 🌙 END THE DAY (with a morning and a night light, or one neutral lobby) | the hotel reception — an empty desk, no map, no clock, no sign |
-| `taxi-day` | 🚕 | 🚕 GET AROUND — all three turns, the fare and the goodbye | the back seat of a taxi in daylight — no meter, no traffic jam, no address |
-| `restaurant-day` | 🍴 | 🍽️ EAT & FIX IT — every turn, "Later…" included | a restaurant in daylight, an empty set table — no food, no drink, no bill |
-| `city-afternoon` | 🌆 | 🌆 A REAL CONVERSATION — all seven turns | two travellers on a bench or a café terrace, late light — no flag, no map, no landmark of the old town |
+## Verification
 
-## Props
+Focused M30 asset, EN/ES/FR parity, 19-decision, reveal-order, onion, timeline, finale and persisted-completion checks pass. The completion tests must run as a group because the replay test uses the previous test’s saved completion. Typecheck, build and focused ESLint pass. Normalized content comparison confirms the only production content change is scene-image mapping; engine, finale and completion code are untouched.
 
-| Prop | Placeholder | Used by |
-| --- | --- | --- |
-| `day-timeline` | 🌅 🚕 🍽️ 🌆 🌙 | the timeline — deterministic UI: the meal stays a neutral 🍽️ before and after the dish (never ⚠️); completed moments get ✓; no numbers, no percentage |
-| `ready-finale` | ✅ | ✅ YOU'RE READY — deterministic UI (headline, one line, the five moments, "30 missions complete.") with one existing confetti burst, the first time only; no badge, trophy or certificate art |
+Native Chrome local production-component preview checked all five scenes plus the existing finale at 360 / 390 / 430: images fully visible, no horizontal overflow, readable timeline, unobscured choices. Finale shows five recap items, completion tally and both action buttons without clipping. Full manual QA remains with the user.
 
-## Video
+## Release
 
-The standard resolver plays `videos/{lang}/{lang}_30.mp4` when the file is in the released build; none exists, so the
-video step (after the day, never before it) is safely skipped and the day ends straight into ✅ YOU'RE READY. The video
-is never offered before the mission is passed, nor mid-mission: it would show the onions. The files named `en_26.mp4`,
-`es_26.mp4` and `fr_26.mp4` in the local working tree belong to Mission 26, are untracked, and stay excluded from the
-release until explicitly approved. No video was created in this pass.
+production verification blocked by existing Pages 404
+
+No hosting/repository settings changed and no deployment attempted. `en_26.mp4`, `es_26.mp4`, `fr_26.mp4` remain untracked and untouched, excluded from build, commit and deployment.

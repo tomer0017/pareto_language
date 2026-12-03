@@ -565,7 +565,9 @@ describe('ON SCREEN — written, never translated; no fact before its moment (43
     for (const lang of LANGS) for (const sc of planOf(lang).scenes) {
       expect(DATA, `${lang} ${sc.id}`).not.toContain(sc.art.emoji);
       expect(DATA).not.toContain(sc.icon);
-      expect(sc.art.image, `${lang} ${sc.id}`).toBeUndefined();
+      expect(sc.art.image).toBeTruthy();
+      expect(existsSync(fileURLToPath(new URL(`../../../public/${sc.art.image}`, import.meta.url)))).toBe(true);
+      expect(sc.art.image).not.toContain('wrong-meal');
     }
     expect(SCENES.map((s) => s.art)).toEqual(['🏨', '🚕', '🍴', '🌆', '🏨']);
   });
@@ -856,9 +858,9 @@ describe('SCOPE, VIDEO and MANIFEST (84–88)', () => {
     expect(tracked).not.toMatch(/_26\.mp4/);
     expect(tracked).not.toMatch(/_30\.mp4/);
   });
-  it('87–88. the asset manifest exists, is marked for the Astra pass, reuses aggressively and keeps it ONE day: four slots for five moments, two props', () => {
+  it('87–88. the asset manifest exists, is marked READY, reuses aggressively and keeps it ONE day: four slots for five moments, two props', () => {
     const doc = manifest();
-    expect(doc).toContain('VISUAL PRODUCTION REQUIRED IN ASTRA PASS');
+    expect(doc).toContain('READY');
     expect(doc).toContain('Visuals provide LOCATION and ATMOSPHERE, never ANSWER DATA.');
     expect(doc).toMatch(/ONE day/);
     expect(doc).toMatch(/not five unrelated/);

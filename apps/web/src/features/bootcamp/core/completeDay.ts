@@ -203,6 +203,14 @@ export const TURNS: readonly TurnSpec[] = [
 ];
 
 /** The five moments: what frames them (context, never answer data), the recap line and the line each one ends on. */
+const SCENE_IMAGES: Record<string, string> = {
+  morning: 'images/mission08/how-can-help.jpg',
+  taxi: 'images/mission29/taxi-evening.jpg',
+  meal: 'images/mission15/waiter.jpg',
+  chat: 'images/mission20/chat.jpg',
+  night: 'images/mission08/how-can-help.jpg',
+};
+
 export const SCENES: readonly { id: string; dialogue: string; icon: string; label: Copy; understood: Copy; art: string; cast: string; closing: NpcLine; receipt: Copy }[] = [
   { id: 'morning', dialogue: 'fin-morning', icon: '🌅', label: ['בוקר', 'Morning'], understood: ['התחלת את היום', 'Started the day'], art: '🏨', cast: 'hotel-check-in', closing: LINE.greatDay, receipt: ['🌅 התחלת את היום.', '🌅 Started the day.'] },
   { id: 'taxi', dialogue: 'fin-taxi', icon: '🚕', label: ['מונית', 'Taxi'], understood: ['הגעת לאן שצריך', 'Got around'], art: '🚕', cast: 'taxi', closing: LINE.enjoy, receipt: ['🚕 הגעת לאן שצריך.', '🚕 Got around.'] },
@@ -242,7 +250,7 @@ export function completeDayPlan(lang: MissionLang): NoSubtitlesPlan {
     ...(t.aside ? { aside: { line: spokenLine(t.aside.line.t, lang), reply: ('id' in t.aside.reply ? t.aside.reply.t : t.aside.reply)[i] } } : {}),
   });
   const scenes: NsScene[] = SCENES.map((s) => ({
-    id: s.id, icon: s.icon, label: T(s.label), understood: T(s.understood), art: { emoji: s.art }, cast: s.cast, closing: spokenLine(s.closing.t, lang),
+    id: s.id, icon: s.icon, label: T(s.label), understood: T(s.understood), art: { emoji: s.art, image: SCENE_IMAGES[s.id] }, cast: s.cast, closing: spokenLine(s.closing.t, lang),
   }));
   return {
     id: 'complete-day',
