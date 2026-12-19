@@ -160,7 +160,7 @@ describe('the shapes the stylesheet lays out are the ones the screens render', (
     const homeList = launchList(render(home.Home));
     expect(homeList.children.filter((c) => is(c, 'choice-card'))).toHaveLength(4);
     expect(is(homeList.parent!.parent, 'home-screen')).toBe(true);
-    expect(launchList(render(basics.BasicWords)).children.filter((c) => is(c, 'choice-card'))).toHaveLength(4);
+    expect(launchList(render(basics.BasicWords)).children.filter((c) => is(c, 'choice-card'))).toHaveLength(5); // 🎬 Beginner videos + the four fundamentals
     const modes = launchList(render(listen.Listen));
     expect(is(modes, 'listen-modes')).toBe(true);
     expect(modes.children.filter((c) => is(c, 'choice-card'))).toHaveLength(4);

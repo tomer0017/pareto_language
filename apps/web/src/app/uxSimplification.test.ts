@@ -233,12 +233,14 @@ describe('Situations — "learned X of 30", one buddy line, then Situation 1', (
 /* ── 3. Basic words ────────────────────────────────────────────────────────────────────────── */
 
 describe('Basic words — the fundamentals, moved out of the way of the situations', () => {
-  it('four existing ways in: the building blocks, the sentence library (by topic), the words, start from zero', () => {
+  it('Beginner videos first, then the four existing ways in: the building blocks, the sentence library (by topic), the words, start from zero', () => {
     const page = render(basics.BasicWords);
     const words = text(page);
     expect(words.indexOf('מילים בסיסיות')).toBeGreaterThan(-1);
     expect(words).toContain('המילים והביטויים שחייבים לדעת');
-    expect(choicesOf(page)).toEqual(['foundations', 'phrases', 'words', 'zerostart']);
+    expect(choicesOf(page)).toEqual(['beginner', 'foundations', 'phrases', 'words', 'zerostart']);
+    expect(words).toContain('סרטוני מתחילים');
+    expect(words).toContain('חדש בשפה? צפו בסרטונים קצרים וויזואליים שיעזרו לכם להכיר את המילים הבסיסיות.');
     expect(words).toContain('יסודות בשפה');
     expect(words).toContain('אני, אתה, שאלות, צבעים, מספרים, זמן ועוד');
     expect(words).toContain('להציג את עצמי, כסף ומספרים, בית קפה ועוד'); // the topics, read from the plan
@@ -257,6 +259,8 @@ describe('Basic words — the fundamentals, moved out of the way of the situatio
     expect(app.useAppStore.getState()).toMatchObject({ view: 'core', coreCategory: 'words', coreIntent: { returnTo: 'basics' } });
     tap('zerostart');
     expect(app.useAppStore.getState().view).toBe('zerostart');
+    tap('beginner');
+    expect(app.useAppStore.getState().view).toBe('beginnerVideos');
     back();
     expect(app.useAppStore.getState().view).toBe('home');
     // The receiving screens send Back here (the library on its own menu when no tool was asked for).

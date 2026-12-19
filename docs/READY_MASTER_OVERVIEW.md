@@ -160,6 +160,12 @@ top, the words below — from tablets up).
   🛟 Language foundations (the Foundation sheet) · 💬 the sentence library (by topic: "Introduce myself, Numbers &
   money, Coffee shop and more") · 📝 the words library · 🌱 Start from zero. The same surfaces that used to sit
   above / below the situations, moved — no new content, no second progress store; each one's Back returns here.
+  Its FIRST card is **🎬 Beginner videos (סרטוני מתחילים)** (`features/beginnerVideos`, the `beginnerVideos` view):
+  six playlists (animals, colors, pronouns, positions, fruit & vegetables, home & kitchen), one video each per
+  learning language from `public/videos/beginner/{en,es,fr}/{slug}.mp4`, found by the build-time scan. A missing
+  file is "בקרוב" and never a player; "Play all" plays the existing ones in order. Watched ("n / 6 נצפו",
+  `ready.beginnerVideos.v1`) is EXPOSURE ONLY — never learned, prior, review, coverage or Core30. See
+  [BEGINNER_VIDEOS.md](./BEGINNER_VIDEOS.md).
 - **Listen (האזנה)** — the listening hub, three levels and never more than one at a time: **choose a mode** —
   📖 stories · 💬 situations (their dialogues) · 🔊 sentences · 🎬 situation videos in a row — then **choose
   what to hear** (the stories; the situations, numbered like the journey; the sentence groups, conversation

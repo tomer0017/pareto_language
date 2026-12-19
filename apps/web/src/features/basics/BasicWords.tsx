@@ -10,6 +10,7 @@ import { ZERO_LANGS } from '../zerostart/types.js';
  * Basic words — the fundamentals, one tap from Home. It owns NO content and NO progress: every row
  * opens a surface that already exists, exactly as it was reached before from the Situations screen:
  *
+ *   🎬 Beginner videos       short visual videos of the first words (features/beginnerVideos) — exposure only
  *   🛟 Language foundations  the building blocks (I, you, questions, colours, numbers, time…) — the Foundation sheet
  *   💬 Sentence library      every sentence the situations teach, by topic (Introduce myself, Numbers & money…)
  *   📝 Words                 the core travel vocabulary — browse, hear, cards
@@ -44,6 +45,7 @@ export function BasicWords() {
       <PageHeader title={t('basicsTitle')} sub={t('basicsSub')} onBack={() => navigate('home')} />
       <div className="screen-scroll">
         <div className="choice-list">
+          <ChoiceCard id="beginner" icon="🎬" tone="accent" title={t('beginnerVideosTitle')} sub={t('beginnerVideosEntrySub')} onSelect={() => navigate('beginnerVideos')} />
           <ChoiceCard id="foundations" icon="🛟" title={t('foundationEntryTitle')} sub={t('foundationEntryBody')} onSelect={() => openFoundation()} />
           <ChoiceCard id="phrases" icon="💬" tone="accent" title={t('phraseLibrary')} sub={t('basicsPhrasesSub', { topics: firstTopics() })} onSelect={() => library('phrases')} />
           <ChoiceCard id="words" icon="📝" tone="warn" title={t('homeLearnWords')} sub={t('homeLearnWordsSub')} onSelect={() => library('words')} />

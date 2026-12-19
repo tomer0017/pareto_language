@@ -205,6 +205,13 @@ stable across re-renders. **Narrative dialogue order is never shuffled** — onl
   `features/videos/videoConvention.ts` is the pure convention; `features/videos/missionVideo.ts` is
   the single resolver every video entry point asks. Mission content names no video. A mission with
   no file has no video UI (its video steps are skipped). MP4s are never precached.
+- **Beginner videos** — the same scan also reads `public/videos/beginner/{en,es,fr}/{slug}.mp4`
+  (`scanBeginnerVideos`, served as `virtual:ready-beginner-videos`; the mission scan skips the
+  `beginner/` folder). The slugs come from ONE list, `features/beginnerVideos/beginnerPlaylists.ts`;
+  an unknown file name fails the build. The screen (`BeginnerVideos.tsx`) reuses the shared
+  `VideoPlayer` (two optional props were added for an external play/pause button). Watched progress
+  is a separate localStorage record (`watchedStore.ts`) that no learning code reads.
+  User guide: `docs/BEGINNER_VIDEOS.md`.
 - **Recovery phrases** — there is no recovery mission. `recovery.ts` / `fr/recovery.ts` /
   `es/recovery.ts` hold the shared 8 tools (six help tools + two courtesies) that other missions bundle into their item lists and
   dialogue choices. The dialogue player's opt-in `coaching` mode is dormant (no mission sets it).

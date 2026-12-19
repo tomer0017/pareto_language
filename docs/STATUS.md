@@ -1,5 +1,15 @@
 # STATUS — READY build report
 
+## 🎬 Beginner Videos — infrastructure (2026-12-19)
+
+Basic words now opens with **🎬 סרטוני מתחילים**: six playlists, and Play all.
+There are no video files yet. Every playlist shows "בקרוב" until its MP4 is dropped into
+`apps/web/public/videos/beginner/{en,es,fr}/` and the app is rebuilt.
+
+- The build-time scan finds the files. Any unknown name fails the build.
+- Watched progress is exposure only.
+- See [BEGINNER_VIDEOS.md](./BEGINNER_VIDEOS.md).
+
 ## Mission 11 final artwork (2026-11-03)
 
 The 11 shared semantic slots and 2 result props now use individual final JPEGs.

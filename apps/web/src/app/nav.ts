@@ -16,6 +16,7 @@ export const PRIMARY_TABS: View[] = ['home', 'bootcamp', 'listen', 'profile'];
 const PARENT_TAB: Partial<Record<View, View>> = {
   readiness: 'home',
   basics: 'home',
+  beginnerVideos: 'home', // opened from Basic words; a focused screen (its player has its own fixed bar)
   free: 'home',
   review: 'home',
   // The fundamentals (the words / sentence library and the zero-beginner path) open from Basic words

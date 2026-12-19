@@ -1244,17 +1244,23 @@ function DialogueReader({ dialogue, onClose, onFinish }: { dialogue: BootcampDia
  *  clip after another: `autoPlay` starts each one as it arrives (the SAME video element, so a browser
  *  that wanted a tap for the first clip allows the next ones; where it still refuses, the ▶︎ shows),
  *  and `onFailed` lets the caller skip a clip that cannot be played. Missions use neither. */
-export function VideoPlayer({ video, icon, onEnded, autoPlay = false, onFailed }: {
+export function VideoPlayer({ video, icon, onEnded, autoPlay = false, onFailed, videoRef, onPlayingChange }: {
   video: BootcampVideo;
   /** shown on the poster until the first frame is ready */ icon?: string;
   onEnded?: () => void;
   autoPlay?: boolean;
   onFailed?: () => void;
+  /** Optional: a screen with its own play/pause button reaches the same <video> element. */
+  videoRef?: React.MutableRefObject<HTMLVideoElement | null>;
+  /** Optional: told whenever the clip starts or stops playing (for an external play/pause button). */
+  onPlayingChange?: (playing: boolean) => void;
 }) {
   const [failed, setFailed] = useState(false);
-  const [playing, setPlaying] = useState(false);
+  const [playing, setPlayingState] = useState(false);
   const [ready, setReady] = useState(false);
-  const ref = useRef<HTMLVideoElement>(null);
+  const ownRef = useRef<HTMLVideoElement>(null);
+  const ref = videoRef ?? ownRef;
+  const setPlaying = (on: boolean): void => { setPlayingState(on); onPlayingChange?.(on); };
   // A new clip in the same player starts fresh — its own poster — and plays at once when asked.
   useEffect(() => {
     setFailed(false);

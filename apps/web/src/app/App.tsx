@@ -20,6 +20,7 @@ import { LanguageSelect } from '../features/languages/LanguageSelect.js';
 import { Bootcamp } from '../features/bootcamp/Bootcamp.js';
 import { Home } from '../features/home/Home.js';
 import { BasicWords } from '../features/basics/BasicWords.js';
+import { BeginnerVideos } from '../features/beginnerVideos/BeginnerVideos.js';
 import { FreeLearning } from '../features/free/FreeLearning.js';
 import { Core } from '../features/core/Core.js';
 import { Profile } from '../features/profile/Profile.js';
@@ -68,6 +69,7 @@ const SCREENS: Partial<Record<View, { feature: string; el: () => JSX.Element | n
   onboarding: { feature: 'Onboarding', el: Onboarding },
   home: { feature: 'Home', el: Home },
   basics: { feature: 'BasicWords', el: BasicWords },
+  beginnerVideos: { feature: 'BeginnerVideos', el: BeginnerVideos },
   free: { feature: 'FreeLearning', el: FreeLearning },
   listen: { feature: 'Listen', el: Listen },
   readiness: { feature: 'Readiness', el: Readiness },

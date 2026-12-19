@@ -253,6 +253,9 @@ but no current mission enables it — it belonged to the retired Recovery Toolki
 - **Videos** — `apps/web/public/videos/{language}/{language}_{displayedMissionNumber}.mp4`, discovered at build
   time (`apps/web/videoManifest.ts`) and resolved by `features/videos/missionVideo.ts`. Adding a video
   is dropping a correctly named file into the folder; no code or mission file changes.
+- **Beginner videos** — `apps/web/public/videos/beginner/{en|es|fr}/{animals|colors|pronouns|positions|fruit-vegetables|home-kitchen}.mp4`,
+  found by the same build-time scan; a playlist without its file is "coming soon". Watching is exposure
+  only (never learned / prior / review). See `docs/BEGINNER_VIDEOS.md`.
 
 ## 8. Important constraints (rules for every future change)
 

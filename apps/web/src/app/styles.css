@@ -1873,6 +1873,30 @@ div.jstep { box-shadow: none; border-color: var(--line); }
 .videos-controls .parrot-step:disabled { opacity: 0.35; }
 .videos-controls .icon-prev { transform: scaleX(-1); }
 .videos-pos { min-width: 72px; text-align: center; color: var(--ink-dim); font-weight: 700; font-size: 0.9rem; }
+
+/* ── Beginner Videos (features/beginnerVideos) ─────────────────────────
+   The playlist list reuses the choice cards; a playlist without its file
+   yet is a calm, flat "coming soon" card — not a button, never a broken
+   player. Play all sits on top with the "n / 6 watched" line. */
+.bv-top { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+.bv-play-all { gap: 8px; }
+.bv-progress { margin: 0; text-align: center; font-weight: 700; font-size: 0.9rem; color: var(--ink-dim); }
+.bv-hint { margin: 0; text-align: center; font-size: 0.85rem; color: var(--ink-faint); }
+.bv-card > .icon { color: var(--brand); flex-shrink: 0; }
+.bv-card.is-soon { box-shadow: none; background: var(--card-sunken); cursor: default; }
+.bv-card.is-soon .choice-icon { opacity: 0.6; }
+.bv-card.is-soon .choice-title { color: var(--ink-dim); }
+.bv-soon {
+  flex-shrink: 0; border-radius: 999px; padding: 4px 11px; font-size: 0.76rem; font-weight: 700;
+  background: var(--card); color: var(--ink-faint); border: 1px solid var(--line);
+}
+.bv-watched { color: var(--good); font-weight: 700; }
+.bv-mode-all { background: var(--brand-soft); color: var(--brand-ink); }
+.bv-ended { margin: 0; text-align: center; font-weight: 800; color: var(--good); }
+.videos-controls .bv-toggle { width: 60px; height: 60px; }
+@media (min-width: 768px) {
+  .choice-card > .bv-soon { grid-row: 1; grid-column: 2; align-self: center; }
+}
 /* ── end of the UX simplification pass ── */
 
 /* Primary card artwork only: preserve the approved containers and grid dimensions. */

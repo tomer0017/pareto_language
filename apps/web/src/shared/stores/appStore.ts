@@ -25,6 +25,7 @@ export type View =
   | 'listen'
   | 'profile'
   // Secondary screens
+  | 'beginnerVideos' // 🎬 Beginner videos — opened from Basic words (features/beginnerVideos)
   | 'basics'      // Basic words — the fundamentals (building blocks, words, phrases, start from zero), from Home
   | 'free'        // Games & stories (Free learning) — every self-directed tool, one tap from Home (features/free)
   | 'core'

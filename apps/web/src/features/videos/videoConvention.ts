@@ -73,3 +73,30 @@ export function resolveMissionVideoUrl(manifest: VideoManifest, base: string | u
   if (!lang || !isMissionNumber(missionNumber) || !manifest[lang]?.includes(missionNumber)) return null;
   return withBase(base, videoPublicPath(lang, missionNumber));
 }
+
+/* ── Beginner videos ─────────────────────────────────────────────────────────────────────────────
+ *
+ *   apps/web/public/videos/beginner/{language}/{playlist slug}.mp4
+ *
+ *   Spanish Animals  →  videos/beginner/es/animals.mp4
+ *
+ * One fixed file name per playlist (the slugs live in features/beginnerVideos/beginnerPlaylists.ts),
+ * one folder per LEARNING language. The same build-time scan finds them; nothing is listed by hand. */
+export const BEGINNER_VIDEO_FOLDER = 'beginner';
+
+/** For each learning language, the playlist slugs that have a file (in playlist order). */
+export type BeginnerVideoManifest = Record<VideoLang, string[]>;
+export const EMPTY_BEGINNER_VIDEO_MANIFEST: BeginnerVideoManifest = { en: [], es: [], fr: [] };
+
+/** `animals.mp4` */
+export const beginnerVideoFileName = (slug: string): string => `${slug}.mp4`;
+
+/** `videos/beginner/es/animals.mp4` — relative to the public folder / the site base. */
+export const beginnerVideoPublicPath = (lang: VideoLang, slug: string): string => `videos/${BEGINNER_VIDEO_FOLDER}/${lang}/${beginnerVideoFileName(slug)}`;
+
+/** The URL of a beginner video for this learning language, or null when its file does not exist. */
+export function resolveBeginnerVideoUrl(manifest: BeginnerVideoManifest, base: string | undefined, learningLanguage: string | null | undefined, slug: string): string | null {
+  const lang = normalizeVideoLang(learningLanguage);
+  if (!lang || !manifest[lang]?.includes(slug)) return null;
+  return withBase(base, beginnerVideoPublicPath(lang, slug));
+}
