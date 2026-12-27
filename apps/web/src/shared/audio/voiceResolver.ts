@@ -48,6 +48,8 @@ export interface VoiceLike {
   lang: string;
   localService?: boolean;
   default?: boolean;
+  /** Stable id in Safari (e.g. com.apple.voice.compact.en-US.Samantha); elsewhere just the name. */
+  voiceURI?: string;
 }
 
 export interface ScoredVoice {
@@ -67,7 +69,26 @@ const SCORE = {
   PREFERRED_NAME: 100,
   LOCAL_SERVICE: 40,
   IS_DEFAULT: 10,
+  SUPER_COMPACT: -20, // Apple's smallest build of a voice: only when the normal one is missing
+  ROBOTIC: -900, // below any natural voice of the same language, still better than silence
 } as const;
+
+/**
+ * Apple ships two families that sound mechanical by design, tagged with ordinary locales: Eloquence
+ * (Eddy, Flo, Grandma…) and the 1980s novelty voices (Albert, Zarvox…). Names cannot be relied on
+ * alone: macOS and iOS translate voice names into the system language ("Samantha" is "סמנתה" on a Hebrew
+ * phone), so the preferred-name bonus never applied there and a robot could win the tie. Safari gives a
+ * stable id; Chrome gives only the name, but Eloquence names stay in Latin letters.
+ */
+const ELOQUENCE_NAME = /^(eddy|flo|grandma|grandpa|jacques|reed|rocko|sandy|shelley)\b/i;
+const NOVELTY = 'albert|bad ?news|bahh|bells|boing|bubbles|cellos|deranged|fred|good ?news|hysterical|jester|junior|kathy|organ|princess|ralph|superstar|trinoids|whisper|wobble|zarvox';
+const NOVELTY_NAME = new RegExp(`^(${NOVELTY})$`, 'i');
+const NOVELTY_URI = new RegExp(`^com\\.apple\\.speech\\.synthesis\\.voice\\.(${NOVELTY})$`, 'i');
+
+export function isRoboticVoice(voice: VoiceLike): boolean {
+  const uri = voice.voiceURI ?? '';
+  return uri.startsWith('com.apple.eloquence.') || NOVELTY_URI.test(uri) || ELOQUENCE_NAME.test(voice.name) || NOVELTY_NAME.test(voice.name);
+}
 
 /** Normalize a language tag: `en_US` / `EN-us` → `en-us`. */
 export function normalizeTag(lang: string): string {
@@ -125,6 +146,13 @@ export function scoreVoice(voice: VoiceLike, profile: SpeechLanguageProfile): { 
   if (voice.default) {
     score += SCORE.IS_DEFAULT;
     reasons.push('engine-default');
+  }
+  if (isRoboticVoice(voice)) {
+    score += SCORE.ROBOTIC;
+    reasons.push('robotic');
+  } else if (voice.voiceURI?.includes('.super-compact.')) {
+    score += SCORE.SUPER_COMPACT;
+    reasons.push('super-compact');
   }
   return { score, quality, reasons };
 }

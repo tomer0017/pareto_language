@@ -1,5 +1,15 @@
 # STATUS — READY build report
 
+## 🔊 Speech: silent narration fixed (2026-12-27)
+
+**Live, not yet confirmed on a real iPhone.** Since iOS 27, Silent Mode mutes the browser's speech engine while
+videos still play. Narration now declares itself media playback (`shared/audio/audioSession.ts`), so it is heard
+in Silent Mode as videos are, and can pause another app's music. iPhone and iPad only.
+
+Six smaller defects found by the same audit are fixed too: a touch wrongly counted as the unlock, a Safari race
+when one word interrupts another, robot voices winning, Zero Start losing its voice settings, a wrong Hebrew
+locale (`he-HE`), and lines that never started being reported as finished.
+
 ## 🎬 Beginner Videos — infrastructure (2026-12-19)
 
 Basic words now opens with **🎬 סרטוני מתחילים**: six playlists, and Play all.

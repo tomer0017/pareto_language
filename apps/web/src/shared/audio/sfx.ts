@@ -6,6 +6,8 @@
  * silently no-ops where WebAudio is unavailable or blocked. These are deliberately subtle and
  * pleasant (never cartoonish) per the brief.
  */
+import { isAppleTouchDevice, releaseAmbientSession, setAudioSession } from './audioSession.js';
+
 type AC = typeof AudioContext;
 let ctx: AudioContext | null = null;
 
@@ -17,11 +19,30 @@ function audio(): AudioContext | null {
       if (!Ctor) return null;
       ctx = new Ctor();
     }
-    if (ctx.state === 'suspended') void ctx.resume();
+    setAudioSession('ambient'); // iPhone/iPad: chimes respect Silent Mode and never interrupt a spoken word
+    if (ctx.state !== 'running') void ctx.resume().catch(() => undefined);
     return ctx;
   } catch {
     return null;
   }
+}
+
+/* iPhone / iPad only. The chimes and the speech engine share the phone's audio session, so a line that
+   follows a chime waits for it to finish, and the chimes' context sleeps while the line is spoken. */
+let live: OscillatorNode[] = [];
+let quietAt = 0;
+
+/** How long the chime now sounding still needs, in ms. Always 0 off iPhone/iPad, where nothing waits. */
+export function sfxRemainingMs(): number {
+  return live.length === 0 ? 0 : Math.max(0, quietAt - performance.now());
+}
+
+/** Put the chimes' audio context to sleep so it does not hold the session. The next chime wakes it. */
+export function restSfx(): void {
+  if (!isAppleTouchDevice() || !ctx || ctx.state === 'closed') return; // one still waking up must sleep too
+  for (const osc of live) { osc.onended = null; try { osc.stop(); } catch { /* already finished */ } }
+  live = [];
+  void ctx.suspend().catch(() => undefined);
 }
 
 /* Interface sounds can be switched off (Profile → Sounds). Speech is a separate system and is not
@@ -45,6 +66,7 @@ function tones(freqs: number[], opts: { type?: OscillatorType; gain?: number; du
   const ac = audio();
   if (!ac) return;
   const { type = 'sine', gain = 0.09, dur = 0.15, gap = 0.1 } = opts;
+  const appleTouch = isAppleTouchDevice();
   for (let i = 0; i < freqs.length; i++) {
     const t0 = ac.currentTime + i * gap;
     const osc = ac.createOscillator();
@@ -57,7 +79,12 @@ function tones(freqs: number[], opts: { type?: OscillatorType; gain?: number; du
     osc.connect(g).connect(ac.destination);
     osc.start(t0);
     osc.stop(t0 + dur + 0.02);
+    if (appleTouch) {
+      live.push(osc);
+      osc.onended = () => { live = live.filter((o) => o !== osc); if (live.length === 0) releaseAmbientSession(); };
+    }
   }
+  if (appleTouch) quietAt = Math.max(quietAt, performance.now() + ((freqs.length - 1) * gap + dur + 0.02) * 1000);
 }
 
 /** Bright, rising two-note success chime (D5 → A5). */

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { resolveVoice, scoreVoice, prepareTextForSpeech, type VoiceLike, type SpeechLanguageProfile } from './voiceResolver.js';
+import { isRoboticVoice, resolveVoice, scoreVoice, prepareTextForSpeech, type VoiceLike, type SpeechLanguageProfile } from './voiceResolver.js';
 import { speechProfile } from './voiceProfiles.js';
 
 const V = (name: string, lang: string, extra: Partial<VoiceLike> = {}): VoiceLike => ({ name, lang, ...extra });
@@ -138,5 +138,54 @@ describe('speechProfile — derived from the registry', () => {
     expect(speechProfile('it').locale).toBe('it-IT');
     expect(speechProfile('es').locale).toBe('es-ES');
     expect(speechProfile('fr').testPhrase).toContain('café');
+  });
+});
+
+/**
+ * Voice lists captured from real browsers on a HEBREW macOS 27 (Dec 2026). Apple translates voice names
+ * into the system language, so no preferred name matches and every voice ties; the robots used to win.
+ */
+describe('VoiceResolver — a Hebrew device, where voice names are translated', () => {
+  const eloquence = (lang: string): VoiceLike[] => ['Eddy', 'Flo', 'Grandma', 'Grandpa', 'Reed', 'Rocko', 'Sandy', 'Shelley'].map((n) => V(`${n} (שפה (אזור))`, lang, { localService: true, voiceURI: `${n} (שפה (אזור))` }));
+  const chrome: VoiceLike[] = [
+    ...eloquence('en-US'), V('אלברט', 'en-US', { localService: true, voiceURI: 'אלברט' }), V('סמנתה', 'en-US', { localService: true, voiceURI: 'סמנתה' }), V('Google US English', 'en-US', { localService: false }),
+    ...eloquence('es-ES'), V('מוניקה', 'es-ES', { localService: true, voiceURI: 'מוניקה' }), V('Google español', 'es-ES', { localService: false }),
+    ...eloquence('fr-FR'), V('Jacques', 'fr-FR', { localService: true }), V('תומאס', 'fr-FR', { localService: true }), V('Google français', 'fr-FR', { localService: false }),
+    V('כרמית', 'he-IL', { localService: true, default: true }),
+  ];
+  const S = (name: string, lang: string, id: string): VoiceLike => V(name, lang, { localService: true, default: true, voiceURI: `com.apple.${id}` }); // Safari: every voice is local + default
+  const safari: VoiceLike[] = [
+    S('אלברט', 'en-US', 'speech.synthesis.voice.Albert'), S('Eddy', 'en-US', 'eloquence.en-US.Eddy'), S('סמנתה', 'en-US', 'voice.super-compact.en-US.Samantha'), S('סמנתה', 'en-US', 'voice.compact.en-US.Samantha'),
+    S('Flo', 'es-ES', 'eloquence.es-ES.Flo'), S('מוניקה', 'es-ES', 'voice.compact.es-ES.Monica'), S('פאולינה', 'es-MX', 'voice.super-compact.es-MX.Paulina'),
+    S('אמלי', 'fr-CA', 'voice.super-compact.fr-CA.Amelie'), S('ז׳אק', 'fr-FR', 'eloquence.fr-FR.Jacques'), S('תומאס', 'fr-FR', 'voice.compact.fr-FR.Thomas'),
+    S('כרמית', 'he-IL', 'voice.compact.he-IL.Carmit'),
+  ];
+
+  it.each([['en', 'Google US English'], ['es', 'מוניקה'], ['fr', 'Google français'], ['he', 'כרמית']])('Chrome, %s → %s', (lang, name) => {
+    expect(resolveVoice(chrome, speechProfile(lang))?.voice.name).toBe(name);
+  });
+  it.each([['en', 'compact.en-US.Samantha'], ['es', 'compact.es-ES.Monica'], ['fr', 'compact.fr-FR.Thomas'], ['he', 'compact.he-IL.Carmit']])('Safari, %s → %s', (lang, id) => {
+    expect(resolveVoice(safari, speechProfile(lang))?.voice.voiceURI).toBe(`com.apple.voice.${id}`);
+  });
+  it('a full tag picks the same voice as the code (Zero Start used to get Albert, Eddy and a Canadian)', () => {
+    for (const [code, tag] of [['en', 'en-US'], ['es', 'es-ES'], ['fr', 'fr-FR']] as const) {
+      expect(speechProfile(tag)).toEqual(speechProfile(code));
+      expect(resolveVoice(safari, speechProfile(tag))).toEqual(resolveVoice(safari, speechProfile(code)));
+    }
+  });
+  it('a robot is a last resort: any natural voice of the language wins, and it still beats silence', () => {
+    expect(resolveVoice([V('Eddy', 'fr-FR'), V('Amélie', 'fr-CA')], FR)?.voice.name).toBe('Amélie');
+    expect(resolveVoice([V('Eddy', 'fr-FR')], FR)?.voice.name).toBe('Eddy');
+  });
+  it('does not mistake natural voices for robots, including the ids of older macOS', () => {
+    for (const v of [V('Samantha', 'en-US', { voiceURI: 'com.apple.speech.synthesis.voice.samantha' }), V('Google US English', 'en-US'), V('Microsoft Aria Online (Natural)', 'en-US'), V('Sandra', 'es-ES'), V('Florence', 'fr-FR')]) {
+      expect(isRoboticVoice(v), v.name).toBe(false);
+    }
+  });
+});
+
+describe('speechProfile — languages that only read translations aloud', () => {
+  it('Hebrew uses its real locale (it was he-HE, which does not exist)', () => {
+    expect(speechProfile('he').locale).toBe('he-IL');
   });
 });

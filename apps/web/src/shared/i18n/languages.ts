@@ -87,8 +87,8 @@ export function applyLanguageTheme(code: string): void {
 
 /** UI languages (interface chrome). RTL is a first-class citizen. */
 export const UI_LANGUAGES = [
-  { code: 'en', nativeName: 'English', dir: 'ltr' as const },
-  { code: 'he', nativeName: 'עברית', dir: 'rtl' as const },
+  { code: 'en', nativeName: 'English', dir: 'ltr' as const, ttsTag: 'en-US' },
+  { code: 'he', nativeName: 'עברית', dir: 'rtl' as const, ttsTag: 'he-IL' },
 ];
 
 export function applyUiDirection(uiLang: string): void {
@@ -109,10 +109,13 @@ export function languageDirection(code: string): 'ltr' | 'rtl' {
   );
 }
 
-/** TTS locale for a learning language (the audio locale for its realizations). Falls back to a
- *  generated BCP-47-ish tag so a newly-declared language still speaks with a plausible locale. */
+/** TTS locale for a language: a learning language (its realizations) or an app language (translations
+ *  read aloud). A full tag is returned as it is; an unknown code gets a generated BCP-47-ish tag so a
+ *  newly-declared language still speaks with a plausible locale. */
 export function languageTtsTag(code: string): string {
-  return LEARNING_LANGUAGES.find((l) => l.code === code)?.ttsTag ?? `${code}-${code.toUpperCase()}`;
+  const known = LEARNING_LANGUAGES.find((l) => l.code === code) ?? UI_LANGUAGES.find((l) => l.code === code);
+  if (known) return known.ttsTag;
+  return code.includes('-') ? code : `${code}-${code.toUpperCase()}`;
 }
 
 export interface LanguageCapabilities {

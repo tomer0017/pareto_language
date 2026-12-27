@@ -1,5 +1,5 @@
 import { languageTtsTag } from '../i18n/languages.js';
-import type { SpeechLanguageProfile } from './voiceResolver.js';
+import { baseLang, type SpeechLanguageProfile } from './voiceResolver.js';
 
 /**
  * Speech profiles are DERIVED from the language registry — the locale always comes from
@@ -56,11 +56,18 @@ const EXTRAS: Record<string, ProfileExtras> = {
     preferredVoiceNames: ['Maged', 'Google العربية', 'Microsoft Hamed', 'Microsoft Salma'],
     testPhrase: 'مرحبا! أريد قهوة من فضلك.',
   },
+  he: {
+    // Not a learning language: it reads translations aloud (Listen, stories). Apple's only voice is Carmit.
+    fallbackLocales: ['he'],
+    preferredVoiceNames: ['Carmit', 'כרמית', 'Microsoft Hila', 'Microsoft Avri'],
+    testPhrase: 'שלום! אני רוצה קפה, בבקשה.',
+  },
 };
 
-/** The speech profile for a learning language — locale from the registry + tuning from EXTRAS. */
+/** The speech profile for a language — locale from the registry + tuning from EXTRAS. Takes a code
+ *  ('en') or a full tag ('en-US'): a tag must never lose the tuning and fall to an arbitrary voice. */
 export function speechProfile(lang: string): SpeechLanguageProfile {
-  const x = EXTRAS[lang];
+  const x = EXTRAS[lang] ?? EXTRAS[baseLang(lang)];
   return {
     locale: languageTtsTag(lang), // registry is the single source of truth for the locale
     fallbackLocales: x?.fallbackLocales ?? [],

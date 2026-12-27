@@ -238,7 +238,7 @@ function Lesson(props: {
   const [nameAsked, setNameAsked] = useState(false);
   const askName = needsName && !hasName && !nameAsked;
 
-  const speakTarget = (text: string, slow = false): void => { cancelSpeech(); void speak(text, ttsTag, slow ? 0.6 : 1); };
+  const speakTarget = (text: string, slow = false): void => { cancelSpeech(); void speak(text, lang, slow ? 0.6 : 1); };
 
   if (askName) {
     return <NamePrompt onSave={(v) => { onSetName(v); setNameAsked(true); }} onSkip={() => { setNameAsked(true); }} />;

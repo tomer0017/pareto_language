@@ -1,31 +1,24 @@
 import type { ContentItem } from '@ready/content-schema';
 import { resolveVoice, prepareTextForSpeech, isNativeAccent, type VoiceLike, type VoiceMatchQuality } from './voiceResolver.js';
 import { speechProfile } from './voiceProfiles.js';
+import { isAppleTouchDevice, mediaIsPlaying, routeSpeechAsPlayback } from './audioSession.js';
+import { restSfx, sfxRemainingMs } from './sfx.js';
 
 /**
- * Audio playback (asset-first, Web Speech fallback).
+ * Speech — the ONE place READY talks to the browser's speech engine (docs/TTS_RESEARCH.md).
  *
- * CHROME ROOT CAUSE #1 (Sprint 8): Chrome's autoplay policy blocks speechSynthesis.speak()
- * unless the engine has been "unlocked" by a speak() call that originated INSIDE a real user
- * gesture. Our drill/dialogue audio fires from React effects and promise chains — never a
- * gesture — so Chrome silently refused every utterance. Safari has no such policy, so it
- * always worked. (My earlier setTimeout-defer made it strictly worse by moving the first
- * speak out of any gesture.) Fix: prime the engine on the first pointer/key gesture; once
- * unlocked, programmatic speak() works for the session. This is the intended way to satisfy
- * the policy, not a workaround.
+ * The engine fails silently in four different ways; each has one fix, and each fix lives here:
  *
- * CHROME ROOT CAUSE #2 ("works then stops later", Sprint 9): Chrome's speech engine does not
- * stay running on its own. Two documented failure modes make audio die mid-session with NO
- * error — exactly the "worked at launch, dead later" symptom:
- *   (a) An internal ~15s watchdog pauses/kills any utterance that runs too long.
- *   (b) Chrome pauses speechSynthesis whenever the tab is backgrounded (visibilitychange /
- *       tab switch) and frequently leaves it stuck `paused` after the tab returns — so every
- *       later speak() enqueues behind a paused engine and never plays.
- * The engine exposes exactly one lever for both: speechSynthesis.resume(). The real fix is to
- * (1) run a resume() keep-alive while an utterance is live, defeating the watchdog and any
- * spontaneous pause, and (2) resume() the moment the tab becomes visible again. This is the
- * canonical, engine-level fix — not a per-call retry hack. Safari/Firefox ignore resume() on a
- * running engine, so the keep-alive is a harmless no-op there.
+ * 1. NEVER UNLOCKED. Browsers ignore speak() until the learner has really tapped. iOS drops the call
+ *    with no error, and does not count `pointerdown`/`touchstart` as a tap. So a silent primer is
+ *    spoken on the first `click`/key press, and speech counts as unlocked only once the engine took it.
+ * 2. CHROME STOPS LATER. Its ~15 s watchdog, or a backgrounded tab, leaves the engine paused. Fix:
+ *    resume() while a line is live, and when the tab returns.
+ * 3. SILENT MODE ON iPHONE / iPAD (iOS 27). See audioSession.ts.
+ * 4. A WORD TAPPED WHILE ANOTHER IS SPEAKING. In Safari, cancel() and speak() in the same moment can
+ *    hand the old line's "finished" to the new one, whose own events are then lost (WebKit bug 238189).
+ *    Fix, for WebKit only: a short gap after a cancel that really interrupted something. An idle engine
+ *    never waits, so the first line of a session is still spoken inside the tap, as rule 1 needs.
  */
 
 /**
@@ -134,9 +127,18 @@ export function setSpeechRate(rate: number): void {
 /* ── Voices ─────────────────────────────────────────────────────────────── */
 
 let cachedVoices: SpeechSynthesisVoice[] = [];
-let activeUtterance: SpeechSynthesisUtterance | null = null; // GC guard (Chrome drops collected utterances)
 
-/* ── Keep-alive: defeat Chrome's watchdog + auto-pause (ROOT CAUSE #2) ────── */
+/** The one line being spoken, or waiting its turn. Holding it also keeps the engine's utterance from
+ *  being garbage-collected mid-word, which loses its events (Chrome and Safari). */
+interface Line {
+  utterance: SpeechSynthesisUtterance;
+  timer: ReturnType<typeof setTimeout> | null;
+  settle: (result: SpeakResult, error?: string) => void;
+}
+let line: Line | null = null;
+let primer: SpeechSynthesisUtterance | null = null;
+
+/* ── Keep-alive: defeat Chrome's watchdog + auto-pause (root cause 2) ─────── */
 let keepAlive: ReturnType<typeof setInterval> | null = null;
 
 function startKeepAlive(): void {
@@ -238,18 +240,30 @@ export async function resolveVoiceInfo(lang: string): Promise<VoiceInfo> {
 
 /* ── Gesture unlock ─────────────────────────────────────────────────────── */
 
+function markUnlocked(): void {
+  if (diag.unlocked) return;
+  diag.unlocked = true;
+  diag.lastError = null;
+  emit();
+}
+
 /** Prime the engine inside a user gesture. Idempotent; safe to call on every click. */
 export function unlockAudio(): void {
   if (diag.unlocked || !ttsAvailable()) return;
   try {
-    speechSynthesis.resume(); // Chrome can get stuck paused
+    const synth = speechSynthesis;
     refreshVoices(); // the gesture is also a good moment to (re)load the voice list
-    const primer = new SpeechSynthesisUtterance(' ');
-    primer.volume = 0; // silent — this call's only job is to satisfy the gesture policy
-    speechSynthesis.speak(primer);
-    diag.unlocked = true;
-    diag.lastError = null;
-    emit();
+    // On iOS 27 any speech pauses a playing video, so a tap that starts one is left to the video.
+    const videoFirst = isAppleTouchDevice() && mediaIsPlaying();
+    if (line === null && !synth.speaking && !synth.pending && !videoFirst) {
+      routeSpeechAsPlayback();
+      synth.resume(); // Chrome can get stuck paused
+      primer = new SpeechSynthesisUtterance(' ');
+      primer.volume = 0; // silent — this call's only job is to satisfy the gesture policy
+      synth.speak(primer);
+    }
+    // iOS drops a speak() it does not accept without an error, so trust only what the engine took.
+    if (synth.speaking || synth.pending) markUnlocked();
   } catch (err) {
     diag.lastError = `unlock failed: ${String(err)}`;
     emit();
@@ -262,19 +276,15 @@ if (ttsAvailable()) {
   speechSynthesis.addEventListener?.('voiceschanged', refreshVoices);
 }
 
-// First gesture anywhere unlocks audio — belt-and-suspenders with explicit unlock on Start.
+// The first real tap or key press anywhere unlocks speech. These listeners run after the screen's own
+// handlers, so when that tap already speaks, the line itself is the unlock and no primer is needed.
 if (typeof window !== 'undefined' && ttsAvailable()) {
+  const gestures = ['click', 'keydown'] as const;
   const onGesture = (): void => {
     unlockAudio();
-    if (diag.unlocked) {
-      window.removeEventListener('pointerdown', onGesture);
-      window.removeEventListener('keydown', onGesture);
-      window.removeEventListener('touchstart', onGesture);
-    }
+    if (diag.unlocked) for (const g of gestures) window.removeEventListener(g, onGesture);
   };
-  window.addEventListener('pointerdown', onGesture);
-  window.addEventListener('keydown', onGesture);
-  window.addEventListener('touchstart', onGesture);
+  for (const g of gestures) window.addEventListener(g, onGesture);
 }
 
 // Tab switching / visibility change is the #1 cause of Chrome speech dying mid-session:
@@ -294,12 +304,35 @@ if (typeof document !== 'undefined' && ttsAvailable()) {
 
 /* ── Speak ──────────────────────────────────────────────────────────────── */
 
+/** WebKit's gap after an interrupting cancel (root cause 4). The race was seen at 0 ms and never from
+ *  5 ms up on a Mac; phones are slower, and 80 ms is still unnoticeable between two taps. */
+const CANCEL_GAP_MS = 80;
+/** Safari, and every browser on iPhone / iPad. All other engines replace a line at once. */
+const isWebKit = (): boolean => typeof navigator !== 'undefined' && /^Apple/.test(navigator.vendor ?? '');
+/** A chime longer than this is cut short rather than keeping the learner waiting for the word. */
+const CHIME_WAIT_MAX_MS = 700;
+let cancelledAt = -Infinity;
+
+/** End the current line, if any, and settle it now: a cancelled engine does not always report back. */
+function dropLine(): void {
+  const old = line;
+  line = null;
+  if (old?.timer) clearTimeout(old.timer);
+  stopKeepAlive();
+  old?.settle('interrupted');
+}
+
+/** Call before cancel(): remembers when it is about to cut something off. */
+function noteInterruption(): void {
+  if (speechSynthesis.speaking || speechSynthesis.pending) cancelledAt = performance.now();
+}
+
 /** Stop any in-flight speech immediately. Safe to call on unmount / route change. */
 export function cancelSpeech(): void {
   if (!ttsAvailable()) return;
+  dropLine();
   try {
-    activeUtterance = null;
-    stopKeepAlive();
+    noteInterruption();
     speechSynthesis.cancel();
   } catch {
     /* nothing to cancel */
@@ -329,12 +362,12 @@ export function speak(text: string, lang = 'en', rate = 1): Promise<SpeakResult>
     if (spoken === '') { resolve('ended'); return; } // nothing audible (e.g. an emoji-only line)
     const synth = speechSynthesis;
     try {
-      // A new utterance supersedes any in-flight one; its promise settles 'interrupted' below.
+      // A new line supersedes any in-flight one, whose promise settles 'interrupted'.
+      dropLine();
+      noteInterruption();
       if (synth.speaking || synth.pending) synth.cancel();
-      synth.resume(); // defensive: unstick a paused engine (Chrome)
 
       const u = new SpeechSynthesisUtterance(spoken);
-      activeUtterance = u;
       const base = profile.defaultRate ?? 1;
       u.rate = Math.min(1.5, Math.max(0.5, rate * base * userRate));
       u.lang = tag; // ALWAYS set — even without an explicit voice, this drives the language
@@ -356,27 +389,72 @@ export function speak(text: string, lang = 'en', rate = 1): Promise<SpeakResult>
       emit();
 
       let settled = false;
-      const done = (result: SpeakResult, error?: string): void => {
-        if (settled) return;
-        settled = true;
-        if (error) { diag.lastError = error; emit(); }
-        if (activeUtterance === u) {
-          activeUtterance = null;
-          stopKeepAlive(); // no live utterance of ours — let the engine idle
-        }
-        resolve(result);
+      const mine: Line = {
+        utterance: u,
+        timer: null,
+        settle: (result, error) => {
+          if (settled) return;
+          settled = true;
+          if (error) { diag.lastError = error; emit(); }
+          if (mine.timer) clearTimeout(mine.timer);
+          if (line === mine) {
+            line = null;
+            stopKeepAlive(); // no live utterance of ours — let the engine idle
+          }
+          resolve(result);
+        },
       };
-      u.onend = () => done('ended');
+      line = mine;
+
+      let started = false;
+      let askedAt = 0;
+      u.onstart = () => { started = true; };
+      u.onend = () => {
+        // An "end" this soon, with no start, belongs to the line we just cancelled (root cause 4).
+        if (!started && askedAt - cancelledAt < 1000 && performance.now() - askedAt < 50) return;
+        mine.settle('ended');
+      };
       u.onerror = (e) => {
         // 'interrupted'/'canceled' are our own cancel() — a supersede, not a failure.
         const err = e.error;
-        if (err === 'interrupted' || err === 'canceled') done('interrupted');
-        else done('error', `speak error: ${err}`);
+        if (err === 'interrupted' || err === 'canceled') mine.settle('interrupted');
+        else mine.settle('error', `speak error: ${err}`);
       };
-      synth.speak(u);
-      startKeepAlive(); // keep Chrome's engine alive for the whole utterance
-      // Safety net scaled to text length — some engines never fire onend.
-      setTimeout(() => done('ended'), Math.max(4000, spoken.length * 220));
+
+      const speakNow = (): void => {
+        try {
+          restSfx();
+          routeSpeechAsPlayback();
+          synth.resume(); // defensive: unstick a paused engine (Chrome)
+          askedAt = performance.now();
+          synth.speak(u);
+          if (synth.speaking || synth.pending) markUnlocked(); // the engine took it: this tap was the unlock
+          startKeepAlive(); // keep Chrome's engine alive for the whole utterance
+          // Safety net scaled to text length — some engines never fire onend. It still settles 'ended' so
+          // a drill never gets stuck, but a line that never even started is recorded, not hidden.
+          mine.timer = setTimeout(
+            () => mine.settle('ended', started ? undefined : 'no start event from the engine for this line'),
+            Math.max(4000, spoken.length * 220),
+          );
+        } catch (err) {
+          console.warn('[audio] TTS threw; drill continues text-only', err);
+          mine.settle('error', `speak threw: ${String(err)}`);
+        }
+      };
+      const chimeDeadline = performance.now() + CHIME_WAIT_MAX_MS;
+      const speakWhenReady = (): void => {
+        if (line !== mine) return; // a newer line, or a cancel, came while this one waited
+        const now = performance.now();
+        const gap = isWebKit() ? cancelledAt + CANCEL_GAP_MS - now : 0;
+        const wait = Math.max(gap, Math.min(sfxRemainingMs(), chimeDeadline - now));
+        if (wait > 0) mine.timer = setTimeout(speakWhenReady, wait);
+        else speakNow();
+      };
+      // The line that unlocks speech must be spoken inside the tap. After that, an iPhone first lets a
+      // chime from the same tap play, whichever of the two the screen asked for first.
+      if (!diag.unlocked) speakNow();
+      else if (isAppleTouchDevice()) mine.timer = setTimeout(speakWhenReady, 0);
+      else speakWhenReady();
     } catch (err) {
       diag.lastError = `speak threw: ${String(err)}`;
       emit();
